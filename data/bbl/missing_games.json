@@ -2,8 +2,8 @@
  "league": "BBL",
  "season": "2026-27",
  "played": 88,
- "with_attendance": 87,
- "missing": 1,
+ "with_attendance": 88,
+ "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
    "played": 6,
@@ -59,7 +59,7 @@
   },
   "Science City Jena": {
    "played": 5,
-   "with_attendance": 4
+   "with_attendance": 5
   },
   "Telekom Baskets Bonn": {
    "played": 6,
@@ -78,14 +78,6 @@
    "with_attendance": 4
   }
  },
- "games": [
-  {
-   "id": "2006864",
-   "date": "2026-11-09",
-   "home": "Science City Jena",
-   "away": "Veolia Towers Hamburg",
-   "url": "https://www.easycredit-bbl.de/spiele/2006864"
-  }
- ],
- "updated": "2026-11-23T08:57:19+00:00"
+ "games": [],
+ "updated": "2026-12-02T04:20:19+00:00"
 }

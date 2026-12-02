@@ -2,8 +2,8 @@
  "league": "Winner League",
  "season": "2026-27",
  "played": 48,
- "with_attendance": 37,
- "missing": 11,
+ "with_attendance": 48,
+ "missing": 0,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 3,
@@ -15,11 +15,11 @@
   },
   "Hapoel Altshuler Shaham Beer Sheva/Dimona": {
    "played": 3,
-   "with_attendance": 2
+   "with_attendance": 3
   },
   "Hapoel Gilat Telecom Haemek": {
    "played": 3,
-   "with_attendance": 2
+   "with_attendance": 3
   },
   "Hapoel IBI Tel Aviv": {
    "played": 4,
@@ -27,11 +27,11 @@
   },
   "Hapoel Irony Eilat": {
    "played": 3,
-   "with_attendance": 2
+   "with_attendance": 3
   },
   "Hapoel Maoz Daniel Holon": {
    "played": 4,
-   "with_attendance": 3
+   "with_attendance": 4
   },
   "Hapoel Midtown Jerusalem": {
    "played": 4,
@@ -43,11 +43,11 @@
   },
   "Ironi Lati Kiryat Ata": {
    "played": 3,
-   "with_attendance": 1
+   "with_attendance": 3
   },
   "Maccabi Cnaan Group Ramat Gan": {
    "played": 3,
-   "with_attendance": 0
+   "with_attendance": 3
   },
   "Maccabi Rapyd Tel Aviv": {
    "played": 5,
@@ -59,87 +59,9 @@
   },
   "Maccabi Tapuzina Rishon LeZion": {
    "played": 5,
-   "with_attendance": 3
+   "with_attendance": 5
   }
  },
- "games": [
-  {
-   "id": "26649",
-   "date": "2026-10-11",
-   "home": "Ironi Lati Kiryat Ata",
-   "away": "Hapoel Gilat Telecom Haemek",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26649&lang=en"
-  },
-  {
-   "id": "26665",
-   "date": "2026-10-26",
-   "home": "Maccabi Cnaan Group Ramat Gan",
-   "away": "Ironi Lati Kiryat Ata",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26665&lang=en"
-  },
-  {
-   "id": "26677",
-   "date": "2026-11-07",
-   "home": "Maccabi Cnaan Group Ramat Gan",
-   "away": "Maccabi Tapuzina Rishon LeZion",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26677&lang=en"
-  },
-  {
-   "id": "26681",
-   "date": "2026-11-15",
-   "home": "Maccabi Cnaan Group Ramat Gan",
-   "away": "Ironi Hai Motors Ness Ziona",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26681&lang=en"
-  },
-  {
-   "id": "26686",
-   "date": "2026-11-15",
-   "home": "Ironi Lati Kiryat Ata",
-   "away": "Maccabi Rotshtein Ashdod",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26686&lang=en"
-  },
-  {
-   "id": "26684",
-   "date": "2026-11-16",
-   "home": "Maccabi Tapuzina Rishon LeZion",
-   "away": "Hapoel Altshuler Shaham Beer Sheva/Dimona",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26684&lang=en"
-  },
-  {
-   "id": "26685",
-   "date": "2026-11-16",
-   "home": "Hapoel Maoz Daniel Holon",
-   "away": "Hapoel Gilat Telecom Haemek",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26685&lang=en"
-  },
-  {
-   "id": "26688",
-   "date": "2026-11-20",
-   "home": "Hapoel Altshuler Shaham Beer Sheva/Dimona",
-   "away": "Ironi Hai Motors Ness Ziona",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26688&lang=en"
-  },
-  {
-   "id": "26689",
-   "date": "2026-11-22",
-   "home": "Hapoel Irony Eilat",
-   "away": "Maccabi Cnaan Group Ramat Gan",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26689&lang=en"
-  },
-  {
-   "id": "26693",
-   "date": "2026-11-22",
-   "home": "Maccabi Tapuzina Rishon LeZion",
-   "away": "Hapoel Alfi Benedek Galil Elion",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26693&lang=en"
-  },
-  {
-   "id": "26694",
-   "date": "2026-11-22",
-   "home": "Hapoel Gilat Telecom Haemek",
-   "away": "Bnei Penlink Herzliya",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26694&lang=en"
-  }
- ],
- "updated": "2026-11-23T08:57:19+00:00"
+ "games": [],
+ "updated": "2026-12-02T04:20:19+00:00"
 }

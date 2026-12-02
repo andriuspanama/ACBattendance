@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-11-23T08:57:16+00:00",
+ "updated": "2026-12-02T04:20:16+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -2500,8 +2500,8 @@
    "capacity": 6736,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 2,
+   "of_games": 2,
    "league_name": "Pallacanestro Trieste"
   },
   "Pallacanestro Varese": {
