@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-02T03:02:57+00:00",
+  "updated": "2026-12-03T07:49:16+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -23,15 +23,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Salon Vilpas",
-      "home_games_counted": 5,
-      "average": 1394,
-      "total": 6968,
+      "home_games_counted": 6,
+      "average": 1366,
+      "total": 8195,
       "max": 1424,
-      "min": 1356,
+      "min": 1227,
       "arenas": [
         {
           "arena": "Salohalli",
-          "games": 5
+          "games": 6
         }
       ]
     },
