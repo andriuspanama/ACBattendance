@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-11-23T08:57:16+00:00",
+ "updated": "2026-12-03T08:57:30+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -66,10 +66,10 @@
   {
    "club": "Enea Łaciate Astoria Bydgoszcz",
    "home_games_counted": 5,
-   "games_with_capacity": 4,
+   "games_with_capacity": 5,
    "capacity": 1475,
-   "weighted_capacity": 1479,
-   "filling_rate": 1.0,
+   "weighted_capacity": 2559,
+   "filling_rate": 0.803,
    "arenas": [
     {
      "arena": "Grupa Moderator Arena",
@@ -77,9 +77,9 @@
      "capacity": 1475
     },
     {
-     "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
+     "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
      "games": 1,
-     "capacity": null
+     "capacity": 6878
     }
    ]
   },
@@ -259,15 +259,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
-   "games": 1,
-   "clubs": [
-    "Enea Łaciate Astoria Bydgoszcz"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-11-22",
  "games": {
   "223465": {
@@ -451,8 +443,8 @@
    "capacity": 1991
   },
   "223512": {
-   "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
-   "capacity": null
+   "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
+   "capacity": 6878
   },
   "223516": {
    "arena": "3mk Arena Ostrów",

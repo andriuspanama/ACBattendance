@@ -1,19 +1,19 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-11-22T20:19:15+00:00",
+ "updated": "2026-12-03T08:57:30+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 10000,
-   "weighted_capacity": 10036,
-   "filling_rate": 1.0,
+   "weighted_capacity": 10031,
+   "filling_rate": 0.999,
    "arenas": [
     {
      "arena": "Adelaide Entertainment Centre",
-     "games": 6,
+     "games": 7,
      "capacity": 10000
     }
    ]
@@ -180,7 +180,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-02",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -481,6 +481,10 @@
   "37514d45-58ad-11f1-917b-0f009f2e4d02": {
    "arena": "John Cain Arena",
    "capacity": 10500
+  },
+  "374bfa7a-58ad-11f1-80a5-a590ae8a6049": {
+   "arena": "Adelaide Entertainment Centre",
+   "capacity": 10000
   }
  }
 }

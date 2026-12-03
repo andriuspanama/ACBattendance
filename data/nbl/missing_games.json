@@ -1,13 +1,13 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 75,
- "with_attendance": 75,
+ "played": 76,
+ "with_attendance": 76,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Brisbane Bullets": {
    "played": 8,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-11-22T20:19:18+00:00"
+ "updated": "2026-12-03T08:57:32+00:00"
 }

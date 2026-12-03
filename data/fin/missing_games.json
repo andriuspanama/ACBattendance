@@ -1,8 +1,8 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "played": 71,
- "with_attendance": 71,
+ "played": 72,
+ "with_attendance": 72,
  "missing": 0,
  "clubs": {
   "Bisons Loimaa": {
@@ -42,8 +42,8 @@
    "with_attendance": 6
   },
   "Salon Vilpas": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Tampereen Pyrintö": {
    "played": 6,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-11-22T20:19:18+00:00"
+ "updated": "2026-12-03T08:57:32+00:00"
 }

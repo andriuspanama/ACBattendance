@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 81,
- "with_attendance": 81,
+ "played": 86,
+ "with_attendance": 86,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -10,8 +10,8 @@
    "with_attendance": 6
   },
   "BK Liepaja": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "BK Ogre": {
    "played": 6,
@@ -30,8 +30,8 @@
    "with_attendance": 5
   },
   "Keila KK": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Latvijas Universitāte": {
    "played": 2,
@@ -42,20 +42,20 @@
    "with_attendance": 8
   },
   "Rīgas Zeļļi": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "TalTech/ALEXELA": {
    "played": 5,
    "with_attendance": 5
   },
   "Tartu Ülikool Maks & Moorits": {
-   "played": 5,
-   "with_attendance": 5
-  },
-  "VEF Rīga": {
    "played": 6,
    "with_attendance": 6
+  },
+  "VEF Rīga": {
+   "played": 7,
+   "with_attendance": 7
   },
   "Valmiera Glass VIA": {
    "played": 5,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-11-22T20:19:18+00:00"
+ "updated": "2026-12-03T08:57:32+00:00"
 }

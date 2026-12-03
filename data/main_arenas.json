@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-02T04:20:16+00:00",
+ "updated": "2026-12-03T08:57:30+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -82,8 +82,8 @@
    "capacity": 10000,
    "league": "NBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Adelaide 36ers"
   },
   "Aix Maurienne Savoie Basket AMSB": {
@@ -203,7 +203,7 @@
    "league": "PLK",
    "source": "games",
    "games": 4,
-   "of_games": 4,
+   "of_games": 5,
    "league_name": "Enea Łaciate Astoria Bydgoszcz"
   },
   "Atomeromu Paks": {
@@ -421,8 +421,8 @@
    "capacity": 2500,
    "league": "LEBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "BK Liepaja"
   },
   "BK Ogre": {
@@ -472,8 +472,8 @@
    "capacity": 830,
    "league": "LEBL",
    "source": "games",
-   "games": 4,
-   "of_games": 6,
+   "games": 5,
+   "of_games": 7,
    "league_name": "VEF Rīga"
   },
   "BK Ventspils": {
@@ -1544,7 +1544,7 @@
    "league": "ABA",
    "source": "games",
    "games": 3,
-   "of_games": 3,
+   "of_games": 4,
    "league_name": "Bosna BH Telecom"
   },
   "KK Buducnost": {
@@ -1891,8 +1891,8 @@
    "capacity": 800,
    "league": "LEBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Keila KK"
   },
   "Keravnos BC": {
@@ -2500,8 +2500,8 @@
    "capacity": 6736,
    "league": "LBA",
    "source": "games",
-   "games": 2,
-   "of_games": 2,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Pallacanestro Trieste"
   },
   "Pallacanestro Varese": {
@@ -2690,7 +2690,7 @@
    "league": "LEBL",
    "source": "games",
    "games": 3,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "Rīgas Zeļļi"
   },
   "Rostock Seawolves": {
@@ -2815,8 +2815,8 @@
    "capacity": 2500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Salon Vilpas"
   },
   "Saski Baskonia": {
@@ -3055,8 +3055,8 @@
    "capacity": 2600,
    "league": "LEBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Tartu Ülikool Maks & Moorits"
   },
   "Tasmania JackJumpers": {

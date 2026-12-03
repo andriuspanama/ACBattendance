@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-11-22T20:19:15+00:00",
+ "updated": "2026-12-03T08:57:30+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BK Liepaja",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.1794,
+   "filling_rate": 0.1721,
    "arenas": [
     {
      "arena": "Liepajas Olimpiskais centrs",
-     "games": 5,
+     "games": 6,
      "capacity": 2500
     }
    ]
@@ -95,15 +95,15 @@
   },
   {
    "club": "Keila KK",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.5262,
+   "filling_rate": 0.5248,
    "arenas": [
     {
      "arena": "Keila Tervisekeskus",
-     "games": 6,
+     "games": 7,
      "capacity": 800
     }
    ]
@@ -150,11 +150,11 @@
   },
   {
    "club": "Rīgas Zeļļi",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2400,
-   "weighted_capacity": 1682,
-   "filling_rate": 0.3163,
+   "weighted_capacity": 1799,
+   "filling_rate": 0.3875,
    "arenas": [
     {
      "arena": "Komandas Sporta Spelu Halle",
@@ -175,6 +175,11 @@
      "arena": "Cesis SK",
      "games": 1,
      "capacity": 1080
+    },
+    {
+     "arena": "Zemgale Olympic Centre",
+     "games": 1,
+     "capacity": 2500
     }
    ]
   },
@@ -195,30 +200,30 @@
   },
   {
    "club": "Tartu Ülikool Maks & Moorits",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2600,
    "weighted_capacity": 2600,
-   "filling_rate": 0.5361,
+   "filling_rate": 0.4874,
    "arenas": [
     {
      "arena": "Tartu, TÜ sph (Kullami peaväljak)",
-     "games": 5,
+     "games": 6,
      "capacity": 2600
     }
    ]
   },
   {
    "club": "VEF Rīga",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 830,
-   "weighted_capacity": 1353,
-   "filling_rate": 0.3855,
+   "weighted_capacity": 1279,
+   "filling_rate": 0.4049,
    "arenas": [
     {
      "arena": "Rimi Olimpiskais centrs",
-     "games": 4,
+     "games": 5,
      "capacity": 830
     },
     {
@@ -265,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-02",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -590,6 +595,26 @@
   "2027212147": {
    "arena": "Komandas Sporta Spelu Halle",
    "capacity": 2400
+  },
+  "2027212020": {
+   "arena": "Tartu, TÜ sph (Kullami peaväljak)",
+   "capacity": 2600
+  },
+  "2027212105": {
+   "arena": "Keila Tervisekeskus",
+   "capacity": 800
+  },
+  "2027212161": {
+   "arena": "Rimi Olimpiskais centrs",
+   "capacity": 830
+  },
+  "2027212188": {
+   "arena": "Liepajas Olimpiskais centrs",
+   "capacity": 2500
+  },
+  "2027212704": {
+   "arena": "Zemgale Olympic Centre",
+   "capacity": 2500
   }
  }
 }

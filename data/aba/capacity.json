@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-11-23T08:57:16+00:00",
+ "updated": "2026-12-03T08:57:30+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -36,10 +36,10 @@
   {
    "club": "Bosna BH Telecom",
    "home_games_counted": 4,
-   "games_with_capacity": 3,
+   "games_with_capacity": 4,
    "capacity": 12000,
-   "weighted_capacity": 12000,
-   "filling_rate": 0.2639,
+   "weighted_capacity": 9375,
+   "filling_rate": 0.2853,
    "arenas": [
     {
      "arena": "Zetra Olympic Hall",
@@ -47,9 +47,9 @@
      "capacity": 12000
     },
     {
-     "arena": "SD Goran Čengić Novo Sarajevo",
+     "arena": "Dvorana Goran Čengić",
      "games": 1,
-     "capacity": null
+     "capacity": 1500
     }
    ]
   },
@@ -344,15 +344,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "SD Goran Čengić Novo Sarajevo",
-   "games": 1,
-   "clubs": [
-    "Bosna BH Telecom"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-11-22",
  "games": {
   "13": {
@@ -644,8 +636,8 @@
    "capacity": 3000
   },
   "90": {
-   "arena": "SD Goran Čengić Novo Sarajevo",
-   "capacity": null
+   "arena": "Dvorana Goran Čengić",
+   "capacity": 1500
   },
   "83": {
    "arena": "Mala dvorana Tivoli",
