@@ -1,21 +1,21 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-02T03:03:12+00:00",
+  "updated": "2026-12-03T07:49:38+00:00",
   "clubs": [
     {
       "league": "LEBL",
       "season": "2026-27",
       "club": "Tartu Ülikool Maks & Moorits",
-      "home_games_counted": 5,
-      "average": 1394,
-      "total": 6969,
+      "home_games_counted": 6,
+      "average": 1267,
+      "total": 7604,
       "max": 1915,
-      "min": 893,
+      "min": 635,
       "arenas": [
         {
           "arena": "Tartu TÜ sph (Kullami peaväljak)",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -74,6 +74,38 @@
     {
       "league": "LEBL",
       "season": "2026-27",
+      "club": "Rīgas Zeļļi",
+      "home_games_counted": 7,
+      "average": 697,
+      "total": 4878,
+      "max": 1687,
+      "min": 351,
+      "arenas": [
+        {
+          "arena": "Komandas Sporta Spelu Halle",
+          "games": 3
+        },
+        {
+          "arena": "Daugavas sporta nams",
+          "games": 1
+        },
+        {
+          "arena": "Jurmalas valsts gimnazijas sporta zale",
+          "games": 1
+        },
+        {
+          "arena": "Cesis SK",
+          "games": 1
+        },
+        {
+          "arena": "Zemgale Olympic Centre",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "LEBL",
+      "season": "2026-27",
       "club": "BC Pärnu",
       "home_games_counted": 6,
       "average": 662,
@@ -106,44 +138,16 @@
     {
       "league": "LEBL",
       "season": "2026-27",
-      "club": "Rīgas Zeļļi",
-      "home_games_counted": 6,
-      "average": 532,
-      "total": 3191,
-      "max": 823,
-      "min": 351,
-      "arenas": [
-        {
-          "arena": "Komandas Sporta Spelu Halle",
-          "games": 3
-        },
-        {
-          "arena": "Daugavas sporta nams",
-          "games": 1
-        },
-        {
-          "arena": "Jurmalas valsts gimnazijas sporta zale",
-          "games": 1
-        },
-        {
-          "arena": "Cesis SK",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "LEBL",
-      "season": "2026-27",
       "club": "VEF Rīga",
-      "home_games_counted": 6,
-      "average": 522,
-      "total": 3130,
+      "home_games_counted": 7,
+      "average": 518,
+      "total": 3624,
       "max": 869,
       "min": 248,
       "arenas": [
         {
           "arena": "Rimi Olimpiskais centrs",
-          "games": 4
+          "games": 5
         },
         {
           "arena": "Komandas Sporta Spelu Halle",
@@ -171,15 +175,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BK Liepaja",
-      "home_games_counted": 5,
-      "average": 448,
-      "total": 2242,
+      "home_games_counted": 6,
+      "average": 430,
+      "total": 2581,
       "max": 660,
       "min": 150,
       "arenas": [
         {
           "arena": "Liepajas Olimpiskais centrs",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -187,15 +191,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Keila KK",
-      "home_games_counted": 6,
-      "average": 421,
-      "total": 2526,
+      "home_games_counted": 7,
+      "average": 420,
+      "total": 2939,
       "max": 627,
       "min": 304,
       "arenas": [
         {
           "arena": "Keila Tervisekeskus",
-          "games": 6
+          "games": 7
         }
       ]
     },
