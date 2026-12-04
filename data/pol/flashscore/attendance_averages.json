@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-03T08:22:14+00:00",
+  "updated": "2026-12-04T08:13:12+00:00",
   "games": {
-    "checked": 64,
-    "with_attendance": 64
+    "checked": 65,
+    "with_attendance": 65
   },
   "clubs": [
     {
@@ -21,9 +21,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Anwil Wloclawek",
-      "home_games_counted": 4,
-      "average": 3396,
-      "total": 13583,
+      "home_games_counted": 5,
+      "average": 3386,
+      "total": 16929,
       "max": 3552,
       "min": 3201
     },
