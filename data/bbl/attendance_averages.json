@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-03T07:57:47+00:00",
+  "updated": "2026-12-04T08:05:35+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -159,23 +159,6 @@
     {
       "league": "BBL",
       "season": "2026-27",
-      "club": "SKYLINERS",
-      "home_games_counted": 3,
-      "average": 3604,
-      "total": 10812,
-      "max": 5002,
-      "min": 2610,
-      "arenas": [
-        {
-          "arena": "Süwag Energie ARENA",
-          "games": 3,
-          "capacity": 5002
-        }
-      ]
-    },
-    {
-      "league": "BBL",
-      "season": "2026-27",
       "club": "MHP RIESEN Ludwigsburg",
       "home_games_counted": 5,
       "average": 3528,
@@ -204,6 +187,23 @@
           "arena": "Volkswagen Halle Braunschweig",
           "games": 5,
           "capacity": 6358
+        }
+      ]
+    },
+    {
+      "league": "BBL",
+      "season": "2026-27",
+      "club": "SKYLINERS",
+      "home_games_counted": 4,
+      "average": 3228,
+      "total": 12912,
+      "max": 5002,
+      "min": 2100,
+      "arenas": [
+        {
+          "arena": "Süwag Energie ARENA",
+          "games": 4,
+          "capacity": 5002
         }
       ]
     },
