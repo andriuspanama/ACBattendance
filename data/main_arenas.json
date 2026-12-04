@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-04T08:17:25+00:00",
+ "updated": "2026-12-04T21:28:26+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -413,6 +413,15 @@
    "league": "Europe",
    "source": "sheet"
   },
+  "BK Iskra Svit": {
+   "arena": "Iskra Arena",
+   "city": "Svit",
+   "lat": 49.0564284218825,
+   "lon": 20.2000759201373,
+   "capacity": 700,
+   "league": "Other",
+   "source": "sheet"
+  },
   "BK Liepaja": {
    "arena": "Liepajas Olimpiskais centrs",
    "city": "Liepāja",
@@ -433,8 +442,8 @@
    "capacity": 1700,
    "league": "LEBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "BK Ogre"
   },
   "BK Opava": {
@@ -487,6 +496,15 @@
    "games": 4,
    "of_games": 4,
    "league_name": "BK Ventspils"
+  },
+  "BKM Lučenec": {
+   "arena": "Športová hala ARÉNA",
+   "city": "Lučenec",
+   "lat": 48.3307021,
+   "lon": 19.669056,
+   "capacity": 900,
+   "league": "Other",
+   "source": "sheet"
   },
   "Bahcesehir Koleji": {
    "arena": "Sinan Erdem Spor Salonu",
@@ -1196,6 +1214,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "GKK Šibenka": {
+   "arena": "Sportska dvorana Baldekin",
+   "city": "Šibenik",
+   "lat": 43.7302297,
+   "lon": 15.9004351,
+   "capacity": 1726,
+   "league": "Other",
+   "source": "sheet"
+  },
   "GTK Gliwice": {
    "arena": "Prezero Arena Gliwice",
    "city": "Gliwice",
@@ -1261,8 +1288,8 @@
    "capacity": 3000,
    "league": "PLK",
    "source": "games",
-   "games": 2,
-   "of_games": 2,
+   "games": 3,
+   "of_games": 3,
    "league_name": "Górnik Zamek Książ Wałbrzych"
   },
   "Granada": {
@@ -1429,8 +1456,8 @@
    "capacity": 6000,
    "league": "NBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Illawarra Hawks"
   },
   "Iraklis B.C.": {
@@ -1523,6 +1550,24 @@
    "league": "Europe",
    "source": "sheet"
   },
+  "KD Hopsi Polzela": {
+   "arena": "Športna dvorana Polzela",
+   "city": "Polzela",
+   "lat": 46.2796305299365,
+   "lon": 15.0785965872666,
+   "capacity": 1800,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Alkar": {
+   "arena": "Sportska dvorana Sinj",
+   "city": "Sinj",
+   "lat": 43.7047879,
+   "lon": 16.6408598,
+   "capacity": 1200,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Borac Čačak": {
    "arena": "Dvorana Borac",
    "city": "Čačak",
@@ -1534,6 +1579,15 @@
    "games": 4,
    "of_games": 4,
    "league_name": "Borac Mozzart"
+  },
+  "KK Bosco": {
+   "arena": "Školska sportska dvorana Boško Božić Pepsi",
+   "city": "Zagreb",
+   "lat": 45.7739553,
+   "lon": 15.9622548,
+   "capacity": 2500,
+   "league": "Other",
+   "source": "sheet"
   },
   "KK Bosna Royal": {
    "arena": "Zetra Olympic Hall",
@@ -1595,12 +1649,30 @@
    "of_games": 5,
    "league_name": "Crvena zvezda Meridianbet"
   },
-  "KK Domžale": {
-   "arena": "Športna dvorana Domžale",
-   "city": "Domžale",
-   "lat": 46.13944,
-   "lon": 14.59507,
-   "capacity": 2500,
+  "KK Dinamo Zagreb": {
+   "arena": "Košarkaški centar Dražen Petrović",
+   "city": "Zagreb",
+   "lat": 45.80256,
+   "lon": 15.96327,
+   "capacity": 5400,
+   "league": "ABA",
+   "source": "sheet"
+  },
+  "KK Dubrava": {
+   "arena": "Sportska dvorana Dubrava",
+   "city": "Zagreb",
+   "lat": 45.8324922,
+   "lon": 16.062564,
+   "capacity": 2000,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Dubrovnik": {
+   "arena": "Športska dvorana Gospino polje",
+   "city": "Dubrovnik",
+   "lat": 42.646972,
+   "lon": 18.088,
+   "capacity": 1400,
    "league": "Other",
    "source": "sheet"
   },
@@ -1616,6 +1688,15 @@
    "of_games": 1,
    "league_name": "FMP MrBit"
   },
+  "KK Gorica": {
+   "arena": "Gradska sportska dvorana Velika Gorica",
+   "city": "Velika Gorica",
+   "lat": 45.7222602,
+   "lon": 16.080055,
+   "capacity": 620,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Igokea": {
    "arena": "J.U. Sportska dvorana Laktaši",
    "city": "Laktaši",
@@ -1624,8 +1705,8 @@
    "capacity": 3050,
    "league": "ABA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Igokea m:tel"
   },
   "KK Ilirija": {
@@ -1640,6 +1721,15 @@
    "of_games": 4,
    "league_name": "Perspektiva Ilirija"
   },
+  "KK Kansai Helios Domžale": {
+   "arena": "Športna dvorana Domžale",
+   "city": "Domžale",
+   "lat": 46.13944,
+   "lon": 14.59507,
+   "capacity": 2500,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Krka": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
    "city": "Novo Mesto",
@@ -1651,6 +1741,15 @@
    "games": 6,
    "of_games": 6,
    "league_name": "Krka"
+  },
+  "KK Kvarner 2010": {
+   "arena": "Dvorana Dinko Lukarić",
+   "city": "Rijeka",
+   "lat": 45.3350385,
+   "lon": 14.4461887,
+   "capacity": 1100,
+   "league": "Other",
+   "source": "sheet"
   },
   "KK MZT Skopje Aerodrom": {
    "arena": "Jane Sandanski Arena",
@@ -1703,12 +1802,30 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Podčetrtek": {
+   "arena": "Športna dvorana Podčetrtek",
+   "city": "Podčetrtek",
+   "lat": 46.1548756,
+   "lon": 15.6077118,
+   "capacity": 2000,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Rabotnički": {
    "arena": "SRC Kale",
    "city": "Skopje",
    "lat": 42.00288,
    "lon": 21.43132,
    "capacity": 2250,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Rogaška": {
+   "arena": "Športna dvorana Rogaška Slatina",
+   "city": "Rogaška Slatina",
+   "lat": 46.2421449696576,
+   "lon": 15.6244710298618,
+   "capacity": 800,
    "league": "Other",
    "source": "sheet"
   },
@@ -1745,6 +1862,15 @@
    "of_games": 3,
    "league_name": "SC Derby"
   },
+  "KK Triglav Kranj": {
+   "arena": "Športna dvorana Planina",
+   "city": "Kranj",
+   "lat": 46.2356632399926,
+   "lon": 14.365298995622,
+   "capacity": 800,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Viimsi": {
    "arena": "Forus Spordikeskus Viimsi",
    "city": "Viimsi",
@@ -1756,6 +1882,24 @@
    "games": 6,
    "of_games": 6,
    "league_name": "Viimsi"
+  },
+  "KK Vrijednosnice Osijek": {
+   "arena": "Dvorana Gradski vrt",
+   "city": "Osijek",
+   "lat": 45.5441643,
+   "lon": 18.6934663,
+   "capacity": 3538,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Zabok": {
+   "arena": "Gradska sportska dvorana Zabok",
+   "city": "Zabok",
+   "lat": 46.0207066,
+   "lon": 15.9030924,
+   "capacity": 3000,
+   "league": "Other",
+   "source": "sheet"
   },
   "KK Zadar": {
    "arena": "Dvorana Krešimir Ćosić",
@@ -1796,6 +1940,24 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Škofja Loka": {
+   "arena": "Športna dvorana Poden",
+   "city": "Škofja Loka",
+   "lat": 46.1698727,
+   "lon": 14.3019093,
+   "capacity": null,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Škrljevo": {
+   "arena": "Sportska dvorana Kostrena",
+   "city": "Kostrena",
+   "lat": 45.3063412,
+   "lon": 14.4947574,
+   "capacity": null,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KTE Kecskemeti": {
    "arena": "Messzi István Sportcsarnok",
    "city": "Kecskemét",
@@ -1813,8 +1975,8 @@
    "capacity": 1600,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "KTP-Basket"
   },
   "Kaposvari": {
@@ -1924,8 +2086,8 @@
    "capacity": 1300,
    "league": "Korisliiga",
    "source": "games",
-   "games": 5,
-   "of_games": 6,
+   "games": 6,
+   "of_games": 7,
    "league_name": "Kipinä Basket"
   },
   "Kobrat": {
@@ -1981,8 +2143,8 @@
    "capacity": 1076,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Kouvot"
   },
   "LKS Lodz": {
@@ -2098,6 +2260,15 @@
    "games": 5,
    "of_games": 5,
    "league_name": "Basketball Löwen Braunschweig"
+  },
+  "MBK Banik Handlova": {
+   "arena": "Športová hala Handlová",
+   "city": "Handlová",
+   "lat": 48.7299348895015,
+   "lon": 18.7698220374967,
+   "capacity": 1200,
+   "league": "Other",
+   "source": "sheet"
   },
   "MHP Riesen Ludwigsburg": {
    "arena": "MHPArena Ludwigsburg",
@@ -2273,6 +2444,15 @@
    "of_games": 4,
    "league_name": "Mykonos"
   },
+  "NH Ostrava": {
+   "arena": "Hala Tatran",
+   "city": "Ostrava",
+   "lat": 49.8336071644341,
+   "lon": 18.2810335332846,
+   "capacity": 1700,
+   "league": "Other",
+   "source": "sheet"
+  },
   "NKA Universitas Pecs": {
    "arena": "Nemzeti Kosárlabda Akadémia Fűzy Ákos Centerpálya",
    "city": "Pécs",
@@ -2353,8 +2533,8 @@
    "capacity": 9740,
    "league": "NBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "NZ Breakers"
   },
   "Niners Chemnitz": {
@@ -2753,6 +2933,15 @@
    "league": "Betclic Elite",
    "source": "sheet"
   },
+  "SK Slavia Praha": {
+   "arena": "Královka Arena",
+   "city": "Praha",
+   "lat": 50.10134,
+   "lon": 14.41633,
+   "capacity": 2500,
+   "league": "Other",
+   "source": "sheet"
+  },
   "SL Benfica": {
    "arena": "Pavilhão Fidelidade",
    "city": "Lisboa",
@@ -2815,8 +3004,8 @@
    "capacity": 2500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Salon Vilpas"
   },
   "Saski Baskonia": {
@@ -2925,6 +3114,15 @@
    "lon": 4.446211,
    "capacity": 6300,
    "league": "Europe",
+   "source": "sheet"
+  },
+  "Spišski Rytieri": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "city": "Spišská Nová Ves",
+   "lat": 48.9377057763179,
+   "lon": 20.5645982203982,
+   "capacity": 1160,
+   "league": "Other",
    "source": "sheet"
   },
   "Spojnia Stargard": {

@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 80,
- "with_attendance": 78,
+ "played": 81,
+ "with_attendance": 79,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -50,8 +50,8 @@
    "with_attendance": 3
   },
   "Igokea m:tel": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Krka": {
    "played": 6,
@@ -106,5 +106,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-11-23T08:57:19+00:00"
+ "updated": "2026-12-04T21:28:28+00:00"
 }

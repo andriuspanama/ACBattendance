@@ -1,8 +1,8 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 77,
- "with_attendance": 77,
+ "played": 79,
+ "with_attendance": 79,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
@@ -18,16 +18,16 @@
    "with_attendance": 7
   },
   "Illawarra Hawks": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Melbourne United": {
    "played": 8,
    "with_attendance": 8
   },
   "NZ Breakers": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Perth Wildcats": {
    "played": 11,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-04T08:17:27+00:00"
+ "updated": "2026-12-04T21:28:28+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-03T08:57:30+00:00",
+ "updated": "2026-12-04T21:28:26+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -180,15 +180,15 @@
   },
   {
    "club": "Igokea m:tel",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3050,
    "weighted_capacity": 3050,
-   "filling_rate": 0.3016,
+   "filling_rate": 0.2923,
    "arenas": [
     {
      "arena": "J.U. Sportska dvorana Laktaši",
-     "games": 5,
+     "games": 6,
      "capacity": 3050
     }
    ]
@@ -345,7 +345,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-04",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -666,6 +666,10 @@
   "88": {
    "arena": "BT Arena",
    "capacity": 10000
+  },
+  "93": {
+   "arena": "J.U. Sportska dvorana Laktaši",
+   "capacity": 3050
   }
  }
 }

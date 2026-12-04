@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-03T08:57:30+00:00",
+ "updated": "2026-12-04T21:28:26+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -80,15 +80,15 @@
   },
   {
    "club": "Kipinä Basket",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1300,
    "weighted_capacity": 1305,
-   "filling_rate": 0.8653,
+   "filling_rate": 0.855,
    "arenas": [
     {
      "arena": "Äänekoski Areena Pankkari",
-     "games": 5,
+     "games": 6,
      "capacity": 1300
     },
     {
@@ -115,15 +115,15 @@
   },
   {
    "club": "Kouvot",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1076,
    "weighted_capacity": 1076,
-   "filling_rate": 0.7179,
+   "filling_rate": 0.7059,
    "arenas": [
     {
      "arena": "MLL Areena",
-     "games": 6,
+     "games": 7,
      "capacity": 1076
     }
    ]
@@ -145,15 +145,15 @@
   },
   {
    "club": "Salon Vilpas",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.5463,
+   "filling_rate": 0.5349,
    "arenas": [
     {
      "arena": "Salohalli",
-     "games": 6,
+     "games": 7,
      "capacity": 2500
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-02",
+ "last_attendance_game": "2026-12-04",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -479,6 +479,22 @@
   "9282dd88-a1e7-11f1-89d7-fbfab1e1b5b1": {
    "arena": "Salohalli",
    "capacity": 2500
+  },
+  "b0db9744-a1e7-11f1-8002-edcf53b3eef1": {
+   "arena": "MLL Areena",
+   "capacity": 1076
+  },
+  "b398bce7-a1e7-11f1-b734-255bba719915": {
+   "arena": "Salohalli",
+   "capacity": 2500
+  },
+  "b4829588-a1e7-11f1-9c62-517db3f9a13f": {
+   "arena": "Steveco Areena",
+   "capacity": 1600
+  },
+  "b55f8cd4-a1e7-11f1-b03a-67e5c31539a6": {
+   "arena": "Äänekoski Areena Pankkari",
+   "capacity": 1300
   }
  }
 }

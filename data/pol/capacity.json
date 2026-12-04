@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-04T08:17:25+00:00",
+ "updated": "2026-12-04T21:28:26+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -489,6 +489,10 @@
   "223560": {
    "arena": "Hala Mistrzów",
    "capacity": 3963
+  },
+  "223527": {
+   "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
+   "capacity": 3000
   }
  }
 }

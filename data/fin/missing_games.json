@@ -1,8 +1,8 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "played": 72,
- "with_attendance": 72,
+ "played": 75,
+ "with_attendance": 75,
  "missing": 0,
  "clubs": {
   "Bisons Loimaa": {
@@ -26,24 +26,24 @@
    "with_attendance": 6
   },
   "Kipinä Basket": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Korihait": {
    "played": 6,
    "with_attendance": 6
   },
   "Kouvot": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Lahti Basketball": {
    "played": 6,
    "with_attendance": 6
   },
   "Salon Vilpas": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Tampereen Pyrintö": {
    "played": 6,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-03T08:57:32+00:00"
+ "updated": "2026-12-04T21:28:28+00:00"
 }

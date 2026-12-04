@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-04T08:17:25+00:00",
+ "updated": "2026-12-04T21:28:26+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -60,15 +60,15 @@
   },
   {
    "club": "Illawarra Hawks",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.6487,
+   "filling_rate": 0.656,
    "arenas": [
     {
      "arena": "WIN Entertainment Centre",
-     "games": 6,
+     "games": 7,
      "capacity": 6000
     }
    ]
@@ -90,15 +90,15 @@
   },
   {
    "club": "NZ Breakers",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 9740,
    "weighted_capacity": 9740,
-   "filling_rate": 0.4326,
+   "filling_rate": 0.4428,
    "arenas": [
     {
      "arena": "Spark Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 9740
     }
    ]
@@ -180,7 +180,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-03",
+ "last_attendance_game": "2026-12-04",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -489,6 +489,14 @@
   "3748a57b-58ad-11f1-a4fa-fb9d3a8baf78": {
    "arena": "Brisbane Entertainment Centre",
    "capacity": 10500
+  },
+  "37509e79-58ad-11f1-9e3b-fbbd24deadd3": {
+   "arena": "Spark Arena",
+   "capacity": 9740
+  },
+  "3751fcc5-58ad-11f1-a32f-279e256f2655": {
+   "arena": "WIN Entertainment Centre",
+   "capacity": 6000
   }
  }
 }
