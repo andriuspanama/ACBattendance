@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-03T07:49:04+00:00",
+  "updated": "2026-12-04T08:02:20+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -94,30 +94,6 @@
     {
       "league": "NBL",
       "season": "2026-27",
-      "club": "Brisbane Bullets",
-      "home_games_counted": 8,
-      "average": 4304,
-      "total": 34435,
-      "max": 5556,
-      "min": 2906,
-      "arenas": [
-        {
-          "arena": "Brisbane Entertainment Centre",
-          "games": 6
-        },
-        {
-          "arena": "Pat Rafter Arena",
-          "games": 1
-        },
-        {
-          "arena": "Nissan Arena",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "NBL",
-      "season": "2026-27",
       "club": "Cairns Taipans",
       "home_games_counted": 7,
       "average": 4261,
@@ -128,6 +104,30 @@
         {
           "arena": "Cairns Convention Centre",
           "games": 7
+        }
+      ]
+    },
+    {
+      "league": "NBL",
+      "season": "2026-27",
+      "club": "Brisbane Bullets",
+      "home_games_counted": 9,
+      "average": 4231,
+      "total": 38079,
+      "max": 5556,
+      "min": 2906,
+      "arenas": [
+        {
+          "arena": "Brisbane Entertainment Centre",
+          "games": 7
+        },
+        {
+          "arena": "Pat Rafter Arena",
+          "games": 1
+        },
+        {
+          "arena": "Nissan Arena",
+          "games": 1
         }
       ]
     },
