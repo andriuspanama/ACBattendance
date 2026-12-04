@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-04T08:02:34+00:00",
+  "updated": "2026-12-04T20:59:27+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -23,35 +23,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Salon Vilpas",
-      "home_games_counted": 6,
-      "average": 1366,
-      "total": 8195,
+      "home_games_counted": 7,
+      "average": 1337,
+      "total": 9361,
       "max": 1424,
-      "min": 1227,
+      "min": 1166,
       "arenas": [
         {
           "arena": "Salohalli",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "Korisliiga",
-      "season": "2026-27",
-      "club": "Kipinä Basket",
-      "home_games_counted": 6,
-      "average": 1130,
-      "total": 6777,
-      "max": 1332,
-      "min": 845,
-      "arenas": [
-        {
-          "arena": "Äänekoski Areena Pankkari",
-          "games": 5
-        },
-        {
-          "arena": "Jyväskylän Monitoimitalo",
-          "games": 1
+          "games": 7
         }
       ]
     },
@@ -68,6 +48,26 @@
         {
           "arena": "Luhta Areena",
           "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Korisliiga",
+      "season": "2026-27",
+      "club": "Kipinä Basket",
+      "home_games_counted": 7,
+      "average": 1115,
+      "total": 7808,
+      "max": 1332,
+      "min": 845,
+      "arenas": [
+        {
+          "arena": "Äänekoski Areena Pankkari",
+          "games": 6
+        },
+        {
+          "arena": "Jyväskylän Monitoimitalo",
+          "games": 1
         }
       ]
     },
@@ -139,15 +139,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kouvot",
-      "home_games_counted": 6,
-      "average": 772,
-      "total": 4635,
+      "home_games_counted": 7,
+      "average": 760,
+      "total": 5317,
       "max": 909,
       "min": 612,
       "arenas": [
         {
           "arena": "MLL Areena",
-          "games": 6
+          "games": 7
         }
       ]
     },
