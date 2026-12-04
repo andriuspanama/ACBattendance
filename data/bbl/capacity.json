@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-02T04:20:16+00:00",
+ "updated": "2026-12-04T08:17:25+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -170,15 +170,15 @@
   },
   {
    "club": "SKYLINERS",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 5002,
    "weighted_capacity": 5002,
-   "filling_rate": 0.7205,
+   "filling_rate": 0.6453,
    "arenas": [
     {
      "arena": "Süwag Energie ARENA",
-     "games": 3,
+     "games": 4,
      "capacity": 5002
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-03",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -628,6 +628,10 @@
   "2006846": {
    "arena": "Inselpark Arena",
    "capacity": 3400
+  },
+  "2006919": {
+   "arena": "Süwag Energie ARENA",
+   "capacity": 5002
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 88,
- "with_attendance": 88,
+ "played": 89,
+ "with_attendance": 89,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -50,8 +50,8 @@
    "with_attendance": 5
   },
   "SKYLINERS": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "SYNTAINICS MBC": {
    "played": 4,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-02T04:20:19+00:00"
+ "updated": "2026-12-04T08:17:27+00:00"
 }

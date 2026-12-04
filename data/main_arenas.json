@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-03T08:57:30+00:00",
+ "updated": "2026-12-04T08:17:25+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -154,8 +154,8 @@
    "capacity": 3963,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Anwil Włocławek"
   },
   "Aquila Trento": {
@@ -676,8 +676,8 @@
    "capacity": 10500,
    "league": "NBL",
    "source": "games",
-   "games": 6,
-   "of_games": 8,
+   "games": 7,
+   "of_games": 9,
    "league_name": "Brisbane Bullets"
   },
   "Budapesti Honved": {
@@ -1183,8 +1183,8 @@
    "capacity": 5002,
    "league": "BBL",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "SKYLINERS"
   },
   "Fribourg Olympic Basket": {

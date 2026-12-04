@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-03T08:57:30+00:00",
+ "updated": "2026-12-04T08:17:25+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Anwil Włocławek",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3963,
    "weighted_capacity": 3963,
-   "filling_rate": 0.8569,
+   "filling_rate": 0.8544,
    "arenas": [
     {
      "arena": "Hala Mistrzów",
-     "games": 4,
+     "games": 5,
      "capacity": 3963
     }
    ]
@@ -260,7 +260,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-03",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -485,6 +485,10 @@
   "223524": {
    "arena": "Hala Orbita",
    "capacity": 3000
+  },
+  "223560": {
+   "arena": "Hala Mistrzów",
+   "capacity": 3963
   }
  }
 }
