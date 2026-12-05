@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-05T08:01:44+00:00",
+  "updated": "2026-12-05T20:41:50+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -23,15 +23,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Adelaide 36ers",
-      "home_games_counted": 7,
-      "average": 10021,
-      "total": 70148,
+      "home_games_counted": 8,
+      "average": 10023,
+      "total": 80182,
       "max": 10047,
       "min": 9931,
       "arenas": [
         {
           "arena": "Adelaide Entertainment Centre",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -111,15 +111,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Cairns Taipans",
-      "home_games_counted": 7,
-      "average": 4261,
-      "total": 29824,
+      "home_games_counted": 8,
+      "average": 4232,
+      "total": 33856,
       "max": 4636,
       "min": 4016,
       "arenas": [
         {
           "arena": "Cairns Convention Centre",
-          "games": 7
+          "games": 8
         }
       ]
     },
