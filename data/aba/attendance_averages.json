@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-04T21:00:50+00:00",
+  "updated": "2026-12-05T08:03:01+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -187,15 +187,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "BC Vienna",
-      "home_games_counted": 4,
-      "average": 1012,
-      "total": 4050,
+      "home_games_counted": 5,
+      "average": 1010,
+      "total": 5050,
       "max": 1600,
       "min": 600,
       "arenas": [
         {
           "arena": "BC Vienna Arena",
-          "games": 4
+          "games": 5
         }
       ]
     },
