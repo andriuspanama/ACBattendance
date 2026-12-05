@@ -1,7 +1,7 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-05T08:28:54+00:00",
+  "updated": "2026-12-05T20:56:08+00:00",
   "clubs": [
     {
       "league": "LKL",
@@ -37,21 +37,11 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Siauliai",
-      "home_games_counted": 6,
-      "average": 1928,
-      "total": 11566,
+      "home_games_counted": 7,
+      "average": 1960,
+      "total": 13718,
       "max": 2723,
       "min": 1574
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Juventus",
-      "home_games_counted": 5,
-      "average": 1900,
-      "total": 9500,
-      "max": 2968,
-      "min": 1372
     },
     {
       "league": "LKL",
@@ -62,6 +52,16 @@
       "total": 11214,
       "max": 4357,
       "min": 1009
+    },
+    {
+      "league": "LKL",
+      "season": "2026-27",
+      "club": "Juventus",
+      "home_games_counted": 6,
+      "average": 1839,
+      "total": 11034,
+      "max": 2968,
+      "min": 1372
     },
     {
       "league": "LKL",
@@ -97,9 +97,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Jonava",
-      "home_games_counted": 6,
-      "average": 794,
-      "total": 4767,
+      "home_games_counted": 7,
+      "average": 795,
+      "total": 5568,
       "max": 941,
       "min": 712
     }
