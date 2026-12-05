@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-05T20:43:22+00:00",
+  "updated": "2026-12-05T22:30:31+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -202,6 +202,26 @@
     {
       "league": "ABA",
       "season": "2026-27",
+      "club": "Perspektiva Ilirija",
+      "home_games_counted": 4,
+      "average": 1000,
+      "total": 4000,
+      "max": 3000,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Mala dvorana Tivoli",
+          "games": 3
+        },
+        {
+          "arena": "Arena Stožice",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
       "club": "Igokea m:tel",
       "home_games_counted": 6,
       "average": 892,
@@ -234,32 +254,16 @@
     {
       "league": "ABA",
       "season": "2026-27",
-      "club": "FMP MrBit",
-      "home_games_counted": 1,
-      "average": 832,
-      "total": 832,
-      "max": 832,
-      "min": 832,
-      "arenas": [
-        {
-          "arena": "Arena KK FMP",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
       "club": "FMP",
-      "home_games_counted": 3,
-      "average": 781,
-      "total": 2343,
+      "home_games_counted": 4,
+      "average": 794,
+      "total": 3175,
       "max": 1250,
       "min": 450,
       "arenas": [
         {
           "arena": "Arena KK FMP",
-          "games": 3
+          "games": 4
         }
       ]
     },
@@ -339,22 +343,6 @@
       "arenas": [
         {
           "arena": "Sportski centar Morača",
-          "games": 3
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
-      "club": "Perspektiva Ilirija",
-      "home_games_counted": 3,
-      "average": 333,
-      "total": 1000,
-      "max": 500,
-      "min": 200,
-      "arenas": [
-        {
-          "arena": "Mala dvorana Tivoli",
           "games": 3
         }
       ]
