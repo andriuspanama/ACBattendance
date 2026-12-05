@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-05T08:09:37+00:00",
+  "updated": "2026-12-05T20:44:54+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -125,6 +125,23 @@
     {
       "league": "BBL",
       "season": "2026-27",
+      "club": "NINERS Chemnitz",
+      "home_games_counted": 5,
+      "average": 4141,
+      "total": 20703,
+      "max": 4532,
+      "min": 3858,
+      "arenas": [
+        {
+          "arena": "Messe Chemnitz",
+          "games": 5,
+          "capacity": 5000
+        }
+      ]
+    },
+    {
+      "league": "BBL",
+      "season": "2026-27",
       "club": "ROSTOCK SEAWOLVES",
       "home_games_counted": 5,
       "average": 4064,
@@ -142,33 +159,16 @@
     {
       "league": "BBL",
       "season": "2026-27",
-      "club": "NINERS Chemnitz",
-      "home_games_counted": 4,
-      "average": 4043,
-      "total": 16171,
-      "max": 4405,
-      "min": 3858,
-      "arenas": [
-        {
-          "arena": "Messe Chemnitz",
-          "games": 4,
-          "capacity": 5000
-        }
-      ]
-    },
-    {
-      "league": "BBL",
-      "season": "2026-27",
       "club": "MHP RIESEN Ludwigsburg",
-      "home_games_counted": 5,
-      "average": 3528,
-      "total": 17638,
-      "max": 3756,
+      "home_games_counted": 6,
+      "average": 3576,
+      "total": 21453,
+      "max": 3815,
       "min": 2972,
       "arenas": [
         {
           "arena": "MHPArena Ludwigsburg",
-          "games": 5,
+          "games": 6,
           "capacity": 4000
         }
       ]
