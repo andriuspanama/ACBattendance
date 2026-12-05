@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-05T07:47:48+00:00",
+  "updated": "2026-12-05T20:30:50+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -107,19 +107,19 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Ilerna Lleida",
-      "home_games_counted": 4,
-      "average": 5670,
-      "total": 22681,
-      "max": 5773,
+      "home_games_counted": 5,
+      "average": 5697,
+      "total": 28485,
+      "max": 5804,
       "min": 5565
     },
     {
       "league": "ACB",
       "season": "2026-27",
       "club": "Monbus Obradoiro",
-      "home_games_counted": 4,
-      "average": 5536,
-      "total": 22146,
+      "home_games_counted": 5,
+      "average": 5492,
+      "total": 27459,
       "max": 5976,
       "min": 5171
     },
