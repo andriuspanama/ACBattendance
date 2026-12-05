@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-05T08:32:04+00:00",
+  "updated": "2026-12-05T20:57:48+00:00",
   "games": {
-    "checked": 67,
-    "with_attendance": 67
+    "checked": 69,
+    "with_attendance": 69
   },
   "clubs": [
     {
@@ -31,9 +31,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Gdynia",
-      "home_games_counted": 4,
-      "average": 2915,
-      "total": 11660,
+      "home_games_counted": 5,
+      "average": 2918,
+      "total": 14589,
       "max": 3811,
       "min": 2475
     },
@@ -111,11 +111,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Szczecin",
-      "home_games_counted": 4,
-      "average": 1748,
-      "total": 6991,
+      "home_games_counted": 5,
+      "average": 1707,
+      "total": 8534,
       "max": 1999,
-      "min": 1588
+      "min": 1543
     },
     {
       "league": "PLK",

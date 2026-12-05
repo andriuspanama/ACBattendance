@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-05T08:32:14+00:00",
+  "updated": "2026-12-05T20:57:57+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -39,15 +39,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "AMW Arka Gdynia",
-      "home_games_counted": 3,
-      "average": 2940,
-      "total": 8819,
+      "home_games_counted": 4,
+      "average": 2937,
+      "total": 11748,
       "max": 3811,
       "min": 2475,
       "arenas": [
         {
           "arena": "Polsat Plus Arena Gdynia",
-          "games": 3
+          "games": 4
         }
       ]
     },
@@ -175,15 +175,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "King Szczecin",
-      "home_games_counted": 3,
-      "average": 1725,
-      "total": 5175,
+      "home_games_counted": 4,
+      "average": 1680,
+      "total": 6718,
       "max": 1999,
-      "min": 1588,
+      "min": 1543,
       "arenas": [
         {
           "arena": "Hala SDS 2.0",
-          "games": 2
+          "games": 3
         },
         {
           "arena": "Hala Enea Arena",
