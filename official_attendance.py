@@ -168,9 +168,29 @@ def _name_key(name: str) -> str:
     return " ".join(s.casefold().split())
 
 
-def merge_club_names(matches: dict) -> None:
+def load_club_renames(path: Path) -> dict:
+    """data/<lyga>/club_renames.csv (old_name,new_name): klubas sezono viduryje pakeitė pavadinimą
+    (pvz. naujas rėmėjas: „FMP MrBit“ → „FMP“) – visos jo rungtynės skaičiuojamos kaip vieno klubo."""
+    out = {}
+    if path.exists():
+        with path.open(newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                a, b = (r.get("old_name") or "").strip(), (r.get("new_name") or "").strip()
+                if a and b:
+                    out[_name_key(a)] = b
+    return out
+
+
+def merge_club_names(matches: dict, renames: dict | None = None) -> None:
     """Tas pats klubas, bet kitaip parašytas (pvz. „ALBA BERLIN“ ir „ALBA Berlin“), skaičiuojamas kaip vienas.
-    Visur paliekamas dažniausiai pasitaikantis rašymas (lygiųjų atveju – abėcėlės tvarka, kad būtų stabilu)."""
+    Visur paliekamas dažniausiai pasitaikantis rašymas (lygiųjų atveju – abėcėlės tvarka, kad būtų stabilu).
+    renames – pakeisti pavadinimai iš club_renames.csv (pritaikomi pirmiausia)."""
+    if renames:
+        for m in matches.values():
+            for f in ("home", "away"):
+                n = (m.get(f) or "").strip()
+                if n and _name_key(n) in renames:
+                    m[f] = renames[_name_key(n)]
     counts: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
     for m in matches.values():
         for f in ("home", "away"):
@@ -186,7 +206,7 @@ def merge_club_names(matches: dict) -> None:
 
 
 def save_matches(path: Path, matches: dict):
-    merge_club_names(matches)  # vienodiname klubų pavadinimus prieš įrašant ir skaičiuojant vidurkius
+    merge_club_names(matches, load_club_renames(path.parent / "club_renames.csv"))  # vienodiname klubų pavadinimus prieš įrašant ir skaičiuojant vidurkius
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=MATCH_FIELDS)
