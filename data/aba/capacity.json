@@ -1,19 +1,19 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-04T21:28:26+00:00",
+ "updated": "2026-12-05T08:58:06+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1530,
-   "weighted_capacity": 1548,
-   "filling_rate": 0.6543,
+   "weighted_capacity": 1544,
+   "filling_rate": 0.6541,
    "arenas": [
     {
      "arena": "BC Vienna Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 1530
     }
    ]
@@ -666,6 +666,10 @@
   "88": {
    "arena": "BT Arena",
    "capacity": 10000
+  },
+  "100": {
+   "arena": "BC Vienna Arena",
+   "capacity": 1530
   },
   "93": {
    "arena": "J.U. Sportska dvorana Laktaši",

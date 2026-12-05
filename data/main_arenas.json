@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-04T21:28:26+00:00",
+ "updated": "2026-12-05T08:58:06+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -379,8 +379,8 @@
    "capacity": 1530,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "BC Vienna"
   },
   "BC Šiauliai": {
@@ -1082,15 +1082,6 @@
    "league": "Other",
    "source": "sheet"
   },
-  "Era Nymburk": {
-   "arena": "Královka Arena",
-   "city": "Praha",
-   "lat": 50.10134,
-   "lon": 14.41633,
-   "capacity": 2500,
-   "league": "Other",
-   "source": "sheet"
-  },
   "Esenler Erokspor": {
    "arena": "Beşiktaş Akatlar Spor Kompleksi",
    "city": "İstanbul",
@@ -1560,11 +1551,20 @@
    "source": "sheet"
   },
   "KK Alkar": {
-   "arena": "Sportska dvorana Sinj",
+   "arena": "Ivica Glavan Ico Sports Hall",
    "city": "Sinj",
-   "lat": 43.7047879,
-   "lon": 16.6408598,
-   "capacity": 1200,
+   "lat": 43.6991812021709,
+   "lon": 16.6457510300504,
+   "capacity": 600,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Borac Banja Luka": {
+   "arena": "Sportska dvorana Borik",
+   "city": "Banja Luka",
+   "lat": 44.7737764,
+   "lon": 17.202571,
+   "capacity": 3060,
    "league": "Other",
    "source": "sheet"
   },
@@ -1730,6 +1730,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Kotor": {
+   "arena": "Srednja pomorska škola",
+   "city": "Kotor",
+   "lat": 42.4394326164639,
+   "lon": 18.7675909216255,
+   "capacity": 500,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Krka": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
    "city": "Novo Mesto",
@@ -1747,7 +1756,16 @@
    "city": "Rijeka",
    "lat": 45.3350385,
    "lon": 14.4461887,
-   "capacity": 1100,
+   "capacity": 1000,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Lovcen 1947": {
+   "arena": "Sportski centar Lovćen",
+   "city": "Cetinje",
+   "lat": 42.3916787,
+   "lon": 18.9263366,
+   "capacity": 1500,
    "league": "Other",
    "source": "sheet"
   },
@@ -1771,6 +1789,15 @@
    "games": 4,
    "of_games": 4,
    "league_name": "Mega Superbet"
+  },
+  "KK Mladost Mrkonjic Grad": {
+   "arena": "Sportska dvorana Mrkonjić Grad",
+   "city": "Mrkonjić Grad",
+   "lat": 44.4126489422529,
+   "lon": 17.0862887713274,
+   "capacity": 1200,
+   "league": "Other",
+   "source": "sheet"
   },
   "KK Mornar Bar": {
    "arena": "SRC Topolica",
@@ -1799,6 +1826,15 @@
    "lat": 41.02204,
    "lon": 21.337,
    "capacity": 4000,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Podgorica": {
+   "arena": "Bemax Arena",
+   "city": "Podgorica",
+   "lat": 42.4374059,
+   "lon": 19.2549604,
+   "capacity": 2200,
    "league": "Other",
    "source": "sheet"
   },
@@ -1861,6 +1897,15 @@
    "games": 3,
    "of_games": 3,
    "league_name": "SC Derby"
+  },
+  "KK Sutjeska": {
+   "arena": "Sportski centar Nikšić",
+   "city": "Nikšić",
+   "lat": 42.7814908,
+   "lon": 18.9509095,
+   "capacity": 3000,
+   "league": "Other",
+   "source": "sheet"
   },
   "KK Triglav Kranj": {
    "arena": "Športna dvorana Planina",
@@ -1945,7 +1990,7 @@
    "city": "Škofja Loka",
    "lat": 46.1698727,
    "lon": 14.3019093,
-   "capacity": null,
+   "capacity": 500,
    "league": "Other",
    "source": "sheet"
   },
@@ -1954,7 +1999,7 @@
    "city": "Kostrena",
    "lat": 45.3063412,
    "lon": 14.4947574,
-   "capacity": null,
+   "capacity": 2000,
    "league": "Other",
    "source": "sheet"
   },
@@ -2197,8 +2242,8 @@
    "capacity": 1991,
    "league": "PLK",
    "source": "games",
-   "games": 2,
-   "of_games": 3,
+   "games": 3,
+   "of_games": 4,
    "league_name": "Legia Warszawa"
   },
   "Lietkabelis Panevėžys": {
@@ -2933,15 +2978,6 @@
    "league": "Betclic Elite",
    "source": "sheet"
   },
-  "SK Slavia Praha": {
-   "arena": "Královka Arena",
-   "city": "Praha",
-   "lat": 50.10134,
-   "lon": 14.41633,
-   "capacity": 2500,
-   "league": "Other",
-   "source": "sheet"
-  },
   "SL Benfica": {
    "arena": "Pavilhão Fidelidade",
    "city": "Lisboa",
@@ -3076,6 +3112,15 @@
    "games": 4,
    "of_games": 4,
    "league_name": "WKS Śląsk Wrocław"
+  },
+  "Slavia Praha NBK": {
+   "arena": "Královka Arena",
+   "city": "Praha",
+   "lat": 50.10134,
+   "lon": 14.41633,
+   "capacity": 2500,
+   "league": "Other",
+   "source": "sheet"
   },
   "Sokol Lancut": {
    "arena": "Hala MOSiR Łańcut",

@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 57,
- "with_attendance": 57,
+ "played": 59,
+ "with_attendance": 59,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -38,16 +38,16 @@
    "with_attendance": 5
   },
   "Górnik Zamek Książ Wałbrzych": {
-   "played": 2,
-   "with_attendance": 2
+   "played": 3,
+   "with_attendance": 3
   },
   "King Szczecin": {
    "played": 3,
    "with_attendance": 3
   },
   "Legia Warszawa": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "MKS Dąbrowa Górnicza": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-04T08:17:27+00:00"
+ "updated": "2026-12-05T08:58:08+00:00"
 }
