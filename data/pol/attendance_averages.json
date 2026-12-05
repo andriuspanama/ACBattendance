@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-04T21:15:44+00:00",
+  "updated": "2026-12-05T08:32:14+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -70,26 +70,6 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Legia Warszawa",
-      "home_games_counted": 3,
-      "average": 2668,
-      "total": 8003,
-      "max": 4112,
-      "min": 1900,
-      "arenas": [
-        {
-          "arena": "OSiR Warszawa Bemowo",
-          "games": 2
-        },
-        {
-          "arena": "Torwar",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "home_games_counted": 3,
       "average": 2667,
@@ -100,6 +80,26 @@
         {
           "arena": "3mk Arena Ostrów",
           "games": 3
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Legia Warszawa",
+      "home_games_counted": 4,
+      "average": 2433,
+      "total": 9733,
+      "max": 4112,
+      "min": 1730,
+      "arenas": [
+        {
+          "arena": "OSiR Warszawa Bemowo",
+          "games": 3
+        },
+        {
+          "arena": "Torwar",
+          "games": 1
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Górnik Zamek Książ Wałbrzych",
-      "home_games_counted": 2,
-      "average": 2176,
-      "total": 4351,
+      "home_games_counted": 3,
+      "average": 2154,
+      "total": 6463,
       "max": 2176,
-      "min": 2175,
+      "min": 2112,
       "arenas": [
         {
           "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
-          "games": 2
+          "games": 3
         }
       ]
     },

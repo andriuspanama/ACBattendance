@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-04T21:15:36+00:00",
+  "updated": "2026-12-05T08:32:04+00:00",
   "games": {
-    "checked": 66,
-    "with_attendance": 65
+    "checked": 67,
+    "with_attendance": 67
   },
   "clubs": [
     {
@@ -61,11 +61,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Legia",
-      "home_games_counted": 4,
-      "average": 2498,
-      "total": 9994,
+      "home_games_counted": 5,
+      "average": 2345,
+      "total": 11724,
       "max": 4112,
-      "min": 1900
+      "min": 1730
     },
     {
       "league": "PLK",
@@ -81,11 +81,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Gornik Walbrzych",
-      "home_games_counted": 3,
-      "average": 2180,
-      "total": 6541,
+      "home_games_counted": 4,
+      "average": 2163,
+      "total": 8653,
       "max": 2190,
-      "min": 2175
+      "min": 2112
     },
     {
       "league": "PLK",
