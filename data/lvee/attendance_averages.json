@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-05T08:02:37+00:00",
+  "updated": "2026-12-05T20:43:02+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -159,15 +159,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Bigbank/Kalev",
-      "home_games_counted": 6,
-      "average": 505,
-      "total": 3030,
+      "home_games_counted": 7,
+      "average": 491,
+      "total": 3437,
       "max": 659,
       "min": 372,
       "arenas": [
         {
           "arena": "Nord Spordihoone",
-          "games": 6
+          "games": 7
         }
       ]
     },
