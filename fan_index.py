@@ -41,12 +41,12 @@ from regular_season import playoff_ids
 MODEL_LEAGUE = {"ACB": "Spain", "BBL": "Germany", "LBA": "Italy", "BSL": "Turkey", "ABA": "ABA League",
                 "LKL": "Lithuania", "PLK": "Poland", "LEBL": "LEBL", "Korisliiga": "Finland", "NBL": "Australia"}
 PROFILE = {  # (savos lygos lygis, Europos lygis) -> tekstas, kaip Excel
-    ("hi", "hi"): "Strong in own league and in Europe", ("hi", "mid"): "Strong in own league, in line with Europe",
-    ("hi", "lo"): "Strong in own league, below Europe", ("mid", "hi"): "In line with own league, above Europe",
-    ("mid", "mid"): "In line with own league and Europe", ("mid", "lo"): "In line with own league, below Europe",
-    ("lo", "hi"): "Below own league, above Europe", ("lo", "mid"): "Below own league, in line with Europe",
-    ("lo", "lo"): "Below own league and Europe"}
-EUROPE_READING = {"hi": "Above Europe", "mid": "In line with Europe", "lo": "Below Europe"}
+    ("hi", "hi"): "Strong in own league and among other European leagues", ("hi", "mid"): "Strong in own league, in line with other European leagues",
+    ("hi", "lo"): "Strong in own league, below other European leagues", ("mid", "hi"): "In line with own league, above other European leagues",
+    ("mid", "mid"): "In line with own league and other European leagues", ("mid", "lo"): "In line with own league, below other European leagues",
+    ("lo", "hi"): "Below own league, above other European leagues", ("lo", "mid"): "Below own league, in line with other European leagues",
+    ("lo", "lo"): "Below own league and other European leagues"}
+EUROPE_READING = {"hi": "Above other European leagues", "mid": "In line with other European leagues", "lo": "Below other European leagues"}
 
 
 def nz(s) -> str:
