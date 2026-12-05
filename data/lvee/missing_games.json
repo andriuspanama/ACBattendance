@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 87,
- "with_attendance": 87,
+ "played": 88,
+ "with_attendance": 88,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -22,8 +22,8 @@
    "with_attendance": 4
   },
   "Bigbank/Kalev": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Keila Basket": {
    "played": 5,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-04T21:28:28+00:00"
+ "updated": "2026-12-05T21:16:11+00:00"
 }

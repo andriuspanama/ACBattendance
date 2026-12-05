@@ -1,13 +1,13 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 59,
- "with_attendance": 59,
+ "played": 61,
+ "with_attendance": 61,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Anwil Włocławek": {
    "played": 5,
@@ -42,8 +42,8 @@
    "with_attendance": 3
   },
   "King Szczecin": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Legia Warszawa": {
    "played": 4,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-05T08:58:08+00:00"
+ "updated": "2026-12-05T21:16:11+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-05T08:58:06+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -82,8 +82,8 @@
    "capacity": 10000,
    "league": "NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Adelaide 36ers"
   },
   "Aix Maurienne Savoie Basket AMSB": {
@@ -190,8 +190,8 @@
    "capacity": 4010,
    "league": "PLK",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "AMW Arka Gdynia"
   },
   "Astoria Bydgoszcz": {
@@ -262,8 +262,8 @@
    "capacity": 2246,
    "league": "LKL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Jonava"
   },
   "BC Kalev/Cramo": {
@@ -274,8 +274,8 @@
    "capacity": 980,
    "league": "LEBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Bigbank/Kalev"
   },
   "BC Kutaisi 2010": {
@@ -303,6 +303,15 @@
    "lon": 23.51421,
    "capacity": 2500,
    "league": "Korisliiga",
+   "source": "sheet"
+  },
+  "BC Oostende": {
+   "arena": "COREtec Dôme",
+   "city": "Oostende",
+   "lat": 51.21729,
+   "lon": 2.88804,
+   "capacity": 5000,
+   "league": "Other",
    "source": "sheet"
   },
   "BC Parnu": {
@@ -391,8 +400,8 @@
    "capacity": 5500,
    "league": "LKL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Siauliai"
   },
   "BCM Gravelines - Dunkerque": {
@@ -797,6 +806,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "CSU Sibiu": {
+   "arena": "Sala Transilvania",
+   "city": "Sibiu",
+   "lat": 45.78278,
+   "lon": 24.14556,
+   "capacity": 1850,
+   "league": "Other",
+   "source": "sheet"
+  },
   "Caen Basket Calvados": {
    "arena": "Palais des Sports de Caen la mer",
    "city": "Caen",
@@ -823,8 +841,8 @@
    "capacity": 5300,
    "league": "NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Cairns Taipans"
   },
   "Caledonia Gladiators": {
@@ -1145,15 +1163,6 @@
    "of_games": 15,
    "league_name": "Fenerbahçe Tarfin"
   },
-  "Filou Ostende": {
-   "arena": "COREtec Dôme",
-   "city": "Oostende",
-   "lat": 51.21729,
-   "lon": 2.88804,
-   "capacity": 5000,
-   "league": "Other",
-   "source": "sheet"
-  },
   "Forca Lleida CE": {
    "arena": "Espai Fruita Barris Nord",
    "city": "Lleida",
@@ -1162,8 +1171,8 @@
    "capacity": 6100,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Ilerna Lleida"
   },
   "Fortitudo Bologna": {
@@ -1202,6 +1211,15 @@
    "lat": 46.81644,
    "lon": 7.15584,
    "capacity": 2789,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "Fundacion CB Granada": {
+   "arena": "Palacio Municipal de Deportes de Granada",
+   "city": "Granada",
+   "lat": 37.15347,
+   "lon": -3.59408,
+   "capacity": 8100,
    "league": "Other",
    "source": "sheet"
   },
@@ -1283,15 +1301,6 @@
    "of_games": 3,
    "league_name": "Górnik Zamek Książ Wałbrzych"
   },
-  "Granada": {
-   "arena": "Palacio Municipal de Deportes de Granada",
-   "city": "Granada",
-   "lat": 37.15347,
-   "lon": -3.59408,
-   "capacity": 8100,
-   "league": "Other",
-   "source": "sheet"
-  },
   "HKK Široki": {
    "arena": "GSD Pecara",
    "city": "Široki Brijeg",
@@ -1300,8 +1309,8 @@
    "capacity": 4500,
    "league": "ABA",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "HKK Široki TT Kabeli"
   },
   "Hamburg Towers": {
@@ -1609,8 +1618,8 @@
    "capacity": 6000,
    "league": "ABA",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "Budućnost VOLI"
   },
   "KK Cedevita Olimpija": {
@@ -2024,7 +2033,7 @@
    "of_games": 7,
    "league_name": "KTP-Basket"
   },
-  "Kaposvari": {
+  "Kaposvari KK": {
    "arena": "Kaposvár Aréna",
    "city": "Kaposvár",
    "lat": 46.36945,
@@ -2032,6 +2041,18 @@
    "capacity": 2931,
    "league": "NB I/A",
    "source": "sheet"
+  },
+  "Karhu Basket": {
+   "arena": "IKH Areena",
+   "city": "Kauhajoki",
+   "lat": 62.42462,
+   "lon": 22.19674,
+   "capacity": 3500,
+   "league": "Korisliiga",
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Kauhajoki"
   },
   "Karsiyaka Basket": {
    "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
@@ -2053,21 +2074,9 @@
    "capacity": 2500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Kataja Basket"
-  },
-  "Kauhajoki": {
-   "arena": "IKH Areena",
-   "city": "Kauhajoki",
-   "lat": 62.42462,
-   "lon": 22.19674,
-   "capacity": 3500,
-   "league": "Korisliiga",
-   "source": "games",
-   "games": 6,
-   "of_games": 6,
-   "league_name": "Kauhajoki"
   },
   "Keflavik IF": {
    "arena": "Blue-höllin",
@@ -2119,8 +2128,8 @@
    "capacity": 1215,
    "league": "PLK",
    "source": "games",
-   "games": 2,
-   "of_games": 3,
+   "games": 3,
+   "of_games": 4,
    "league_name": "King Szczecin"
   },
   "Kipina Basket": {
@@ -2176,8 +2185,8 @@
    "capacity": 1700,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Korihait"
   },
   "Kouvot": {
@@ -2191,6 +2200,15 @@
    "games": 7,
    "of_games": 7,
    "league_name": "Kouvot"
+  },
+  "LANDAU Lions": {
+   "arena": "Absheron Olympic Sports Complex",
+   "city": "Xırdalan",
+   "lat": 40.4814914,
+   "lon": 49.7264574,
+   "capacity": 1000,
+   "league": "Other",
+   "source": "sheet"
   },
   "LKS Lodz": {
    "arena": "Sport Arena Łódź",
@@ -2213,7 +2231,7 @@
    "of_games": 6,
    "league_name": "Lahti Basketball"
   },
-  "Latvijas Universitates": {
+  "Latvijas Universitate": {
    "arena": "O. Kalpaka RTDP",
    "city": "Rīga",
    "lat": 56.9526,
@@ -2323,8 +2341,8 @@
    "capacity": 4000,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "MHP RIESEN Ludwigsburg"
   },
   "MKS Dabrowa Gornicza": {
@@ -2590,8 +2608,8 @@
    "capacity": 5000,
    "league": "BBL",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "NINERS Chemnitz"
   },
   "Nitra Blue Wings": {
@@ -2629,8 +2647,8 @@
    "capacity": 6000,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Monbus Obradoiro"
   },
   "Olimpia Milano": {
@@ -3092,15 +3110,6 @@
    "of_games": 5,
    "league_name": "Science City Jena"
   },
-  "Sibiu": {
-   "arena": "Sala Transilvania",
-   "city": "Sibiu",
-   "lat": 45.78278,
-   "lon": 24.14556,
-   "capacity": 1850,
-   "league": "Other",
-   "source": "sheet"
-  },
   "Slask Wroclaw": {
    "arena": "Hala Orbita",
    "city": "Wrocław",
@@ -3427,8 +3436,8 @@
    "capacity": 3509,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Umana Reyer Venezia"
   },
   "Unicaja Malaga": {
@@ -3463,8 +3472,8 @@
    "capacity": 2500,
    "league": "LKL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Juventus"
   },
   "Valencia Basket": {
@@ -3668,7 +3677,7 @@
    "Helsinki Seagulls": "Helsinki Seagulls",
    "KTP-Basket": "KTP Basket",
    "Kataja Basket": "Kataja Basket",
-   "Kauhajoki": "Kauhajoki",
+   "Kauhajoki": "Karhu Basket",
    "Kipinä Basket": "Kipina Basket",
    "Korihait": "Korihait",
    "Kouvot": "Kouvot",
@@ -3685,7 +3694,7 @@
    "Bigbank/Kalev": "BC Kalev/Cramo",
    "Keila Basket": "Keila Basket",
    "Keila KK": "Keila KK",
-   "Latvijas Universitāte": "Latvijas Universitates",
+   "Latvijas Universitāte": "Latvijas Universitate",
    "Rigas Ekselences Juniori": "Rigas Ekselences Juniori",
    "Rīgas Zeļļi": "Rigas Zelli",
    "TalTech/ALEXELA": "TalTech Basketball",

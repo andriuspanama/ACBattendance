@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-11-22T20:19:15+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Ilerna Lleida",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6100,
    "weighted_capacity": 6100,
-   "filling_rate": 0.9295,
+   "filling_rate": 0.9339,
    "arenas": [
     {
      "arena": "Espai Fruita Barris Nord",
-     "games": 4,
+     "games": 5,
      "capacity": 6100
     }
    ]
@@ -140,15 +140,15 @@
   },
   {
    "club": "Monbus Obradoiro",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.9227,
+   "filling_rate": 0.9153,
    "arenas": [
     {
      "arena": "Multiusos Fontes do Sar",
-     "games": 4,
+     "games": 5,
      "capacity": 6000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",

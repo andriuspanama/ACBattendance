@@ -1,8 +1,8 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "played": 76,
- "with_attendance": 75,
+ "played": 78,
+ "with_attendance": 77,
  "missing": 1,
  "clubs": {
   "Bisons Loimaa": {
@@ -18,8 +18,8 @@
    "with_attendance": 6
   },
   "Kataja Basket": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Kauhajoki": {
    "played": 6,
@@ -30,8 +30,8 @@
    "with_attendance": 7
   },
   "Korihait": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Kouvot": {
    "played": 7,
@@ -63,5 +63,5 @@
    "url": "https://basket.fi/live/?~w=f~eJwtyzEKwzAMQNGrBM0VRHZsS92z9g5SYkGgdLGnhty9OHT88P4JDZ4TUNAlliAoZhmJnFC8OkrRzJKS8ezwmOA9cP3g-hrlo2zhIIkZlWr5r1sOmKjsFl2U4r1-B25d-9H6sTW4fjSdH0g"
   }
  ],
- "updated": "2026-12-05T08:58:08+00:00"
+ "updated": "2026-12-05T21:16:11+00:00"
 }

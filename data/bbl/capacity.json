@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-04T08:17:25+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -95,30 +95,30 @@
   },
   {
    "club": "MHP RIESEN Ludwigsburg",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4000,
    "weighted_capacity": 4000,
-   "filling_rate": 0.8819,
+   "filling_rate": 0.8939,
    "arenas": [
     {
      "arena": "MHPArena Ludwigsburg",
-     "games": 5,
+     "games": 6,
      "capacity": 4000
     }
    ]
   },
   {
    "club": "NINERS Chemnitz",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8085,
+   "filling_rate": 0.8281,
    "arenas": [
     {
      "arena": "Messe Chemnitz",
-     "games": 4,
+     "games": 5,
      "capacity": 5000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-03",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -632,6 +632,14 @@
   "2006919": {
    "arena": "Süwag Energie ARENA",
    "capacity": 5002
+  },
+  "2006830": {
+   "arena": "Messe Chemnitz",
+   "capacity": 5000
+  },
+  "2006831": {
+   "arena": "MHPArena Ludwigsburg",
+   "capacity": 4000
   }
  }
 }

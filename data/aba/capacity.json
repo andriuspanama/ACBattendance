@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-05T08:58:06+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -55,15 +55,15 @@
   },
   {
    "club": "Budućnost VOLI",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.1306,
+   "filling_rate": 0.1167,
    "arenas": [
     {
      "arena": "Sportski centar Morača",
-     "games": 3,
+     "games": 4,
      "capacity": 6000
     }
    ]
@@ -165,15 +165,15 @@
   },
   {
    "club": "HKK Široki TT Kabeli",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 4500,
    "weighted_capacity": 4500,
-   "filling_rate": 0.6667,
+   "filling_rate": 0.5833,
    "arenas": [
     {
      "arena": "GSD Pecara",
-     "games": 3,
+     "games": 4,
      "capacity": 4500
     }
    ]
@@ -345,7 +345,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-04",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -674,6 +674,14 @@
   "93": {
    "arena": "J.U. Sportska dvorana Laktaši",
    "capacity": 3050
+  },
+  "92": {
+   "arena": "Sportski centar Morača",
+   "capacity": 6000
+  },
+  "95": {
+   "arena": "GSD Pecara",
+   "capacity": 4500
   }
  }
 }

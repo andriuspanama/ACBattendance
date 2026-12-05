@@ -1,7 +1,7 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "updated": "2026-11-23T08:57:16+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "Gargzdai",
@@ -20,30 +20,30 @@
   },
   {
    "club": "Jonava",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2246,
    "weighted_capacity": 2246,
-   "filling_rate": 0.3537,
+   "filling_rate": 0.3542,
    "arenas": [
     {
      "arena": "Jonavos sporto arena",
-     "games": 6,
+     "games": 7,
      "capacity": 2246
     }
    ]
   },
   {
    "club": "Juventus",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2500,
-   "weighted_capacity": 2594,
-   "filling_rate": 0.7326,
+   "weighted_capacity": 2578,
+   "filling_rate": 0.7133,
    "arenas": [
     {
      "arena": "Utenos daugiafunkcis sporto centras",
-     "games": 5,
+     "games": 6,
      "capacity": 2500
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Siauliai",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5500,
    "weighted_capacity": 5500,
-   "filling_rate": 0.3505,
+   "filling_rate": 0.3563,
    "arenas": [
     {
      "arena": "Šiaulių arena",
-     "games": 6,
+     "games": 7,
      "capacity": 5500
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "0YhgbKyo": {
    "arena": "Kalnapilio arena",
@@ -345,6 +345,10 @@
    "arena": "Gargždų SC arena",
    "capacity": 1500
   },
+  "pG7mdeBL": {
+   "arena": "Jonavos sporto arena",
+   "capacity": 2246
+  },
   "pbtZAcLj": {
    "arena": "Šiaulių arena",
    "capacity": 5500
@@ -356,6 +360,10 @@
   "pvzZ5Bwf": {
    "arena": "Švyturio arena",
    "capacity": 6200
+  },
+  "tngJjZYr": {
+   "arena": "Utenos daugiafunkcis sporto centras",
+   "capacity": 2500
   },
   "vsXQ7X8s": {
    "arena": "Žalgirio arena",
@@ -372,6 +380,10 @@
   "xhTKY0Dc": {
    "arena": "Tauragės Arena",
    "capacity": 1800
+  },
+  "xj4ubHt9": {
+   "arena": "Šiaulių arena",
+   "capacity": 5500
   },
   "zVJENz5d": {
    "arena": "Kėdainių arena",

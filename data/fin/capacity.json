@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-04T21:28:26+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Kataja Basket",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.3445,
+   "filling_rate": 0.3393,
    "arenas": [
     {
      "arena": "Motonet Areena",
-     "games": 6,
+     "games": 7,
      "capacity": 2500
     }
    ]
@@ -100,15 +100,15 @@
   },
   {
    "club": "Korihait",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4319,
+   "filling_rate": 0.4303,
    "arenas": [
     {
      "arena": "Wintteri",
-     "games": 6,
+     "games": 7,
      "capacity": 1700
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-04",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -495,6 +495,14 @@
   "b55f8cd4-a1e7-11f1-b03a-67e5c31539a6": {
    "arena": "Äänekoski Areena Pankkari",
    "capacity": 1300
+  },
+  "b67160c4-a1e7-11f1-8e6b-6f1a93d446be": {
+   "arena": "Motonet Areena",
+   "capacity": 2500
+  },
+  "b7c285b5-a1e7-11f1-b615-15f95441fd44": {
+   "arena": "Wintteri",
+   "capacity": 1700
   }
  }
 }

@@ -1,19 +1,19 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-05T08:58:06+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 4010,
    "weighted_capacity": 4010,
-   "filling_rate": 0.7331,
+   "filling_rate": 0.7324,
    "arenas": [
     {
      "arena": "Polsat Plus Arena Gdynia",
-     "games": 3,
+     "games": 4,
      "capacity": 4010
     }
    ]
@@ -145,15 +145,15 @@
   },
   {
    "club": "King Szczecin",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1215,
-   "weighted_capacity": 2744,
-   "filling_rate": 0.6287,
+   "weighted_capacity": 2444,
+   "filling_rate": 0.6873,
    "arenas": [
     {
      "arena": "Hala SDS 2.0",
-     "games": 2,
+     "games": 3,
      "capacity": 1215
     },
     {
@@ -260,7 +260,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-04",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -497,6 +497,14 @@
   "223529": {
    "arena": "OSiR Warszawa Bemowo",
    "capacity": 1991
+  },
+  "223531": {
+   "arena": "Hala SDS 2.0",
+   "capacity": 1215
+  },
+  "223532": {
+   "arena": "Polsat Plus Arena Gdynia",
+   "capacity": 4010
   }
  }
 }

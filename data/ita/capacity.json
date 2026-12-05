@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-03T08:57:30+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -464,6 +464,10 @@
   "25431": {
    "arena": "Itelyum Arena",
    "capacity": 5677
+  },
+  "25435": {
+   "arena": "Palasport Taliercio",
+   "capacity": 3509
   }
  }
 }

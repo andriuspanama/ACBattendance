@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-04T21:28:26+00:00",
+ "updated": "2026-12-05T21:16:09+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Bigbank/Kalev",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 980,
    "weighted_capacity": 980,
-   "filling_rate": 0.5153,
+   "filling_rate": 0.501,
    "arenas": [
     {
      "arena": "Nord Spordihoone",
-     "games": 6,
+     "games": 7,
      "capacity": 980
     }
    ]
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-04",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -619,6 +619,10 @@
   "2027212091": {
    "arena": "Sporta arena Ogre",
    "capacity": 1700
+  },
+  "2027212118": {
+   "arena": "Nord Spordihoone",
+   "capacity": 980
   }
  }
 }

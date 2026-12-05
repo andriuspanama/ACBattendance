@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 82,
- "with_attendance": 80,
+ "played": 84,
+ "with_attendance": 82,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -18,8 +18,8 @@
    "with_attendance": 4
   },
   "Budućnost VOLI": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Cedevita Olimpija": {
    "played": 4,
@@ -46,8 +46,8 @@
    "with_attendance": 1
   },
   "HKK Široki TT Kabeli": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Igokea m:tel": {
    "played": 6,
@@ -106,5 +106,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-05T08:58:08+00:00"
+ "updated": "2026-12-05T21:16:11+00:00"
 }
