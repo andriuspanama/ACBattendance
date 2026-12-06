@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-06T08:19:17+00:00",
+  "updated": "2026-12-06T20:59:20+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -138,6 +138,26 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "Energa Trefl Sopot",
+      "home_games_counted": 3,
+      "average": 2090,
+      "total": 6271,
+      "max": 3017,
+      "min": 1618,
+      "arenas": [
+        {
+          "arena": "Hala Sportowa 100-lecia Sopotu",
+          "games": 2
+        },
+        {
+          "arena": "Ergo Arena",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "Enea Łaciate Astoria Bydgoszcz",
       "home_games_counted": 5,
       "average": 2055,
@@ -194,22 +214,6 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Energa Trefl Sopot",
-      "home_games_counted": 2,
-      "average": 1627,
-      "total": 3254,
-      "max": 1636,
-      "min": 1618,
-      "arenas": [
-        {
-          "arena": "Hala Sportowa 100-lecia Sopotu",
-          "games": 2
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Euvic GTK Gliwice",
       "home_games_counted": 5,
       "average": 1604,
@@ -259,15 +263,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "PGE Start Lublin",
-      "home_games_counted": 4,
-      "average": 896,
-      "total": 3584,
-      "max": 1031,
+      "home_games_counted": 5,
+      "average": 928,
+      "total": 4640,
+      "max": 1056,
       "min": 713,
       "arenas": [
         {
           "arena": "MOSiR Globus",
-          "games": 4
+          "games": 5
         }
       ]
     }

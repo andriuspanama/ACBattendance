@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-06T08:19:10+00:00",
+  "updated": "2026-12-06T20:59:10+00:00",
   "games": {
-    "checked": 69,
-    "with_attendance": 69
+    "checked": 71,
+    "with_attendance": 71
   },
   "clubs": [
     {
@@ -100,6 +100,16 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "Trefl Sopot",
+      "home_games_counted": 4,
+      "average": 1969,
+      "total": 7876,
+      "max": 3017,
+      "min": 1605
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "Czarni Slupsk",
       "home_games_counted": 4,
       "average": 1918,
@@ -116,16 +126,6 @@
       "total": 8534,
       "max": 1999,
       "min": 1543
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
-      "club": "Trefl Sopot",
-      "home_games_counted": 3,
-      "average": 1620,
-      "total": 4859,
-      "max": 1636,
-      "min": 1605
     },
     {
       "league": "PLK",
@@ -161,10 +161,10 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Lublin",
-      "home_games_counted": 5,
-      "average": 904,
-      "total": 4520,
-      "max": 1031,
+      "home_games_counted": 6,
+      "average": 929,
+      "total": 5576,
+      "max": 1056,
       "min": 713
     }
   ]
