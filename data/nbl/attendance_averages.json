@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-06T07:49:08+00:00",
+  "updated": "2026-12-06T20:42:27+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -39,15 +39,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Sydney Kings",
-      "home_games_counted": 8,
-      "average": 9734,
-      "total": 77871,
+      "home_games_counted": 9,
+      "average": 9906,
+      "total": 89152,
       "max": 13632,
       "min": 4103,
       "arenas": [
         {
           "arena": "Afterpay Arena",
-          "games": 7
+          "games": 8
         },
         {
           "arena": "AIS Arena",
