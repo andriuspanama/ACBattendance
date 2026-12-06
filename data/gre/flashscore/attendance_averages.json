@@ -1,10 +1,10 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-06T08:09:36+00:00",
+  "updated": "2026-12-06T20:55:28+00:00",
   "games": {
-    "checked": 61,
-    "with_attendance": 17
+    "checked": 63,
+    "with_attendance": 19
   },
   "clubs": [
     {
@@ -60,6 +60,16 @@
     {
       "league": "GBL",
       "season": "2026-27",
+      "club": "Doxa Lefkadas",
+      "home_games_counted": 1,
+      "average": 1600,
+      "total": 1600,
+      "max": 1600,
+      "min": 1600
+    },
+    {
+      "league": "GBL",
+      "season": "2026-27",
       "club": "Lefkadas",
       "home_games_counted": 2,
       "average": 1500,
@@ -81,26 +91,16 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Mykonos",
-      "home_games_counted": 2,
-      "average": 650,
-      "total": 1300,
-      "max": 700,
+      "home_games_counted": 3,
+      "average": 747,
+      "total": 2240,
+      "max": 940,
       "min": 600
     },
     {
       "league": "GBL",
       "season": "2026-27",
       "club": "Athens",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Doxa Lefkadas",
       "home_games_counted": 0,
       "average": null,
       "total": 0,
