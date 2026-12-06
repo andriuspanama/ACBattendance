@@ -1,7 +1,7 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-05T08:26:59+00:00",
+  "updated": "2026-12-06T08:14:00+00:00",
   "clubs": [
     {
       "league": "GBL",
@@ -23,15 +23,15 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Aris",
-      "home_games_counted": 3,
-      "average": 6017,
-      "total": 18052,
+      "home_games_counted": 4,
+      "average": 5868,
+      "total": 23472,
       "max": 6152,
-      "min": 5900,
+      "min": 5420,
       "arenas": [
         {
           "arena": "ΑΛΕΞΑΝΔΡΕΙΟ",
-          "games": 3
+          "games": 4
         }
       ]
     },
