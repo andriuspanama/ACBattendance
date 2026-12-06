@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-05T20:44:54+00:00",
+  "updated": "2026-12-06T07:54:44+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -228,15 +228,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "RASTA Vechta",
-      "home_games_counted": 5,
-      "average": 3031,
-      "total": 15157,
+      "home_games_counted": 6,
+      "average": 3039,
+      "total": 18232,
       "max": 3140,
       "min": 2888,
       "arenas": [
         {
           "arena": "RASTA Dome",
-          "games": 5,
+          "games": 6,
           "capacity": 3140
         }
       ]
