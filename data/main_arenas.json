@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-06T08:47:52+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": {
   "ADA Blois Basket 41": {
    "arena": "Le Jeu de Paume",
@@ -49,8 +49,8 @@
    "capacity": 3500,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "APU Old Wild West Udine"
   },
   "ASK Karditsas B.C.": {
@@ -379,8 +379,8 @@
    "capacity": 3500,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "BC Roma"
   },
   "BC Slovan Bratislava": {
@@ -578,6 +578,15 @@
    "of_games": 4,
    "league_name": "BK Ventspils"
   },
+  "BKK Radnički": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "city": "Beograd",
+   "lat": 44.81553,
+   "lon": 20.48504,
+   "capacity": 8000,
+   "league": "Other",
+   "source": "sheet"
+  },
   "BKM Lučenec": {
    "arena": "Športová hala ARÉNA",
    "city": "Lučenec",
@@ -658,8 +667,8 @@
    "capacity": 10744,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Casademont Zaragoza"
   },
   "Basquet Coruna": {
@@ -682,8 +691,8 @@
    "capacity": 5750,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Fiatc Girona"
   },
   "Basquet Manresa": {
@@ -694,8 +703,8 @@
    "capacity": 5000,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Kidsandus Manresa"
   },
   "Bayern Munich": {
@@ -706,8 +715,8 @@
    "capacity": 6731,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "FC Bayern München Basketball"
   },
   "Belfast Star": {
@@ -715,7 +724,7 @@
    "city": "Belfast",
    "lat": 54.5583994,
    "lon": -5.944261,
-   "capacity": null,
+   "capacity": 600,
    "league": "Other",
    "source": "sheet"
   },
@@ -865,8 +874,8 @@
    "capacity": 9604,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Recoletas Salud San Pablo Burgos"
   },
   "CS Dinamo Bucharest": {
@@ -1048,7 +1057,7 @@
    "city": "Ourense",
    "lat": 42.3170959,
    "lon": -7.8641223,
-   "capacity": 6000,
+   "capacity": 5500,
    "league": "Other",
    "source": "sheet"
   },
@@ -1150,8 +1159,8 @@
    "capacity": 1600,
    "league": "GBL",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Lefkadas"
   },
   "Dubai Basketball": {
@@ -1195,8 +1204,8 @@
    "capacity": 6335,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "EWE Baskets Oldenburg"
   },
   "Egis Kormend": {
@@ -1417,8 +1426,8 @@
    "capacity": 1500,
    "league": "LKL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Gargzdai"
   },
   "Gence BC": {
@@ -1753,7 +1762,7 @@
    "city": "Sinj",
    "lat": 43.6991812021709,
    "lon": 16.6457510300504,
-   "capacity": 600,
+   "capacity": 500,
    "league": "Other",
    "source": "sheet"
   },
@@ -1763,6 +1772,15 @@
    "lat": 44.7737764,
    "lon": 17.202571,
    "capacity": 3060,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Borac Zemun": {
+   "arena": "SC Pinki Zemun",
+   "city": "Zemun",
+   "lat": 44.8406574,
+   "lon": 20.411088,
+   "capacity": 2300,
    "league": "Other",
    "source": "sheet"
   },
@@ -1821,15 +1839,15 @@
    "source": "sheet"
   },
   "KK Cedevita Olimpija": {
-   "arena": "Mala dvorana Tivoli",
+   "arena": "Arena Stožice",
    "city": "Ljubljana",
-   "lat": 46.05992,
-   "lon": 14.49518,
-   "capacity": 4500,
+   "lat": 46.08137,
+   "lon": 14.52146,
+   "capacity": 12480,
    "league": "ABA",
    "source": "games",
-   "games": 2,
-   "of_games": 4,
+   "games": 3,
+   "of_games": 5,
    "league_name": "Cedevita Olimpija"
   },
   "KK Cibona": {
@@ -1883,6 +1901,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Dynamic BG": {
+   "arena": "Arena KK FMP",
+   "city": "Beograd",
+   "lat": 44.73125,
+   "lon": 20.37664,
+   "capacity": 3000,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK FMP Beograd": {
    "arena": "Arena KK FMP",
    "city": "Beograd",
@@ -1901,6 +1928,15 @@
    "lat": 45.7222602,
    "lon": 16.080055,
    "capacity": 620,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Hercegovac": {
+   "arena": "Sportska hala Gajdobra",
+   "city": "Gajdobra",
+   "lat": 45.3487365,
+   "lon": 19.4407104,
+   "capacity": 900,
    "league": "Other",
    "source": "sheet"
   },
@@ -1997,12 +2033,30 @@
    "of_games": 4,
    "league_name": "Mega Superbet"
   },
+  "KK Metalac Valjevo": {
+   "arena": "Sportski centar Mionica",
+   "city": "Mionica",
+   "lat": 44.2509216,
+   "lon": 20.0865057,
+   "capacity": 2000,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Mladost Mrkonjic Grad": {
    "arena": "Sportska dvorana Mrkonjić Grad",
    "city": "Mrkonjić Grad",
    "lat": 44.4128419,
    "lon": 17.0863124,
    "capacity": 1200,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "KK Mladost Zemun": {
+   "arena": "SC Pinki Zemun",
+   "city": "Zemun",
+   "lat": 44.8406574,
+   "lon": 20.411088,
+   "capacity": 2300,
    "league": "Other",
    "source": "sheet"
   },
@@ -2013,6 +2067,15 @@
    "lon": 19.09429,
    "capacity": 2625,
    "league": "ABA",
+   "source": "sheet"
+  },
+  "KK Niš": {
+   "arena": "Hala OŠ Dušan Radović",
+   "city": "Niš",
+   "lat": 43.3195518,
+   "lon": 21.9313727,
+   "capacity": 1000,
+   "league": "Other",
    "source": "sheet"
   },
   "KK Partizan": {
@@ -2072,6 +2135,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Sloga": {
+   "arena": "Nova hala sportova Kraljevo",
+   "city": "Kraljevo",
+   "lat": 43.7150024,
+   "lon": 20.6938419,
+   "capacity": 3331,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Spartak Subotica": {
    "arena": "Hala Sportova Dudova šuma",
    "city": "Subotica",
@@ -2080,8 +2152,8 @@
    "capacity": 3500,
    "league": "ABA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Spartak Office Shoes"
   },
   "KK Split": {
@@ -2114,6 +2186,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Tamiš": {
+   "arena": "Hala sportova Strelište",
+   "city": "Pančevo",
+   "lat": 44.8616872,
+   "lon": 20.661326,
+   "capacity": 961,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Triglav Kranj": {
    "arena": "Športna dvorana Planina",
    "city": "Kranj",
@@ -2131,8 +2212,8 @@
    "capacity": 800,
    "league": "LEBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Viimsi"
   },
   "KK Vrijednosnice Osijek": {
@@ -2164,6 +2245,15 @@
    "games": 3,
    "of_games": 3,
    "league_name": "Zadar"
+  },
+  "KK Zlatibor": {
+   "arena": "Sportska hala Čajetina",
+   "city": "Čajetina",
+   "lat": 43.7520826,
+   "lon": 19.7191501,
+   "capacity": 712,
+   "league": "Other",
+   "source": "sheet"
   },
   "KK Zlatorog Laško": {
    "arena": "Tri Lilije Hall",
@@ -2305,8 +2395,8 @@
    "capacity": 800,
    "league": "LEBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Keila KK"
   },
   "Keravnos B.C.": {
@@ -2518,8 +2608,8 @@
    "capacity": 6358,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Basketball Löwen Braunschweig"
   },
   "MBK Banik Handlova": {
@@ -2719,8 +2809,8 @@
    "capacity": 1014,
    "league": "GBL",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Mykonos"
   },
   "NH Ostrava": {
@@ -2758,8 +2848,8 @@
    "capacity": 3980,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Napoli Basketball"
   },
   "Neftchi SC": {
@@ -2846,6 +2936,24 @@
    "league": "Europe",
    "source": "sheet"
   },
+  "OKK Beograd": {
+   "arena": "Dejan Milojević Training Center",
+   "city": "Beograd",
+   "lat": 44.76606,
+   "lon": 20.49298,
+   "capacity": 700,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "OKK Čačak 94": {
+   "arena": "Hala Mladost Atenica",
+   "city": "Čačak",
+   "lat": 43.8672095,
+   "lon": 20.3710905,
+   "capacity": 1000,
+   "league": "Other",
+   "source": "sheet"
+  },
   "OSE Lions": {
    "arena": "Krajnyik „Akác” András Sportcsarnok",
    "city": "Oroszlány",
@@ -2875,8 +2983,8 @@
    "capacity": 12700,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Armani Olimpia Milano"
   },
   "Olympiacos B.C.": {
@@ -2944,8 +3052,8 @@
    "capacity": 6500,
    "league": "LBA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Acqua S.Bernardo Cantù"
   },
   "Pallacanestro Reggiana": {
@@ -2956,8 +3064,8 @@
    "capacity": 4530,
    "league": "LBA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "UNA Hotels Reggio Emilia"
   },
   "Pallacanestro Trieste": {
@@ -3031,7 +3139,7 @@
    "city": "Perth",
    "lat": -31.94823,
    "lon": 115.85207,
-   "capacity": 14846,
+   "capacity": 13000,
    "league": "NBL",
    "source": "games",
    "games": 11,
@@ -3067,8 +3175,8 @@
    "capacity": 3145,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Phoenix Hagen"
   },
   "Pistoia Basket 2000": {
@@ -3142,8 +3250,8 @@
    "capacity": 13109,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Real Madrid"
   },
   "Rigas Ekselences Juniori": {
@@ -3167,7 +3275,7 @@
    "league": "LEBL",
    "source": "games",
    "games": 3,
-   "of_games": 7,
+   "of_games": 8,
    "league_name": "Rīgas Zeļļi"
   },
   "Rostock Seawolves": {
@@ -3304,8 +3412,8 @@
    "capacity": 15504,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Kosner Baskonia"
   },
   "Scafati Basket": {
@@ -3460,8 +3568,8 @@
    "capacity": 4119,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "PGE Start Lublin"
   },
   "Svendborg Rabbits": {
@@ -3481,8 +3589,8 @@
    "capacity": 18000,
    "league": "NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 8,
+   "games": 8,
+   "of_games": 9,
    "league_name": "Sydney Kings"
   },
   "Syntainics MBC": {
@@ -3493,8 +3601,8 @@
    "capacity": 3000,
    "league": "BBL",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "SYNTAINICS MBC"
   },
   "Szolnoki Olaj": {
@@ -3514,8 +3622,8 @@
    "capacity": 1000,
    "league": "LEBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "TalTech/ALEXELA"
   },
   "Tampereen Pyrinto": {
@@ -3638,7 +3746,7 @@
    "league": "PLK",
    "source": "games",
    "games": 2,
-   "of_games": 2,
+   "of_games": 3,
    "league_name": "Energa Trefl Sopot"
   },
   "Turk Telekom B.K.": {
@@ -3709,8 +3817,8 @@
    "capacity": 10699,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Unicaja"
   },
   "Universo Treviso Basket": {
@@ -3862,8 +3970,8 @@
    "capacity": 15415,
    "league": "LKL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Zalgiris Kaunas"
   }
  },

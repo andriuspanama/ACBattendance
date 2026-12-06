@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-06T08:47:52+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -107,14 +107,14 @@
    "club": "Perth Wildcats",
    "home_games_counted": 11,
    "games_with_capacity": 11,
-   "capacity": 14846,
-   "weighted_capacity": 14846,
-   "filling_rate": 0.7449,
+   "capacity": 13000,
+   "weighted_capacity": 13000,
+   "filling_rate": 0.8506,
    "arenas": [
     {
      "arena": "RAC Arena",
      "games": 11,
-     "capacity": 14846
+     "capacity": 13000
     }
    ]
   },
@@ -140,15 +140,15 @@
   },
   {
    "club": "Sydney Kings",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 18000,
-   "weighted_capacity": 16275,
-   "filling_rate": 0.5981,
+   "weighted_capacity": 16467,
+   "filling_rate": 0.6016,
    "arenas": [
     {
      "arena": "Afterpay Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 18000
     },
     {
@@ -188,7 +188,7 @@
   },
   "36e0e11c-58ad-11f1-93d0-e78395b5c13c": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "36e225dc-58ad-11f1-b0d4-e94b8c35b649": {
    "arena": "Afterpay Arena",
@@ -212,7 +212,7 @@
   },
   "36e93c3b-58ad-11f1-8215-c5dc2cf09b1f": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "3705a1db-58ad-11f1-af46-11cc539397b9": {
    "arena": "John Cain Arena",
@@ -224,7 +224,7 @@
   },
   "36f4ac8b-58ad-11f1-bf00-2942781e7154": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "36f8857c-58ad-11f1-9db7-b15d4ea6aed8": {
    "arena": "Adelaide Entertainment Centre",
@@ -252,7 +252,7 @@
   },
   "3724384a-58ad-11f1-bbdc-6d6f61141df2": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "36fd4a13-58ad-11f1-9ca2-a9a6cbaba447": {
    "arena": "John Cain Arena",
@@ -288,7 +288,7 @@
   },
   "3705bd4d-58ad-11f1-8baa-ede76c1d904d": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "36fb1b72-58ad-11f1-a2a4-7da015763581": {
    "arena": "WIN Entertainment Centre",
@@ -336,7 +336,7 @@
   },
   "371130fd-58ad-11f1-aac7-754512109772": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "37106a00-58ad-11f1-a7e9-87e414b8c2d5": {
    "arena": "WIN Entertainment Centre",
@@ -356,7 +356,7 @@
   },
   "371aff1e-58ad-11f1-b4cd-0919017f2391": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "37196322-58ad-11f1-9f91-61e38b2284ba": {
    "arena": "Brisbane Entertainment Centre",
@@ -376,7 +376,7 @@
   },
   "37214b47-58ad-11f1-9b38-e78395b5c13c": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "372517f1-58ad-11f1-b481-53622f199a68": {
    "arena": "Adelaide Entertainment Centre",
@@ -412,7 +412,7 @@
   },
   "37289ea9-58ad-11f1-9790-bd240d5ec994": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "37495c97-58ad-11f1-8f28-d7e4e018b88d": {
    "arena": "Afterpay Arena",
@@ -424,7 +424,7 @@
   },
   "373d1fa2-58ad-11f1-ac10-0b8a9f33c19f": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "375813e7-58ad-11f1-8c9c-2572c13c410b": {
    "arena": "Adelaide Entertainment Centre",
@@ -440,7 +440,7 @@
   },
   "3743885e-58ad-11f1-b2f7-c9ba3efad88d": {
    "arena": "RAC Arena",
-   "capacity": 14846
+   "capacity": 13000
   },
   "377ccd38-58ad-11f1-9384-d30081aaf8c6": {
    "arena": "John Cain Arena",
@@ -509,6 +509,10 @@
   "374e0e41-58ad-11f1-a41a-bf8ef84c1f3a": {
    "arena": "John Cain Arena",
    "capacity": 10500
+  },
+  "3752cf25-58ad-11f1-9654-2942781e7154": {
+   "arena": "Afterpay Arena",
+   "capacity": 18000
   }
  }
 }

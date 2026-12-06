@@ -1,8 +1,8 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 83,
- "with_attendance": 83,
+ "played": 90,
+ "with_attendance": 90,
  "missing": 0,
  "clubs": {
   "Asisa Joventut": {
@@ -14,24 +14,24 @@
    "with_attendance": 5
   },
   "Casademont Zaragoza": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Fiatc Girona": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Ilerna Lleida": {
    "played": 5,
    "with_attendance": 5
   },
   "Kidsandus Manresa": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Kosner Baskonia": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "La Laguna Tenerife": {
    "played": 5,
@@ -50,12 +50,12 @@
    "with_attendance": 4
   },
   "Real Madrid": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Recoletas Salud San Pablo Burgos": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Rio Breogan": {
    "played": 4,
@@ -70,8 +70,8 @@
    "with_attendance": 5
   },
   "Unicaja": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Valencia Basket": {
    "played": 5,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-05T21:16:11+00:00"
+ "updated": "2026-12-06T21:15:08+00:00"
 }

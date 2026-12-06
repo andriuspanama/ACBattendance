@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 85,
- "with_attendance": 83,
+ "played": 87,
+ "with_attendance": 85,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -22,8 +22,8 @@
    "with_attendance": 4
   },
   "Cedevita Olimpija": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Cibona": {
    "played": 5,
@@ -74,8 +74,8 @@
    "with_attendance": 1
   },
   "Spartak Office Shoes": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "U-BT Cluj-Napoca": {
    "played": 5,
@@ -102,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-06T08:47:55+00:00"
+ "updated": "2026-12-06T21:15:08+00:00"
 }

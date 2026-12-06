@@ -1,7 +1,7 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "updated": "2026-12-06T08:47:52+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "Aliağa Petkim Spor",
@@ -20,16 +20,21 @@
   },
   {
    "club": "Anadolu Efes",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 10000,
-   "weighted_capacity": 10000,
-   "filling_rate": 0.1311,
+   "weighted_capacity": 11300,
+   "filling_rate": 0.125,
    "arenas": [
     {
      "arena": "Turkcell Basketbol Gelişim Merkezi",
      "games": 4,
      "capacity": 10000
+    },
+    {
+     "arena": "Sinan Erdem Spor Salonu",
+     "games": 1,
+     "capacity": 16500
     }
    ]
   },
@@ -65,15 +70,15 @@
   },
   {
    "club": "Biotekno Körfez Basket",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.3328,
+   "filling_rate": 0.2972,
    "arenas": [
     {
      "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
-     "games": 4,
+     "games": 5,
      "capacity": 5000
     }
    ]
@@ -110,15 +115,15 @@
   },
   {
    "club": "Fenerbahçe Tarfin",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 13500,
    "weighted_capacity": 13500,
-   "filling_rate": 0.2997,
+   "filling_rate": 0.2838,
    "arenas": [
     {
      "arena": "Ülker Spor ve Etkinlik Salonu",
-     "games": 4,
+     "games": 5,
      "capacity": 13500
     }
    ]
@@ -245,7 +250,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "2026-09-25-tofas-pizzabulls-bordo-bandirma": {
    "arena": "Tofaş Spor Salonu",

@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-06T08:47:52+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -70,21 +70,21 @@
   },
   {
    "club": "Cedevita Olimpija",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
-   "capacity": 4500,
-   "weighted_capacity": 8490,
-   "filling_rate": 0.1468,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 12480,
+   "weighted_capacity": 9288,
+   "filling_rate": 0.2218,
    "arenas": [
+    {
+     "arena": "Arena Stožice",
+     "games": 3,
+     "capacity": 12480
+    },
     {
      "arena": "Mala dvorana Tivoli",
      "games": 2,
      "capacity": 4500
-    },
-    {
-     "arena": "Arena Stožice",
-     "games": 2,
-     "capacity": 12480
     }
    ]
   },
@@ -285,15 +285,15 @@
   },
   {
    "club": "Spartak Office Shoes",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.5417,
+   "filling_rate": 0.599,
    "arenas": [
     {
      "arena": "Hala Sportova Dudova šuma",
-     "games": 5,
+     "games": 6,
      "capacity": 3500
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -676,6 +676,14 @@
   "96": {
    "arena": "Arena Stožice",
    "capacity": 12480
+  },
+  "91": {
+   "arena": "Arena Stožice",
+   "capacity": 12480
+  },
+  "97": {
+   "arena": "Hala Sportova Dudova šuma",
+   "capacity": 3500
   }
  }
 }

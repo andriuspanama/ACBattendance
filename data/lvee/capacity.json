@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -95,15 +95,15 @@
   },
   {
    "club": "Keila KK",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.5248,
+   "filling_rate": 0.5073,
    "arenas": [
     {
      "arena": "Keila Tervisekeskus",
-     "games": 7,
+     "games": 8,
      "capacity": 800
     }
    ]
@@ -150,11 +150,11 @@
   },
   {
    "club": "Rīgas Zeļļi",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2400,
-   "weighted_capacity": 1799,
-   "filling_rate": 0.3875,
+   "weighted_capacity": 2974,
+   "filling_rate": 0.3676,
    "arenas": [
     {
      "arena": "Komandas Sporta Spelu Halle",
@@ -180,20 +180,25 @@
      "arena": "Zemgale Olympic Centre",
      "games": 1,
      "capacity": 2500
+    },
+    {
+     "arena": "Xiaomi Arena",
+     "games": 1,
+     "capacity": 11200
     }
    ]
   },
   {
    "club": "TalTech/ALEXELA",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.7198,
+   "filling_rate": 0.7222,
    "arenas": [
     {
      "arena": "Tallinn, TalTech Spordihoone",
-     "games": 5,
+     "games": 6,
      "capacity": 1000
     }
    ]
@@ -255,22 +260,22 @@
   },
   {
    "club": "Viimsi",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 800,
    "weighted_capacity": 802,
-   "filling_rate": 0.516,
+   "filling_rate": 0.5059,
    "arenas": [
     {
      "arena": "Forus Spordikeskus Viimsi",
-     "games": 6,
+     "games": 7,
      "capacity": 800
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -623,6 +628,22 @@
   "2027212118": {
    "arena": "Nord Spordihoone",
    "capacity": 980
+  },
+  "2027212006": {
+   "arena": "Tallinn, TalTech Spordihoone",
+   "capacity": 1000
+  },
+  "2027212063": {
+   "arena": "Forus Spordikeskus Viimsi",
+   "capacity": 800
+  },
+  "2027212106": {
+   "arena": "Keila Tervisekeskus",
+   "capacity": 800
+  },
+  "2027212705": {
+   "arena": "Xiaomi Arena",
+   "capacity": 11200
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 50,
- "with_attendance": 48,
+ "played": 51,
+ "with_attendance": 49,
  "missing": 2,
  "clubs": {
   "Bnei Penlink Herzliya": {
@@ -10,8 +10,8 @@
    "with_attendance": 3
   },
   "Hapoel Alfi Benedek Galil Elion": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Hapoel Altshuler Shaham Beer Sheva/Dimona": {
    "played": 3,
@@ -78,5 +78,5 @@
    "url": "https://basket.co.il/game-zone.asp?GameId=26696&lang=en"
   }
  ],
- "updated": "2026-12-06T08:47:55+00:00"
+ "updated": "2026-12-06T21:15:08+00:00"
 }

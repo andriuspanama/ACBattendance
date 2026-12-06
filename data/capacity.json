@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -35,30 +35,30 @@
   },
   {
    "club": "Casademont Zaragoza",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 10744,
    "weighted_capacity": 10744,
-   "filling_rate": 0.6598,
+   "filling_rate": 0.6593,
    "arenas": [
     {
      "arena": "Pabellón Príncipe Felipe",
-     "games": 4,
+     "games": 5,
      "capacity": 10744
     }
    ]
   },
   {
    "club": "Fiatc Girona",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5750,
    "weighted_capacity": 5750,
-   "filling_rate": 0.8059,
+   "filling_rate": 0.8376,
    "arenas": [
     {
      "arena": "Palau Girona-Fontajau",
-     "games": 4,
+     "games": 5,
      "capacity": 5750
     }
    ]
@@ -80,30 +80,30 @@
   },
   {
    "club": "Kidsandus Manresa",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.9309,
+   "filling_rate": 0.9349,
    "arenas": [
     {
      "arena": "Pavelló Nou Congost",
-     "games": 5,
+     "games": 6,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Kosner Baskonia",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 15504,
    "weighted_capacity": 15504,
-   "filling_rate": 0.53,
+   "filling_rate": 0.5339,
    "arenas": [
     {
      "arena": "Fernando Buesa Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 15504
     }
    ]
@@ -170,30 +170,30 @@
   },
   {
    "club": "Real Madrid",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 13109,
    "weighted_capacity": 13109,
-   "filling_rate": 0.5633,
+   "filling_rate": 0.5577,
    "arenas": [
     {
      "arena": "Movistar Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 13109
     }
    ]
   },
   {
    "club": "Recoletas Salud San Pablo Burgos",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 9604,
    "weighted_capacity": 9604,
-   "filling_rate": 0.936,
+   "filling_rate": 0.9364,
    "arenas": [
     {
      "arena": "Coliseum Burgos",
-     "games": 4,
+     "games": 5,
      "capacity": 9604
     }
    ]
@@ -245,15 +245,15 @@
   },
   {
    "club": "Unicaja",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 10699,
    "weighted_capacity": 10699,
-   "filling_rate": 0.9284,
+   "filling_rate": 0.9347,
    "arenas": [
     {
      "arena": "Palacio de Deportes José María Martín Carpena",
-     "games": 4,
+     "games": 5,
      "capacity": 10699
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",

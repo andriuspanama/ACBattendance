@@ -1,8 +1,8 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 74,
- "with_attendance": 74,
+ "played": 77,
+ "with_attendance": 77,
  "missing": 0,
  "clubs": {
   "Aliağa Petkim Spor": {
@@ -10,8 +10,8 @@
    "with_attendance": 5
   },
   "Anadolu Efes": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Bahçeşehir Koleji": {
    "played": 5,
@@ -22,8 +22,8 @@
    "with_attendance": 5
   },
   "Biotekno Körfez Basket": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Bursaspor Basketbol": {
    "played": 5,
@@ -34,8 +34,8 @@
    "with_attendance": 5
   },
   "Fenerbahçe Tarfin": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Galatasaray Mct Technıc": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-06T08:47:55+00:00"
+ "updated": "2026-12-06T21:15:08+00:00"
 }

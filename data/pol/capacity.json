@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -100,16 +100,21 @@
   },
   {
    "club": "Energa Trefl Sopot",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 1942,
-   "weighted_capacity": 1942,
-   "filling_rate": 0.8378,
+   "weighted_capacity": 5098,
+   "filling_rate": 0.4101,
    "arenas": [
     {
      "arena": "Hala Sportowa 100-lecia Sopotu",
      "games": 2,
      "capacity": 1942
+    },
+    {
+     "arena": "Ergo Arena",
+     "games": 1,
+     "capacity": 11409
     }
    ]
   },
@@ -200,15 +205,15 @@
   },
   {
    "club": "PGE Start Lublin",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 4119,
    "weighted_capacity": 4119,
-   "filling_rate": 0.2175,
+   "filling_rate": 0.2253,
    "arenas": [
     {
      "arena": "MOSiR Globus",
-     "games": 4,
+     "games": 5,
      "capacity": 4119
     }
    ]
@@ -260,7 +265,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -505,6 +510,14 @@
   "223532": {
    "arena": "Polsat Plus Arena Gdynia",
    "capacity": 4010
+  },
+  "223525": {
+   "arena": "Ergo Arena",
+   "capacity": 11409
+  },
+  "223526": {
+   "arena": "MOSiR Globus",
+   "capacity": 4119
   }
  }
 }

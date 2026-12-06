@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-06T08:47:52+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -35,45 +35,45 @@
   },
   {
    "club": "Basketball Löwen Braunschweig",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 6358,
    "weighted_capacity": 6358,
-   "filling_rate": 0.5205,
+   "filling_rate": 0.5162,
    "arenas": [
     {
      "arena": "Volkswagen Halle Braunschweig",
-     "games": 5,
+     "games": 6,
      "capacity": 6358
     }
    ]
   },
   {
    "club": "EWE Baskets Oldenburg",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 6335,
    "weighted_capacity": 6500,
    "filling_rate": 1.0,
    "arenas": [
     {
      "arena": "Große EWE Arena Oldenburg",
-     "games": 6,
+     "games": 7,
      "capacity": 6335
     }
    ]
   },
   {
    "club": "FC Bayern München Basketball",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 6731,
    "weighted_capacity": 6731,
-   "filling_rate": 0.7659,
+   "filling_rate": 0.76,
    "arenas": [
     {
      "arena": "BMW Park München",
-     "games": 6,
+     "games": 7,
      "capacity": 6731
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Phoenix Hagen",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3145,
    "weighted_capacity": 3145,
-   "filling_rate": 0.976,
+   "filling_rate": 0.9727,
    "arenas": [
     {
      "arena": "Ischelandhalle",
-     "games": 5,
+     "games": 6,
      "capacity": 3145
     }
    ]
@@ -185,15 +185,15 @@
   },
   {
    "club": "SYNTAINICS MBC",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.8278,
+   "filling_rate": 0.8623,
    "arenas": [
     {
      "arena": "Stadthalle Weißenfels",
-     "games": 4,
+     "games": 5,
      "capacity": 3000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -644,6 +644,26 @@
   "2006831": {
    "arena": "MHPArena Ludwigsburg",
    "capacity": 4000
+  },
+  "2006832": {
+   "arena": "Stadthalle Weißenfels",
+   "capacity": 3000
+  },
+  "2006833": {
+   "arena": "Volkswagen Halle Braunschweig",
+   "capacity": 6358
+  },
+  "2006834": {
+   "arena": "BMW Park München",
+   "capacity": 6731
+  },
+  "2006835": {
+   "arena": "Große EWE Arena Oldenburg",
+   "capacity": 6335
+  },
+  "2006836": {
+   "arena": "Ischelandhalle",
+   "capacity": 3145
   }
  }
 }

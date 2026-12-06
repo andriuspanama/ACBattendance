@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-06T08:47:52+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -50,30 +50,30 @@
   },
   {
    "club": "Lefkadas",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 1600,
    "weighted_capacity": 1600,
-   "filling_rate": 0.9375,
+   "filling_rate": 0.9583,
    "arenas": [
     {
      "arena": "ΔΗΜΟΤΙΚΟ ΚΛΕΙΣΤΟ ΓΥΜΝΑΣΤΗΡΙΟ ΛΕΥΚΑΔΑΣ",
-     "games": 2,
+     "games": 3,
      "capacity": 1600
     }
    ]
   },
   {
    "club": "Mykonos",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 1014,
    "weighted_capacity": 1014,
-   "filling_rate": 0.641,
+   "filling_rate": 0.7364,
    "arenas": [
     {
      "arena": "Κ.Γ. «ΠΑΝ. ΧΑΝΙΩΤΗΣ» ΑΝΩ ΜΕΡΑ ΜΥΚΟΝΟΥ",
-     "games": 2,
+     "games": 3,
      "capacity": 1014
     }
    ]
@@ -125,7 +125,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -370,6 +370,14 @@
   "D27A4E05": {
    "arena": "SUNEL ARENA",
    "capacity": 9025
+  },
+  "0AE5B110": {
+   "arena": "ΔΗΜΟΤΙΚΟ ΚΛΕΙΣΤΟ ΓΥΜΝΑΣΤΗΡΙΟ ΛΕΥΚΑΔΑΣ",
+   "capacity": 1600
+  },
+  "65757E7F": {
+   "arena": "Κ.Γ. «ΠΑΝ. ΧΑΝΙΩΤΗΣ» ΑΝΩ ΜΕΡΑ ΜΥΚΟΝΟΥ",
+   "capacity": 1014
   }
  }
 }

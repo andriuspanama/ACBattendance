@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-06T21:15:06+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -20,30 +20,30 @@
   },
   {
    "club": "Armani Olimpia Milano",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 12700,
    "weighted_capacity": 12700,
-   "filling_rate": 0.5255,
+   "filling_rate": 0.5246,
    "arenas": [
     {
      "arena": "Unipol Forum",
-     "games": 4,
+     "games": 5,
      "capacity": 12700
     }
    ]
   },
   {
    "club": "BC Roma",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.6903,
+   "filling_rate": 0.6856,
    "arenas": [
     {
      "arena": "Palazzetto dello Sport",
-     "games": 3,
+     "games": 4,
      "capacity": 3500
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-06",
  "games": {
   "25602": {
    "arena": "Palaverde",
@@ -468,6 +468,30 @@
   "25435": {
    "arena": "Palasport Taliercio",
    "capacity": 3509
+  },
+  "25432": {
+   "arena": "Palazzetto dello Sport",
+   "capacity": 3500
+  },
+  "25433": {
+   "arena": "Unipol Forum",
+   "capacity": 12700
+  },
+  "25436": {
+   "arena": "Alcott Arena",
+   "capacity": 3980
+  },
+  "25437": {
+   "arena": "PalaBigi",
+   "capacity": 4530
+  },
+  "25438": {
+   "arena": "PalaDesio",
+   "capacity": 6500
+  },
+  "25439": {
+   "arena": "PalaCarnera Credifriuli",
+   "capacity": 3500
   }
  }
 }

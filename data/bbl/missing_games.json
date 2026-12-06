@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 92,
- "with_attendance": 92,
+ "played": 97,
+ "with_attendance": 97,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -14,16 +14,16 @@
    "with_attendance": 4
   },
   "Basketball Löwen Braunschweig": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "EWE Baskets Oldenburg": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "FC Bayern München Basketball": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Fitness First Würzburg Baskets": {
    "played": 5,
@@ -38,8 +38,8 @@
    "with_attendance": 5
   },
   "Phoenix Hagen": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "RASTA Vechta": {
    "played": 6,
@@ -54,8 +54,8 @@
    "with_attendance": 4
   },
   "SYNTAINICS MBC": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Science City Jena": {
    "played": 5,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-06T08:47:55+00:00"
+ "updated": "2026-12-06T21:15:08+00:00"
 }
