@@ -1,7 +1,7 @@
 {
   "league": "BSL",
   "season": "2026-27",
-  "updated": "2026-12-06T07:26:12+00:00",
+  "updated": "2026-12-06T20:26:51+00:00",
   "clubs": [
     {
       "league": "BSL",
@@ -55,15 +55,15 @@
       "league": "BSL",
       "season": "2026-27",
       "club": "Fenerbahçe Tarfin",
-      "home_games_counted": 4,
-      "average": 4046,
-      "total": 16184,
+      "home_games_counted": 5,
+      "average": 3831,
+      "total": 19157,
       "max": 8583,
       "min": 2438,
       "arenas": [
         {
           "arena": "Ülker Spor ve Etkinlik Salonu",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -215,15 +215,15 @@
       "league": "BSL",
       "season": "2026-27",
       "club": "Biotekno Körfez Basket",
-      "home_games_counted": 4,
-      "average": 1664,
-      "total": 6657,
+      "home_games_counted": 5,
+      "average": 1486,
+      "total": 7431,
       "max": 3920,
-      "min": 781,
+      "min": 774,
       "arenas": [
         {
           "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -231,15 +231,19 @@
       "league": "BSL",
       "season": "2026-27",
       "club": "Anadolu Efes",
-      "home_games_counted": 4,
-      "average": 1311,
-      "total": 5243,
+      "home_games_counted": 5,
+      "average": 1412,
+      "total": 7061,
       "max": 2051,
       "min": 650,
       "arenas": [
         {
           "arena": "Turkcell Basketbol Gelişim Merkezi",
           "games": 4
+        },
+        {
+          "arena": "Sinan Erdem Spor Salonu",
+          "games": 1
         }
       ]
     },
