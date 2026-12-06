@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-06T07:50:12+00:00",
+  "updated": "2026-12-06T20:43:44+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -110,6 +110,42 @@
     {
       "league": "ABA",
       "season": "2026-27",
+      "club": "Spartak Office Shoes",
+      "home_games_counted": 6,
+      "average": 2097,
+      "total": 12580,
+      "max": 3200,
+      "min": 1200,
+      "arenas": [
+        {
+          "arena": "Hala Sportova Dudova šuma",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
+      "club": "Cedevita Olimpija",
+      "home_games_counted": 5,
+      "average": 2060,
+      "total": 10302,
+      "max": 5317,
+      "min": 755,
+      "arenas": [
+        {
+          "arena": "Arena Stožice",
+          "games": 3
+        },
+        {
+          "arena": "Mala dvorana Tivoli",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
       "club": "Partizan Mozzart Bet",
       "home_games_counted": 4,
       "average": 1945,
@@ -134,22 +170,6 @@
     {
       "league": "ABA",
       "season": "2026-27",
-      "club": "Spartak Office Shoes",
-      "home_games_counted": 5,
-      "average": 1896,
-      "total": 9480,
-      "max": 3200,
-      "min": 1200,
-      "arenas": [
-        {
-          "arena": "Hala Sportova Dudova šuma",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
       "club": "Slovan Bratislava",
       "home_games_counted": 1,
       "average": 1274,
@@ -160,26 +180,6 @@
         {
           "arena": "GOPASS Arena",
           "games": 1
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
-      "club": "Cedevita Olimpija",
-      "home_games_counted": 4,
-      "average": 1246,
-      "total": 4985,
-      "max": 1523,
-      "min": 755,
-      "arenas": [
-        {
-          "arena": "Mala dvorana Tivoli",
-          "games": 2
-        },
-        {
-          "arena": "Arena Stožice",
-          "games": 2
         }
       ]
     },
