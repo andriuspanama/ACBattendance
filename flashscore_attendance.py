@@ -54,11 +54,17 @@ LEAGUES = {
     "aba":  ("ABA",              "basketball/europe/admiralbet-aba-league",   "data/aba/flashscore"),
     "ita":  ("LBA",              "basketball/italy/lega-a",                   "data/ita/flashscore"),
     "isr":  ("Winner League",    "basketball/israel/super-league",            "data/isr/flashscore"),
+    # Tik Flashscore (lankomumas ir arena – iš rungtynių puslapio „VENUE“), rezultatai tiesiai data/<aplankas>/
+    "cze":  ("Czech NBL",        "basketball/czech-republic/nbl",             "data/cze"),
+    "por":  ("LPB",              "basketball/portugal/lpb",                   "data/por"),
+    "swe":  ("Basketligan",      "basketball/sweden/basketligan",             "data/swe"),
+    "den":  ("Basketligaen",     "basketball/denmark/basketligaen",           "data/den"),
+    "rou":  ("LNBM",             "basketball/romania/divizia-a",              "data/rou"),
 }
 
 MATCH_FIELDS = [
     "league", "season", "match_id", "date", "home", "away",
-    "attendance", "source_url", "checked_at", "attempts",
+    "attendance", "source_url", "checked_at", "attempts", "arena",
 ]
 
 # Jei rungtynėse lankomumo nėra, bandome dar kelis kartus (Flashscore kartais
@@ -131,6 +137,15 @@ def parse_attendance(text: str) -> int | None:
         return None
     n = int(digits)
     return n if 50 < n < 30000 else None
+
+
+def parse_venue(text: str) -> str:
+    """„VENUE:\nGapa Arena\n (Hradec Kralove)“ -> „Gapa Arena“ (miestas skliaustuose atmetamas)."""
+    m = re.search(r"VENUE:\s*([^\n]+)", text, re.I)
+    if not m:
+        return ""
+    v = re.sub(r"\s*\([^)]*\)\s*$", "", m.group(1)).strip()
+    return "" if v.lower() in ("", "-", "unknown", "tba") else v
 
 
 def parse_date(text: str) -> str:
@@ -312,6 +327,7 @@ def scrape_match(page, url: str, save_html: Path | None = None) -> dict | None:
             (save_html / f"{match_id_of(url)}.html").write_text(page.content(), encoding="utf-8")
 
         att = parse_attendance(text)
+        arena = parse_venue(text)
         date = parse_date(text)
         home, away = extract_teams_from_title(title)
         if not home or not away or re.search(r"\d", home) or re.search(r"\d", away):
@@ -334,6 +350,7 @@ def scrape_match(page, url: str, save_html: Path | None = None) -> dict | None:
             "home": clean_team_name(home),
             "away": clean_team_name(away),
             "attendance": att,
+            "arena": arena,
             "source_url": url.split("?")[0] + (f"?mid={mid}" if has_mid else ""),
         }
     except PlaywrightTimeout:
@@ -407,6 +424,7 @@ def run_league(key: str, args) -> int:
                     "home": info["home"] or prev.get("home", ""),
                     "away": info["away"] or prev.get("away", ""),
                     "attendance": info["attendance"] if info["attendance"] is not None else prev.get("attendance", ""),
+                    "arena": info.get("arena") or prev.get("arena", ""),
                     "source_url": info["source_url"],
                     "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                     "attempts": str(int(prev.get("attempts") or 0) + 1),

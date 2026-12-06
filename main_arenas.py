@@ -152,6 +152,8 @@ def pick(rec):
 def build(text, root=".", season="2026-27", now=""):
     rows = load_rows(text)
     out, unmatched, names_out, leagues = {}, [], {}, []
+    owner = {}       # Budgets pavadinimas -> lyga, iš kurios rungtynių paimta pagrindinė arena
+    aba = set()      # ABA klubai: jų pagrindinė arena – tik pagal ABA rungtynes (ne pagal nacionalinę lygą)
     # 3) lapas – visiems
     for r in rows:
         for club in r["main"]:
@@ -210,6 +212,11 @@ def build(text, root=".", season="2026-27", now=""):
                 unmatched.append({"league": league, "club": club, "arena": best["arena"]})
                 continue
             lnames[club] = budget
+            if league == "ABA":
+                aba.add(budget)
+            elif budget in aba or owner.get(budget) == "ABA":
+                continue
+            owner[budget] = league
             out[budget] = {**pick(best), "source": "games", "games": cnt[best_id], "of_games": len(gl),
                            "league_name": club}
         # visi lygos pavadinimai (ir klubų, kurių arenos dar nežinomos) – puslapis rodo lapo pavadinimus

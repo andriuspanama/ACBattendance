@@ -1,0 +1,49 @@
+name: TEMP test – new leagues (branch only, delete before merge)
+
+on:
+  push:
+    branches: [claude/new-leagues]
+    paths: [".github/workflows/test-new-leagues.yml", "flashscore_attendance.py", "main_arenas.py", "fan_index.py", "capacities.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-new-leagues
+  cancel-in-progress: false
+
+env:
+  SEASON: "2026-27"
+  SHEET_ID: "1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install requests beautifulsoup4 playwright
+          playwright install chromium --with-deps
+      - name: Flashscore – five leagues
+        continue-on-error: true
+        run: |
+          for L in cze por swe den rou; do
+            python flashscore_attendance.py --league $L --season "$SEASON" --max-fetch 150 --max-pages 15 || echo "::warning::$L failed"
+          done
+      - name: Capacities, main arenas, missing games, fan index
+        run: |
+          python capacities.py --sheet-id "$SHEET_ID" --sheet Arenas --season "$SEASON"
+          python missing_games.py --season "$SEASON" || true
+          python fan_index.py --sheet-id "$SHEET_ID" --sheet Populations --season "$SEASON"
+      - name: Commit to the test branch
+        run: |
+          git config user.name "attendance-bot"
+          git config user.email "attendance-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "TEST new leagues: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
