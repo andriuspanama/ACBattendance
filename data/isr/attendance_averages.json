@@ -1,7 +1,7 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-06T07:51:56+00:00",
+  "updated": "2026-12-06T20:46:54+00:00",
   "clubs": [
     {
       "league": "Winner League",
@@ -103,15 +103,15 @@
       "league": "Winner League",
       "season": "2026-27",
       "club": "Hapoel Alfi Benedek Galil Elion",
-      "home_games_counted": 3,
-      "average": 1080,
-      "total": 3240,
-      "max": 1120,
+      "home_games_counted": 4,
+      "average": 1098,
+      "total": 4390,
+      "max": 1150,
       "min": 1000,
       "arenas": [
         {
           "arena": "Kfar Blum",
-          "games": 3
+          "games": 4
         }
       ]
     },
