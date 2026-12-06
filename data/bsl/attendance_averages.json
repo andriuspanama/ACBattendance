@@ -1,7 +1,7 @@
 {
   "league": "BSL",
   "season": "2026-27",
-  "updated": "2026-12-05T20:25:08+00:00",
+  "updated": "2026-12-06T07:26:12+00:00",
   "clubs": [
     {
       "league": "BSL",
@@ -150,32 +150,48 @@
     {
       "league": "BSL",
       "season": "2026-27",
-      "club": "Aliağa Petkim Spor",
-      "home_games_counted": 4,
-      "average": 2127,
-      "total": 8508,
-      "max": 2400,
-      "min": 1700,
+      "club": "Yukatel Denizli Basket",
+      "home_games_counted": 5,
+      "average": 2180,
+      "total": 10900,
+      "max": 3000,
+      "min": 1400,
       "arenas": [
         {
-          "arena": "Enka Spor Salonu",
-          "games": 4
+          "arena": "Pamukkale Üniversitesi Spor Salonu",
+          "games": 5
         }
       ]
     },
     {
       "league": "BSL",
       "season": "2026-27",
-      "club": "Yukatel Denizli Basket",
-      "home_games_counted": 4,
-      "average": 2100,
-      "total": 8400,
-      "max": 3000,
-      "min": 1400,
+      "club": "Aliağa Petkim Spor",
+      "home_games_counted": 5,
+      "average": 2122,
+      "total": 10608,
+      "max": 2400,
+      "min": 1700,
       "arenas": [
         {
-          "arena": "Pamukkale Üniversitesi Spor Salonu",
-          "games": 4
+          "arena": "Enka Spor Salonu",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
+      "club": "Tofaş",
+      "home_games_counted": 5,
+      "average": 1876,
+      "total": 9381,
+      "max": 2803,
+      "min": 1374,
+      "arenas": [
+        {
+          "arena": "Tofaş Spor Salonu",
+          "games": 5
         }
       ]
     },
@@ -214,22 +230,6 @@
     {
       "league": "BSL",
       "season": "2026-27",
-      "club": "Tofaş",
-      "home_games_counted": 4,
-      "average": 1644,
-      "total": 6578,
-      "max": 2002,
-      "min": 1374,
-      "arenas": [
-        {
-          "arena": "Tofaş Spor Salonu",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
       "club": "Anadolu Efes",
       "home_games_counted": 4,
       "average": 1311,
@@ -247,15 +247,15 @@
       "league": "BSL",
       "season": "2026-27",
       "club": "Esenler Erokspor",
-      "home_games_counted": 4,
-      "average": 334,
-      "total": 1335,
+      "home_games_counted": 5,
+      "average": 317,
+      "total": 1585,
       "max": 535,
       "min": 150,
       "arenas": [
         {
           "arena": "Beşiktaş Akatlar Spor Kompleksi",
-          "games": 4
+          "games": 5
         }
       ]
     }
