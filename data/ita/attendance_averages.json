@@ -1,21 +1,21 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-06T07:51:02+00:00",
+  "updated": "2026-12-06T20:45:16+00:00",
   "clubs": [
     {
       "league": "LBA",
       "season": "2026-27",
       "club": "Armani Olimpia Milano",
-      "home_games_counted": 4,
-      "average": 6673,
-      "total": 26693,
+      "home_games_counted": 5,
+      "average": 6662,
+      "total": 33310,
       "max": 8068,
       "min": 5600,
       "arenas": [
         {
           "arena": "Unipol Forum",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -175,15 +175,15 @@
       "league": "LBA",
       "season": "2026-27",
       "club": "BC Roma",
-      "home_games_counted": 3,
-      "average": 2416,
-      "total": 7248,
+      "home_games_counted": 4,
+      "average": 2400,
+      "total": 9598,
       "max": 2842,
       "min": 2200,
       "arenas": [
         {
           "arena": "Palazzetto dello Sport",
-          "games": 3
+          "games": 4
         }
       ]
     },
