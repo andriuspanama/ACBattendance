@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-06T08:47:52+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -135,30 +135,15 @@
   },
   {
    "club": "FMP",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.2603,
+   "filling_rate": 0.2646,
    "arenas": [
     {
      "arena": "Arena KK FMP",
-     "games": 3,
-     "capacity": 3000
-    }
-   ]
-  },
-  {
-   "club": "FMP MrBit",
-   "home_games_counted": 1,
-   "games_with_capacity": 1,
-   "capacity": 3000,
-   "weighted_capacity": 3000,
-   "filling_rate": 0.2773,
-   "arenas": [
-    {
-     "arena": "Arena KK FMP",
-     "games": 1,
+     "games": 4,
      "capacity": 3000
     }
    ]
@@ -250,16 +235,21 @@
   },
   {
    "club": "Perspektiva Ilirija",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 4500,
-   "weighted_capacity": 4500,
-   "filling_rate": 0.0741,
+   "weighted_capacity": 6495,
+   "filling_rate": 0.154,
    "arenas": [
     {
      "arena": "Mala dvorana Tivoli",
      "games": 3,
      "capacity": 4500
+    },
+    {
+     "arena": "Arena Stožice",
+     "games": 1,
+     "capacity": 12480
     }
    ]
   },
@@ -682,6 +672,10 @@
   "95": {
    "arena": "GSD Pecara",
    "capacity": 4500
+  },
+  "96": {
+   "arena": "Arena Stožice",
+   "capacity": 12480
   }
  }
 }

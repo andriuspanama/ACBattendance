@@ -1,8 +1,8 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 81,
- "with_attendance": 81,
+ "played": 82,
+ "with_attendance": 82,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
@@ -22,8 +22,8 @@
    "with_attendance": 7
   },
   "Melbourne United": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "NZ Breakers": {
    "played": 6,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-05T21:16:11+00:00"
+ "updated": "2026-12-06T08:47:55+00:00"
 }

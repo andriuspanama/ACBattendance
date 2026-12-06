@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 84,
- "with_attendance": 82,
+ "played": 85,
+ "with_attendance": 83,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -38,12 +38,8 @@
    "with_attendance": 3
   },
   "FMP": {
-   "played": 3,
-   "with_attendance": 3
-  },
-  "FMP MrBit": {
-   "played": 1,
-   "with_attendance": 1
+   "played": 4,
+   "with_attendance": 4
   },
   "HKK Široki TT Kabeli": {
    "played": 4,
@@ -66,8 +62,8 @@
    "with_attendance": 4
   },
   "Perspektiva Ilirija": {
-   "played": 4,
-   "with_attendance": 3
+   "played": 5,
+   "with_attendance": 4
   },
   "SC Derby": {
    "played": 3,
@@ -106,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-05T21:16:11+00:00"
+ "updated": "2026-12-06T08:47:55+00:00"
 }

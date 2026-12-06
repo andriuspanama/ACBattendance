@@ -1,19 +1,19 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-11-23T08:57:16+00:00",
+ "updated": "2026-12-06T08:47:52+00:00",
  "clubs": [
   {
    "club": "Aris",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 6200,
    "weighted_capacity": 6200,
-   "filling_rate": 0.9705,
+   "filling_rate": 0.9465,
    "arenas": [
     {
      "arena": "ΑΛΕΞΑΝΔΡΕΙΟ",
-     "games": 3,
+     "games": 4,
      "capacity": 6200
     }
    ]
@@ -125,7 +125,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-11-22",
+ "last_attendance_game": "2026-12-05",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -350,6 +350,26 @@
   "C02F68B7": {
    "arena": "Ν.Κ.Γ. \"ΓΙΑΝΝΗΣ ΜΠΟΥΡΟΥΣΗΣ\"",
    "capacity": 3500
+  },
+  "09785B6D": {
+   "arena": "ΑΛΕΞΑΝΔΡΕΙΟ",
+   "capacity": 6200
+  },
+  "13D02223": {
+   "arena": "Κ.Γ. ΠΕΡΙΣΤΕΡΙΟΥ \"ΑΝΔΡΕΑΣ ΠΑΠΑΝΔΡΕΟΥ\"",
+   "capacity": 4000
+  },
+  "578190A6": {
+   "arena": "PAOK SPORTS ARENA",
+   "capacity": 8142
+  },
+  "6520DCAF": {
+   "arena": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
+   "capacity": 1700
+  },
+  "D27A4E05": {
+   "arena": "SUNEL ARENA",
+   "capacity": 9025
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 91,
- "with_attendance": 91,
+ "played": 92,
+ "with_attendance": 92,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -42,8 +42,8 @@
    "with_attendance": 5
   },
   "RASTA Vechta": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "ROSTOCK SEAWOLVES": {
    "played": 5,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-05T21:16:11+00:00"
+ "updated": "2026-12-06T08:47:55+00:00"
 }

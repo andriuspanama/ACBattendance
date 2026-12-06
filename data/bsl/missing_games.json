@@ -1,13 +1,13 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 70,
- "with_attendance": 70,
+ "played": 74,
+ "with_attendance": 74,
  "missing": 0,
  "clubs": {
   "Aliağa Petkim Spor": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Anadolu Efes": {
    "played": 4,
@@ -30,8 +30,8 @@
    "with_attendance": 5
   },
   "Esenler Erokspor": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Fenerbahçe Tarfin": {
    "played": 4,
@@ -54,8 +54,8 @@
    "with_attendance": 4
   },
   "Tofaş": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Trabzonspor": {
    "played": 5,
@@ -66,10 +66,10 @@
    "with_attendance": 5
   },
   "Yukatel Denizli Basket": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   }
  },
  "games": [],
- "updated": "2026-11-23T08:57:19+00:00"
+ "updated": "2026-12-06T08:47:55+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-06T08:47:52+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -140,15 +140,15 @@
   },
   {
    "club": "RASTA Vechta",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3140,
    "weighted_capacity": 3140,
-   "filling_rate": 0.9654,
+   "filling_rate": 0.9677,
    "arenas": [
     {
      "arena": "RASTA Dome",
-     "games": 5,
+     "games": 6,
      "capacity": 3140
     }
    ]
@@ -632,6 +632,10 @@
   "2006919": {
    "arena": "Süwag Energie ARENA",
    "capacity": 5002
+  },
+  "2006829": {
+   "arena": "RASTA Dome",
+   "capacity": 3140
   },
   "2006830": {
    "arena": "Messe Chemnitz",
