@@ -1,16 +1,16 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-06T08:14:13+00:00",
+  "updated": "2026-12-06T20:57:19+00:00",
   "clubs": [
     {
       "league": "LKL",
       "season": "2026-27",
       "club": "Zalgiris Kaunas",
-      "home_games_counted": 5,
-      "average": 4388,
-      "total": 21939,
-      "max": 6746,
+      "home_games_counted": 6,
+      "average": 5608,
+      "total": 33650,
+      "max": 11711,
       "min": 2750
     },
     {
@@ -77,9 +77,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Gargzdai",
-      "home_games_counted": 5,
-      "average": 1420,
-      "total": 7098,
+      "home_games_counted": 6,
+      "average": 1381,
+      "total": 8288,
       "max": 1500,
       "min": 1169
     },
