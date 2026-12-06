@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-06T07:50:01+00:00",
+  "updated": "2026-12-06T20:43:31+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -16,6 +16,42 @@
         {
           "arena": "Tartu TÜ sph (Kullami peaväljak)",
           "games": 6
+        }
+      ]
+    },
+    {
+      "league": "LEBL",
+      "season": "2026-27",
+      "club": "Rīgas Zeļļi",
+      "home_games_counted": 8,
+      "average": 1093,
+      "total": 8745,
+      "max": 3867,
+      "min": 351,
+      "arenas": [
+        {
+          "arena": "Komandas Sporta Spelu Halle",
+          "games": 3
+        },
+        {
+          "arena": "Daugavas sporta nams",
+          "games": 1
+        },
+        {
+          "arena": "Jurmalas valsts gimnazijas sporta zale",
+          "games": 1
+        },
+        {
+          "arena": "Cesis SK",
+          "games": 1
+        },
+        {
+          "arena": "Zemgale Olympic Centre",
+          "games": 1
+        },
+        {
+          "arena": "Xiaomi Arena",
+          "games": 1
         }
       ]
     },
@@ -59,47 +95,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "TalTech/ALEXELA",
-      "home_games_counted": 5,
-      "average": 720,
-      "total": 3599,
+      "home_games_counted": 6,
+      "average": 722,
+      "total": 4333,
       "max": 794,
       "min": 642,
       "arenas": [
         {
           "arena": "Tallinn TalTech Spordihoone",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "LEBL",
-      "season": "2026-27",
-      "club": "Rīgas Zeļļi",
-      "home_games_counted": 7,
-      "average": 697,
-      "total": 4878,
-      "max": 1687,
-      "min": 351,
-      "arenas": [
-        {
-          "arena": "Komandas Sporta Spelu Halle",
-          "games": 3
-        },
-        {
-          "arena": "Daugavas sporta nams",
-          "games": 1
-        },
-        {
-          "arena": "Jurmalas valsts gimnazijas sporta zale",
-          "games": 1
-        },
-        {
-          "arena": "Cesis SK",
-          "games": 1
-        },
-        {
-          "arena": "Zemgale Olympic Centre",
-          "games": 1
+          "games": 6
         }
       ]
     },
@@ -191,15 +195,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Keila KK",
-      "home_games_counted": 7,
-      "average": 420,
-      "total": 2939,
+      "home_games_counted": 8,
+      "average": 406,
+      "total": 3247,
       "max": 627,
       "min": 304,
       "arenas": [
         {
           "arena": "Keila Tervisekeskus",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -207,15 +211,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Viimsi",
-      "home_games_counted": 6,
-      "average": 414,
-      "total": 2484,
+      "home_games_counted": 7,
+      "average": 406,
+      "total": 2840,
       "max": 814,
       "min": 247,
       "arenas": [
         {
           "arena": "Forus Spordikeskus Viimsi",
-          "games": 6
+          "games": 7
         }
       ]
     },
