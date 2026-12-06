@@ -8,7 +8,8 @@ Talpų sąrašas – Google Sheets lape „Arenas“ (redaguojamas ranka):
                   LEBL, Korisliiga, NBL, BSL)
   Club          – neprivaloma. Jei įrašyta – tai klubo pagrindinė arena: naudojama rungtynėms, kurių
                   arena nežinoma (ACB, LKL rinkikliai arenos nefiksuoja)
-  Arena         – pavadinimas kaip lygos svetainėje
+  Arena         – pavadinimas kaip lygos svetainėje (jei savos lygos eilutėse arenos nėra, ieškoma kitų lygų
+                  eilutėse – pvz. ABA ar Europe eilutė tinka ir nacionalinės lygos rungtynėms)
   Capacity      – vietų skaičius krepšiniui
   Also known as – kiti to paties pastato pavadinimai, atskirti „;“
 
@@ -133,18 +134,27 @@ class Table:
     def __init__(self, rows: list[dict], league: str):
         L = norm(league)
         self.rows = [r for r in rows if norm(r["league"]) == L]
+        # Kitų lygų eilutės (Europe, ABA, Other, kitos lygos) – atsarginė paieška, kai arenos nėra savos lygos
+        # eilutėse (pvz. ABA klubo nacionalinės lygos rungtynės, Europos turnyrams įrašyta klubo arena)
+        self.others = [r for r in rows if norm(r["league"]) != L]
 
     def arena(self, name: str) -> dict | None:
         n = norm(name)
         if not n or n in UNKNOWN:
             return None
-        for r in self.rows:
-            if r["arena"] and (norm(r["arena"]) == n or any(norm(a) == n for a in r["aka"])):
-                return r
+        return self._find(self.rows, name, n) or self._find(self.others, name, n)
+
+    @staticmethod
+    def _find(rows: list[dict], name: str, n: str) -> dict | None:
+        exact = [r for r in rows if r["arena"] and (norm(r["arena"]) == n or any(norm(a) == n for a in r["aka"]))]
+        if exact:
+            # ta pati arena keliose eilutėse (pvz. ir ABA, ir KLS) – tinka, jei talpa sutampa
+            caps = {r["capacity"] for r in exact if r["capacity"]}
+            return next((r for r in exact if r["capacity"]), exact[0]) if len(caps) <= 1 else exact[0]
         # visi trumpesnio pavadinimo žodžiai yra ilgesniame (pvz. „Ankara Spor Salonu“ ⊂ „Ankara Arena (Ankara Spor Salonu)“)
         t = toks(name)
         hits = []
-        for r in self.rows:
+        for r in rows:
             for cand in [r["arena"], *r["aka"]]:
                 u = toks(cand)
                 if u and t and (t <= u or u <= t) and min(len(t), len(u)) >= 2:
