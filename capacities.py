@@ -72,6 +72,7 @@ def norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = s.replace("ł", "l").replace("Ł", "L").replace("ı", "i").replace("đ", "d").replace("Đ", "D").replace("ß", "ss")
+    s = s.replace("ø", "o").replace("Ø", "O").replace("æ", "ae").replace("Æ", "AE")   # Næstved = Naestved
     s = re.sub(r"[^a-z0-9 ]+", " ", s.lower())
     return re.sub(r"\s+", " ", s).strip()
 
@@ -142,15 +143,21 @@ class Table:
         n = norm(name)
         if not n or n in UNKNOWN:
             return None
-        return self._find(self.rows, name, n) or self._find(self.others, name, n)
+        # pirma tikslus pavadinimas (sava lyga, tada kitos), tik tada panašus (sava lyga, tada kitos) –
+        # kad bendro žodžio sutapimas savoje lygoje nenusvertų tikslaus pavadinimo kitos lygos eilutėje
+        return (self._exact(self.rows, n) or self._exact(self.others, n)
+                or self._similar(self.rows, name) or self._similar(self.others, name))
 
     @staticmethod
-    def _find(rows: list[dict], name: str, n: str) -> dict | None:
+    def _exact(rows: list[dict], n: str) -> dict | None:
         exact = [r for r in rows if r["arena"] and (norm(r["arena"]) == n or any(norm(a) == n for a in r["aka"]))]
-        if exact:
-            # ta pati arena keliose eilutėse (pvz. ir ABA, ir KLS) – tinka, jei talpa sutampa
-            caps = {r["capacity"] for r in exact if r["capacity"]}
-            return next((r for r in exact if r["capacity"]), exact[0]) if len(caps) <= 1 else exact[0]
+        if not exact:
+            return None
+        # ta pati arena keliose eilutėse (pvz. ir ABA, ir KLS) – imama eilutė su talpa
+        return next((r for r in exact if r["capacity"]), exact[0])
+
+    @staticmethod
+    def _similar(rows: list[dict], name: str) -> dict | None:
         # visi trumpesnio pavadinimo žodžiai yra ilgesniame (pvz. „Ankara Spor Salonu“ ⊂ „Ankara Arena (Ankara Spor Salonu)“)
         t = toks(name)
         hits = []
