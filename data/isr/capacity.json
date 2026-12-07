@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-07T12:34:17+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -142,14 +142,14 @@
    "club": "Ironi Lati Kiryat Ata",
    "home_games_counted": 3,
    "games_with_capacity": 3,
-   "capacity": 1000,
-   "weighted_capacity": 1020,
-   "filling_rate": 0.7743,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.6583,
    "arenas": [
     {
      "arena": "Remez Hall",
      "games": 3,
-     "capacity": 1000
+     "capacity": 1200
     }
    ]
   },
@@ -231,7 +231,7 @@
   },
   "26649": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26650": {
    "arena": "HaYovel Herzliya",
@@ -311,7 +311,7 @@
   },
   "26670": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26673": {
    "arena": "Menora Mivtachim Arena",
@@ -367,7 +367,7 @@
   },
   "26686": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26684": {
    "arena": "Beit Maccabi Rishon LeZion",
@@ -431,7 +431,7 @@
   },
   "26699": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26701": {
    "arena": "HaKiriya Arena",
@@ -455,7 +455,7 @@
   },
   "26706": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26707": {
    "arena": "Kfar Blum Hall",
@@ -491,7 +491,7 @@
   },
   "26715": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26716": {
    "arena": "Shlomo Group Arena",
@@ -599,7 +599,7 @@
   },
   "26740": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26742": {
    "arena": "",
@@ -691,7 +691,7 @@
   },
   "26764": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26772": {
    "arena": "Lev Hamoshava",
@@ -771,7 +771,7 @@
   },
   "26791": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26792": {
    "arena": "HaKiriya Arena",
@@ -847,7 +847,7 @@
   },
   "26810": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26811": {
    "arena": "Pais Arena Jerusalem",
@@ -887,7 +887,7 @@
   },
   "26820": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   },
   "26821": {
    "arena": "Pais Arena Jerusalem",
@@ -943,7 +943,7 @@
   },
   "26834": {
    "arena": "Remez Hall",
-   "capacity": 1000
+   "capacity": 1200
   }
  }
 }

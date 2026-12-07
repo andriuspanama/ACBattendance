@@ -1,7 +1,7 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-07T12:34:17+00:00",
  "clubs": [
   {
    "club": "Gargzdai",
@@ -127,14 +127,14 @@
    "club": "Taurage",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 1800,
-   "weighted_capacity": 1844,
-   "filling_rate": 0.9935,
+   "capacity": 2020,
+   "weighted_capacity": 2020,
+   "filling_rate": 0.9069,
    "arenas": [
     {
      "arena": "Tauragės Arena",
      "games": 5,
-     "capacity": 1800
+     "capacity": 2020
     }
    ]
   },
@@ -163,7 +163,7 @@
   },
   "46sBO1Xa": {
    "arena": "Tauragės Arena",
-   "capacity": 1800
+   "capacity": 2020
   },
   "6gMrw1ng": {
    "arena": "Šiaulių arena",
@@ -199,7 +199,7 @@
   },
   "G4g9kjgD": {
    "arena": "Tauragės Arena",
-   "capacity": 1800
+   "capacity": 2020
   },
   "I7CLvZve": {
    "arena": "Jonavos sporto arena",
@@ -235,7 +235,7 @@
   },
   "MNiggYgl": {
    "arena": "Tauragės Arena",
-   "capacity": 1800
+   "capacity": 2020
   },
   "MqTbZIoI": {
    "arena": "Kalnapilio arena",
@@ -319,7 +319,7 @@
   },
   "fcDlQZP1": {
    "arena": "Tauragės Arena",
-   "capacity": 1800
+   "capacity": 2020
   },
   "fcR6XdGU": {
    "arena": "Gargždų SC arena",
@@ -387,7 +387,7 @@
   },
   "xhTKY0Dc": {
    "arena": "Tauragės Arena",
-   "capacity": 1800
+   "capacity": 2020
   },
   "xj4ubHt9": {
    "arena": "Šiaulių arena",

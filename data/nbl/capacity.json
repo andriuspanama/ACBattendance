@@ -1,20 +1,20 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-07T12:34:17+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
    "home_games_counted": 8,
    "games_with_capacity": 8,
-   "capacity": 10000,
-   "weighted_capacity": 10031,
-   "filling_rate": 0.9991,
+   "capacity": 10050,
+   "weighted_capacity": 10050,
+   "filling_rate": 0.9973,
    "arenas": [
     {
      "arena": "Adelaide Entertainment Centre",
      "games": 8,
-     "capacity": 10000
+     "capacity": 10050
     }
    ]
   },
@@ -174,7 +174,7 @@
     {
      "arena": "Silverdome",
      "games": 2,
-     "capacity": 3250
+     "capacity": 3260
     }
    ]
   }
@@ -228,7 +228,7 @@
   },
   "36f8857c-58ad-11f1-9db7-b15d4ea6aed8": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "3715a95f-58ad-11f1-9621-61e4f965035a": {
    "arena": "Afterpay Arena",
@@ -268,11 +268,11 @@
   },
   "36fff950-58ad-11f1-8de3-37c9e1eacb09": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "36fc0fd6-58ad-11f1-8ed4-c9ba3efad88d": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "37023ff5-58ad-11f1-88e1-6f9744c8d3ab": {
    "arena": "Cairns Convention Centre",
@@ -364,7 +364,7 @@
   },
   "3718733a-58ad-11f1-b000-3ffa71afcf53": {
    "arena": "Silverdome",
-   "capacity": 3250
+   "capacity": 3260
   },
   "371d934c-58ad-11f1-8edf-4b570c3bab13": {
    "arena": "Spark Arena",
@@ -380,7 +380,7 @@
   },
   "372517f1-58ad-11f1-b481-53622f199a68": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "374fd3d1-58ad-11f1-945e-cbcb1725dbfe": {
    "arena": "John Cain Arena",
@@ -400,7 +400,7 @@
   },
   "3723d8e8-58ad-11f1-b04c-17c1a1f1f487": {
    "arena": "Silverdome",
-   "capacity": 3250
+   "capacity": 3260
   },
   "3723d03c-58ad-11f1-9032-15ea51636534": {
    "arena": "John Cain Arena",
@@ -408,7 +408,7 @@
   },
   "37256511-58ad-11f1-b841-b5c487635207": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "37289ea9-58ad-11f1-9790-bd240d5ec994": {
    "arena": "RAC Arena",
@@ -428,7 +428,7 @@
   },
   "375813e7-58ad-11f1-8c9c-2572c13c410b": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "3746d2f5-58ad-11f1-9032-1138b8cb68ba": {
    "arena": "Cairns Convention Centre",
@@ -484,7 +484,7 @@
   },
   "374bfa7a-58ad-11f1-80a5-a590ae8a6049": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "3748a57b-58ad-11f1-a4fa-fb9d3a8baf78": {
    "arena": "Brisbane Entertainment Centre",
@@ -500,7 +500,7 @@
   },
   "3747bbe2-58ad-11f1-a09d-892c4438c413": {
    "arena": "Adelaide Entertainment Centre",
-   "capacity": 10000
+   "capacity": 10050
   },
   "37770bc1-58ad-11f1-a93a-ebcda8a5e5b1": {
    "arena": "Cairns Convention Centre",

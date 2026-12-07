@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-07T12:34:17+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -52,14 +52,14 @@
    "club": "EWE Baskets Oldenburg",
    "home_games_counted": 7,
    "games_with_capacity": 7,
-   "capacity": 6335,
+   "capacity": 6500,
    "weighted_capacity": 6500,
    "filling_rate": 1.0,
    "arenas": [
     {
      "arena": "Große EWE Arena Oldenburg",
      "games": 7,
-     "capacity": 6335
+     "capacity": 6500
     }
    ]
   },
@@ -232,14 +232,14 @@
    "club": "VET-CONCEPT Gladiators Trier",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 5400,
-   "weighted_capacity": 5468,
-   "filling_rate": 1.0,
+   "capacity": 5495,
+   "weighted_capacity": 5525,
+   "filling_rate": 0.9897,
    "arenas": [
     {
      "arena": "SWT-Arena",
      "games": 5,
-     "capacity": 5400
+     "capacity": 5495
     }
    ]
   },
@@ -295,7 +295,7 @@
   },
   "2006924": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2006925": {
    "arena": "ratiopharm arena Ulm",
@@ -335,7 +335,7 @@
   },
   "2007034": {
    "arena": "SWT-Arena",
-   "capacity": 5400
+   "capacity": 5495
   },
   "2006901": {
    "arena": "Brose Arena Bamberg",
@@ -351,7 +351,7 @@
   },
   "2006903": {
    "arena": "SWT-Arena",
-   "capacity": 5400
+   "capacity": 5495
   },
   "2006904": {
    "arena": "Telekom Dome Bonn",
@@ -367,7 +367,7 @@
   },
   "2006907": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2007009": {
    "arena": "Volkswagen Halle Braunschweig",
@@ -423,11 +423,11 @@
   },
   "2006876": {
    "arena": "SWT-Arena",
-   "capacity": 5400
+   "capacity": 5495
   },
   "2006877": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2006878": {
    "arena": "StadtHalle Rostock",
@@ -451,7 +451,7 @@
   },
   "2006865": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2006866": {
    "arena": "Stadthalle Weißenfels",
@@ -539,7 +539,7 @@
   },
   "2006860": {
    "arena": "SWT-Arena",
-   "capacity": 5400
+   "capacity": 5495
   },
   "2006861": {
    "arena": "Stadthalle Weißenfels",
@@ -563,7 +563,7 @@
   },
   "2006848": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2006849": {
    "arena": "Inselpark Arena",
@@ -603,11 +603,11 @@
   },
   "2006840": {
    "arena": "SWT-Arena",
-   "capacity": 5400
+   "capacity": 5495
   },
   "2006841": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2006842": {
    "arena": "Volkswagen Halle Braunschweig",
@@ -659,7 +659,7 @@
   },
   "2006835": {
    "arena": "Große EWE Arena Oldenburg",
-   "capacity": 6335
+   "capacity": 6500
   },
   "2006836": {
    "arena": "Ischelandhalle",

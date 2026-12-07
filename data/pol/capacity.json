@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-07T12:34:17+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -67,14 +67,14 @@
    "club": "Enea Łaciate Astoria Bydgoszcz",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 1475,
+   "capacity": 1479,
    "weighted_capacity": 2559,
    "filling_rate": 0.803,
    "arenas": [
     {
      "arena": "Grupa Moderator Arena",
      "games": 4,
-     "capacity": 1475
+     "capacity": 1479
     },
     {
      "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
@@ -122,14 +122,14 @@
    "club": "Euvic GTK Gliwice",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 3360,
-   "weighted_capacity": 3498,
-   "filling_rate": 0.4585,
+   "capacity": 13752,
+   "weighted_capacity": 13752,
+   "filling_rate": 0.1166,
    "arenas": [
     {
      "arena": "Prezero Arena Gliwice",
      "games": 5,
-     "capacity": 3360
+     "capacity": 13752
     }
    ]
   },
@@ -152,14 +152,14 @@
    "club": "King Szczecin",
    "home_games_counted": 4,
    "games_with_capacity": 4,
-   "capacity": 1215,
-   "weighted_capacity": 2444,
-   "filling_rate": 0.6873,
+   "capacity": 1588,
+   "weighted_capacity": 2455,
+   "filling_rate": 0.6842,
    "arenas": [
     {
      "arena": "Hala SDS 2.0",
      "games": 3,
-     "capacity": 1215
+     "capacity": 1588
     },
     {
      "arena": "Hala Enea Arena",
@@ -277,7 +277,7 @@
   },
   "223461": {
    "arena": "Grupa Moderator Arena",
-   "capacity": 1475
+   "capacity": 1479
   },
   "223463": {
    "arena": "Kujawsko-Pomorska Arena Toruń",
@@ -289,7 +289,7 @@
   },
   "223462": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 3360
+   "capacity": 13752
   },
   "223464": {
    "arena": "Polsat Plus Arena Gdynia",
@@ -305,7 +305,7 @@
   },
   "223476": {
    "arena": "Grupa Moderator Arena",
-   "capacity": 1475
+   "capacity": 1479
   },
   "223474": {
    "arena": "Hala Enea Arena",
@@ -337,7 +337,7 @@
   },
   "223477": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 3360
+   "capacity": 13752
   },
   "223479": {
    "arena": "HWS Centrum im.Z.Cybulskiego",
@@ -349,7 +349,7 @@
   },
   "223492": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 3360
+   "capacity": 13752
   },
   "223485": {
    "arena": "Centrum Rekreacyjno-Sportowe",
@@ -357,7 +357,7 @@
   },
   "223489": {
    "arena": "Hala SDS 2.0",
-   "capacity": 1215
+   "capacity": 1588
   },
   "223491": {
    "arena": "Hala Orbita",
@@ -401,7 +401,7 @@
   },
   "223494": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 3360
+   "capacity": 13752
   },
   "223496": {
    "arena": "MOSiR Globus",
@@ -413,7 +413,7 @@
   },
   "223506": {
    "arena": "Grupa Moderator Arena",
-   "capacity": 1475
+   "capacity": 1479
   },
   "223505": {
    "arena": "HWS Centrum im.Z.Cybulskiego",
@@ -425,7 +425,7 @@
   },
   "223507": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 3360
+   "capacity": 13752
   },
   "223511": {
    "arena": "MOSiR Globus",
@@ -461,7 +461,7 @@
   },
   "223521": {
    "arena": "Grupa Moderator Arena",
-   "capacity": 1475
+   "capacity": 1479
   },
   "223522": {
    "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
@@ -469,7 +469,7 @@
   },
   "223519": {
    "arena": "Hala SDS 2.0",
-   "capacity": 1215
+   "capacity": 1588
   },
   "223523": {
    "arena": "MOSiR Globus",
@@ -505,7 +505,7 @@
   },
   "223531": {
    "arena": "Hala SDS 2.0",
-   "capacity": 1215
+   "capacity": 1588
   },
   "223532": {
    "arena": "Polsat Plus Arena Gdynia",

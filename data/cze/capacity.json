@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-07T12:34:17+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -172,14 +172,14 @@
    "club": "Sršni Photomate Písek",
    "home_games_counted": 7,
    "games_with_capacity": 7,
-   "capacity": 350,
-   "weighted_capacity": 769,
-   "filling_rate": 1.0,
+   "capacity": 800,
+   "weighted_capacity": 800,
+   "filling_rate": 0.9618,
    "arenas": [
     {
      "arena": "Sportovní hala Sokol Písek",
      "games": 7,
-     "capacity": 350
+     "capacity": 800
     }
    ]
   },
@@ -228,7 +228,7 @@
   },
   "544552": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544553": {
    "arena": "Sportcentrum DDM",
@@ -276,7 +276,7 @@
   },
   "544564": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544565": {
    "arena": "Hala Tatran",
@@ -372,7 +372,7 @@
   },
   "544588": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544589": {
    "arena": "ARMEX ENERGY Sportcentrum",
@@ -424,7 +424,7 @@
   },
   "544600": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544601": {
    "arena": "Sportcentrum Sluneta",
@@ -488,7 +488,7 @@
   },
   "544612": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544614": {
    "arena": "Královka Arena",
@@ -528,7 +528,7 @@
   },
   "544624": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544625": {
    "arena": "Sportcentrum Sluneta",
@@ -536,7 +536,7 @@
   },
   "544648": {
    "arena": "Sportovní hala Sokol Písek",
-   "capacity": 350
+   "capacity": 800
   },
   "544632": {
    "arena": "Sportcentrum DDM",
