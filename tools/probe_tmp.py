@@ -13,27 +13,27 @@ which = sys.argv[1:]
 if "hr" in which:
     sec("HR")
     j = get("https://www.hks-cbf.hr/hks-statistika-podaci/49925/schedule.json?lang=hr").json()
-    h = j["html"]; soup = BeautifulSoup(h, "html.parser")
-    ids = sorted({x for x in re.findall(r"/match/(\d+)", h)}); print("match ids", len(ids), ids[:3], ids[-3:])
-    # first match row html
-    i = h.find("/match/" + ids[0]); print("ROW", re.sub(r"\s+", " ", h[i-2500:i+1500]))
+    h = j["html"]
+    ids = sorted(set(re.findall(r"match(?:/|%2F|\\/)(\d{6,})", h))); print("match ids", len(ids), ids[:3], ids[-3:])
+    i = h.find("2893811"); print("ROW", re.sub(r"\s+", " ", h[max(0,i-3000):i+1200]))
     j2 = get("https://www.hks-cbf.hr/hks-statistika-podaci/49925/match/2893811/summary.json?lang=hr").json()
-    t = txt(j2["html"]); 
-    for k in ["Gledatelj", "gledatelj", "Attendance", "Dvorana", "Mjesto", "Venue", "Publika"]:
+    t = txt(j2["html"])
+    for k in ["Gledatelj", "gledatelj", "Attendance", "Publika", "Dvorana", "Lokacija"]:
         i = t.find(k); print(k, t[max(0,i-300):i+200] if i >= 0 else "-")
-    print("livestats", re.findall(r"fibalivestats[^\"'\s<]+", j2["html"])[:5])
-    print("SUMTEXT", t[t.find("KK"):t.find("KK")+1500])
-if "jp" in which:
-    sec("JP")
-    for q in ["?tab=1&year=2026&event=2&mon=11&fb=2", "?year=2026&event=2&mon=all&fb=2&club=&ha="]:
-        r = get("https://www.bleague.jp/schedule/" + q)
-        ks = sorted({int(x) for x in re.findall(r"ScheduleKey=(\d+)", r.text)}); print(q, "keys", len(ks), ks[:3], ks[-3:])
-    r = get("https://www.bleague.jp/schedule/?year=2026&event=2&mon=11&fb=2&club=713&ha=1")
-    ks = sorted({int(x) for x in re.findall(r"ScheduleKey=(\d+)", r.text)}); print("club713 home nov", len(ks), ks)
+    print("livestats", sorted(set(re.findall(r"fibalivestats[^\"'\s<]+", j2["html"])))[:5])
+    k = t.find("KK"); print("SUMTEXT", t[k:k+1200])
 if "kls" in which:
     sec("KLS")
-    r = get("https://kss-live.com/s2627/ukkls/box.php?id=1")
-    if r:
-        t = txt(r.text); print(t[:2500])
-        for k in ["Gledala", "gledala", "Dvorana", "dvorana", "Hala", "hala", "Publika"]:
-            i = t.find(k); print(k, t[max(0,i-200):i+200] if i >= 0 else "-")
+    for u in ["https://kss-live.com/s2627/ukkls/raspored.php", "https://kss-live.com/s2627/ukkls/kalendar.php", "https://kls.rs/kalendar/"]:
+        r = get(u)
+        if r and r.status_code == 200:
+            print(txt(r.text)[:1200]); print("iframes", re.findall(r'<iframe[^>]+src="([^"]+)"', r.text))
+    r = get("https://kss-live.com/s2627/ukkls/rezultati.php")
+    i = r.text.find("box.php?id=1"); print("ROWHTML", re.sub(r"\s+", " ", r.text[max(0,i-1200):i+400]))
+if "jp" in which:
+    sec("JP")
+    r = get("https://www.bleague.jp/schedule/?year=2026&event=2&mon=all&fb=2&club=&ha=")
+    i = r.text.find("ScheduleKey=506379"); print("ROW", re.sub(r"\s+", " ", r.text[max(0,i-2000):i+300]))
+    print("forms", re.findall(r'name="(setu[^"]*|date[^"]*|from[^"]*|to[^"]*)"', r.text)[:20])
+    print("datelinks", sorted(set(re.findall(r'schedule/\?[^"\']*', r.text)))[:20])
+    print("dates", sorted(set(re.findall(r'data-date="([^"]+)"', r.text)))[:40])
