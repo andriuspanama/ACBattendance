@@ -17,5 +17,5 @@ jobs:
           playwright install chromium --with-deps
       - run: python tools/probe_tmp.py cze || true
       - run: python tools/probe_tmp.py por || true
-      - run: python tools/probe_tmp.py sport || true
+      - run: python tools/probe_tmp.py img || true
       - run: python tools/probe_tmp.py rou || true
