@@ -535,7 +535,11 @@
     // miestai, kuriuose keli klubai – vien pagal miestą nesiejama
     const LOGO_CITY = new Set(("athens athina riga rigas belgrade beograd istanbul ankara izmir milano roma rome warszawa " +
       "zagreb sarajevo ljubljana vilnius kaunas tallinn helsinki madrid barcelona berlin munchen paris sydney melbourne " +
-      "bologna napoli torino thessaloniki podgorica skopje sofia bratislava wien vienna").split(" "));
+      "bologna napoli torino thessaloniki podgorica skopje sofia bratislava wien vienna " +
+      // komandų pravardės ir dažni žodžiai – keli klubai turi tą patį (Wolves, Virtus, Lions...)
+      "wolves lions bears eagles sharks falcons tigers dolphins stars rabbits giants knights kings hawks warriors " +
+      "virtus dynamo dinamo spartak partizan olimpija olympia academy academic union united sporting rapid " +
+      "steaua slavia sloboda sloga radnicki mladost borac vojvodina juventus juventud").split(" "));
     let sharedLogos = null, sharedKeys = [];
     const lwd = function(s) {
       return String(s == null ? "" : s).toLowerCase().replace(/ł/g, "l").replace(/đ/g, "d").replace(/ø/g, "o")
@@ -558,6 +562,12 @@
       sharedKeys = Object.keys(sharedLogos).map(function(k) { return { k: k, t: ltk(k), w: lwd(k), n: lwd(k).join("") }; });
     }
 
+    function exactShared(name) {
+      if (!name || !sharedKeys.length) return null;
+      const n = lwd(name).join(""), ex = sharedKeys.find(function(x) { return x.n === n; });
+      return ex ? sharedLogos[ex.k] : null;
+    }
+
     function sharedLogo(club) {
       if (!sharedKeys.length || !club) return null;
       const name = LOGO_ALIAS[club] || club;
@@ -578,7 +588,9 @@
       // visi reikšmingi vieno pavadinimo žodžiai yra kitame
       let c = sharedKeys.filter(function(x) {
         return x.t.length && x.t.join("").length > 3 && t.length &&
-          (x.t.every(function(v) { return t.includes(v); }) || t.every(function(v) { return x.t.includes(v); }));
+          (x.t.every(function(v) { return t.includes(v); }) || t.every(function(v) { return x.t.includes(v); })) &&
+          // bendri žodžiai – ne vien miestas ar pravardė („Košice Wolves“ ≠ „BC Wolves“, „Virtus Zagreb“ ≠ „Virtus Bologna“)
+          x.t.some(function(v) { return t.includes(v) && !LOGO_CITY.has(v); });
       });
       // daugiau bendrų žodžių – geriau; papildomi (nesutampantys) žodžiai – blogiau
       let got = pick(c, function(x) {
@@ -596,7 +608,8 @@
     // BBL/BSL: logotipai laikomi logos/<lyga>/<KODAS>.png (pvz. logos/bbl/HAM.png).
     // Jei failo nėra, rodomas 3 raidžių kodas.
     function clubLogoHtml(club, code, sheetName) {
-      const pick = function() { return logoUrl(club) || (sheetName && sheetName !== club ? logoUrl(sheetName) : null); };
+      // pirmiausia – tikslus lapo pavadinimas logos.json (patikimiausia), tik po to – spėjimas pagal žodžius
+      const pick = function() { return (TEAM_LOGOS[club]) || exactShared(sheetName) || exactShared(club) || logoUrl(club) || (sheetName && sheetName !== club ? logoUrl(sheetName) : null); };
       if (code) {
         const alt = pick();
         return '<img class="club-logo" src="./logos/' + league + '/' + code + '.png" alt="" loading="lazy" ' +
