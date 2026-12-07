@@ -1156,6 +1156,61 @@ def run_isr(args) -> int:
     return ctx.finish()
 
 
+# --------------------------------------------------------------------------- Švedija ir Danija (Sportality + FIBA LiveStats)
+
+SPORTALITY = {
+    # lyga: (svetainė, seasonUuid, seriesUuid, gameTypeUuid – reguliarusis sezonas)
+    "swe": ("https://www.sblherr.se", "dgdk3vuh01", "qZn-4Xda9zkK3", "qZn-4XtW2vrrT"),
+    "den": ("https://www.basketligaen.dk", "fg7gxxmm0w", "m1ay3mpa4t", "aprlbjgxlp"),
+}
+LIVESTATS = "https://fibalivestats.dcd.shared.geniussports.com"
+
+
+def _sp_name(t: dict) -> str:
+    n = (t or {}).get("names") or {}
+    return n.get("full") or n.get("long") or n.get("short") or ""
+
+
+def run_sportality(key: str, args) -> int:
+    site, season, series, gtype = SPORTALITY[key]
+    ctx = Ctx(NAMES[key], args.data_dir or DIRS[key], args.season)
+    sess = make_session(site + "/")
+    url = (f"{site}/api/sports-v2/game-schedule?seasonUuid={season}&seriesUuid={series}"
+           f"&gameTypeUuid={gtype}&gamePlace=all&played=all")
+    games = get(sess, url, expect_json=True).json().get("gameInfo") or []
+    played = [g for g in games if str(g.get("state") or "").replace("_", "-") == "post-game"]
+    print(f"{NAMES[key]}: rungtynių sąraše {len(games)}, sužaistų {len(played)}")
+    ctx.listed = len(played)
+    for g in [g for g in played if ctx.wants(g["uuid"])][: args.max_fetch]:
+        d = (g.get("startDateTime") or "")[:10] or date_from_iso(g.get("rawStartDateTime") or "")
+        home, away = _sp_name(g.get("homeTeamInfo")), _sp_name(g.get("awayTeamInfo"))
+        arena = ((g.get("venueInfo") or {}).get("name") or "").strip()
+        att, src = None, f"{site}/api/sports-v2/game-info/{g['uuid']}"
+        try:
+            gi = (get(sess, f"{site}/api/sports-v2/game-info/{g['uuid']}", expect_json=True).json() or {}).get("gameInfo") or {}
+            arena = arena or (gi.get("arenaName") or "").strip()
+            ext = gi.get("extId")
+            if ext:
+                src = f"{LIVESTATS}/data/{ext}/data.json"
+                dj = get(make_session(site + "/"), src, expect_json=True)
+                if dj.status_code == 200:
+                    att = dj.json().get("attendance")
+        except Exception as e:  # noqa: BLE001
+            print(f"  {g['uuid']}: klaida {e}", file=sys.stderr)
+        ctx.put(g["uuid"], d, home, away, att, src, arena)
+        print(f"  {d} {home} – {away}: {att} ({arena})")
+        time.sleep(args.delay)
+    return ctx.finish()
+
+
+def run_swe(args) -> int:
+    return run_sportality("swe", args)
+
+
+def run_den(args) -> int:
+    return run_sportality("den", args)
+
+
 # --------------------------------------------------------------------------- paleidimas
 
 DIRS = {"aus": "data/nbl", "fin": "data/fin", "lvee": "data/lvee", "bbl": "data/bbl",
