@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T09:21:22+00:00",
+ "updated": "2026-12-07T10:25:57+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -129,9 +129,12 @@
   },
   "Premijer liga": {
    "clubs": 12,
-   "eligible": 10,
-   "coverage": 0.833,
-   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
+   "eligible": 12,
+   "coverage": 1.0,
+   "aba_clubs_in_baseline": 2,
+   "method": "this season",
+   "typical_attendance": 370,
+   "typical_population": 65772
   },
   "B.Premier": {
    "clubs": 26,
@@ -167,9 +170,12 @@
   },
   "SBL": {
    "clubs": 11,
-   "eligible": 9,
-   "coverage": 0.818,
-   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
+   "eligible": 10,
+   "coverage": 0.909,
+   "aba_clubs_in_baseline": 1,
+   "method": "this season",
+   "typical_attendance": 613,
+   "typical_population": 107009
   },
   "Basketligan": {
    "clubs": 11,
@@ -3721,7 +3727,9 @@
    "arena_full": false,
    "expected_europe": 1291,
    "index_europe": 0.31,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 338,
+   "index_league": 1.184,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3732,7 +3740,8 @@
    "home_games": 4,
    "reported_games": 4,
    "average": 362,
-   "eligible": false,
+   "eligible": true,
+   "aba": true,
    "note": "ABA club – its indexes use ABA attendance",
    "filling_rate": 0.0671,
    "arena_full": false
@@ -3751,7 +3760,9 @@
    "arena_full": false,
    "expected_europe": 452,
    "index_europe": 1.05,
-   "europe_reading": "In line with other European leagues"
+   "expected_league": 306,
+   "index_league": 1.554,
+   "profile": "Strong in own league, in line with other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3767,7 +3778,9 @@
    "arena_full": false,
    "expected_europe": 4228,
    "index_europe": 0.063,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 480,
+   "index_league": 0.556,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3783,7 +3796,9 @@
    "arena_full": false,
    "expected_europe": 4228,
    "index_europe": 0.065,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 480,
+   "index_league": 0.573,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3799,7 +3814,9 @@
    "arena_full": false,
    "expected_europe": 1716,
    "index_europe": 0.136,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 356,
+   "index_league": 0.655,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3815,7 +3832,9 @@
    "arena_full": false,
    "expected_europe": 2837,
    "index_europe": 0.065,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 407,
+   "index_league": 0.45,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3831,7 +3850,9 @@
    "arena_full": false,
    "expected_europe": 1639,
    "index_europe": 0.128,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 352,
+   "index_league": 0.596,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3847,7 +3868,9 @@
    "arena_full": false,
    "expected_europe": 3220,
    "index_europe": 0.264,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 426,
+   "index_league": 1.997,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3863,7 +3886,9 @@
    "arena_full": false,
    "expected_europe": 4228,
    "index_europe": 0.045,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 480,
+   "index_league": 0.396,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3879,7 +3904,9 @@
    "arena_full": false,
    "expected_europe": 552,
    "index_europe": 0.725,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 309,
+   "index_league": 1.293,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -3890,7 +3917,8 @@
    "home_games": 4,
    "reported_games": 4,
    "average": 850,
-   "eligible": false,
+   "eligible": true,
+   "aba": true,
    "note": "ABA club – its indexes use ABA attendance",
    "filling_rate": 0.1,
    "arena_full": false
@@ -5129,7 +5157,9 @@
    "arena_full": false,
    "expected_europe": 2354,
    "index_europe": 0.157,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 608,
+   "index_league": 0.608,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "SBL",
@@ -5145,7 +5175,9 @@
    "arena_full": false,
    "expected_europe": 2544,
    "index_europe": 0.671,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 622,
+   "index_league": 2.743,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "SBL",
@@ -5156,7 +5188,8 @@
    "home_games": 7,
    "reported_games": 7,
    "average": 872,
-   "eligible": false,
+   "eligible": true,
+   "aba": true,
    "note": "ABA club – its indexes use ABA attendance",
    "filling_rate": 0.2724,
    "arena_full": false
@@ -5175,7 +5208,9 @@
    "arena_full": true,
    "expected_europe": 2084,
    "index_europe": 0.404,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 589,
+   "index_league": 1.429,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "SBL",
@@ -5191,7 +5226,9 @@
    "arena_full": true,
    "expected_europe": 3837,
    "index_europe": 0.065,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 727,
+   "index_league": 0.344,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "SBL",
@@ -5207,7 +5244,9 @@
    "arena_full": false,
    "expected_europe": 2380,
    "index_europe": 0.215,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 610,
+   "index_league": 0.839,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "SBL",
@@ -5237,7 +5276,9 @@
    "arena_full": false,
    "expected_europe": 1048,
    "index_europe": 0.457,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 520,
+   "index_league": 0.921,
+   "profile": "In line with own league, below other European leagues"
   },
   {
    "league": "SBL",
@@ -5253,7 +5294,9 @@
    "arena_full": false,
    "expected_europe": 2738,
    "index_europe": 0.115,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 637,
+   "index_league": 0.496,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "SBL",
@@ -5269,7 +5312,9 @@
    "arena_full": false,
    "expected_europe": 2420,
    "index_europe": 0.418,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 613,
+   "index_league": 1.65,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "SBL",
@@ -5285,7 +5330,9 @@
    "arena_full": false,
    "expected_europe": 2358,
    "index_europe": 0.266,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 609,
+   "index_league": 1.032,
+   "profile": "In line with own league, below other European leagues"
   },
   {
    "league": "Basketligan",

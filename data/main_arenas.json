@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T09:21:12+00:00",
+ "updated": "2026-12-07T10:25:51+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -332,8 +332,8 @@
   "BC Copenhagen": {
    "arena": "Valbyhallen",
    "city": "København",
-   "lat": 55.649,
-   "lon": 12.516,
+   "lat": 55.6490683,
+   "lon": 12.5166018,
    "capacity": 5000,
    "league": "Basketligaen",
    "source": "games",
@@ -368,8 +368,8 @@
   "BC Komarno": {
    "arena": "Mestská športová hala Komárno",
    "city": "Komárno",
-   "lat": 47.763,
-   "lon": 18.129,
+   "lat": 47.7581534,
+   "lon": 18.1349676,
    "capacity": 1475,
    "league": "SBL",
    "source": "games",
@@ -578,8 +578,8 @@
   "BK Inter Bratislava mladež": {
    "arena": "Športová hala Vietnamská Bratislava",
    "city": "Bratislava",
-   "lat": 48.1702,
-   "lon": 17.17006,
+   "lat": 48.1702463,
+   "lon": 17.1700123,
    "capacity": 250,
    "league": "SBL",
    "source": "games",
@@ -1829,8 +1829,8 @@
   "Gunma Crane Thunders": {
    "arena": "Openhouse Arena Ota",
    "city": "Ota",
-   "lat": 36.2913,
-   "lon": 139.3755,
+   "lat": 36.2759117,
+   "lon": 139.3950037,
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
@@ -2429,8 +2429,8 @@
   "KK Kolubara LA 2003": {
    "arena": "SRC Kolubara",
    "city": "Lazarevac",
-   "lat": 44.383889,
-   "lon": 20.26625,
+   "lat": 44.3838932,
+   "lon": 20.2633514,
    "capacity": 1700,
    "league": "KLS",
    "source": "sheet"
@@ -2612,8 +2612,8 @@
   "KK Samobor": {
    "arena": "Sportska dvorana Samobor",
    "city": "Samobor",
-   "lat": 45.8,
-   "lon": 15.717,
+   "lat": 45.809639,
+   "lon": 15.7127372,
    "capacity": 700,
    "league": "Premijer liga",
    "source": "games",
@@ -3053,8 +3053,8 @@
   "Košice Wolves": {
    "arena": "Stará jazdiareň Košice",
    "city": "Košice",
-   "lat": 48.7164,
-   "lon": 21.2611,
+   "lat": 48.7259074,
+   "lon": 21.2503495,
    "capacity": 850,
    "league": "SBL",
    "source": "games",
@@ -3065,8 +3065,8 @@
   "Kyoto Hannaryz": {
    "arena": "Nissin Electric Arena Kyoto",
    "city": "Kyoto",
-   "lat": 34.989,
-   "lon": 135.725,
+   "lat": 34.9953808,
+   "lon": 135.7150631,
    "capacity": 4000,
    "league": "B.Premier",
    "source": "games",
@@ -3437,8 +3437,8 @@
   "Nagasaki Velca": {
    "arena": "Happiness Arena",
    "city": "Nagasaki",
-   "lat": 32.7503,
-   "lon": 129.8777,
+   "lat": 32.7598946,
+   "lon": 129.8636369,
    "capacity": 6000,
    "league": "B.Premier",
    "source": "games",
@@ -4226,8 +4226,8 @@
   "Shimane Susanoo Magic": {
    "arena": "Bandai Namco Arena Matsue",
    "city": "Matsue",
-   "lat": 35.4681,
-   "lon": 133.0484,
+   "lat": 35.4712418,
+   "lon": 133.0657732,
    "capacity": 4654,
    "league": "B.Premier",
    "source": "games",
@@ -4586,8 +4586,8 @@
   "Toyama Grouses": {
    "arena": "YKK AP Arena",
    "city": "Toyama",
-   "lat": 36.6959,
-   "lon": 137.2137,
+   "lat": 36.7067477,
+   "lon": 137.2139787,
    "capacity": 5035,
    "league": "B.Premier",
    "source": "games",
