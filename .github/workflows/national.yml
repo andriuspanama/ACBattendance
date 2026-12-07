@@ -1,7 +1,8 @@
-name: Atnaujinti lankomumą (Flashscore – Čekija, Portugalija, Švedija, Danija, Rumunija)
+name: Atnaujinti lankomumą (Čekija, Portugalija, Švedija, Danija, Rumunija)
 
-# Lankomumas ir arena (rungtynių puslapio „VENUE“) – iš Flashscore, rezultatai – data/<aplankas>/.
-# Talpas, pagrindines arenas, leagues.json ir sirgalių indeksus perskaičiuoja capacity.yml.
+# Čekija (cz.basketball), Portugalija (fpb.pt), Švedija ir Danija (Sportality + FIBA LiveStats), Rumunija (frbaschet.ro).
+# Jei oficiali svetainė rungtynių lankomumo nepublikuoja – trūkstamas rungtynes užpildo Flashscore (flashscore_fill.py).
+# Kiekviena lyga renkama atskirai, rezultatai – data/<aplankas>/ (tas pats formatas kaip LKL/BBL).
 
 on:
   schedule:
@@ -30,17 +31,17 @@ env:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 1
       matrix:
         include:
-          - { league: cze, dir: data/cze, name: "Czech NBL" }
-          - { league: por, dir: data/por, name: "LPB" }
-          - { league: swe, dir: data/swe, name: "Basketligan" }
-          - { league: den, dir: data/den, name: "Basketligaen" }
-          - { league: rou, dir: data/rou, name: "LNBM" }
+          - { league: cze, dir: data/cze }
+          - { league: por, dir: data/por }
+          - { league: swe, dir: data/swe }
+          - { league: den, dir: data/den }
+          - { league: rou, dir: data/rou }
     steps:
       - name: Praleisti, jei pasirinkta kita lyga
         id: pick
@@ -63,9 +64,10 @@ jobs:
           pip install requests beautifulsoup4 playwright
           playwright install chromium --with-deps
 
-      - name: Flashscore lankomumas ir arenos
-        id: fs
+      - name: Surinkti lankomumą (${{ matrix.league }})
+        id: collect
         if: steps.pick.outputs.skip != 'true'
+        continue-on-error: true
         env:
           RECHECK_DAYS_INPUT: ${{ inputs.recheck_days }}
         run: |
@@ -76,10 +78,41 @@ jobs:
             esac
             EXTRA="--recheck-days $RECHECK_DAYS_INPUT"
           fi
-          python flashscore_attendance.py --league "${{ matrix.league }}" --season "$SEASON" --max-fetch 120 --max-pages 15 --fail-if-empty $EXTRA
+          python official_attendance.py --league "${{ matrix.league }}" --season "$SEASON" --data-dir "${{ matrix.dir }}" $EXTRA
+
+      # Atsarginis šaltinis: jei oficiali svetainė kai kurių sužaistų rungtynių lankomumo nepublikuoja,
+      # bandome paimti iš Flashscore (tik trūkstamoms rungtynėms; oficialus skaičius niekada nekeičiamas)
+      - name: Ar reikia Flashscore atsarginio varianto
+        id: fsneed
+        if: steps.pick.outputs.skip != 'true'
+        run: |
+          if python flashscore_attendance.py --missing-check "${{ matrix.dir }}"; then
+            echo "need=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Flashscore lankomumas (atsarginis)
+        id: fs
+        if: steps.fsneed.outputs.need == 'true'
+        continue-on-error: true
+        env:
+          RECHECK_DAYS_INPUT: ${{ inputs.recheck_days }}
+        run: |
+          EXTRA=""
+          if [ -n "$RECHECK_DAYS_INPUT" ]; then
+            case "$RECHECK_DAYS_INPUT" in
+              *[!0-9]*) echo "::error::recheck_days turi būti skaičius"; exit 1 ;;
+            esac
+            EXTRA="--recheck-days $RECHECK_DAYS_INPUT"
+          fi
+          python flashscore_attendance.py --league "${{ matrix.league }}" --season "$SEASON" --max-fetch 80 --max-pages 15 --no-averages $EXTRA
+
+      - name: Užpildyti trūkstamas rungtynes iš Flashscore
+        if: steps.fsneed.outputs.need == 'true'
+        continue-on-error: true
+        run: python flashscore_fill.py --league "${{ matrix.league }}" --season "$SEASON" --data-dir "${{ matrix.dir }}"
 
       - name: Įrašyti pakeitimus
-        if: always() && steps.pick.outputs.skip != 'true'
+        if: steps.pick.outputs.skip != 'true'
         run: |
           git config user.name "attendance-bot"
           git config user.email "attendance-bot@users.noreply.github.com"
@@ -88,9 +121,15 @@ jobs:
             echo "Pakeitimų nėra"
             exit 0
           fi
-          git commit -m "${{ matrix.name }} lankomumas: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git commit -m "${{ matrix.league }} lankomumas: $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5; do
             git pull --rebase && git push && exit 0
             sleep $((RANDOM % 15 + 5))
           done
+          exit 1
+
+      - name: Pranešti apie nepavykusį nuskaitymą
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::${{ matrix.league }}: lygos svetainės nuskaityti nepavyko – žr. žurnalą aukščiau. Puslapyje rodomas įspėjimas (run_status.json)."
           exit 1

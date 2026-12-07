@@ -3,7 +3,7 @@ name: TEMP test – new leagues (branch only, delete before merge)
 on:
   push:
     branches: [claude/new-leagues]
-    paths: [".github/workflows/test-new-leagues.yml", "flashscore_attendance.py", "main_arenas.py", "fan_index.py", "capacities.py"]
+    paths: [".github/workflows/test-new-leagues.yml", "official_attendance.py", "main_arenas.py", "fan_index.py", "capacities.py"]
 
 permissions:
   contents: write
@@ -13,6 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  LEAGUES: "cze por swe den rou"
   SEASON: "2026-27"
   SHEET_ID: "1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI"
 
@@ -28,11 +29,19 @@ jobs:
       - run: |
           pip install requests beautifulsoup4 playwright
           playwright install chromium --with-deps
-      - name: Flashscore – five leagues
+      - name: Official sites first, Flashscore only fills gaps (same as national.yml)
         continue-on-error: true
         run: |
-          for L in cze por swe den rou; do
-            python flashscore_attendance.py --league $L --season "$SEASON" --max-fetch 150 --max-pages 15 || echo "::warning::$L failed"
+          for L in ${LEAGUES:-cze por swe den rou}; do
+            echo "::group::$L official"
+            python official_attendance.py --league $L --season "$SEASON" --max-fetch 200 --delay 0.2 || echo "::warning::$L official failed"
+            echo "::endgroup::"
+            if python flashscore_attendance.py --missing-check "data/$L"; then
+              echo "::group::$L Flashscore fallback"
+              python flashscore_attendance.py --league $L --season "$SEASON" --max-fetch 150 --max-pages 15 --no-averages || true
+              python flashscore_fill.py --league $L --season "$SEASON" --data-dir "data/$L" || true
+              echo "::endgroup::"
+            fi
           done
       - name: Capacities, main arenas, missing games, fan index
         run: |
