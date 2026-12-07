@@ -19,6 +19,7 @@ Taisyklės (sutarta 2026-11-01):
       - < 85 %, bet lyga buvo 2025/26 modelyje (pvz. Italija) → 2025/26 bazė × vidutinis klubų pokytis
         (klubai, kurių duomenys yra abiem sezonais);
       - < 85 % ir lygos 2025/26 modelyje nebuvo (pvz. Graikija) → tik Europos indeksas.
+  * ABA klubai savo nacionalinėje lygoje indeksų negauna ir į aprėpties vardiklį neįtraukiami (sutarta 2026-12-07).
   * Profilis – tik kai yra abu indeksai; ribos 0,9 / 1,1 (kaip Excel Method lape).
 """
 from __future__ import annotations
@@ -187,8 +188,13 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
                 rec["arena_full"] = cp["filling_rate"] >= T["full_arena"]
             clubs.append(rec)
         elig = [c for c in clubs if c["eligible"]]
-        cov = len(elig) / len(clubs) if clubs else 0
+        # ABA klubai (pvz. Cibona, Slovan) šios lygos indeksų negauna – jų indeksai skaičiuojami ABA lygoje,
+        # todėl į aprėpties vardiklį jie neįtraukiami (kitaip lyga be reikalo nukrenta žemiau 85 %)
+        base_n = len([c for c in clubs if not str(c.get("note", "")).startswith("ABA club")])
+        cov = len(elig) / base_n if base_n else 0
         info = {"clubs": len(clubs), "eligible": len(elig), "coverage": round(cov, 3)}
+        if base_n != len(clubs):
+            info["aba_clubs_excluded"] = len(clubs) - base_n
         # --- savos lygos bazė ---
         N = M = None
         if elig and cov >= model.get("coverage_threshold", 0.85):
