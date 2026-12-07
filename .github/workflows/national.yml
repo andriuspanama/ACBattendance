@@ -2,7 +2,7 @@ name: Atnaujinti lankomumą (naujos lygos – oficialios svetainės + Flashscore
 
 # Čekija (cz.basketball), Portugalija (fpb.pt), Švedija ir Danija (Sportality + FIBA LiveStats), Rumunija (frbaschet.ro),
 # Kroatija (hks-cbf.hr + FIBA LiveStats), Slovakija (sbl.slovakbasket.sk + FIBA LiveStats), Serbija KLS (kss-live.com;
-# arena – iš Flashscore), Japonija B.League Premier (bleague.jp).
+# arenos nėra – talpa pagal pagrindinę klubo areną iš lapo „Arenas“), Japonija B.League Premier (bleague.jp).
 # Jei oficiali svetainė rungtynių lankomumo nepublikuoja – trūkstamas rungtynes užpildo Flashscore (flashscore_fill.py).
 # Kiekviena lyga renkama atskirai, rezultatai – data/<aplankas>/ (tas pats formatas kaip LKL/BBL).
 
