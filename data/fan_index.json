@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T01:38:30+00:00",
+ "updated": "2026-12-07T01:53:57+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -3848,7 +3848,7 @@
   {
    "league": "Premijer liga",
    "league_name": "KK Virtus Zagreb",
-   "club": "KK Dinamo Zagreb",
+   "club": "KK Virtus Zagreb",
    "population": 1225505.0,
    "area": "Zagreb FUA",
    "home_games": 5,
