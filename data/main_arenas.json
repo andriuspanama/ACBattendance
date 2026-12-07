@@ -1,13 +1,13 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T01:53:51+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
    "city": "Sendai",
    "lat": 38.2302965,
    "lon": 140.8872465,
-   "capacity": null,
+   "capacity": 4700,
    "league": "B.Premier",
    "source": "games",
    "games": 11,
@@ -163,7 +163,7 @@
    "city": "Chiba",
    "lat": 35.6029631,
    "lon": 140.1117996,
-   "capacity": null,
+   "capacity": 7548,
    "league": "B.Premier",
    "source": "games",
    "games": 8,
@@ -178,9 +178,9 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
-   "league_name": "Tokyo Sunrockers"
+   "games": 12,
+   "of_games": 12,
+   "league_name": "Alvark Tokyo"
   },
   "Anadolu Efes S.K.": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -580,7 +580,7 @@
    "city": "Bratislava",
    "lat": 48.1702,
    "lon": 17.17006,
-   "capacity": null,
+   "capacity": 250,
    "league": "SBL",
    "source": "games",
    "games": 5,
@@ -641,7 +641,7 @@
    "league": "Czech NBL",
    "source": "games",
    "games": 6,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "BK Olomoucko"
   },
   "BK Opava": {
@@ -752,7 +752,7 @@
    "league": "Basketligaen",
    "source": "games",
    "games": 4,
-   "of_games": 4,
+   "of_games": 7,
    "league_name": "BMS Herlev"
   },
   "Bahcesehir Koleji": {
@@ -1031,7 +1031,7 @@
    "league": "LPB",
    "source": "games",
    "games": 3,
-   "of_games": 3,
+   "of_games": 4,
    "league_name": "Queluz | O Nosso Prego"
   },
   "CAB Madeira": {
@@ -1226,7 +1226,7 @@
    "league": "LNBM",
    "source": "games",
    "games": 4,
-   "of_games": 4,
+   "of_games": 5,
    "league_name": "CSM Petrolul BBA Ploiesti"
   },
   "CSU Sibiu": {
@@ -2734,7 +2734,7 @@
    "city": "Novi Sad",
    "lat": 45.2475,
    "lon": 19.84556,
-   "capacity": null,
+   "capacity": 500,
    "league": "KLS",
    "source": "games",
    "games": 5,
@@ -3076,7 +3076,7 @@
    "city": "Kyoto",
    "lat": 34.989,
    "lon": 135.725,
-   "capacity": null,
+   "capacity": 4000,
    "league": "B.Premier",
    "source": "games",
    "games": 12,
@@ -4009,7 +4009,7 @@
    "city": "Okinawa",
    "lat": 26.3327805,
    "lon": 127.7835708,
-   "capacity": null,
+   "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
    "games": 9,
@@ -4216,7 +4216,7 @@
    "city": "Kariya",
    "lat": 35.0316046,
    "lon": 137.0282529,
-   "capacity": null,
+   "capacity": 2172,
    "league": "B.Premier",
    "source": "games",
    "games": 6,
@@ -4228,7 +4228,7 @@
    "city": "Otsu",
    "lat": 34.9708263,
    "lon": 135.9510155,
-   "capacity": null,
+   "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
    "games": 9,
@@ -4424,15 +4424,6 @@
    "of_games": 5,
    "league_name": "PGE Start Lublin"
   },
-  "Sun Rockers Shibuya": {
-   "arena": "Toyota Arena Tokyo",
-   "city": "Tokyo",
-   "lat": 35.6265912,
-   "lon": 139.7826542,
-   "capacity": 10000,
-   "league": "B.Premier",
-   "source": "sheet"
-  },
   "Svendborg Rabbits": {
    "arena": "Arena Svendborg",
    "city": "Svendborg",
@@ -4592,12 +4583,24 @@
    "of_games": 15,
    "league_name": "Tofaş"
   },
+  "Tokyo Sunrockers": {
+   "arena": "Toyota Arena Tokyo",
+   "city": "Tokyo",
+   "lat": 35.6265912,
+   "lon": 139.7826542,
+   "capacity": 10000,
+   "league": "B.Premier",
+   "source": "games",
+   "games": 11,
+   "of_games": 11,
+   "league_name": "Tokyo Sunrockers"
+  },
   "Toyama Grouses": {
    "arena": "YKK AP Arena",
    "city": "Toyama",
    "lat": 36.6959,
    "lon": 137.2137,
-   "capacity": null,
+   "capacity": 5035,
    "league": "B.Premier",
    "source": "games",
    "games": 9,
@@ -4793,7 +4796,7 @@
    "league": "Basketligaen",
    "source": "games",
    "games": 5,
-   "of_games": 5,
+   "of_games": 6,
    "league_name": "Værløse Blue Hawks"
   },
   "Valencia Basket": {
@@ -4897,7 +4900,7 @@
    "city": "Yokohama",
    "lat": 35.4409717,
    "lon": 139.6365166,
-   "capacity": null,
+   "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
    "games": 11,
@@ -5217,7 +5220,7 @@
    "Shiga Lakes": "Shiga Lakes",
    "Shimane Susanoo Magic": "Shimane Susanoo Magic",
    "Shinshu Brave Warriors": "Shinshu Brave Warriors",
-   "Tokyo Sunrockers": "Alvark Tokyo",
+   "Tokyo Sunrockers": "Tokyo Sunrockers",
    "Toyama Grouses": "Toyama Grouses",
    "Utsunomiya Brex": "Utsunomiya Brex",
    "Yokohama B-Corsairs": "Yokohama B-Corsairs"

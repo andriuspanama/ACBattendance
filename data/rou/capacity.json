@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -116,10 +116,10 @@
   {
    "club": "CSM Petrolul BBA Ploiesti",
    "home_games_counted": 5,
-   "games_with_capacity": 4,
+   "games_with_capacity": 5,
    "capacity": 3500,
-   "weighted_capacity": 3500,
-   "filling_rate": 0.1107,
+   "weighted_capacity": 2826,
+   "filling_rate": 0.1188,
    "arenas": [
     {
      "arena": "Sala Sporturilor Olimpia",
@@ -129,7 +129,7 @@
     {
      "arena": "Arena de Baschet Bucuresti",
      "games": 1,
-     "capacity": null
+     "capacity": 128
     }
    ]
   },
@@ -224,15 +224,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Arena de Baschet Bucuresti",
-   "games": 1,
-   "clubs": [
-    "CSM Petrolul BBA Ploiesti"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-06",
  "games": {
   "6189487": {
@@ -269,7 +261,7 @@
   },
   "6189496": {
    "arena": "Arena de Baschet Bucuresti",
-   "capacity": null
+   "capacity": 128
   },
   "6189497": {
    "arena": "Oradea Arena",

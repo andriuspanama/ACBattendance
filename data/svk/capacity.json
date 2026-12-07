@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-07T01:24:48+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -66,15 +66,15 @@
   {
    "club": "Inter Basket",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 250,
+   "weighted_capacity": 250,
+   "filling_rate": 1.0,
    "arenas": [
     {
      "arena": "Športová hala Vietnamská Bratislava",
      "games": 5,
-     "capacity": null
+     "capacity": 250
     }
    ]
   },
@@ -169,15 +169,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Športová hala Vietnamská Bratislava",
-   "games": 5,
-   "clubs": [
-    "Inter Basket"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-05",
  "games": {
   "134450": {
@@ -262,7 +254,7 @@
   },
   "134473": {
    "arena": "Športová hala Vietnamská Bratislava",
-   "capacity": null
+   "capacity": 250
   },
   "134476": {
    "arena": "Niké Aréna",
@@ -294,7 +286,7 @@
   },
   "134482": {
    "arena": "Športová hala Vietnamská Bratislava",
-   "capacity": null
+   "capacity": 250
   },
   "134506": {
    "arena": "Iskra Arena",
@@ -338,7 +330,7 @@
   },
   "134564": {
    "arena": "Športová hala Vietnamská Bratislava",
-   "capacity": null
+   "capacity": 250
   },
   "134497": {
    "arena": "GOPASS Arena",
@@ -354,7 +346,7 @@
   },
   "134499": {
    "arena": "Športová hala Vietnamská Bratislava",
-   "capacity": null
+   "capacity": 250
   },
   "134500": {
    "arena": "Mestská športová hala Spišská Nová Ves",
@@ -394,7 +386,7 @@
   },
   "134511": {
    "arena": "Športová hala Vietnamská Bratislava",
-   "capacity": null
+   "capacity": 250
   },
   "134508": {
    "arena": "GOPASS Arena",

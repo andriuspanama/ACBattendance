@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-07T01:38:22+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -215,15 +215,15 @@
   {
    "club": "Vojvodina Mts",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 500,
+   "weighted_capacity": 500,
+   "filling_rate": 0.78,
    "arenas": [
     {
      "arena": "SPC Vojvodina",
      "games": 5,
-     "capacity": null
+     "capacity": 500
     }
    ]
   },
@@ -258,13 +258,6 @@
    "games": 5,
    "clubs": [
     "Dynamic Balkan Bet"
-   ]
-  },
-  {
-   "arena": "SPC Vojvodina",
-   "games": 5,
-   "clubs": [
-    "Vojvodina Mts"
    ]
   },
   {
@@ -315,7 +308,7 @@
   },
   "2": {
    "arena": "SPC Vojvodina",
-   "capacity": null
+   "capacity": 500
   },
   "3": {
    "arena": "Hala SD Radnički",
@@ -383,7 +376,7 @@
   },
   "17": {
    "arena": "SPC Vojvodina",
-   "capacity": null
+   "capacity": 500
   },
   "18": {
    "arena": "Hala SD Radnički",
@@ -407,7 +400,7 @@
   },
   "32": {
    "arena": "SPC Vojvodina",
-   "capacity": null
+   "capacity": 500
   },
   "25": {
    "arena": "",
@@ -467,7 +460,7 @@
   },
   "47": {
    "arena": "SPC Vojvodina",
-   "capacity": null
+   "capacity": 500
   },
   "45": {
    "arena": "Sportski centar Master",
@@ -559,7 +552,7 @@
   },
   "62": {
    "arena": "SPC Vojvodina",
-   "capacity": null
+   "capacity": 500
   },
   "65": {
    "arena": "Hala Jezero",

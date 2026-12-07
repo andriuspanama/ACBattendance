@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -71,10 +71,10 @@
   {
    "club": "BK Olomoucko",
    "home_games_counted": 7,
-   "games_with_capacity": 6,
+   "games_with_capacity": 7,
    "capacity": 2100,
-   "weighted_capacity": 2100,
-   "filling_rate": 0.1737,
+   "weighted_capacity": 1874,
+   "filling_rate": 0.2065,
    "arenas": [
     {
      "arena": "Sportcentrum DDM",
@@ -84,7 +84,7 @@
     {
      "arena": "SH Gymnázia Olomouc",
      "games": 1,
-     "capacity": null
+     "capacity": 520
     }
    ]
   },
@@ -199,15 +199,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "SH Gymnázia Olomouc",
-   "games": 1,
-   "clubs": [
-    "BK Olomoucko"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-05",
  "games": {
   "544547": {
@@ -356,7 +348,7 @@
   },
   "544584": {
    "arena": "SH Gymnázia Olomouc",
-   "capacity": null
+   "capacity": 520
   },
   "544582": {
    "arena": "Víceúčelová hala Opava",

@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -41,10 +41,10 @@
   {
    "club": "BMS Herlev",
    "home_games_counted": 6,
-   "games_with_capacity": 3,
+   "games_with_capacity": 6,
    "capacity": 2000,
-   "weighted_capacity": 2000,
-   "filling_rate": 0.111,
+   "weighted_capacity": 1100,
+   "filling_rate": 0.1774,
    "arenas": [
     {
      "arena": "Herlevhallen",
@@ -54,7 +54,7 @@
     {
      "arena": "Sportsworld Arena Skovlunde",
      "games": 3,
-     "capacity": null
+     "capacity": 200
     }
    ]
   },
@@ -166,10 +166,10 @@
   {
    "club": "Værløse Blue Hawks",
    "home_games_counted": 6,
-   "games_with_capacity": 5,
+   "games_with_capacity": 6,
    "capacity": 750,
-   "weighted_capacity": 750,
-   "filling_rate": 0.1995,
+   "weighted_capacity": 1125,
+   "filling_rate": 0.1862,
    "arenas": [
     {
      "arena": "Søndersøhallen",
@@ -179,27 +179,12 @@
     {
      "arena": "Farum Arena",
      "games": 1,
-     "capacity": null
+     "capacity": 3000
     }
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Sportsworld Arena Skovlunde",
-   "games": 3,
-   "clubs": [
-    "BMS Herlev"
-   ]
-  },
-  {
-   "arena": "Farum Arena",
-   "games": 1,
-   "clubs": [
-    "Værløse Blue Hawks"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-03",
  "games": {
   "c4hh5nig6t": {
@@ -300,7 +285,7 @@
   },
   "b9a18xufup": {
    "arena": "Sportsworld Arena Skovlunde",
-   "capacity": null
+   "capacity": 200
   },
   "ggg11bjnnq": {
    "arena": "Vejlby-Risskov Hallen",
@@ -436,7 +421,7 @@
   },
   "lvp27gnb3e": {
    "arena": "Sportsworld Arena Skovlunde",
-   "capacity": null
+   "capacity": 200
   },
   "anfof00w5j": {
    "arena": "Holbæk Sportsby",
@@ -456,7 +441,7 @@
   },
   "boy8ubntha": {
    "arena": "Sportsworld Arena Skovlunde",
-   "capacity": null
+   "capacity": 200
   },
   "kj0u5xhi6u": {
    "arena": "Arena Randers",
@@ -464,7 +449,7 @@
   },
   "kypsb6tc26": {
    "arena": "Farum Arena",
-   "capacity": null
+   "capacity": 3000
   },
   "rpf0axtm9u": {
    "arena": "Gladsaxe Sportscenter",

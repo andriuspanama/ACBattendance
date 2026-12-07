@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T05:43:20+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -96,10 +96,10 @@
   {
    "club": "Queluz | O Nosso Prego",
    "home_games_counted": 4,
-   "games_with_capacity": 3,
+   "games_with_capacity": 4,
    "capacity": 1060,
-   "weighted_capacity": 1060,
-   "filling_rate": 0.5805,
+   "weighted_capacity": 858,
+   "filling_rate": 0.6113,
    "arenas": [
     {
      "arena": "Pavilhão Henrique Miranda",
@@ -109,7 +109,7 @@
     {
      "arena": "Pavilhão Desportivo dos Lombos",
      "games": 1,
-     "capacity": null
+     "capacity": 252
     }
    ]
   },
@@ -189,15 +189,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Pavilhão Desportivo dos Lombos",
-   "games": 1,
-   "clubs": [
-    "Queluz | O Nosso Prego"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-05",
  "games": {
   "414089": {
@@ -374,7 +366,7 @@
   },
   "414130": {
    "arena": "Pavilhão Desportivo dos Lombos",
-   "capacity": null
+   "capacity": 252
   },
   "414132": {
    "arena": "Pavilhão Clube do Povo de Esgueira",
