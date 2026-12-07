@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T19:38:21+00:00",
+ "updated": "2026-12-07T21:18:04+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -505,7 +505,7 @@
    "city": "Wien",
    "lat": 48.16265,
    "lon": 16.3389,
-   "capacity": 1530,
+   "capacity": 1399,
    "league": "ABA",
    "source": "games",
    "games": 5,
@@ -2644,7 +2644,7 @@
    "city": "Subotica",
    "lat": 46.10956,
    "lon": 19.65516,
-   "capacity": 3500,
+   "capacity": 3000,
    "league": "ABA",
    "source": "games",
    "games": 6,
@@ -4624,7 +4624,7 @@
    "city": "Ankara",
    "lat": 39.93792,
    "lon": 32.84391,
-   "capacity": 10400,
+   "capacity": 10000,
    "league": "BSL",
    "source": "games",
    "games": 15,
