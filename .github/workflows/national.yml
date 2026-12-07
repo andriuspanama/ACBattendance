@@ -1,6 +1,8 @@
-name: Atnaujinti lankomumą (Čekija, Portugalija, Švedija, Danija, Rumunija)
+name: Atnaujinti lankomumą (naujos lygos – oficialios svetainės + Flashscore)
 
-# Čekija (cz.basketball), Portugalija (fpb.pt), Švedija ir Danija (Sportality + FIBA LiveStats), Rumunija (frbaschet.ro).
+# Čekija (cz.basketball), Portugalija (fpb.pt), Švedija ir Danija (Sportality + FIBA LiveStats), Rumunija (frbaschet.ro),
+# Kroatija (hks-cbf.hr + FIBA LiveStats), Slovakija (sbl.slovakbasket.sk + FIBA LiveStats), Serbija KLS (kss-live.com;
+# arena – iš Flashscore), Japonija B.League Premier (bleague.jp).
 # Jei oficiali svetainė rungtynių lankomumo nepublikuoja – trūkstamas rungtynes užpildo Flashscore (flashscore_fill.py).
 # Kiekviena lyga renkama atskirai, rezultatai – data/<aplankas>/ (tas pats formatas kaip LKL/BBL).
 
@@ -10,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       league:
-        description: "Tik viena lyga (cze, por, swe, den, rou) – tuščia = visos"
+        description: "Tik viena lyga (cze, por, swe, den, rou, hrv, svk, kls, jpn) – tuščia = visos"
         type: string
         default: ""
       recheck_days:
@@ -31,7 +33,7 @@ env:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 1
@@ -42,6 +44,10 @@ jobs:
           - { league: swe, dir: data/swe }
           - { league: den, dir: data/den }
           - { league: rou, dir: data/rou }
+          - { league: hrv, dir: data/hrv }
+          - { league: svk, dir: data/svk }
+          - { league: kls, dir: data/kls }
+          - { league: jpn, dir: data/jpn }
     steps:
       - name: Praleisti, jei pasirinkta kita lyga
         id: pick
@@ -86,7 +92,7 @@ jobs:
         id: fsneed
         if: steps.pick.outputs.skip != 'true'
         run: |
-          if python flashscore_attendance.py --missing-check "${{ matrix.dir }}"; then
+          if python flashscore_attendance.py --missing-check "${{ matrix.dir }}" --need-arena; then
             echo "need=true" >> "$GITHUB_OUTPUT"
           fi
 

@@ -60,6 +60,11 @@ LEAGUES = {
     "swe":  ("Basketligan",      "basketball/sweden/basketligan",             "data/swe/flashscore"),
     "den":  ("Basketligaen",     "basketball/denmark/basketligaen",           "data/den/flashscore"),
     "rou":  ("LNBM",             "basketball/romania/divizia-a",              "data/rou/flashscore"),
+    "hrv":  ("Premijer liga",    "basketball/croatia/premijer-liga",          "data/hrv/flashscore"),
+    "svk":  ("SBL",              "basketball/slovakia/extraliga",             "data/svk/flashscore"),
+    # KLS: oficiali svetainė arenos neskelbia – arena (ir trūkstamas lankomumas) iš Flashscore „VENUE“
+    "kls":  ("KLS",              "basketball/serbia/kls",                     "data/kls/flashscore"),
+    "jpn":  ("B.Premier",        "basketball/japan/b-league-premier",         "data/jpn/flashscore"),
 }
 
 MATCH_FIELDS = [
@@ -487,13 +492,16 @@ def main():
                     help="nerašyti vidurkių failų (atsarginiam šaltiniui pakanka matches.csv)")
     ap.add_argument("--missing-check", metavar="DIR", default=None,
                     help="išeiti su kodu 0, jei DIR/matches.csv yra sužaistų rungtynių be lankomumo, kitaip 3 (nieko nerenkama)")
+    ap.add_argument("--need-arena", action="store_true",
+                    help="su --missing-check: skaičiuoti ir rungtynes be arenos (lygoms, kurių oficiali svetainė arenos neskelbia)")
     args = ap.parse_args()
     OVERRIDE["recheck_days"] = args.recheck_days
     if args.missing_check:
         rows = load_matches(Path(args.missing_check) / "matches.csv")
         today_s = datetime.now(timezone.utc).date().isoformat()
         miss = [m for m in rows.values() if (m.get("date") or "") <= today_s and (m.get("date") or "")
-                and not str(m.get("attendance") or "").strip()]
+                and (not str(m.get("attendance") or "").strip()
+                     or (args.need_arena and not str(m.get("arena") or "").strip()))]
         print(f"Sužaistų rungtynių be lankomumo: {len(miss)}")
         return 0 if miss else 3
 

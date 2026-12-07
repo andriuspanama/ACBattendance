@@ -3,7 +3,7 @@ name: TEMP test – new leagues (branch only, delete before merge)
 on:
   push:
     branches: [claude/new-leagues]
-    paths: [".github/workflows/test-new-leagues.yml", "official_attendance.py", "main_arenas.py", "fan_index.py", "capacities.py"]
+    paths: [".github/workflows/test-new-leagues.yml", "official_attendance.py", "flashscore_fill.py", "main_arenas.py", "fan_index.py", "capacities.py"]
 
 permissions:
   contents: write
@@ -13,14 +13,14 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  LEAGUES: "cze por swe den rou"
+  LEAGUES: "hrv svk kls jpn cze por swe den rou"
   SEASON: "2026-27"
   SHEET_ID: "1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI"
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +36,7 @@ jobs:
             echo "::group::$L official"
             python official_attendance.py --league $L --season "$SEASON" --max-fetch 200 --delay 0.2 || echo "::warning::$L official failed"
             echo "::endgroup::"
-            if python flashscore_attendance.py --missing-check "data/$L"; then
+            if python flashscore_attendance.py --missing-check "data/$L" --need-arena; then
               echo "::group::$L Flashscore fallback"
               python flashscore_attendance.py --league $L --season "$SEASON" --max-fetch 150 --max-pages 15 --no-averages || true
               python flashscore_fill.py --league $L --season "$SEASON" --data-dir "data/$L" || true

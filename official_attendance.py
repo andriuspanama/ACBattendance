@@ -1372,6 +1372,190 @@ def run_rou(args) -> int:
     return ctx.finish()
 
 
+# --------------------------------------------------------------------------- Kroatija (SuperSport Premijer liga, hks-cbf.hr + FIBA LiveStats)
+
+HKS = "https://www.hks-cbf.hr"
+HKS_COMP = "49925"          # SuperSport Premijer liga 2026/27 (Genius Sports)
+HR_MONTHS = {"sij": 1, "vel": 2, "velj": 2, "ožu": 3, "tra": 4, "svi": 5, "lip": 6, "srp": 7, "kol": 8, "ruj": 9,
+             "lis": 10, "stu": 11, "pro": 12}
+
+
+def hr_date(s: str) -> str:
+    m = re.search(r"(\d{1,2})\.\s*([a-zčćžšđ]+)\.?\s+(\d{4})", (s or "").lower())
+    if not m or m.group(2) not in HR_MONTHS:
+        return date_from_dmy(s)
+    return f"{int(m.group(3)):04d}-{HR_MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+
+
+def livestats_att(gid: str, referer: str):
+    try:
+        r = get(make_session(referer), f"{LIVESTATS}/data/{gid}/data.json", expect_json=True)
+        return r.json().get("attendance") if r.status_code == 200 else None
+    except Exception as e:  # noqa: BLE001
+        print(f"  {gid}: LiveStats klaida {e}", file=sys.stderr)
+        return None
+
+
+def run_hrv(args) -> int:
+    ctx = Ctx(NAMES["hrv"], args.data_dir or DIRS["hrv"], args.season)
+    sess = make_session(HKS + "/statistika/")
+    j = get(sess, f"{HKS}/hks-statistika-podaci/{HKS_COMP}/schedule.json?lang=hr", expect_json=True).json()
+    soup = BeautifulSoup(j.get("html") or "", "html.parser")
+    games = []
+    for w in soup.select("div.match-wrap"):
+        m = re.search(r"(\d{6,})", w.get("id") or "")
+        if not m or "STATUS_COMPLETE" not in (w.get("class") or []):
+            continue
+        g = lambda sel: clean(w.select_one(sel).get_text(" ", strip=True)) if w.select_one(sel) else ""  # noqa: E731
+        games.append({"id": m.group(1), "date": hr_date(g(".match-time span")), "venue": g(".match-venue .venuename"),
+                      "home": g(".home-team .team-name-full"), "away": g(".away-team .team-name-full")})
+    print(f"Premijer liga: sužaistų rungtynių {len(games)}")
+    ctx.listed = len(games)
+    for g in [g for g in games if (not g["date"] or g["date"] >= ctx.start) and ctx.wants(g["id"])][: args.max_fetch]:
+        att = livestats_att(g["id"], HKS + "/")
+        url = f"{HKS}/statistika/?WHurl=%2Fcompetition%2F{HKS_COMP}%2Fmatch%2F{g['id']}%2Fsummary%3F"
+        ctx.put(g["id"], g["date"], g["home"], g["away"], att, url, g["venue"])
+        print(f"  {g['date']} {g['home']} – {g['away']}: {att} ({g['venue']})")
+        time.sleep(args.delay)
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Slovakija (Tipos SBL, sbl.slovakbasket.sk + FIBA LiveStats)
+
+SBL = "https://sbl.slovakbasket.sk"
+SBL_COMP = "11641"          # TIPOS SBL 2026/27 – základná časť
+
+
+def run_svk(args) -> int:
+    ctx = Ctx(NAMES["svk"], args.data_dir or DIRS["svk"], args.season)
+    sess = make_session(SBL + "/")
+    y, mth = int(ctx.start[:4]), int(ctx.start[5:7])
+    end = today()[:7]
+    games, seen = [], set()
+    while f"{y:04d}-{mth:02d}" <= end:
+        url = (f"{SBL}/sk/stats/match-list/{SBL_COMP}/tipos-slovenska-basketbalova-liga?month={y:04d}-{mth:02d}"
+               "&listtype=grid&tournamentpartid=0&competitorid=0")
+        soup = BeautifulSoup(get(sess, url).text, "html.parser")
+        for blk in soup.select(".match-ticket-inner"):
+            hdr = blk.select_one(".match-ticket-header")
+            a = blk.find("a", href=re.compile(r"/match/\d+/"))
+            if not hdr or not a:
+                continue
+            mid = re.search(r"/match/(\d+)/", a["href"]).group(1)
+            sc = blk.select_one(".match-content-small span")
+            if mid in seen or not sc or not re.search(r"\d+\s*:\s*\d+", sc.get_text()):
+                continue
+            seen.add(mid)
+            ls = blk.find("a", href=re.compile(r"webcast/[A-Z]+/\d+"))
+            sp = hdr.find("span")
+            venue = clean(sp.get_text(" ", strip=True)) if sp else ""
+            title = clean(blk.select_one(".titles").get_text(" ", strip=True)) if blk.select_one(".titles") else ""
+            home, _, away = title.partition(" - ")
+            games.append({"id": mid, "date": date_from_dmy(hdr.get_text(" ")), "venue": venue.rsplit(",", 1)[0].strip(),
+                          "home": home, "away": away,
+                          "fid": re.search(r"webcast/[A-Z]+/(\d+)", ls["href"]).group(1) if ls else ""})
+        mth += 1
+        if mth > 12:
+            y, mth = y + 1, 1
+        time.sleep(args.delay)
+    print(f"SBL: sužaistų rungtynių {len(games)}")
+    ctx.listed = len(games)
+    for g in [g for g in games if ctx.wants(g["id"])][: args.max_fetch]:
+        att = livestats_att(g["fid"], SBL + "/") if g["fid"] else None
+        url = f"{SBL}/sk/stats/matches/{SBL_COMP}/tipos-slovenska-basketbalova-liga/match/{g['id']}/overview"
+        ctx.put(g["id"], g["date"], g["home"], g["away"], att, url, g["venue"])
+        print(f"  {g['date']} {g['home']} – {g['away']}: {att} ({g['venue']})")
+        time.sleep(args.delay)
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Serbija (KLS, kss-live.com – lankomumas; arena – iš Flashscore)
+
+KSS = "https://kss-live.com/s2627/ukkls"
+
+
+def _kls_rows(html: str, with_date: bool) -> list[dict]:
+    out = []
+    for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
+        teams = tr.find_all("a", href=re.compile(r"/tim/\?id=\d+"))
+        if len(teams) < 2:
+            continue
+        ids = [re.search(r"id=(\d+)", t["href"]).group(1) for t in teams[:2]]
+        txt = re.sub(r"\s+", " ", tr.get_text(" "))
+        row = {"h": ids[0], "a": ids[1], "home": clean(teams[0].get_text()), "away": clean(teams[1].get_text())}
+        if with_date:
+            row["date"] = date_from_dmy(txt)
+        else:
+            u = tr.find("a", href=re.compile(r"utakmica/\?id=\d+"))
+            sc = re.search(r"(\d{1,3})\s*:\s*(\d{1,3})", txt)
+            if not u or not sc:
+                continue
+            row["id"] = re.search(r"utakmica/\?id=(\d+)", u["href"]).group(1)
+        out.append(row)
+    return out
+
+
+def run_kls(args) -> int:
+    ctx = Ctx(NAMES["kls"], args.data_dir or DIRS["kls"], args.season)
+    sess = make_session("https://kls.rs/")
+    played = _kls_rows(get(sess, f"{KSS}/rezultati.php").text, False)
+    cal = {(r["h"], r["a"]): r["date"] for r in _kls_rows(get(sess, f"{KSS}/kalendar.php").text, True)}
+    print(f"KLS: sužaistų rungtynių {len(played)}")
+    ctx.listed = len(played)
+    for g in [g for g in played if ctx.wants(g["id"])][: args.max_fetch]:
+        t = re.sub(r"\s+", " ", BeautifulSoup(get(sess, f"{KSS}/box.php?id={g['id']}").text, "html.parser").get_text(" "))
+        att = re.search(r"Gledalaca:\s*(\d[\d\.]*)", t)
+        d = cal.get((g["h"], g["a"]), "")
+        ctx.put(g["id"], d, g["home"].title(), g["away"].title(), re.sub(r"\D", "", att.group(1)) if att else None,
+                f"https://kls.rs/utakmica/?id={g['id']}", "")
+        print(f"  {d} {g['home']} – {g['away']}: {att.group(1) if att else None}")
+        time.sleep(args.delay)
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Japonija (B.League Premier, bleague.jp)
+
+BLG = "https://www.bleague.jp"
+BLG_GAME_JSON = re.compile(r'\{[^{}]*"ScheduleKey"[^{}]*"Attendance"[^{}]*\}')
+
+
+def run_jpn(args) -> int:
+    ctx = Ctx(NAMES["jpn"], args.data_dir or DIRS["jpn"], args.season)
+    sess = make_session(BLG + "/schedule/")
+    yr = season_year(args.season)
+    soup = BeautifulSoup(get(sess, f"{BLG}/schedule/?year={yr}&event=2").text, "html.parser")
+    sel = soup.find("select", attrs={"name": "club"})
+    clubs = [o.get("value") for o in (sel.find_all("option") if sel else []) if (o.get("value") or "").isdigit()]
+    keys = []
+    for c in clubs:
+        h = get(sess, f"{BLG}/schedule/?year={yr}&event=2&club={c}&ha=1&mon=all&fb=2").text
+        for k in re.findall(r'class="list-item" id="(\d+)"', h) or re.findall(r"ScheduleKey=(\d+)", h):
+            if k not in keys:
+                keys.append(k)
+        time.sleep(args.delay)
+    print(f"B.Premier: klubų {len(clubs)}, sužaistų namų rungtynių {len(keys)}")
+    ctx.listed = len(keys)
+    for k in [k for k in keys if ctx.wants(k)][: args.max_fetch]:
+        url = f"{BLG}/game_detail/?ScheduleKey={k}&tab=1"
+        m = BLG_GAME_JSON.search(get(sess, url).text)
+        if not m:
+            continue
+        try:
+            j = json.loads(m.group(0))
+        except ValueError:
+            continue
+        if not j.get("GameEndedFlg") or "LEAGUE GAME" not in (j.get("ConventionNameE") or "").upper():
+            continue
+        d = datetime.fromtimestamp(int(j["GameDateTime"]), tz=timezone(timedelta(hours=9))).date().isoformat() \
+            if str(j.get("GameDateTime") or "").isdigit() else ""
+        home, away = (j.get("HomeTeamNameE") or "").title(), (j.get("AwayTeamNameE") or "").title()
+        venue = (j.get("StadiumNameE") or "").title() or j.get("StadiumNameJ") or ""
+        ctx.put(k, d, home, away, j.get("Attendance"), url, venue)
+        print(f"  {d} {home} – {away}: {j.get('Attendance')} ({venue})")
+        time.sleep(args.delay)
+    return ctx.finish()
+
+
 # --------------------------------------------------------------------------- Švedija ir Danija (Sportality + FIBA LiveStats)
 
 SPORTALITY = {
@@ -1431,26 +1615,31 @@ def run_den(args) -> int:
 
 DIRS = {"aus": "data/nbl", "fin": "data/fin", "lvee": "data/lvee", "bbl": "data/bbl",
         "aba": "data/aba", "ita": "data/ita", "pol": "data/pol", "gre": "data/gre", "isr": "data/isr",
-        "cze": "data/cze", "por": "data/por", "swe": "data/swe", "den": "data/den", "rou": "data/rou"}
+        "cze": "data/cze", "por": "data/por", "swe": "data/swe", "den": "data/den", "rou": "data/rou",
+        "hrv": "data/hrv", "svk": "data/svk", "kls": "data/kls", "jpn": "data/jpn"}
 NAMES = {"aus": "NBL", "fin": "Korisliiga", "lvee": "LEBL", "bbl": "BBL",
          "aba": "ABA", "ita": "LBA", "pol": "PLK", "gre": "GBL", "isr": "Winner League",
-         "cze": "Czech NBL", "por": "LPB", "swe": "Basketligan", "den": "Basketligaen", "rou": "LNBM"}
+         "cze": "Czech NBL", "por": "LPB", "swe": "Basketligan", "den": "Basketligaen", "rou": "LNBM",
+         "hrv": "Premijer liga", "svk": "SBL", "kls": "KLS", "jpn": "B.Premier"}
 SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": "estlatbl.com + FIBA LiveStats",
            "BBL": "easycredit-bbl.de", "ABA": "aba-liga.com", "LBA": "legabasket.it",
            "PLK": "plk.pl + Flashscore", "GBL": "esake.gr + Flashscore", "Winner League": "basket.co.il",
            "Czech NBL": "cz.basketball", "LPB": "fpb.pt", "Basketligan": "sblherr.se + FIBA LiveStats",
-           "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "frbaschet.ro"}
+           "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "frbaschet.ro",
+           "Premijer liga": "hks-cbf.hr + FIBA LiveStats", "SBL": "sbl.slovakbasket.sk + FIBA LiveStats",
+           "KLS": "kls.rs (kss-live.com) + Flashscore", "B.Premier": "bleague.jp"}
 
 LEAGUES = {
     "aus": run_aus, "fin": run_fin, "lvee": run_lvee, "bbl": run_bbl,
     "aba": run_aba, "ita": run_ita, "pol": run_pol, "gre": run_gre, "isr": run_isr,
     "cze": run_cze, "por": run_por, "swe": run_swe, "den": run_den, "rou": run_rou,
+    "hrv": run_hrv, "svk": run_svk, "kls": run_kls, "jpn": run_jpn,
 }
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou arba all")
+    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn arba all")
     ap.add_argument("--season", default="2026-27")
     ap.add_argument("--data-dir", default=None, help="pakeisti numatytąjį aplanką")
     ap.add_argument("--season-id", default=None, help="lygos sezono ID (jei automatiškai nerandamas)")
