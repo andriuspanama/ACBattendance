@@ -170,6 +170,14 @@ class Table:
         hits = list({id(h): h for h in hits}.values())
         return hits[0] if len(hits) == 1 else None
 
+    def main_hall(self, rec: dict) -> dict | None:
+        """Tame pačiame pastate esanti didžioji salė: Arenas eilutė „<arena> (main hall)“
+        (pvz. „Prezero Arena Gliwice (main hall)“ šalia mažosios salės „Prezero Arena Gliwice“)."""
+        if not rec or not rec.get("arena"):
+            return None
+        n = norm(rec["arena"] + " (main hall)")
+        return self._exact(self.rows, n) or self._exact(self.others, n)
+
     def club_default(self, club: str) -> dict | None:
         n, t = norm(club), toks(club)
         cands = [r for r in self.rows if r["club"]]
@@ -178,6 +186,9 @@ class Table:
                 return r
         hits = [r for r in cands if toks(r["club"]) and (toks(r["club"]) <= t or t <= toks(r["club"]))]
         return hits[0] if len(hits) == 1 else None
+
+
+MAIN_HALL_RATIO = 1.4   # pvz. Gliwice mažoji salė 1 092 vietos → didžiajai salei priskiriama nuo 1 529 žiūrovų
 
 
 def club_capacity(rows_tbl: Table, matches: list[dict], season: str, league: str = ""):
@@ -196,6 +207,13 @@ def club_capacity(rows_tbl: Table, matches: list[dict], season: str, league: str
         if arena:
             rec = rows_tbl.arena(arena)
             cap = rec["capacity"] if rec and rec["capacity"] else to_int(m.get("capacity"))
+            # Dvi salės viename pastate, šaltinis abi vadina vienodai (pvz. GTK Gliwice – Mała Arena ir
+            # Arena Główna): jei žiūrovų gerokai daugiau nei telpa mažojoje salėje (> MAIN_HALL_RATIO × talpa)
+            # ir Arenas lape yra eilutė „<arena> (main hall)“, rungtynės priskiriamos didžiajai salei
+            if rec and cap and att and att > MAIN_HALL_RATIO * cap:
+                big = rows_tbl.main_hall(rec)
+                if big and big["capacity"]:
+                    rec, cap = big, big["capacity"]
         if not cap and (not arena or norm(arena) in UNKNOWN):
             d = rows_tbl.club_default(club)
             if d and d["capacity"]:
