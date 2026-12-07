@@ -37,7 +37,7 @@ jobs:
             echo "::group::$L official"
             python official_attendance.py --league $L --season "$SEASON" --max-fetch 200 --delay 0.2 || echo "::warning::$L official failed"
             echo "::endgroup::"
-            if python flashscore_attendance.py --missing-check "data/$L" --need-arena; then
+            if python flashscore_attendance.py --missing-check "data/$L" $([ "$L" = kls ] || echo --need-arena); then
               echo "::group::$L Flashscore fallback"
               python flashscore_attendance.py --league $L --season "$SEASON" --max-fetch 150 --max-pages 15 --no-averages || true
               python flashscore_fill.py --league $L --season "$SEASON" --data-dir "data/$L" || true

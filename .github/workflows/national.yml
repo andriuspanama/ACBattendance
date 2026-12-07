@@ -92,7 +92,7 @@ jobs:
         id: fsneed
         if: steps.pick.outputs.skip != 'true'
         run: |
-          if python flashscore_attendance.py --missing-check "${{ matrix.dir }}" --need-arena; then
+          if python flashscore_attendance.py --missing-check "${{ matrix.dir }}" $([ "${{ matrix.league }}" = kls ] || echo --need-arena); then
             echo "need=true" >> "$GITHUB_OUTPUT"
           fi
 
