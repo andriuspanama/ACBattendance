@@ -1,0 +1,207 @@
+{
+ "league": "Basketligaen",
+ "season": "2026-27",
+ "played": 69,
+ "with_attendance": 48,
+ "missing": 21,
+ "clubs": {
+  "Bakken Bears": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Bears Academy": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Copenhagen": {
+   "played": 5,
+   "with_attendance": 4
+  },
+  "Gladsaxe": {
+   "played": 7,
+   "with_attendance": 4
+  },
+  "Herlev": {
+   "played": 7,
+   "with_attendance": 6
+  },
+  "Holbaek-Stenhus": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Horsens": {
+   "played": 5,
+   "with_attendance": 3
+  },
+  "Randers": {
+   "played": 6,
+   "with_attendance": 1
+  },
+  "Svendborg": {
+   "played": 5,
+   "with_attendance": 2
+  },
+  "Team FOG Naestved": {
+   "played": 6,
+   "with_attendance": 0
+  },
+  "Vaerlose": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Vejen": {
+   "played": 7,
+   "with_attendance": 7
+  }
+ },
+ "games": [
+  {
+   "id": "xvE0OpX7",
+   "date": "2026-09-19",
+   "home": "Gladsaxe",
+   "away": "Vaerlose",
+   "url": "https://www.flashscore.com/match/basketball/gladsaxe-MZIwaSX2/vaerlose-pWlzWrlL/?mid=xvE0OpX7"
+  },
+  {
+   "id": "UoGonlPE",
+   "date": "2026-09-23",
+   "home": "Randers",
+   "away": "Svendborg",
+   "url": "https://www.flashscore.com/match/basketball/randers-CnGaEYg3/svendborg-IHtZZVy3/?mid=UoGonlPE"
+  },
+  {
+   "id": "t88Xxpn1",
+   "date": "2026-09-24",
+   "home": "Team FOG Naestved",
+   "away": "Holbaek-Stenhus",
+   "url": "https://www.flashscore.com/match/basketball/holbaek-stenhus-p0qdP15a/naestved-vglvV23R/?mid=t88Xxpn1"
+  },
+  {
+   "id": "SE9yzF3j",
+   "date": "2026-09-26",
+   "home": "Svendborg",
+   "away": "Holbaek-Stenhus",
+   "url": "https://www.flashscore.com/match/basketball/holbaek-stenhus-p0qdP15a/svendborg-IHtZZVy3/?mid=SE9yzF3j"
+  },
+  {
+   "id": "Wr48lEIq",
+   "date": "2026-09-27",
+   "home": "Horsens",
+   "away": "Team FOG Naestved",
+   "url": "https://www.flashscore.com/match/basketball/horsens-d4FzmOm8/naestved-vglvV23R/?mid=Wr48lEIq"
+  },
+  {
+   "id": "vTcA8Z9F",
+   "date": "2026-09-30",
+   "home": "Team FOG Naestved",
+   "away": "Copenhagen",
+   "url": "https://www.flashscore.com/match/basketball/bc-copenhagen-IalsSv7A/naestved-vglvV23R/?mid=vTcA8Z9F"
+  },
+  {
+   "id": "lMkdaVW1",
+   "date": "2026-10-02",
+   "home": "Svendborg",
+   "away": "Vejen",
+   "url": "https://www.flashscore.com/match/basketball/svendborg-IHtZZVy3/vejen-th6Ifvpo/?mid=lMkdaVW1"
+  },
+  {
+   "id": "tdnl1i2k",
+   "date": "2026-10-02",
+   "home": "Horsens",
+   "away": "Vaerlose",
+   "url": "https://www.flashscore.com/match/basketball/horsens-d4FzmOm8/vaerlose-pWlzWrlL/?mid=tdnl1i2k"
+  },
+  {
+   "id": "xK3ADLiC",
+   "date": "2026-10-15",
+   "home": "Team FOG Naestved",
+   "away": "Svendborg",
+   "url": "https://www.flashscore.com/match/basketball/naestved-vglvV23R/svendborg-IHtZZVy3/?mid=xK3ADLiC"
+  },
+  {
+   "id": "nDuzUtxg",
+   "date": "2026-10-18",
+   "home": "Randers",
+   "away": "Herlev",
+   "url": "https://www.flashscore.com/match/basketball/bms-herlev-YeHeFEvc/randers-CnGaEYg3/?mid=nDuzUtxg"
+  },
+  {
+   "id": "CGUVxxLN",
+   "date": "2026-10-28",
+   "home": "Team FOG Naestved",
+   "away": "Bears Academy",
+   "url": "https://www.flashscore.com/match/basketball/bears-academy-h24HWqDP/naestved-vglvV23R/?mid=CGUVxxLN"
+  },
+  {
+   "id": "0fIneJzh",
+   "date": "2026-10-30",
+   "home": "Randers",
+   "away": "Gladsaxe",
+   "url": "https://www.flashscore.com/match/basketball/gladsaxe-MZIwaSX2/randers-CnGaEYg3/?mid=0fIneJzh"
+  },
+  {
+   "id": "8KLfgc54",
+   "date": "2026-10-30",
+   "home": "Herlev",
+   "away": "Vaerlose",
+   "url": "https://www.flashscore.com/match/basketball/bms-herlev-YeHeFEvc/vaerlose-pWlzWrlL/?mid=8KLfgc54"
+  },
+  {
+   "id": "QLiCnXVb",
+   "date": "2026-10-31",
+   "home": "Copenhagen",
+   "away": "Svendborg",
+   "url": "https://www.flashscore.com/match/basketball/bc-copenhagen-IalsSv7A/svendborg-IHtZZVy3/?mid=QLiCnXVb"
+  },
+  {
+   "id": "ziVr5XSg",
+   "date": "2026-11-07",
+   "home": "Gladsaxe",
+   "away": "Bears Academy",
+   "url": "https://www.flashscore.com/match/basketball/bears-academy-h24HWqDP/gladsaxe-MZIwaSX2/?mid=ziVr5XSg"
+  },
+  {
+   "id": "A7K97mQE",
+   "date": "2026-11-08",
+   "home": "Team FOG Naestved",
+   "away": "Bakken Bears",
+   "url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/naestved-vglvV23R/?mid=A7K97mQE"
+  },
+  {
+   "id": "dpUFo63e",
+   "date": "2026-11-08",
+   "home": "Svendborg",
+   "away": "Vaerlose",
+   "url": "https://www.flashscore.com/match/basketball/svendborg-IHtZZVy3/vaerlose-pWlzWrlL/?mid=dpUFo63e"
+  },
+  {
+   "id": "6BRfbqm1",
+   "date": "2026-11-12",
+   "home": "Randers",
+   "away": "Team FOG Naestved",
+   "url": "https://www.flashscore.com/match/basketball/naestved-vglvV23R/randers-CnGaEYg3/?mid=6BRfbqm1"
+  },
+  {
+   "id": "bBiYfVc6",
+   "date": "2026-11-17",
+   "home": "Team FOG Naestved",
+   "away": "Gladsaxe",
+   "url": "https://www.flashscore.com/match/basketball/gladsaxe-MZIwaSX2/naestved-vglvV23R/?mid=bBiYfVc6"
+  },
+  {
+   "id": "6yetg9SI",
+   "date": "2026-11-18",
+   "home": "Randers",
+   "away": "Horsens",
+   "url": "https://www.flashscore.com/match/basketball/horsens-d4FzmOm8/randers-CnGaEYg3/?mid=6yetg9SI"
+  },
+  {
+   "id": "rLIH5RfR",
+   "date": "2026-12-02",
+   "home": "Gladsaxe",
+   "away": "Horsens",
+   "url": "https://www.flashscore.com/match/basketball/gladsaxe-MZIwaSX2/horsens-d4FzmOm8/?mid=rLIH5RfR"
+  }
+ ],
+ "updated": "2026-12-07T00:08:25+00:00"
+}

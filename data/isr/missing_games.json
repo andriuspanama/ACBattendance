@@ -1,12 +1,12 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 51,
+ "played": 52,
  "with_attendance": 49,
- "missing": 2,
+ "missing": 3,
  "clubs": {
   "Bnei Penlink Herzliya": {
-   "played": 3,
+   "played": 4,
    "with_attendance": 3
   },
   "Hapoel Alfi Benedek Galil Elion": {
@@ -76,7 +76,14 @@
    "home": "Maccabi Cnaan Group Ramat Gan",
    "away": "Hapoel Maoz Daniel Holon",
    "url": "https://basket.co.il/game-zone.asp?GameId=26696&lang=en"
+  },
+  {
+   "id": "26697",
+   "date": "2026-12-06",
+   "home": "Bnei Penlink Herzliya",
+   "away": "Hapoel Midtown Jerusalem",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26697&lang=en"
   }
  ],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-07T00:08:25+00:00"
 }

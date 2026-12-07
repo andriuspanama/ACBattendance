@@ -84,6 +84,41 @@
    "season": "2026-27",
    "clubs": 14,
    "capacity": true
+  },
+  {
+   "dir": "data/cze",
+   "league": "Czech NBL",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/den",
+   "league": "Basketligaen",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/por",
+   "league": "LPB",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/rou",
+   "league": "LNBM",
+   "season": "2026-27",
+   "clubs": 14,
+   "capacity": true
+  },
+  {
+   "dir": "data/swe",
+   "league": "Basketligan",
+   "season": "2026-27",
+   "clubs": 11,
+   "capacity": true
   }
  ]
 }

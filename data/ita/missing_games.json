@@ -1,16 +1,16 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 75,
+ "played": 79,
  "with_attendance": 44,
- "missing": 31,
+ "missing": 35,
  "clubs": {
   "APU Old Wild West Udine": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 0
   },
   "Acqua S.Bernardo Cantù": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 2
   },
   "Armani Olimpia Milano": {
@@ -38,7 +38,7 @@
    "with_attendance": 5
   },
   "Napoli Basketball": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 2
   },
   "Nutribullet Treviso Basket": {
@@ -58,7 +58,7 @@
    "with_attendance": 0
   },
   "UNA Hotels Reggio Emilia": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Umana Reyer Venezia": {
@@ -287,7 +287,35 @@
    "home": "Umana Reyer Venezia",
    "away": "Bertram Derthona Tortona",
    "url": "https://www.legabasket.it/game/25435"
+  },
+  {
+   "id": "25436",
+   "date": "2026-12-06",
+   "home": "Napoli Basketball",
+   "away": "Tezenis Verona",
+   "url": "https://www.legabasket.it/game/25436"
+  },
+  {
+   "id": "25437",
+   "date": "2026-12-06",
+   "home": "UNA Hotels Reggio Emilia",
+   "away": "Maxima Roma",
+   "url": "https://www.legabasket.it/game/25437"
+  },
+  {
+   "id": "25438",
+   "date": "2026-12-06",
+   "home": "Acqua S.Bernardo Cantù",
+   "away": "Openjobmetis Varese",
+   "url": "https://www.legabasket.it/game/25438"
+  },
+  {
+   "id": "25439",
+   "date": "2026-12-06",
+   "home": "APU Old Wild West Udine",
+   "away": "Pallacanestro Trieste",
+   "url": "https://www.legabasket.it/game/25439"
   }
  ],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-07T00:08:25+00:00"
 }

@@ -1,0 +1,81 @@
+{
+ "league": "LPB",
+ "season": "2026-27",
+ "played": 53,
+ "with_attendance": 50,
+ "missing": 3,
+ "clubs": {
+  "Benfica": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Braga": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Esgueira": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Madeira": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "Oliveirense": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "Ovarense": {
+   "played": 5,
+   "with_attendance": 2
+  },
+  "Portimonense": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Porto": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Povoa": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Queluz": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Sporting CP": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Vitoria": {
+   "played": 5,
+   "with_attendance": 5
+  }
+ },
+ "games": [
+  {
+   "id": "tnmGEIDs",
+   "date": "2026-10-17",
+   "home": "Ovarense",
+   "away": "Povoa",
+   "url": "https://www.flashscore.com/match/basketball/cd-povoa-rJoH2VfT/ovarense-UFl0Eefc/?mid=tnmGEIDs"
+  },
+  {
+   "id": "I7pApYaf",
+   "date": "2026-11-14",
+   "home": "Ovarense",
+   "away": "Queluz",
+   "url": "https://www.flashscore.com/match/basketball/ca-queluz-4lf2BP5P/ovarense-UFl0Eefc/?mid=I7pApYaf"
+  },
+  {
+   "id": "AHghAIvn",
+   "date": "2026-12-05",
+   "home": "Ovarense",
+   "away": "Esgueira",
+   "url": "https://www.flashscore.com/match/basketball/esgueira-jVymXFu2/ovarense-UFl0Eefc/?mid=AHghAIvn"
+  }
+ ],
+ "updated": "2026-12-07T00:08:25+00:00"
+}

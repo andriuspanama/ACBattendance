@@ -1,0 +1,121 @@
+{
+  "league": "Basketligan",
+  "season": "2026-27",
+  "updated": "2026-12-07T00:00:51+00:00",
+  "games": {
+    "checked": 75,
+    "with_attendance": 74
+  },
+  "clubs": [
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Lulea",
+      "home_games_counted": 7,
+      "average": 1865,
+      "total": 13056,
+      "max": 2301,
+      "min": 1429
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Norrkoping",
+      "home_games_counted": 7,
+      "average": 1838,
+      "total": 12866,
+      "max": 2354,
+      "min": 1230
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Jamtland",
+      "home_games_counted": 7,
+      "average": 1283,
+      "total": 8982,
+      "max": 1407,
+      "min": 1137
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Boras",
+      "home_games_counted": 7,
+      "average": 1262,
+      "total": 8834,
+      "max": 1579,
+      "min": 1016
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Nassjo",
+      "home_games_counted": 7,
+      "average": 791,
+      "total": 5536,
+      "max": 983,
+      "min": 423
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Koping Stars",
+      "home_games_counted": 6,
+      "average": 777,
+      "total": 4661,
+      "max": 1113,
+      "min": 599
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Sodertalje",
+      "home_games_counted": 8,
+      "average": 774,
+      "total": 6191,
+      "max": 1235,
+      "min": 523
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Umea",
+      "home_games_counted": 5,
+      "average": 707,
+      "total": 3534,
+      "max": 907,
+      "min": 585
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Uppsala",
+      "home_games_counted": 6,
+      "average": 675,
+      "total": 4050,
+      "max": 904,
+      "min": 356
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Sloga Uppsala",
+      "home_games_counted": 6,
+      "average": 644,
+      "total": 3866,
+      "max": 1642,
+      "min": 235
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Hogsbo",
+      "home_games_counted": 8,
+      "average": 591,
+      "total": 4731,
+      "max": 1012,
+      "min": 207
+    }
+  ]
+}

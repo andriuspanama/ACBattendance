@@ -1,0 +1,131 @@
+{
+  "league": "LPB",
+  "season": "2026-27",
+  "updated": "2026-12-06T23:56:28+00:00",
+  "games": {
+    "checked": 53,
+    "with_attendance": 50
+  },
+  "clubs": [
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Ovarense",
+      "home_games_counted": 2,
+      "average": 1390,
+      "total": 2780,
+      "max": 1747,
+      "min": 1033
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Porto",
+      "home_games_counted": 4,
+      "average": 1006,
+      "total": 4022,
+      "max": 1680,
+      "min": 694
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Benfica",
+      "home_games_counted": 5,
+      "average": 659,
+      "total": 3293,
+      "max": 1122,
+      "min": 449
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Oliveirense",
+      "home_games_counted": 3,
+      "average": 618,
+      "total": 1855,
+      "max": 783,
+      "min": 367
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Esgueira",
+      "home_games_counted": 4,
+      "average": 562,
+      "total": 2250,
+      "max": 812,
+      "min": 328
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Povoa",
+      "home_games_counted": 4,
+      "average": 540,
+      "total": 2158,
+      "max": 598,
+      "min": 440
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Queluz",
+      "home_games_counted": 4,
+      "average": 524,
+      "total": 2098,
+      "max": 773,
+      "min": 252
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Sporting CP",
+      "home_games_counted": 6,
+      "average": 376,
+      "total": 2255,
+      "max": 550,
+      "min": 266
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Braga",
+      "home_games_counted": 5,
+      "average": 328,
+      "total": 1641,
+      "max": 383,
+      "min": 271
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Portimonense",
+      "home_games_counted": 5,
+      "average": 254,
+      "total": 1268,
+      "max": 398,
+      "min": 100
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Vitoria",
+      "home_games_counted": 5,
+      "average": 218,
+      "total": 1088,
+      "max": 310,
+      "min": 181
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Madeira",
+      "home_games_counted": 3,
+      "average": 194,
+      "total": 583,
+      "max": 231,
+      "min": 168
+    }
+  ]
+}

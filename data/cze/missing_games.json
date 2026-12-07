@@ -1,0 +1,81 @@
+{
+ "league": "Czech NBL",
+ "season": "2026-27",
+ "played": 90,
+ "with_attendance": 87,
+ "missing": 3,
+ "clubs": {
+  "Brno": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Decin": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Hradec Kralove": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Olomoucko": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Opava": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Ostrava": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Pardubice": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Plzen": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Prague": {
+   "played": 8,
+   "with_attendance": 5
+  },
+  "Slavia Prague ERA NBK": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Srsni Pisek": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Usti n. Labem": {
+   "played": 8,
+   "with_attendance": 8
+  }
+ },
+ "games": [
+  {
+   "id": "KtM9pTa5",
+   "date": "2026-09-26",
+   "home": "Prague",
+   "away": "Usti n. Labem",
+   "url": "https://www.flashscore.com/match/basketball/usk-prague-YHbV7s9o/usti-nad-labem-2cjn4a8A/?mid=KtM9pTa5"
+  },
+  {
+   "id": "Ozn821Lj",
+   "date": "2026-10-03",
+   "home": "Prague",
+   "away": "Srsni Pisek",
+   "url": "https://www.flashscore.com/match/basketball/srsni-pisek-A3S3S13q/usk-prague-YHbV7s9o/?mid=Ozn821Lj"
+  },
+  {
+   "id": "23dVrPsp",
+   "date": "2026-12-05",
+   "home": "Prague",
+   "away": "Plzen",
+   "url": "https://www.flashscore.com/match/basketball/plzen-QZFNGIhL/usk-prague-YHbV7s9o/?mid=23dVrPsp"
+  }
+ ],
+ "updated": "2026-12-07T00:08:25+00:00"
+}

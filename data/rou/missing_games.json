@@ -1,0 +1,67 @@
+{
+ "league": "LNBM",
+ "season": "2026-27",
+ "played": 60,
+ "with_attendance": 60,
+ "missing": 0,
+ "clubs": {
+  "Arges Pitesti": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Corona Brasov": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Craiova": {
+   "played": 2,
+   "with_attendance": 2
+  },
+  "Dinamo Bucharest": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Municipal Galati": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Oradea": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Petrolul Ploiesti": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Rapid Bucuresti": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Sibiu": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Steaua Bucuresti": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Targu Mures": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Timisoara": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Valcea": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Voluntari": {
+   "played": 5,
+   "with_attendance": 5
+  }
+ },
+ "games": [],
+ "updated": "2026-12-07T00:08:25+00:00"
+}

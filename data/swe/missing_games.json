@@ -1,0 +1,63 @@
+{
+ "league": "Basketligan",
+ "season": "2026-27",
+ "played": 75,
+ "with_attendance": 74,
+ "missing": 1,
+ "clubs": {
+  "Boras": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Hogsbo": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Jamtland": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Koping Stars": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Lulea": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Nassjo": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Norrkoping": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Sloga Uppsala": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Sodertalje": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Umea": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Uppsala": {
+   "played": 7,
+   "with_attendance": 6
+  }
+ },
+ "games": [
+  {
+   "id": "Y5X0eO5D",
+   "date": "2026-11-02",
+   "home": "Uppsala",
+   "away": "Boras",
+   "url": "https://www.flashscore.com/match/basketball/boras-6LewNFrQ/uppsala-Ob1vYCzm/?mid=Y5X0eO5D"
+  }
+ ],
+ "updated": "2026-12-07T00:08:25+00:00"
+}
