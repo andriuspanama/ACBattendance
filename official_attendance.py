@@ -1460,6 +1460,8 @@ def run_svk(args) -> int:
             venue = clean(sp.get_text(" ", strip=True)) if sp else ""
             title = clean(blk.select_one(".titles").get_text(" ", strip=True)) if blk.select_one(".titles") else ""
             home, _, away = title.partition(" - ")
+            if venue.lower().startswith("kontum"):      # „Kontumácia…“ – rezultatas pakeistas, arena neparodoma
+                venue = ""
             games.append({"id": mid, "date": date_from_dmy(hdr.get_text(" ")), "venue": venue.rsplit(",", 1)[0].strip(),
                           "home": home, "away": away,
                           "fid": re.search(r"webcast/[A-Z]+/(\d+)", ls["href"]).group(1) if ls else ""})
@@ -1528,6 +1530,12 @@ BLG = "https://www.bleague.jp"
 BLG_GAME_JSON = re.compile(r'\{[^{}]*"ScheduleKey"[^{}]*"Attendance"[^{}]*\}')
 
 
+def jp_name(s: str) -> str:
+    """„SENDAI 89ERS“ -> „Sendai 89ers“, „SAN-EN NEOPHOENIX“ -> „San-En Neophoenix“."""
+    fix = lambda w: w.lower() if w[:1].isdigit() else w.capitalize()  # noqa: E731
+    return " ".join("-".join(fix(p) for p in w.split("-")) for w in (s or "").split())
+
+
 def run_jpn(args) -> int:
     ctx = Ctx(NAMES["jpn"], args.data_dir or DIRS["jpn"], args.season)
     sess = make_session(BLG + "/schedule/")
@@ -1557,8 +1565,8 @@ def run_jpn(args) -> int:
             continue
         d = datetime.fromtimestamp(int(j["GameDateTime"]), tz=timezone(timedelta(hours=9))).date().isoformat() \
             if str(j.get("GameDateTime") or "").isdigit() else ""
-        home, away = (j.get("HomeTeamNameE") or "").title(), (j.get("AwayTeamNameE") or "").title()
-        venue = (j.get("StadiumNameE") or "").title() or j.get("StadiumNameJ") or ""
+        home, away = jp_name(j.get("HomeTeamNameE")), jp_name(j.get("AwayTeamNameE"))
+        venue = jp_name(j.get("StadiumNameE")) or j.get("StadiumNameJ") or ""
         ctx.put(k, d, home, away, j.get("Attendance"), url, venue)
         print(f"  {d} {home} – {away}: {j.get('Attendance')} ({venue})")
         time.sleep(args.delay)

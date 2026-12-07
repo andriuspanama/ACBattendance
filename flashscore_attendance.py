@@ -63,7 +63,7 @@ LEAGUES = {
     "hrv":  ("Premijer liga",    "basketball/croatia/premijer-liga",          "data/hrv/flashscore"),
     "svk":  ("SBL",              "basketball/slovakia/extraliga",             "data/svk/flashscore"),
     # KLS: oficiali svetainė arenos neskelbia – arena (ir trūkstamas lankomumas) iš Flashscore „VENUE“
-    "kls":  ("KLS",              "basketball/serbia/kls",                     "data/kls/flashscore"),
+    "kls":  ("KLS",              "basketball/serbia/superleague",             "data/kls/flashscore"),
     "jpn":  ("B.Premier",        "basketball/japan/b-league-premier",         "data/jpn/flashscore"),
 }
 
