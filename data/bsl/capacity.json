@@ -1,7 +1,7 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "updated": "2026-12-07T21:18:04+00:00",
+ "updated": "2026-12-07T21:26:35+00:00",
  "clubs": [
   {
    "club": "Aliağa Petkim Spor",
@@ -222,14 +222,14 @@
    "club": "Türk Telekom",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 10000,
-   "weighted_capacity": 10000,
-   "filling_rate": 0.5569,
+   "capacity": 10400,
+   "weighted_capacity": 10400,
+   "filling_rate": 0.5355,
    "arenas": [
     {
      "arena": "Ankara Spor Salonu",
      "games": 5,
-     "capacity": 10000
+     "capacity": 10400
     }
    ]
   },
@@ -266,7 +266,7 @@
   },
   "2026-09-26-turk-telekom-karsiyaka": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2026-09-27-anadolu-efes-besiktas-fuzul": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -342,7 +342,7 @@
   },
   "2026-10-11-turk-telekom-besiktas-fuzul": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2026-10-12-galatasaray-mct-technic-bursaspor-basketbol": {
    "arena": "Sinan Erdem Spor Salonu",
@@ -394,7 +394,7 @@
   },
   "2026-10-24-turk-telekom-yukatel-denizli-basket": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2026-10-25-anadolu-efes-biotekno-korfez-basket": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -458,7 +458,7 @@
   },
   "2026-11-07-turk-telekom-biotekno-korfez-basket": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2026-11-08-anadolu-efes-tofas": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -522,7 +522,7 @@
   },
   "2026-11-21-turk-telekom-tofas": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2026-11-22-besiktas-fuzul-fenerbahce-tarfin": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -602,7 +602,7 @@
   },
   "2026-12-13-turk-telekom-trabzonspor": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2026-12-18-trabzonspor-galatasaray-mct-technic": {
    "arena": "Hayri Gür Spor Salonu",
@@ -686,7 +686,7 @@
   },
   "2027-01-02-turk-telekom-bahcesehir-koleji": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-01-03-aliaga-petkim-spor-besiktas-fuzul": {
    "arena": "Enka Spor Salonu",
@@ -794,7 +794,7 @@
   },
   "2027-01-23-turk-telekom-bursaspor-basketbol": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-01-30-besiktas-fuzul-turk-telekom": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -858,7 +858,7 @@
   },
   "2027-02-06-turk-telekom-pizzabulls-bordo-bandirma": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-02-13-aliaga-petkim-spor-tofas": {
    "arena": "Enka Spor Salonu",
@@ -922,7 +922,7 @@
   },
   "2027-03-06-turk-telekom-esenler-erokspor": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-03-13-aliaga-petkim-spor-trabzonspor": {
    "arena": "Enka Spor Salonu",
@@ -986,7 +986,7 @@
   },
   "2027-03-20-turk-telekom-aliaga-petkim-spor": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-03-27-aliaga-petkim-spor-galatasaray-mct-technic": {
    "arena": "Enka Spor Salonu",
@@ -1050,7 +1050,7 @@
   },
   "2027-04-03-turk-telekom-anadolu-efes": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-04-10-aliaga-petkim-spor-glint-cayirova-belediyesi": {
    "arena": "Enka Spor Salonu",
@@ -1114,7 +1114,7 @@
   },
   "2027-04-17-turk-telekom-fenerbahce-tarfin": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-04-24-aliaga-petkim-spor-bursaspor-basketbol": {
    "arena": "Enka Spor Salonu",
@@ -1146,7 +1146,7 @@
   },
   "2027-04-24-turk-telekom-galatasaray-mct-technic": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   },
   "2027-05-01-bahcesehir-koleji-turk-telekom": {
    "arena": "Sinan Erdem Spor Salonu",
@@ -1210,7 +1210,7 @@
   },
   "2027-05-08-turk-telekom-glint-cayirova-belediyesi": {
    "arena": "Ankara Spor Salonu",
-   "capacity": 10000
+   "capacity": 10400
   }
  }
 }

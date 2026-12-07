@@ -1,20 +1,20 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-07T21:18:04+00:00",
+ "updated": "2026-12-07T21:26:35+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 1399,
-   "weighted_capacity": 1439,
-   "filling_rate": 0.7018,
+   "capacity": 1530,
+   "weighted_capacity": 1544,
+   "filling_rate": 0.6541,
    "arenas": [
     {
      "arena": "BC Vienna Arena",
      "games": 5,
-     "capacity": 1399
+     "capacity": 1530
     }
    ]
   },
@@ -287,14 +287,14 @@
    "club": "Spartak Office Shoes",
    "home_games_counted": 6,
    "games_with_capacity": 6,
-   "capacity": 3000,
-   "weighted_capacity": 3050,
-   "filling_rate": 0.6874,
+   "capacity": 3500,
+   "weighted_capacity": 3500,
+   "filling_rate": 0.599,
    "arenas": [
     {
      "arena": "Hala Sportova Dudova šuma",
      "games": 6,
-     "capacity": 3000
+     "capacity": 3500
     }
    ]
   },
@@ -355,11 +355,11 @@
   },
   "18": {
    "arena": "BC Vienna Arena",
-   "capacity": 1399
+   "capacity": 1530
   },
   "20": {
    "arena": "Hala Sportova Dudova šuma",
-   "capacity": 3000
+   "capacity": 3500
   },
   "11": {
    "arena": "Arena KK FMP",
@@ -423,7 +423,7 @@
   },
   "40": {
    "arena": "BC Vienna Arena",
-   "capacity": 1399
+   "capacity": 1530
   },
   "33": {
    "arena": "J.U. Sportska dvorana Laktaši",
@@ -451,7 +451,7 @@
   },
   "39": {
    "arena": "Hala Sportova Dudova šuma",
-   "capacity": 3000
+   "capacity": 3500
   },
   "37": {
    "arena": "Coca Cola Arena",
@@ -483,7 +483,7 @@
   },
   "46": {
    "arena": "Hala Sportova Dudova šuma",
-   "capacity": 3000
+   "capacity": 3500
   },
   "47": {
    "arena": "Zetra Olympic Hall",
@@ -491,7 +491,7 @@
   },
   "49": {
    "arena": "BC Vienna Arena",
-   "capacity": 1399
+   "capacity": 1530
   },
   "48": {
    "arena": "Dvorana Krešimir Ćosić",
@@ -503,7 +503,7 @@
   },
   "59": {
    "arena": "BC Vienna Arena",
-   "capacity": 1399
+   "capacity": 1530
   },
   "52": {
    "arena": "Sportski centar Morača",
@@ -539,7 +539,7 @@
   },
   "69": {
    "arena": "Hala Sportova Dudova šuma",
-   "capacity": 3000
+   "capacity": 3500
   },
   "62": {
    "arena": "Arena KK FMP",
@@ -635,7 +635,7 @@
   },
   "89": {
    "arena": "Hala Sportova Dudova šuma",
-   "capacity": 3000
+   "capacity": 3500
   },
   "81": {
    "arena": "Košarkaška dvorana Aleksandar Nikolić",
@@ -659,7 +659,7 @@
   },
   "100": {
    "arena": "BC Vienna Arena",
-   "capacity": 1399
+   "capacity": 1530
   },
   "93": {
    "arena": "J.U. Sportska dvorana Laktaši",
@@ -683,7 +683,7 @@
   },
   "97": {
    "arena": "Hala Sportova Dudova šuma",
-   "capacity": 3000
+   "capacity": 3500
   },
   "99": {
    "arena": "Zetra Olympic Hall",
