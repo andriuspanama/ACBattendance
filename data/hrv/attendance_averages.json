@@ -1,0 +1,211 @@
+{
+  "league": "Premijer liga",
+  "season": "2026-27",
+  "updated": "2026-12-07T07:10:37+00:00",
+  "clubs": [
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Split",
+      "home_games_counted": 4,
+      "average": 850,
+      "total": 3400,
+      "max": 1500,
+      "min": 400,
+      "arenas": [
+        {
+          "arena": "Mala dvorana KK Split",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Zadar",
+      "home_games_counted": 4,
+      "average": 850,
+      "total": 3400,
+      "max": 1000,
+      "min": 800,
+      "arenas": [
+        {
+          "arena": "Dvorana Krešimir Ćosić",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK DepoLink Škrljevo",
+      "home_games_counted": 4,
+      "average": 475,
+      "total": 1900,
+      "max": 600,
+      "min": 400,
+      "arenas": [
+        {
+          "arena": "Sportska dvorana Kostrena",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Alkar",
+      "home_games_counted": 5,
+      "average": 400,
+      "total": 2000,
+      "max": 500,
+      "min": 300,
+      "arenas": [
+        {
+          "arena": "GŠD Ivica Glavan-Ićo",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Zabok",
+      "home_games_counted": 5,
+      "average": 400,
+      "total": 2000,
+      "max": 600,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Gradska sportska dvorana Zabok",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Cibona",
+      "home_games_counted": 4,
+      "average": 362,
+      "total": 1450,
+      "max": 500,
+      "min": 250,
+      "arenas": [
+        {
+          "arena": "Košarkaški centar Dražen Petrović",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Dubrava",
+      "home_games_counted": 6,
+      "average": 275,
+      "total": 1650,
+      "max": 400,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Sportska dvorana Dubrava",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Dinamo Zagreb",
+      "home_games_counted": 6,
+      "average": 267,
+      "total": 1600,
+      "max": 600,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "Košarkaški centar Dražen Petrović",
+          "games": 4
+        },
+        {
+          "arena": "SD Dubrava",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Dubrovnik",
+      "home_games_counted": 6,
+      "average": 233,
+      "total": 1400,
+      "max": 300,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Športska dvorana Gospino polje",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Samobor",
+      "home_games_counted": 5,
+      "average": 210,
+      "total": 1050,
+      "max": 250,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Sportska dvorana Samobor",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Virtus Zagreb",
+      "home_games_counted": 5,
+      "average": 190,
+      "total": 950,
+      "max": 300,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "Košarkaški centar Dražen Petrović",
+          "games": 4
+        },
+        {
+          "arena": "SD Sutinska vrela",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Kvarner",
+      "home_games_counted": 6,
+      "average": 183,
+      "total": 1100,
+      "max": 200,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "SRC Zamet",
+          "games": 4
+        },
+        {
+          "arena": "Dvorana Dinko Lukarić",
+          "games": 2
+        }
+      ]
+    }
+  ]
+}

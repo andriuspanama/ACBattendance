@@ -252,6 +252,60 @@
         <span>Winner</span>
         <small>Izraelis</small>
       </button>
+      <button class="tab" data-league="cze" type="button">
+        <img class="league-logo" src="https://cz.basketball/favicon.ico" alt="Czech NBL"
+             onerror="this.style.visibility='hidden'" />
+        <span>Czech NBL</span>
+        <small>Čekija</small>
+      </button>
+      <button class="tab" data-league="por" type="button">
+        <img class="league-logo" src="https://www.fpb.pt/favicon.ico" alt="LPB"
+             onerror="this.style.visibility='hidden'" />
+        <span>LPB</span>
+        <small>Portugalija</small>
+      </button>
+      <button class="tab" data-league="swe" type="button">
+        <img class="league-logo" src="https://sportality.cdn.s8y.se/team-logos/sbl1_sbl/1789646117755-SBL-Logo-Kommunikativ.png" alt="Basketligan"
+             onerror="this.style.visibility='hidden'" />
+        <span>Basketligan</span>
+        <small>Švedija</small>
+      </button>
+      <button class="tab" data-league="den" type="button">
+        <img class="league-logo" src="https://sportality.cdn.s8y.se/team-logos/dbl1_dbl.svg" alt="Basketligaen"
+             onerror="this.style.visibility='hidden'" />
+        <span>Basketligaen</span>
+        <small>Danija</small>
+      </button>
+      <button class="tab" data-league="rou" type="button">
+        <img class="league-logo" src="https://www.frbaschet.ro/public/storage/E3P90Sq7Tu5Bz9SOSYZOXuWF0gu87wzv1ljEEZPG.png" alt="LNBM"
+             onerror="this.style.visibility='hidden'" />
+        <span>LNBM</span>
+        <small>Rumunija</small>
+      </button>
+      <button class="tab" data-league="hrv" type="button">
+        <img class="league-logo" src="https://www.hks-cbf.hr/favicon.ico" alt="Premijer liga"
+             onerror="this.style.visibility='hidden'" />
+        <span>Premijer liga</span>
+        <small>Kroatija</small>
+      </button>
+      <button class="tab" data-league="svk" type="button">
+        <img class="league-logo" src="https://sbl.slovakbasket.sk/favicon.ico" alt="SBL"
+             onerror="this.style.visibility='hidden'" />
+        <span>SBL</span>
+        <small>Slovakija</small>
+      </button>
+      <button class="tab" data-league="kls" type="button">
+        <img class="league-logo" src="https://kls.rs/favicon.ico" alt="KLS"
+             onerror="this.style.visibility='hidden'" />
+        <span>KLS</span>
+        <small>Serbija</small>
+      </button>
+      <button class="tab" data-league="jpn" type="button">
+        <img class="league-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/B.League_logo_%282026%29.svg/250px-B.League_logo_%282026%29.svg.png" alt="B.Premier"
+             onerror="this.style.visibility='hidden'" />
+        <span>B.Premier</span>
+        <small>Japonija</small>
+      </button>
     </div>
 
     <div class="meta" id="meta"></div>
@@ -380,6 +434,51 @@
       winner: {
         averages: ["./data/isr/attendance_averages.json"],
         matches: ["./data/isr/matches.csv"]
+      },
+      cze: {
+        league: "Czech NBL",
+        averages: ["./data/cze/attendance_averages.json"],
+        matches: ["./data/cze/matches.csv"]
+      },
+      por: {
+        league: "LPB",
+        averages: ["./data/por/attendance_averages.json"],
+        matches: ["./data/por/matches.csv"]
+      },
+      swe: {
+        league: "Basketligan",
+        averages: ["./data/swe/attendance_averages.json"],
+        matches: ["./data/swe/matches.csv"]
+      },
+      den: {
+        league: "Basketligaen",
+        averages: ["./data/den/attendance_averages.json"],
+        matches: ["./data/den/matches.csv"]
+      },
+      rou: {
+        league: "LNBM",
+        averages: ["./data/rou/attendance_averages.json"],
+        matches: ["./data/rou/matches.csv"]
+      },
+      hrv: {
+        league: "Premijer liga",
+        averages: ["./data/hrv/attendance_averages.json"],
+        matches: ["./data/hrv/matches.csv"]
+      },
+      svk: {
+        league: "SBL",
+        averages: ["./data/svk/attendance_averages.json"],
+        matches: ["./data/svk/matches.csv"]
+      },
+      kls: {
+        league: "KLS",
+        averages: ["./data/kls/attendance_averages.json"],
+        matches: ["./data/kls/matches.csv"]
+      },
+      jpn: {
+        league: "B.Premier",
+        averages: ["./data/jpn/attendance_averages.json"],
+        matches: ["./data/jpn/matches.csv"]
       }
     };
 
@@ -579,7 +678,7 @@
       const paths = DATA_PATHS[code];
       try {
         await loadSharedLogos();
-        const avgRes = await fetchFirst(paths.averages, code);
+        const avgRes = await fetchFirst(paths.averages, paths.league || code);
         if (!avgRes) throw new Error("Nerastas attendance_averages.json šiai lygai");
         const data = await avgRes.json();
         clubs = data.clubs || [];

@@ -1,0 +1,539 @@
+{
+ "league": "KLS",
+ "season": "2026-27",
+ "updated": "2026-12-07T06:22:50+00:00",
+ "clubs": [
+  {
+   "club": "Bkk Radnicki",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 8000,
+   "weighted_capacity": 8000,
+   "filling_rate": 0.0163,
+   "arenas": [
+    {
+     "arena": "Košarkaška dvorana Aleksandar Nikolić",
+     "games": 5,
+     "capacity": 8000
+    }
+   ]
+  },
+  {
+   "club": "Borac Zemun",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2300,
+   "weighted_capacity": 2300,
+   "filling_rate": 0.1141,
+   "arenas": [
+    {
+     "arena": "SC Pinki Zemun",
+     "games": 4,
+     "capacity": 2300
+    }
+   ]
+  },
+  {
+   "club": "Cacak 94",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.2,
+   "arenas": [
+    {
+     "arena": "Hala Mladost Atenica",
+     "games": 4,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "Dynamic Balkan Bet",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 3000,
+   "weighted_capacity": 3000,
+   "filling_rate": 0.1469,
+   "arenas": [
+    {
+     "arena": "Arena KK FMP",
+     "games": 5,
+     "capacity": 3000
+    }
+   ]
+  },
+  {
+   "club": "Hercegovac Aling-Conel",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 900,
+   "weighted_capacity": 900,
+   "filling_rate": 0.5972,
+   "arenas": [
+    {
+     "arena": "Sportska hala Gajdobra",
+     "games": 4,
+     "capacity": 900
+    }
+   ]
+  },
+  {
+   "club": "Kolubara",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.2794,
+   "arenas": [
+    {
+     "arena": "SRC Kolubara",
+     "games": 4,
+     "capacity": 1700
+    }
+   ]
+  },
+  {
+   "club": "Metalac",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 2000,
+   "weighted_capacity": 2000,
+   "filling_rate": 0.15,
+   "arenas": [
+    {
+     "arena": "Sportski centar Mionica",
+     "games": 5,
+     "capacity": 2000
+    }
+   ]
+  },
+  {
+   "club": "Mladost Maxbet",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2300,
+   "weighted_capacity": 2300,
+   "filling_rate": 0.0772,
+   "arenas": [
+    {
+     "arena": "SC Pinki Zemun",
+     "games": 4,
+     "capacity": 2300
+    }
+   ]
+  },
+  {
+   "club": "Nis Maxbet",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.51,
+   "arenas": [
+    {
+     "arena": "Hala OŠ Dušan Radović",
+     "games": 5,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "Okk Beograd",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 700,
+   "weighted_capacity": 700,
+   "filling_rate": 0.25,
+   "arenas": [
+    {
+     "arena": "Dejan Milojević Training Center",
+     "games": 4,
+     "capacity": 700
+    }
+   ]
+  },
+  {
+   "club": "Sloboda",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 2200,
+   "weighted_capacity": 2251,
+   "filling_rate": 0.8414,
+   "arenas": [
+    {
+     "arena": "Hala Veliki park",
+     "games": 5,
+     "capacity": 2200
+    }
+   ]
+  },
+  {
+   "club": "Sloga",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 3331,
+   "weighted_capacity": 3331,
+   "filling_rate": 0.2702,
+   "arenas": [
+    {
+     "arena": "Nova hala sportova Kraljevo",
+     "games": 4,
+     "capacity": 3331
+    }
+   ]
+  },
+  {
+   "club": "Spd Radnicki",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 5320,
+   "weighted_capacity": 5320,
+   "filling_rate": 0.1316,
+   "arenas": [
+    {
+     "arena": "Hala Jezero",
+     "games": 5,
+     "capacity": 5320
+    }
+   ]
+  },
+  {
+   "club": "Tamis",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 961,
+   "weighted_capacity": 961,
+   "filling_rate": 0.1977,
+   "arenas": [
+    {
+     "arena": "Hala sportova Strelište",
+     "games": 5,
+     "capacity": 961
+    }
+   ]
+  },
+  {
+   "club": "Vojvodina Mts",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 500,
+   "weighted_capacity": 500,
+   "filling_rate": 0.78,
+   "arenas": [
+    {
+     "arena": "SPC Vojvodina",
+     "games": 5,
+     "capacity": 500
+    }
+   ]
+  },
+  {
+   "club": "Zlatibor Mozzart",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 712,
+   "weighted_capacity": 712,
+   "filling_rate": 0.6875,
+   "arenas": [
+    {
+     "arena": "Sportska hala Čajetina",
+     "games": 4,
+     "capacity": 712
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-05",
+ "games": {
+  "4": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
+  },
+  "6": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "2": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "3": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
+  },
+  "5": {
+   "arena": "Hala Jezero",
+   "capacity": 5320
+  },
+  "7": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
+  },
+  "8": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
+  },
+  "1": {
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
+  },
+  "12": {
+   "arena": "Sportska hala Čajetina",
+   "capacity": 712
+  },
+  "11": {
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
+  },
+  "15": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "13": {
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
+  },
+  "16": {
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
+  },
+  "10": {
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
+  },
+  "14": {
+   "arena": "SRC Kolubara",
+   "capacity": 1700
+  },
+  "9": {
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
+  },
+  "21": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "20": {
+   "arena": "Hala Jezero",
+   "capacity": 5320
+  },
+  "22": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
+  },
+  "17": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "18": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
+  },
+  "23": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
+  },
+  "24": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "19": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
+  },
+  "27": {
+   "arena": "Sportska hala Čajetina",
+   "capacity": 712
+  },
+  "32": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "25": {
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
+  },
+  "29": {
+   "arena": "SRC Kolubara",
+   "capacity": 1700
+  },
+  "26": {
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
+  },
+  "28": {
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
+  },
+  "30": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "31": {
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
+  },
+  "33": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
+  },
+  "37": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
+  },
+  "35": {
+   "arena": "Hala Jezero",
+   "capacity": 5320
+  },
+  "36": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "38": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
+  },
+  "40": {
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
+  },
+  "34": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
+  },
+  "39": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "47": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "45": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "46": {
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
+  },
+  "41": {
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
+  },
+  "43": {
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
+  },
+  "48": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
+  },
+  "42": {
+   "arena": "Sportska hala Čajetina",
+   "capacity": 712
+  },
+  "44": {
+   "arena": "SRC Kolubara",
+   "capacity": 1700
+  },
+  "51": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "49": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
+  },
+  "50": {
+   "arena": "Hala Jezero",
+   "capacity": 5320
+  },
+  "52": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
+  },
+  "54": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "55": {
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
+  },
+  "53": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
+  },
+  "56": {
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
+  },
+  "63": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
+  },
+  "59": {
+   "arena": "SRC Kolubara",
+   "capacity": 1700
+  },
+  "60": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "64": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
+  },
+  "57": {
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
+  },
+  "58": {
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
+  },
+  "61": {
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
+  },
+  "62": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "65": {
+   "arena": "Hala Jezero",
+   "capacity": 5320
+  },
+  "67": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
+  },
+  "71": {
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
+  },
+  "66": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "68": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
+  },
+  "69": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "70": {
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
+  },
+  "72": {
+   "arena": "Sportska hala Čajetina",
+   "capacity": 712
+  }
+ }
+}

@@ -62,6 +62,13 @@ def candidates(fs_name: str, clubs: list[str], alias: dict) -> list[str]:
     return out
 
 
+# Lygos, kurioms Flashscore arenos nenaudojamos: KLS atveju Flashscore rodo klubo „numatytąją“ salę,
+# o ne tikrą (pvz. BKK Radnički – „Hala SD Radnički“, nors kls.rs rašo apie Pionirą; KK Niš – Čair,
+# nors klubas žaidžia OŠ Dušan Radović salėje). Tokioms lygoms arena paliekama tuščia –
+# talpa ir žemėlapis tada ima klubo pagrindinę areną iš Arenas lapo.
+NO_FS_ARENA = {"kls"}
+
+
 def day_diff(a: str, b: str) -> int | None:
     try:
         return abs((datetime.strptime(a, "%Y-%m-%d") - datetime.strptime(b, "%Y-%m-%d")).days)
@@ -81,8 +88,6 @@ def main() -> int:
         return 2
     data_dir = Path(args.data_dir or DIRS[key])
     ctx = Ctx(NAMES[key], str(data_dir), args.season)
-    fs = [r for r in load_fs_matches(data_dir / "flashscore" / "matches.csv").values()
-          if r.get("season") == args.season and to_int(r.get("attendance"))]
     alias = load_alias_file(data_dir / "team_aliases.csv")
     clubs = sorted({(m.get("home") or "").strip() for m in ctx.matches.values()}
                    | {(m.get("away") or "").strip() for m in ctx.matches.values()} - {""})
@@ -91,15 +96,28 @@ def main() -> int:
         if c not in clubs:
             print(f"  ! team_aliases.csv: „{c}“ nėra tarp oficialių klubų", file=sys.stderr)
 
+    # trūksta lankomumo arba arenos (pvz. KLS oficiali svetainė arenos neskelbia) – pildoma tik tai, ko nėra
+    use_arena = key not in NO_FS_ARENA
+    cleared = 0
+    if not use_arena:      # anksčiau iš Flashscore įrašytos arenos išvalomos (oficialus šaltinis arenų neskelbia)
+        for m in ctx.matches.values():
+            if (m.get("arena") or "").strip():
+                m["arena"] = ""
+                cleared += 1
+        if cleared:
+            print(f"  arenos išvalytos ({cleared}): Flashscore arenos šiai lygai nenaudojamos")
     missing = [(mid, m) for mid, m in ctx.matches.items()
-               if m.get("season") == args.season and not to_int(m.get("attendance"))
-               and (m.get("date") or "") and m["date"] <= today()]
-    print(f"=== {NAMES[key]}: oficialiame faile sužaistų rungtynių be lankomumo {len(missing)}; "
-          f"Flashscore su lankomumu {len(fs)}")
+               if m.get("season") == args.season and (m.get("date") or "") and m["date"] <= today()
+               and (not to_int(m.get("attendance")) or (use_arena and not (m.get("arena") or "").strip()))]
+    fs_all = [r for r in load_fs_matches(data_dir / "flashscore" / "matches.csv").values()
+              if r.get("season") == args.season and (to_int(r.get("attendance")) or (r.get("arena") or "").strip())]
+    print(f"=== {NAMES[key]}: oficialiame faile sužaistų rungtynių be lankomumo ar arenos {len(missing)}; "
+          f"Flashscore eilučių {len(fs_all)}")
 
-    filled, unmatched, ambiguous = 0, set(), 0
+    filled, filled_arena, unmatched, ambiguous = 0, 0, set(), 0
     for mid, m in missing:
-        near = [r for r in fs if (lambda d: d is not None and d <= 1)(day_diff(r.get("date", ""), m["date"]))]
+        need_att = not to_int(m.get("attendance"))
+        near = [r for r in fs_all if (lambda d: d is not None and d <= 1)(day_diff(r.get("date", ""), m["date"]))]
         hits, partial = [], []
         for r in near:
             url = r.get("source_url", "")
@@ -111,10 +129,14 @@ def main() -> int:
                 partial.append((r, ch, ca))
         if len(hits) == 1:
             r = hits[0]
-            m["attendance"] = str(to_int(r["attendance"]))
-            m["source_url"] = r.get("source_url") or m.get("source_url", "")
-            filled += 1
-            print(f"  + {m['date']} {m['home']} – {m['away']}: {m['attendance']} (Flashscore)")
+            if need_att and to_int(r.get("attendance")):
+                m["attendance"] = str(to_int(r["attendance"]))
+                m["source_url"] = r.get("source_url") or m.get("source_url", "")
+                filled += 1
+                print(f"  + {m['date']} {m['home']} – {m['away']}: {m['attendance']} (Flashscore)")
+            if use_arena and not (m.get("arena") or "").strip() and (r.get("arena") or "").strip():
+                m["arena"] = r["arena"].strip()
+                filled_arena += 1
         elif len(hits) > 1:
             ambiguous += 1
             print(f"  ? {m['date']} {m['home']} – {m['away']}: Flashscore rado {len(hits)} tinkamų eilučių – praleista")
@@ -127,9 +149,9 @@ def main() -> int:
     if unmatched:
         print("Neatpažinti Flashscore klubai (jei tai oficialaus klubo kitas pavadinimas – įrašykite į "
               f"{data_dir}/team_aliases.csv): " + "; ".join(sorted(unmatched)))
-    print(f"--- užpildyta iš Flashscore: {filled}; dviprasmiškų: {ambiguous}")
+    print(f"--- užpildyta iš Flashscore: lankomumas {filled}, arena {filled_arena}; dviprasmiškų: {ambiguous}")
 
-    if filled:
+    if filled or filled_arena or cleared:
         save_matches(ctx.path, ctx.matches)
         rows, unresolved = compute_averages(ctx.matches, ctx.season, ctx.league)
         write_outputs(ctx.dir, rows, unresolved, ctx.season, ctx.league)

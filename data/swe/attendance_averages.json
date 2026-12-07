@@ -1,0 +1,183 @@
+{
+  "league": "Basketligan",
+  "season": "2026-27",
+  "updated": "2026-12-07T07:11:54+00:00",
+  "clubs": [
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "BC Luleå",
+      "home_games_counted": 7,
+      "average": 1865,
+      "total": 13056,
+      "max": 2301,
+      "min": 1429,
+      "arenas": [
+        {
+          "arena": "Luleå Energi Arena",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Norrköping Dolphins",
+      "home_games_counted": 7,
+      "average": 1838,
+      "total": 12866,
+      "max": 2354,
+      "min": 1230,
+      "arenas": [
+        {
+          "arena": "Stadium Arena",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Jämtland Basket",
+      "home_games_counted": 7,
+      "average": 1283,
+      "total": 8982,
+      "max": 1407,
+      "min": 1137,
+      "arenas": [
+        {
+          "arena": "Östersunds Sporthall",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Borås Basket",
+      "home_games_counted": 7,
+      "average": 1262,
+      "total": 8834,
+      "max": 1579,
+      "min": 1016,
+      "arenas": [
+        {
+          "arena": "Boråshallen",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Nässjö Basket",
+      "home_games_counted": 7,
+      "average": 791,
+      "total": 5536,
+      "max": 983,
+      "min": 423,
+      "arenas": [
+        {
+          "arena": "Sporthallen",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Köping Stars",
+      "home_games_counted": 6,
+      "average": 777,
+      "total": 4661,
+      "max": 1113,
+      "min": 599,
+      "arenas": [
+        {
+          "arena": "Köpings Bad & Sport",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Södertälje BBK",
+      "home_games_counted": 8,
+      "average": 774,
+      "total": 6191,
+      "max": 1235,
+      "min": 523,
+      "arenas": [
+        {
+          "arena": "Täljehallen",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Umeå Basket",
+      "home_games_counted": 5,
+      "average": 707,
+      "total": 3534,
+      "max": 907,
+      "min": 585,
+      "arenas": [
+        {
+          "arena": "Umeå Energi Arena",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Sloga Uppsala Basket",
+      "home_games_counted": 6,
+      "average": 644,
+      "total": 3866,
+      "max": 1642,
+      "min": 235,
+      "arenas": [
+        {
+          "arena": "Fyrishov",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Uppsala Basket",
+      "home_games_counted": 7,
+      "average": 633,
+      "total": 4428,
+      "max": 904,
+      "min": 356,
+      "arenas": [
+        {
+          "arena": "Fyrishov",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Högsbo Lions",
+      "home_games_counted": 8,
+      "average": 591,
+      "total": 4731,
+      "max": 1012,
+      "min": 207,
+      "arenas": [
+        {
+          "arena": "Gothia Arena",
+          "games": 8
+        }
+      ]
+    }
+  ]
+}

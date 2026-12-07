@@ -54,11 +54,22 @@ LEAGUES = {
     "aba":  ("ABA",              "basketball/europe/admiralbet-aba-league",   "data/aba/flashscore"),
     "ita":  ("LBA",              "basketball/italy/lega-a",                   "data/ita/flashscore"),
     "isr":  ("Winner League",    "basketball/israel/super-league",            "data/isr/flashscore"),
+    # Naujos lygos: oficialios svetainės (official_attendance.py) + Flashscore atsarginis šaltinis (arena – iš „VENUE“)
+    "cze":  ("Czech NBL",        "basketball/czech-republic/nbl",             "data/cze/flashscore"),
+    "por":  ("LPB",              "basketball/portugal/lpb",                   "data/por/flashscore"),
+    "swe":  ("Basketligan",      "basketball/sweden/basketligan",             "data/swe/flashscore"),
+    "den":  ("Basketligaen",     "basketball/denmark/basketligaen",           "data/den/flashscore"),
+    "rou":  ("LNBM",             "basketball/romania/divizia-a",              "data/rou/flashscore"),
+    "hrv":  ("Premijer liga",    "basketball/croatia/premijer-liga",          "data/hrv/flashscore"),
+    "svk":  ("SBL",              "basketball/slovakia/extraliga",             "data/svk/flashscore"),
+    # KLS: oficiali svetainė arenos neskelbia – arena (ir trūkstamas lankomumas) iš Flashscore „VENUE“
+    "kls":  ("KLS",              "basketball/serbia/first-league",            "data/kls/flashscore"),
+    "jpn":  ("B.Premier",        "basketball/japan/b-league-premier",         "data/jpn/flashscore"),
 }
 
 MATCH_FIELDS = [
     "league", "season", "match_id", "date", "home", "away",
-    "attendance", "source_url", "checked_at", "attempts",
+    "attendance", "source_url", "checked_at", "attempts", "arena",
 ]
 
 # Jei rungtynėse lankomumo nėra, bandome dar kelis kartus (Flashscore kartais
@@ -131,6 +142,15 @@ def parse_attendance(text: str) -> int | None:
         return None
     n = int(digits)
     return n if 50 < n < 30000 else None
+
+
+def parse_venue(text: str) -> str:
+    """„VENUE:\nGapa Arena\n (Hradec Kralove)“ -> „Gapa Arena“ (miestas skliaustuose atmetamas)."""
+    m = re.search(r"VENUE:\s*([^\n]+)", text, re.I)
+    if not m:
+        return ""
+    v = re.sub(r"\s*\([^)]*\)\s*$", "", m.group(1)).strip()
+    return "" if v.lower() in ("", "-", "unknown", "tba") else v
 
 
 def parse_date(text: str) -> str:
@@ -312,6 +332,7 @@ def scrape_match(page, url: str, save_html: Path | None = None) -> dict | None:
             (save_html / f"{match_id_of(url)}.html").write_text(page.content(), encoding="utf-8")
 
         att = parse_attendance(text)
+        arena = parse_venue(text)
         date = parse_date(text)
         home, away = extract_teams_from_title(title)
         if not home or not away or re.search(r"\d", home) or re.search(r"\d", away):
@@ -334,6 +355,7 @@ def scrape_match(page, url: str, save_html: Path | None = None) -> dict | None:
             "home": clean_team_name(home),
             "away": clean_team_name(away),
             "attendance": att,
+            "arena": arena,
             "source_url": url.split("?")[0] + (f"?mid={mid}" if has_mid else ""),
         }
     except PlaywrightTimeout:
@@ -407,6 +429,7 @@ def run_league(key: str, args) -> int:
                     "home": info["home"] or prev.get("home", ""),
                     "away": info["away"] or prev.get("away", ""),
                     "attendance": info["attendance"] if info["attendance"] is not None else prev.get("attendance", ""),
+                    "arena": info.get("arena") or prev.get("arena", ""),
                     "source_url": info["source_url"],
                     "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                     "attempts": str(int(prev.get("attempts") or 0) + 1),
@@ -469,13 +492,16 @@ def main():
                     help="nerašyti vidurkių failų (atsarginiam šaltiniui pakanka matches.csv)")
     ap.add_argument("--missing-check", metavar="DIR", default=None,
                     help="išeiti su kodu 0, jei DIR/matches.csv yra sužaistų rungtynių be lankomumo, kitaip 3 (nieko nerenkama)")
+    ap.add_argument("--need-arena", action="store_true",
+                    help="su --missing-check: skaičiuoti ir rungtynes be arenos (lygoms, kurių oficiali svetainė arenos neskelbia)")
     args = ap.parse_args()
     OVERRIDE["recheck_days"] = args.recheck_days
     if args.missing_check:
         rows = load_matches(Path(args.missing_check) / "matches.csv")
         today_s = datetime.now(timezone.utc).date().isoformat()
         miss = [m for m in rows.values() if (m.get("date") or "") <= today_s and (m.get("date") or "")
-                and not str(m.get("attendance") or "").strip()]
+                and (not str(m.get("attendance") or "").strip()
+                     or (args.need_arena and not str(m.get("arena") or "").strip()))]
         print(f"Sužaistų rungtynių be lankomumo: {len(miss)}")
         return 0 if miss else 3
 

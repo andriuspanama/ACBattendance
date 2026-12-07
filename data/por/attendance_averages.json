@@ -1,0 +1,203 @@
+{
+  "league": "LPB",
+  "season": "2026-27",
+  "updated": "2026-12-07T07:11:44+00:00",
+  "clubs": [
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Ovarense GAVEX",
+      "home_games_counted": 2,
+      "average": 1390,
+      "total": 2780,
+      "max": 1747,
+      "min": 1033,
+      "arenas": [
+        {
+          "arena": "Arena de Ovar",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "FC Porto",
+      "home_games_counted": 4,
+      "average": 1006,
+      "total": 4022,
+      "max": 1680,
+      "min": 694,
+      "arenas": [
+        {
+          "arena": "Pavilhão Dragão Arena",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "SL Benfica",
+      "home_games_counted": 5,
+      "average": 659,
+      "total": 3293,
+      "max": 1122,
+      "min": 449,
+      "arenas": [
+        {
+          "arena": "Pavilhão Fidelidade",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "UD Oliveirense",
+      "home_games_counted": 3,
+      "average": 618,
+      "total": 1855,
+      "max": 783,
+      "min": 367,
+      "arenas": [
+        {
+          "arena": "Simoldes Arena",
+          "games": 3
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Esgueira Aveiro OLI",
+      "home_games_counted": 4,
+      "average": 562,
+      "total": 2250,
+      "max": 812,
+      "min": 328,
+      "arenas": [
+        {
+          "arena": "Pavilhão OLI",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "CD Póvoa ESC Online",
+      "home_games_counted": 4,
+      "average": 540,
+      "total": 2158,
+      "max": 598,
+      "min": 440,
+      "arenas": [
+        {
+          "arena": "Pavilhão do Clube Desportivo Póvoa",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Queluz | O Nosso Prego",
+      "home_games_counted": 4,
+      "average": 524,
+      "total": 2098,
+      "max": 773,
+      "min": 252,
+      "arenas": [
+        {
+          "arena": "Pavilhão Henrique Miranda",
+          "games": 3
+        },
+        {
+          "arena": "Pavilhão Desportivo dos Lombos",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Sporting CP",
+      "home_games_counted": 6,
+      "average": 376,
+      "total": 2255,
+      "max": 550,
+      "min": 266,
+      "arenas": [
+        {
+          "arena": "Pavilhão João Rocha",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "SC Braga",
+      "home_games_counted": 5,
+      "average": 328,
+      "total": 1641,
+      "max": 383,
+      "min": 271,
+      "arenas": [
+        {
+          "arena": "AMCO Arena",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Portimonense SC",
+      "home_games_counted": 5,
+      "average": 254,
+      "total": 1268,
+      "max": 398,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "Pavilhão Desportivo da Boavista",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Vitória SC",
+      "home_games_counted": 5,
+      "average": 218,
+      "total": 1088,
+      "max": 310,
+      "min": 181,
+      "arenas": [
+        {
+          "arena": "Pavilhão Unidade Vimaranense",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "CAB Madeira",
+      "home_games_counted": 3,
+      "average": 194,
+      "total": 583,
+      "max": 231,
+      "min": 168,
+      "arenas": [
+        {
+          "arena": "Pavilhão Clube Amigos do Basquete",
+          "games": 3
+        }
+      ]
+    }
+  ]
+}

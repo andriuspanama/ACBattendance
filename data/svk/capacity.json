@@ -1,0 +1,408 @@
+{
+ "league": "SBL",
+ "season": "2026-27",
+ "updated": "2026-12-07T05:43:20+00:00",
+ "clubs": [
+  {
+   "club": "BC Komárno",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1475,
+   "weighted_capacity": 1475,
+   "filling_rate": 0.2508,
+   "arenas": [
+    {
+     "arena": "Mestská športová hala Komárno",
+     "games": 5,
+     "capacity": 1475
+    }
+   ]
+  },
+  {
+   "club": "BC Prievidza",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 3400,
+   "weighted_capacity": 3400,
+   "filling_rate": 0.5021,
+   "arenas": [
+    {
+     "arena": "Niké Aréna",
+     "games": 5,
+     "capacity": 3400
+    }
+   ]
+  },
+  {
+   "club": "BC SLOVAN Bratislava",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 3200,
+   "weighted_capacity": 3200,
+   "filling_rate": 0.2724,
+   "arenas": [
+    {
+     "arena": "GOPASS Arena",
+     "games": 7,
+     "capacity": 3200
+    }
+   ]
+  },
+  {
+   "club": "BKM Lučenec",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 900,
+   "weighted_capacity": 902,
+   "filling_rate": 0.9335,
+   "arenas": [
+    {
+     "arena": "Športová hala ARÉNA",
+     "games": 5,
+     "capacity": 900
+    }
+   ]
+  },
+  {
+   "club": "Inter Basket",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 250,
+   "weighted_capacity": 250,
+   "filling_rate": 1.0,
+   "arenas": [
+    {
+     "arena": "Športová hala Vietnamská Bratislava",
+     "games": 5,
+     "capacity": 250
+    }
+   ]
+  },
+  {
+   "club": "Iskra Svit",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 700,
+   "weighted_capacity": 700,
+   "filling_rate": 0.731,
+   "arenas": [
+    {
+     "arena": "Iskra Arena",
+     "games": 6,
+     "capacity": 700
+    }
+   ]
+  },
+  {
+   "club": "Košice Wolves",
+   "home_games_counted": 2,
+   "games_with_capacity": 2,
+   "capacity": 850,
+   "weighted_capacity": 850,
+   "filling_rate": 0.4706,
+   "arenas": [
+    {
+     "arena": "Stará jazdiareň Košice",
+     "games": 2,
+     "capacity": 850
+    }
+   ]
+  },
+  {
+   "club": "MBK Baník Handlová",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.3994,
+   "arenas": [
+    {
+     "arena": "Športová hala Handlová",
+     "games": 4,
+     "capacity": 1200
+    }
+   ]
+  },
+  {
+   "club": "Nitra Blue Wings",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 2000,
+   "weighted_capacity": 2000,
+   "filling_rate": 0.1578,
+   "arenas": [
+    {
+     "arena": "Mestská športová hala Nitra",
+     "games": 6,
+     "capacity": 2000
+    }
+   ]
+  },
+  {
+   "club": "Patrioti Levice",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 2250,
+   "weighted_capacity": 2250,
+   "filling_rate": 0.45,
+   "arenas": [
+    {
+     "arena": "Športová hala Levice",
+     "games": 6,
+     "capacity": 2250
+    }
+   ]
+  },
+  {
+   "club": "Spišskí Rytieri",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1160,
+   "weighted_capacity": 1160,
+   "filling_rate": 0.5409,
+   "arenas": [
+    {
+     "arena": "Mestská športová hala Spišská Nová Ves",
+     "games": 4,
+     "capacity": 1160
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-05",
+ "games": {
+  "134450": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
+  },
+  "134448": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134451": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "capacity": 1160
+  },
+  "134452": {
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
+  },
+  "134449": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
+  },
+  "134454": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134455": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "capacity": 1160
+  },
+  "134456": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134457": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134458": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
+  },
+  "134460": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134461": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134463": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
+  },
+  "134464": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134462": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134466": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
+  },
+  "134468": {
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
+  },
+  "134469": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134492": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
+  },
+  "134475": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134473": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
+  },
+  "134476": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
+  },
+  "134472": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134474": {
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
+  },
+  "134478": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134479": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
+  },
+  "134480": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134481": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
+  },
+  "134482": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
+  },
+  "134506": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134487": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134484": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
+  },
+  "134485": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134486": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "capacity": 1160
+  },
+  "134488": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134491": {
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
+  },
+  "134490": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134493": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134494": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
+  },
+  "134564": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
+  },
+  "134497": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134496": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
+  },
+  "134498": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134499": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
+  },
+  "134500": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "capacity": 1160
+  },
+  "134530": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134503": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
+  },
+  "134504": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134505": {
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
+  },
+  "134502": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134467": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134516": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134470": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
+  },
+  "134511": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
+  },
+  "134508": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "134509": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134510": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134512": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  }
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "league": "LPB",
+ "season": "2026-27",
+ "updated": "2026-12-07T05:43:20+00:00",
+ "clubs": [
+  {
+   "club": "CAB Madeira",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 680,
+   "weighted_capacity": 680,
+   "filling_rate": 0.2858,
+   "arenas": [
+    {
+     "arena": "Pavilhão do CAB",
+     "games": 3,
+     "capacity": 680
+    }
+   ]
+  },
+  {
+   "club": "CD Póvoa ESC Online",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 600,
+   "weighted_capacity": 600,
+   "filling_rate": 0.8992,
+   "arenas": [
+    {
+     "arena": "Pavilhão Fernando Linhares de Castro",
+     "games": 4,
+     "capacity": 600
+    }
+   ]
+  },
+  {
+   "club": "Esgueira Aveiro OLI",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 500,
+   "weighted_capacity": 622,
+   "filling_rate": 0.9047,
+   "arenas": [
+    {
+     "arena": "Pavilhão Clube do Povo de Esgueira",
+     "games": 4,
+     "capacity": 500
+    }
+   ]
+  },
+  {
+   "club": "FC Porto",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2179,
+   "weighted_capacity": 2179,
+   "filling_rate": 0.4615,
+   "arenas": [
+    {
+     "arena": "Dragão Arena",
+     "games": 4,
+     "capacity": 2179
+    }
+   ]
+  },
+  {
+   "club": "Ovarense GAVEX",
+   "home_games_counted": 2,
+   "games_with_capacity": 2,
+   "capacity": 3000,
+   "weighted_capacity": 3000,
+   "filling_rate": 0.4633,
+   "arenas": [
+    {
+     "arena": "Arena de Ovar",
+     "games": 2,
+     "capacity": 3000
+    }
+   ]
+  },
+  {
+   "club": "Portimonense SC",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 450,
+   "weighted_capacity": 450,
+   "filling_rate": 0.5636,
+   "arenas": [
+    {
+     "arena": "Pavilhão Desportivo da Boavista",
+     "games": 5,
+     "capacity": 450
+    }
+   ]
+  },
+  {
+   "club": "Queluz | O Nosso Prego",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1060,
+   "weighted_capacity": 858,
+   "filling_rate": 0.6113,
+   "arenas": [
+    {
+     "arena": "Pavilhão Henrique Miranda",
+     "games": 3,
+     "capacity": 1060
+    },
+    {
+     "arena": "Pavilhão Desportivo dos Lombos",
+     "games": 1,
+     "capacity": 252
+    }
+   ]
+  },
+  {
+   "club": "SC Braga",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.2735,
+   "arenas": [
+    {
+     "arena": "AMCO Arena",
+     "games": 5,
+     "capacity": 1200
+    }
+   ]
+  },
+  {
+   "club": "SL Benfica",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 2456,
+   "weighted_capacity": 2456,
+   "filling_rate": 0.2682,
+   "arenas": [
+    {
+     "arena": "Pavilhão Fidelidade",
+     "games": 5,
+     "capacity": 2456
+    }
+   ]
+  },
+  {
+   "club": "Sporting CP",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 3001,
+   "weighted_capacity": 3001,
+   "filling_rate": 0.1252,
+   "arenas": [
+    {
+     "arena": "Pavilhão João Rocha",
+     "games": 6,
+     "capacity": 3001
+    }
+   ]
+  },
+  {
+   "club": "UD Oliveirense",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 4000,
+   "weighted_capacity": 4000,
+   "filling_rate": 0.1546,
+   "arenas": [
+    {
+     "arena": "Pavilhão Dr. Salvador Machado",
+     "games": 3,
+     "capacity": 4000
+    }
+   ]
+  },
+  {
+   "club": "Vitória SC",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 2500,
+   "weighted_capacity": 2500,
+   "filling_rate": 0.087,
+   "arenas": [
+    {
+     "arena": "Pavilhão Desportivo Unidade Vimaranense",
+     "games": 5,
+     "capacity": 2500
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-05",
+ "games": {
+  "414089": {
+   "arena": "Pavilhão Henrique Miranda",
+   "capacity": 1060
+  },
+  "414085": {
+   "arena": "Arena de Ovar",
+   "capacity": 3000
+  },
+  "414086": {
+   "arena": "Pavilhão do CAB",
+   "capacity": 680
+  },
+  "414087": {
+   "arena": "Pavilhão Clube do Povo de Esgueira",
+   "capacity": 500
+  },
+  "414088": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414090": {
+   "arena": "Pavilhão Desportivo da Boavista",
+   "capacity": 450
+  },
+  "414092": {
+   "arena": "Pavilhão Desportivo Unidade Vimaranense",
+   "capacity": 2500
+  },
+  "414093": {
+   "arena": "Pavilhão Fernando Linhares de Castro",
+   "capacity": 600
+  },
+  "414094": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414091": {
+   "arena": "AMCO Arena",
+   "capacity": 1200
+  },
+  "414095": {
+   "arena": "Dragão Arena",
+   "capacity": 2179
+  },
+  "414100": {
+   "arena": "Pavilhão Clube do Povo de Esgueira",
+   "capacity": 500
+  },
+  "414098": {
+   "arena": "Arena de Ovar",
+   "capacity": 3000
+  },
+  "414099": {
+   "arena": "Pavilhão do CAB",
+   "capacity": 680
+  },
+  "414101": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414102": {
+   "arena": "Pavilhão Desportivo da Boavista",
+   "capacity": 450
+  },
+  "414097": {
+   "arena": "AMCO Arena",
+   "capacity": 1200
+  },
+  "414103": {
+   "arena": "Pavilhão Desportivo Unidade Vimaranense",
+   "capacity": 2500
+  },
+  "414105": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414107": {
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
+  },
+  "414108": {
+   "arena": "Pavilhão Henrique Miranda",
+   "capacity": 1060
+  },
+  "414104": {
+   "arena": "Pavilhão Fernando Linhares de Castro",
+   "capacity": 600
+  },
+  "414106": {
+   "arena": "Dragão Arena",
+   "capacity": 2179
+  },
+  "414111": {
+   "arena": "Arena de Ovar",
+   "capacity": 3000
+  },
+  "414112": {
+   "arena": "Pavilhão do CAB",
+   "capacity": 680
+  },
+  "414113": {
+   "arena": "Pavilhão Clube do Povo de Esgueira",
+   "capacity": 500
+  },
+  "414114": {
+   "arena": "Pavilhão Desportivo da Boavista",
+   "capacity": 450
+  },
+  "414109": {
+   "arena": "Pavilhão Desportivo Unidade Vimaranense",
+   "capacity": 2500
+  },
+  "414110": {
+   "arena": "AMCO Arena",
+   "capacity": 1200
+  },
+  "414115": {
+   "arena": "Pavilhão Fernando Linhares de Castro",
+   "capacity": 600
+  },
+  "414116": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414118": {
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
+  },
+  "414119": {
+   "arena": "Pavilhão Henrique Miranda",
+   "capacity": 1060
+  },
+  "414120": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414117": {
+   "arena": "Dragão Arena",
+   "capacity": 2179
+  },
+  "414122": {
+   "arena": "Pavilhão Desportivo Unidade Vimaranense",
+   "capacity": 2500
+  },
+  "414121": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414123": {
+   "arena": "AMCO Arena",
+   "capacity": 1200
+  },
+  "414124": {
+   "arena": "Arena de Ovar",
+   "capacity": 3000
+  },
+  "414125": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414126": {
+   "arena": "Pavilhão Desportivo da Boavista",
+   "capacity": 450
+  },
+  "414127": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414129": {
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
+  },
+  "414130": {
+   "arena": "Pavilhão Desportivo dos Lombos",
+   "capacity": 252
+  },
+  "414132": {
+   "arena": "Pavilhão Clube do Povo de Esgueira",
+   "capacity": 500
+  },
+  "414128": {
+   "arena": "Dragão Arena",
+   "capacity": 2179
+  },
+  "414131": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414133": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414134": {
+   "arena": "Pavilhão Fernando Linhares de Castro",
+   "capacity": 600
+  },
+  "414135": {
+   "arena": "Pavilhão Desportivo Unidade Vimaranense",
+   "capacity": 2500
+  },
+  "414136": {
+   "arena": "AMCO Arena",
+   "capacity": 1200
+  },
+  "414137": {
+   "arena": "Arena de Ovar",
+   "capacity": 3000
+  },
+  "414138": {
+   "arena": "Pavilhão Desportivo da Boavista",
+   "capacity": 450
+  }
+ }
+}

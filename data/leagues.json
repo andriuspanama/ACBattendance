@@ -84,6 +84,69 @@
    "season": "2026-27",
    "clubs": 14,
    "capacity": true
+  },
+  {
+   "dir": "data/cze",
+   "league": "Czech NBL",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/den",
+   "league": "Basketligaen",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/hrv",
+   "league": "Premijer liga",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/jpn",
+   "league": "B.Premier",
+   "season": "2026-27",
+   "clubs": 26,
+   "capacity": true
+  },
+  {
+   "dir": "data/kls",
+   "league": "KLS",
+   "season": "2026-27",
+   "clubs": 16,
+   "capacity": true
+  },
+  {
+   "dir": "data/por",
+   "league": "LPB",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/rou",
+   "league": "LNBM",
+   "season": "2026-27",
+   "clubs": 14,
+   "capacity": true
+  },
+  {
+   "dir": "data/svk",
+   "league": "SBL",
+   "season": "2026-27",
+   "clubs": 11,
+   "capacity": true
+  },
+  {
+   "dir": "data/swe",
+   "league": "Basketligan",
+   "season": "2026-27",
+   "clubs": 11,
+   "capacity": true
   }
  ]
 }

@@ -1,0 +1,476 @@
+{
+ "league": "Basketligan",
+ "season": "2026-27",
+ "updated": "2026-12-07T01:02:22+00:00",
+ "clubs": [
+  {
+   "club": "BC Luleå",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 2700,
+   "weighted_capacity": 2700,
+   "filling_rate": 0.6908,
+   "arenas": [
+    {
+     "arena": "Luleå Energi Arena",
+     "games": 7,
+     "capacity": 2700
+    }
+   ]
+  },
+  {
+   "club": "Borås Basket",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 3000,
+   "weighted_capacity": 3000,
+   "filling_rate": 0.4207,
+   "arenas": [
+    {
+     "arena": "Boråshallen",
+     "games": 7,
+     "capacity": 3000
+    }
+   ]
+  },
+  {
+   "club": "Högsbo Lions",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 1000,
+   "weighted_capacity": 1002,
+   "filling_rate": 0.5905,
+   "arenas": [
+    {
+     "arena": "Gothia Arena",
+     "games": 8,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "Jämtland Basket",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.7548,
+   "arenas": [
+    {
+     "arena": "Östersunds Sporthall",
+     "games": 7,
+     "capacity": 1700
+    }
+   ]
+  },
+  {
+   "club": "Köping Stars",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 1400,
+   "weighted_capacity": 1400,
+   "filling_rate": 0.5549,
+   "arenas": [
+    {
+     "arena": "Köpings Bad & Sport",
+     "games": 6,
+     "capacity": 1400
+    }
+   ]
+  },
+  {
+   "club": "Norrköping Dolphins",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 3500,
+   "weighted_capacity": 3500,
+   "filling_rate": 0.5251,
+   "arenas": [
+    {
+     "arena": "Stadium Arena Norrköping",
+     "games": 7,
+     "capacity": 3500
+    }
+   ]
+  },
+  {
+   "club": "Nässjö Basket",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.659,
+   "arenas": [
+    {
+     "arena": "Nässjö Sporthall",
+     "games": 7,
+     "capacity": 1200
+    }
+   ]
+  },
+  {
+   "club": "Sloga Uppsala Basket",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 2200,
+   "weighted_capacity": 2200,
+   "filling_rate": 0.2929,
+   "arenas": [
+    {
+     "arena": "Fyrishov",
+     "games": 6,
+     "capacity": 2200
+    }
+   ]
+  },
+  {
+   "club": "Södertälje BBK",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 2100,
+   "weighted_capacity": 2100,
+   "filling_rate": 0.3685,
+   "arenas": [
+    {
+     "arena": "Täljehallen",
+     "games": 8,
+     "capacity": 2100
+    }
+   ]
+  },
+  {
+   "club": "Umeå Basket",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.4158,
+   "arenas": [
+    {
+     "arena": "Umeå Energi Arena",
+     "games": 5,
+     "capacity": 1700
+    }
+   ]
+  },
+  {
+   "club": "Uppsala Basket",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 2200,
+   "weighted_capacity": 2200,
+   "filling_rate": 0.2875,
+   "arenas": [
+    {
+     "arena": "Fyrishov",
+     "games": 7,
+     "capacity": 2200
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-05",
+ "games": {
+  "fv94i5i60o": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "guzp07qy1l": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "gw9c7c5nxf": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "lf87fh1p6h": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "niue4l1qoc": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "eih4q9g8ub": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "f94w8n2s06": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
+  },
+  "jeo2ayo4mz": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "o988wot30k": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "trgyd7q288": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "i1bc69c9v1": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "sj8fjpxaau": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "yi15k9mz8i": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "gpxhwd2v5w": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "fifcer2rc3": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
+  },
+  "mcozovl8fk": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "vobc03g4zr": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "w2gwy67wa3": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "ypdhvkrmz9": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "i2nr47l3fh": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "l1otdacedy": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "u8eoyd4s18": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "wgvj8b009r": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "wmfzv6gur4": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "or4gv5trh1": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "skwnzabr1j": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "yj8b2en96j": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "z3wgafan61": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "rmrlv8y8w1": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "c95mrrs82i": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "obdd3ru08z": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "v24opyuwfc": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "vmcgt6byyu": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "zu9bo8c477": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "zykq1d4bsv": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "wptda6f33x": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "go69aptt3l": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "il9t2qwy2y": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "rurvbtapto": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
+  },
+  "vi0zdw189r": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "fqke4s1gfd": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "zvnf1ycar3": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "l0bardk38x": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "e10v9w1nyt": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "qtdn5v1fod": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "d1k63zadwg": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
+  },
+  "e70y6u6l4b": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "eo9w28xt0n": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "rivtv8r3bo": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "y3i2yq8hxx": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "ug5oxyijqt": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "avsxcu5rb4": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "olyah7841e": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "yeq4rphn0k": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "fii40qx1ro": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "p3ufgro3ul": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "rz3mhm35do": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "woz9clvwuu": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "zj6z42dozc": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "i721e5rv1w": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "o59jnugl73": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "oao46iths2": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "s21gc6gv55": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "skixb7of72": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
+  },
+  "ia93f3r83m": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "a181q6t6rj": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "ixsn4x4b6g": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "dlm8t1hu4u": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "s3iysi6gri": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "p2iqtsx9by": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "bilbg68l50": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "c2un6kkv5p": {
+   "arena": "Boråshallen",
+   "capacity": 3000
+  },
+  "jiitw0jskl": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "lj4loc8c6q": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "urk3r0inb0": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  }
+ }
+}

@@ -132,6 +132,9 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
     except Exception:  # noqa: BLE001
         names = {}
     out_clubs, out_leagues, unmatched = [], {}, []
+    # ABA klubai, žaidžiantys ir nacionalinėje lygoje (pvz. U-BT Cluj – LNBM): jų indeksai skaičiuojami tik pagal ABA,
+    # nacionalinės lygos lankomumas į tos lygos bazę ir indeksus neįtraukiamas
+    aba_names = {nz(x) for k, v in names.get("ABA", {}).items() for x in (k, v)}
     for d in league_dirs(root):
         ddir = Path(root) / d
         try:
@@ -173,6 +176,9 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
                    "home_games": g, "reported_games": len(rep),
                    "average": round(sum(rep) / len(rep)) if rep else None}
             rec["eligible"] = bool(p and rep and len(rep) >= 0.5 * g)
+            if league != "ABA" and (nz(sheet) in aba_names or nz(t) in aba_names):
+                rec["eligible"] = False
+                rec["note"] = "ABA club – its indexes use ABA attendance"
             if not p:
                 unmatched.append({"league": league, "club": t, "sheet_name": sheet})
             cp = caps.get(t) or {}
@@ -212,7 +218,7 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
         # --- indeksai ---
         for c in clubs:
             if not c["eligible"]:
-                c["note"] = ("no population in Populations tab" if c["population"] is None else
+                c["note"] = c.get("note") or ("no population in Populations tab" if c["population"] is None else
                              "no published attendance yet" if not c["reported_games"] else
                              "attendance published for under 50% of home games")
                 out_clubs.append(c)

@@ -1,0 +1,566 @@
+{
+ "league": "Czech NBL",
+ "season": "2026-27",
+ "updated": "2026-12-07T05:43:20+00:00",
+ "clubs": [
+  {
+   "club": "BK ARMEX ENERGY Děčín",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.8774,
+   "arenas": [
+    {
+     "arena": "ARMEX ENERGY Sportcentrum",
+     "games": 7,
+     "capacity": 1200
+    }
+   ]
+  },
+  {
+   "club": "BK GAPA Hradec Králové",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 600,
+   "weighted_capacity": 600,
+   "filling_rate": 0.4529,
+   "arenas": [
+    {
+     "arena": "GAPA aréna (Sportovní hala Třebeš)",
+     "games": 8,
+     "capacity": 600
+    }
+   ]
+  },
+  {
+   "club": "BK KVIS Pardubice",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 1400,
+   "weighted_capacity": 2512,
+   "filling_rate": 0.4443,
+   "arenas": [
+    {
+     "arena": "Sportovní hala Dašická",
+     "games": 7,
+     "capacity": 1400
+    },
+    {
+     "arena": "Enteria arena",
+     "games": 1,
+     "capacity": 10300
+    }
+   ]
+  },
+  {
+   "club": "BK Loko BaliMania Plzeň",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 1350,
+   "weighted_capacity": 1350,
+   "filling_rate": 0.3125,
+   "arenas": [
+    {
+     "arena": "Městská sportovní hala Plzeň",
+     "games": 6,
+     "capacity": 1350
+    }
+   ]
+  },
+  {
+   "club": "BK Olomoucko",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 2100,
+   "weighted_capacity": 1874,
+   "filling_rate": 0.2065,
+   "arenas": [
+    {
+     "arena": "Sportcentrum DDM",
+     "games": 6,
+     "capacity": 2100
+    },
+    {
+     "arena": "SH Gymnázia Olomouc",
+     "games": 1,
+     "capacity": 520
+    }
+   ]
+  },
+  {
+   "club": "BK Opava",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 3006,
+   "weighted_capacity": 3006,
+   "filling_rate": 0.4172,
+   "arenas": [
+    {
+     "arena": "Víceúčelová hala Opava",
+     "games": 8,
+     "capacity": 3006
+    }
+   ]
+  },
+  {
+   "club": "NH Ostrava",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.4538,
+   "arenas": [
+    {
+     "arena": "Hala Tatran",
+     "games": 8,
+     "capacity": 1700
+    }
+   ]
+  },
+  {
+   "club": "PUMPA Basket Brno",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 2900,
+   "weighted_capacity": 2900,
+   "filling_rate": 0.2004,
+   "arenas": [
+    {
+     "arena": "STAREZ ARÉNA Vodova",
+     "games": 8,
+     "capacity": 2900
+    }
+   ]
+  },
+  {
+   "club": "SK Slavia Praha ERA NBK",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 2500,
+   "weighted_capacity": 2286,
+   "filling_rate": 0.2587,
+   "arenas": [
+    {
+     "arena": "Královka Arena",
+     "games": 6,
+     "capacity": 2500
+    },
+    {
+     "arena": "Sportovní centrum Nymburk",
+     "games": 1,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "SLUNETA Ústí nad Labem",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 1500,
+   "weighted_capacity": 1500,
+   "filling_rate": 0.6108,
+   "arenas": [
+    {
+     "arena": "Sportcentrum Sluneta",
+     "games": 8,
+     "capacity": 1500
+    }
+   ]
+  },
+  {
+   "club": "Sršni Photomate Písek",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 350,
+   "weighted_capacity": 769,
+   "filling_rate": 1.0,
+   "arenas": [
+    {
+     "arena": "Sportovní hala Sokol Písek",
+     "games": 7,
+     "capacity": 350
+    }
+   ]
+  },
+  {
+   "club": "USK Praha",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 1300,
+   "weighted_capacity": 1300,
+   "filling_rate": 0.598,
+   "arenas": [
+    {
+     "arena": "Sportovní hala Folimanka",
+     "games": 8,
+     "capacity": 1300
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-05",
+ "games": {
+  "544547": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "544548": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544549": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544550": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544546": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544551": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "544552": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544553": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "544554": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544555": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "544556": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544557": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544559": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544560": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544561": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544563": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544558": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "544562": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "544564": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544565": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544566": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "544567": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544568": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544569": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "544570": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544571": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544574": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544575": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544572": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544573": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "544577": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "544578": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544581": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544579": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544580": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "544619": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544584": {
+   "arena": "SH Gymnázia Olomouc",
+   "capacity": 520
+  },
+  "544582": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544585": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544586": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544587": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544583": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544588": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544589": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544592": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544593": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544590": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544591": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "544594": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544596": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544597": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544598": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544621": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544602": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544603": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544600": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544601": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544604": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544599": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "544605": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544610": {
+   "arena": "Sportovní centrum Nymburk",
+   "capacity": 1000
+  },
+  "544607": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544608": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544609": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544611": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544606": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "544652": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544613": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544615": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544616": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544617": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544612": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544614": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "544618": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544620": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544622": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "544623": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "544626": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544627": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "544628": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "544629": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
+  },
+  "544624": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544625": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "544648": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 350
+  },
+  "544632": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "544630": {
+   "arena": "Enteria arena",
+   "capacity": 10300
+  },
+  "544631": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "544633": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544634": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "544635": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  }
+ }
+}

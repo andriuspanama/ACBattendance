@@ -1,0 +1,211 @@
+{
+  "league": "Czech NBL",
+  "season": "2026-27",
+  "updated": "2026-12-07T07:11:41+00:00",
+  "clubs": [
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "BK Opava",
+      "home_games_counted": 8,
+      "average": 1254,
+      "total": 10034,
+      "max": 1395,
+      "min": 1054,
+      "arenas": [
+        {
+          "arena": "Víceúčelová hala Opava",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "BK KVIS Pardubice",
+      "home_games_counted": 8,
+      "average": 1116,
+      "total": 8931,
+      "max": 2540,
+      "min": 757,
+      "arenas": [
+        {
+          "arena": "hala Gymnázium",
+          "games": 7
+        },
+        {
+          "arena": "enteria arena",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "BK ARMEX ENERGY Děčín",
+      "home_games_counted": 7,
+      "average": 1053,
+      "total": 7370,
+      "max": 1200,
+      "min": 870,
+      "arenas": [
+        {
+          "arena": "ARMEX ENERGY Sportcentrum",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "SLUNETA Ústí nad Labem",
+      "home_games_counted": 8,
+      "average": 916,
+      "total": 7330,
+      "max": 1159,
+      "min": 507,
+      "arenas": [
+        {
+          "arena": "Sportcentrum SLUNETA",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "USK Praha",
+      "home_games_counted": 8,
+      "average": 777,
+      "total": 6219,
+      "max": 1251,
+      "min": 521,
+      "arenas": [
+        {
+          "arena": "SH Folimanka",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "NH Ostrava",
+      "home_games_counted": 8,
+      "average": 772,
+      "total": 6172,
+      "max": 1200,
+      "min": 374,
+      "arenas": [
+        {
+          "arena": "SH Ostrava-Tatran",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "Sršni Photomate Písek",
+      "home_games_counted": 7,
+      "average": 769,
+      "total": 5386,
+      "max": 800,
+      "min": 698,
+      "arenas": [
+        {
+          "arena": "Sportovní hala Sokol",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "SK Slavia Praha ERA NBK",
+      "home_games_counted": 7,
+      "average": 591,
+      "total": 4139,
+      "max": 734,
+      "min": 187,
+      "arenas": [
+        {
+          "arena": "SH Královka",
+          "games": 6
+        },
+        {
+          "arena": "Sportovní centrum ČUS Nymburk",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "PUMPA Basket Brno",
+      "home_games_counted": 8,
+      "average": 581,
+      "total": 4649,
+      "max": 805,
+      "min": 428,
+      "arenas": [
+        {
+          "arena": "STAREZ ARÉNA VODOVA hala 1",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "BK Loko BaliMania Plzeň",
+      "home_games_counted": 6,
+      "average": 422,
+      "total": 2531,
+      "max": 556,
+      "min": 271,
+      "arenas": [
+        {
+          "arena": "Městská sportovní hala",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "BK Olomoucko",
+      "home_games_counted": 7,
+      "average": 387,
+      "total": 2709,
+      "max": 520,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Sportcentrum DDM 1",
+          "games": 6
+        },
+        {
+          "arena": "SH Gymnázia Olomouc",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "BK GAPA Hradec Králové",
+      "home_games_counted": 8,
+      "average": 272,
+      "total": 2174,
+      "max": 364,
+      "min": 180,
+      "arenas": [
+        {
+          "arena": "GAPA Arena",
+          "games": 8
+        }
+      ]
+    }
+  ]
+}

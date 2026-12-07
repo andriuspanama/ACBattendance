@@ -1,0 +1,10 @@
+{
+ "league": "Basketligaen",
+ "source": "basketligaen.dk + FIBA LiveStats",
+ "ok": true,
+ "error": "",
+ "notes": [],
+ "last_ok": "2026-12-07T00:35:14+00:00",
+ "last_new_attendance": "2026-12-07T00:35:14+00:00",
+ "run_at": "2026-12-07T01:48:07+00:00"
+}

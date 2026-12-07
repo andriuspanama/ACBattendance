@@ -1,0 +1,471 @@
+{
+ "league": "LNBM",
+ "season": "2026-27",
+ "updated": "2026-12-07T05:43:20+00:00",
+ "clubs": [
+  {
+   "club": "CS Dinamo Bucuresti",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2538,
+   "weighted_capacity": 2538,
+   "filling_rate": 0.1731,
+   "arenas": [
+    {
+     "arena": "Sala Polivalentă Dinamo",
+     "games": 4,
+     "capacity": 2538
+    }
+   ]
+  },
+  {
+   "club": "CS Rapid Bucuresti",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1500,
+   "weighted_capacity": 1500,
+   "filling_rate": 0.2343,
+   "arenas": [
+    {
+     "arena": "Sala Polivalentă Rapid",
+     "games": 5,
+     "capacity": 1500
+    }
+   ]
+  },
+  {
+   "club": "CS SCM Politehnica Timisoara",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1400,
+   "weighted_capacity": 1400,
+   "filling_rate": 0.3357,
+   "arenas": [
+    {
+     "arena": "Sala Constantin Jude",
+     "games": 5,
+     "capacity": 1400
+    }
+   ]
+  },
+  {
+   "club": "CS Valcea 1924 Ramnicu Valcea",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 2239,
+   "weighted_capacity": 2239,
+   "filling_rate": 0.5278,
+   "arenas": [
+    {
+     "arena": "Sala Sporturilor Traian",
+     "games": 5,
+     "capacity": 2239
+    }
+   ]
+  },
+  {
+   "club": "CSM CSU Raiffeisen Oradea",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 5200,
+   "weighted_capacity": 4525,
+   "filling_rate": 0.2622,
+   "arenas": [
+    {
+     "arena": "Oradea Arena",
+     "games": 3,
+     "capacity": 5200
+    },
+    {
+     "arena": "Arena Antonio Alexe",
+     "games": 1,
+     "capacity": 2500
+    }
+   ]
+  },
+  {
+   "club": "CSM Corona Brasov",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.1338,
+   "arenas": [
+    {
+     "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+     "games": 5,
+     "capacity": 1700
+    }
+   ]
+  },
+  {
+   "club": "CSM Galati",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1500,
+   "weighted_capacity": 1500,
+   "filling_rate": 0.1333,
+   "arenas": [
+    {
+     "arena": "Sala Sporturilor Dunărea",
+     "games": 4,
+     "capacity": 1500
+    }
+   ]
+  },
+  {
+   "club": "CSM Petrolul BBA Ploiesti",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 3500,
+   "weighted_capacity": 2826,
+   "filling_rate": 0.1188,
+   "arenas": [
+    {
+     "arena": "Sala Sporturilor Olimpia",
+     "games": 4,
+     "capacity": 3500
+    },
+    {
+     "arena": "Arena de Baschet Bucuresti",
+     "games": 1,
+     "capacity": 128
+    }
+   ]
+  },
+  {
+   "club": "CSM Targu Mures",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2000,
+   "weighted_capacity": 2000,
+   "filling_rate": 0.63,
+   "arenas": [
+    {
+     "arena": "Sala Sporturilor Târgu Mureș",
+     "games": 4,
+     "capacity": 2000
+    }
+   ]
+  },
+  {
+   "club": "CSO Voluntari",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1176,
+   "weighted_capacity": 1176,
+   "filling_rate": 0.2306,
+   "arenas": [
+    {
+     "arena": "Sala Gabriela Szabo",
+     "games": 5,
+     "capacity": 1176
+    }
+   ]
+  },
+  {
+   "club": "CSU Sibiu",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1850,
+   "weighted_capacity": 1850,
+   "filling_rate": 0.7662,
+   "arenas": [
+    {
+     "arena": "Sala Transilvania",
+     "games": 4,
+     "capacity": 1850
+    }
+   ]
+  },
+  {
+   "club": "FC Arges Pitesti",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2000,
+   "weighted_capacity": 2064,
+   "filling_rate": 0.895,
+   "arenas": [
+    {
+     "arena": "Sala Sporturilor Trivale",
+     "games": 4,
+     "capacity": 2000
+    }
+   ]
+  },
+  {
+   "club": "SCM Universitatea Craiova",
+   "home_games_counted": 2,
+   "games_with_capacity": 2,
+   "capacity": 4215,
+   "weighted_capacity": 4215,
+   "filling_rate": 0.0754,
+   "arenas": [
+    {
+     "arena": "Sala Polivalentă Craiova",
+     "games": 2,
+     "capacity": 4215
+    }
+   ]
+  },
+  {
+   "club": "Steaua Bucuresti",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 500,
+   "weighted_capacity": 500,
+   "filling_rate": 0.4005,
+   "arenas": [
+    {
+     "arena": "Sala Mihai Viteazu",
+     "games": 4,
+     "capacity": 500
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-06",
+ "games": {
+  "6189487": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "6189489": {
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
+  },
+  "6189490": {
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
+  },
+  "6189491": {
+   "arena": "Sala Sporturilor Dunărea",
+   "capacity": 1500
+  },
+  "6189493": {
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
+  },
+  "6189492": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "6189488": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "6189495": {
+   "arena": "Sala Transilvania",
+   "capacity": 1850
+  },
+  "6189496": {
+   "arena": "Arena de Baschet Bucuresti",
+   "capacity": 128
+  },
+  "6189497": {
+   "arena": "Oradea Arena",
+   "capacity": 5200
+  },
+  "6189498": {
+   "arena": "Sala Sporturilor Târgu Mureș",
+   "capacity": 2000
+  },
+  "6189500": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "6189499": {
+   "arena": "Sala Polivalentă Craiova",
+   "capacity": 4215
+  },
+  "6189494": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
+  },
+  "6189502": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
+  },
+  "6189503": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
+  },
+  "6189504": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "6189505": {
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
+  },
+  "6189506": {
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
+  },
+  "6189507": {
+   "arena": "Sala Sporturilor Dunărea",
+   "capacity": 1500
+  },
+  "6189501": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "6189510": {
+   "arena": "Sala Sporturilor Târgu Mureș",
+   "capacity": 2000
+  },
+  "6189512": {
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
+  },
+  "6189508": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "6189509": {
+   "arena": "Oradea Arena",
+   "capacity": 5200
+  },
+  "6189514": {
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
+  },
+  "6189513": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "6189515": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "6189516": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "6189518": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
+  },
+  "6189520": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "6189521": {
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
+  },
+  "6189517": {
+   "arena": "Sala Transilvania",
+   "capacity": 1850
+  },
+  "6189519": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
+  },
+  "6189526": {
+   "arena": "Sala Sporturilor Dunărea",
+   "capacity": 1500
+  },
+  "6189528": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "6189524": {
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
+  },
+  "6189525": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "6189527": {
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
+  },
+  "6189522": {
+   "arena": "Sala Sporturilor Târgu Mureș",
+   "capacity": 2000
+  },
+  "6189533": {
+   "arena": "Sala Transilvania",
+   "capacity": 1850
+  },
+  "6189530": {
+   "arena": "Sala Sporturilor Târgu Mureș",
+   "capacity": 2000
+  },
+  "6189531": {
+   "arena": "Oradea Arena",
+   "capacity": 5200
+  },
+  "6189532": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "6189529": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "6189534": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
+  },
+  "6189535": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
+  },
+  "6189536": {
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
+  },
+  "6189538": {
+   "arena": "Sala Sporturilor Dunărea",
+   "capacity": 1500
+  },
+  "6189540": {
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
+  },
+  "6189541": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "6189542": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
+  },
+  "6189537": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "6189539": {
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
+  },
+  "6189547": {
+   "arena": "Arena Antonio Alexe",
+   "capacity": 2500
+  },
+  "6189543": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "6189545": {
+   "arena": "Sala Polivalentă Craiova",
+   "capacity": 4215
+  },
+  "6189549": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "6189550": {
+   "arena": "Sala Transilvania",
+   "capacity": 1850
+  },
+  "6189544": {
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
+  }
+ }
+}

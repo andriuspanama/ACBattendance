@@ -1,0 +1,81 @@
+{
+ "league": "LPB",
+ "season": "2026-27",
+ "played": 53,
+ "with_attendance": 50,
+ "missing": 3,
+ "clubs": {
+  "CAB Madeira": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "CD Póvoa ESC Online": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Esgueira Aveiro OLI": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "FC Porto": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Ovarense GAVEX": {
+   "played": 5,
+   "with_attendance": 2
+  },
+  "Portimonense SC": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Queluz | O Nosso Prego": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "SC Braga": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "SL Benfica": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Sporting CP": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "UD Oliveirense": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "Vitória SC": {
+   "played": 5,
+   "with_attendance": 5
+  }
+ },
+ "games": [
+  {
+   "id": "414098",
+   "date": "2026-10-17",
+   "home": "Ovarense GAVEX",
+   "away": "CD Póvoa ESC Online",
+   "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414098"
+  },
+  {
+   "id": "414124",
+   "date": "2026-11-14",
+   "home": "Ovarense GAVEX",
+   "away": "Queluz | O Nosso Prego",
+   "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414124"
+  },
+  {
+   "id": "414137",
+   "date": "2026-12-05",
+   "home": "Ovarense GAVEX",
+   "away": "Esgueira Aveiro OLI",
+   "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414137"
+  }
+ ],
+ "updated": "2026-12-07T00:40:54+00:00"
+}
