@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T06:31:13+00:00",
+ "updated": "2026-12-07T07:17:38+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2420,7 +2420,7 @@
    "league": "Other",
    "source": "sheet"
   },
-  "KK Kolubara": {
+  "KK Kolubara LA 2003": {
    "arena": "SRC Kolubara",
    "city": "Lazarevac",
    "lat": 44.383889,
@@ -2585,15 +2585,6 @@
    "league": "Other",
    "source": "sheet"
   },
-  "KK Radnički Kragujevac": {
-   "arena": "Hala Jezero",
-   "city": "Kragujevac",
-   "lat": 44.013615,
-   "lon": 20.923817,
-   "capacity": 5320,
-   "league": "KLS",
-   "source": "sheet"
-  },
   "KK Rogaška": {
    "arena": "Športna dvorana Rogaška Slatina",
    "city": "Rogaška Slatina",
@@ -2601,6 +2592,15 @@
    "lon": 15.6244710298618,
    "capacity": 800,
    "league": "Other",
+   "source": "sheet"
+  },
+  "KK SPD Radnički": {
+   "arena": "Hala Jezero",
+   "city": "Kragujevac",
+   "lat": 44.013615,
+   "lon": 20.923817,
+   "capacity": 5320,
+   "league": "KLS",
    "source": "sheet"
   },
   "KK Samobor": {
@@ -2615,7 +2615,7 @@
    "of_games": 5,
    "league_name": "KK Samobor"
   },
-  "KK Sloboda": {
+  "KK Sloboda Užice": {
    "arena": "Hala Veliki park",
    "city": "Užice",
    "lat": 43.8491806,
@@ -4361,7 +4361,7 @@
    "of_games": 6,
    "league_name": "Sporting CP"
   },
-  "Srsni Pisek": {
+  "Sršni Pisek": {
    "arena": "Sportovní hala Sokol Písek",
    "city": "Písek",
    "lat": 49.30998,
@@ -5148,7 +5148,7 @@
    "PUMPA Basket Brno": "Basket Brno",
    "SK Slavia Praha ERA NBK": "Slavia Praha NBK",
    "SLUNETA Ústí nad Labem": "BK Usti nad Labem",
-   "Sršni Photomate Písek": "Srsni Pisek",
+   "Sršni Photomate Písek": "Sršni Pisek",
    "USK Praha": "USK Praha"
   },
   "Basketligaen": {
@@ -5213,14 +5213,14 @@
    "Cacak 94": "OKK Čačak 94",
    "Dynamic Balkan Bet": "KK Dynamic BG",
    "Hercegovac Aling-Conel": "KK Hercegovac",
-   "Kolubara": "KK Kolubara",
+   "Kolubara": "KK Kolubara LA 2003",
    "Metalac": "KK Metalac Valjevo",
    "Mladost Maxbet": "KK Mladost Zemun",
    "Nis Maxbet": "KK Niš",
    "Okk Beograd": "OKK Beograd",
-   "Sloboda": "KK Sloboda",
+   "Sloboda": "KK Sloboda Užice",
    "Sloga": "KK Sloga",
-   "Spd Radnicki": "KK Radnički Kragujevac",
+   "Spd Radnicki": "KK SPD Radnički",
    "Tamis": "KK Tamiš",
    "Vojvodina Mts": "KK Vojvodina",
    "Zlatibor Mozzart": "KK Zlatibor"

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T06:22:58+00:00",
+ "updated": "2026-12-07T07:17:49+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -3490,7 +3490,7 @@
   {
    "league": "Czech NBL",
    "league_name": "Sršni Photomate Písek",
-   "club": "Srsni Pisek",
+   "club": "Sršni Pisek",
    "population": 72912.0,
    "area": "Písek district (okres)",
    "home_games": 7,
@@ -4456,7 +4456,7 @@
   {
    "league": "KLS",
    "league_name": "Kolubara",
-   "club": "KK Kolubara",
+   "club": "KK Kolubara LA 2003",
    "population": 55146.0,
    "area": "Lazarevac municipality (2022 census)",
    "home_games": 4,
@@ -4546,7 +4546,7 @@
   {
    "league": "KLS",
    "league_name": "Sloboda",
-   "club": "KK Sloboda",
+   "club": "KK Sloboda Užice",
    "population": 69997.0,
    "area": "City of Užice",
    "home_games": 5,
@@ -4582,7 +4582,7 @@
   {
    "league": "KLS",
    "league_name": "Spd Radnicki",
-   "club": "KK Radnički Kragujevac",
+   "club": "KK SPD Radnički",
    "population": 171186.0,
    "area": "City of Kragujevac",
    "home_games": 5,
