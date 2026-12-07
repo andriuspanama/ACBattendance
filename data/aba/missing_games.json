@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 87,
- "with_attendance": 85,
+ "played": 88,
+ "with_attendance": 86,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -14,8 +14,8 @@
    "with_attendance": 4
   },
   "Bosna BH Telecom": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Budućnost VOLI": {
    "played": 4,
@@ -102,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-07T09:21:22+00:00"
 }

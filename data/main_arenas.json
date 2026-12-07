@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T07:17:38+00:00",
+ "updated": "2026-12-07T09:21:12+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -594,7 +594,10 @@
    "lon": 20.2000759201373,
    "capacity": 700,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Iskra Svit"
   },
   "BK Liepaja": {
    "arena": "Liepajas Olimpiskais centrs",
@@ -675,7 +678,10 @@
    "lon": 18.59746,
    "capacity": 2250,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Patrioti Levice"
   },
   "BK Usti nad Labem": {
    "arena": "Sportcentrum Sluneta",
@@ -2260,8 +2266,8 @@
    "capacity": 12000,
    "league": "ABA",
    "source": "games",
-   "games": 3,
-   "of_games": 4,
+   "games": 4,
+   "of_games": 5,
    "league_name": "Bosna BH Telecom"
   },
   "KK Buducnost": {
@@ -5261,9 +5267,11 @@
    "BC SLOVAN Bratislava": "BC Slovan Bratislava",
    "BKM Lučenec": "BKM Lučenec",
    "Inter Basket": "BK Inter Bratislava mladež",
+   "Iskra Svit": "BK Iskra Svit",
    "Košice Wolves": "Košice Wolves",
    "MBK Baník Handlová": "MBK Banik Handlova",
    "Nitra Blue Wings": "Nitra Blue Wings",
+   "Patrioti Levice": "BK Patrioti Levice",
    "Spišskí Rytieri": "Spišski Rytieri"
   },
   "Basketligan": {

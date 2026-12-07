@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-07T09:21:12+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Bosna BH Telecom",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 12000,
-   "weighted_capacity": 9375,
-   "filling_rate": 0.2853,
+   "weighted_capacity": 9900,
+   "filling_rate": 0.2551,
    "arenas": [
     {
      "arena": "Zetra Olympic Hall",
-     "games": 3,
+     "games": 4,
      "capacity": 12000
     },
     {
@@ -684,6 +684,10 @@
   "97": {
    "arena": "Hala Sportova Dudova šuma",
    "capacity": 3500
+  },
+  "99": {
+   "arena": "Zetra Olympic Hall",
+   "capacity": 12000
   }
  }
 }
