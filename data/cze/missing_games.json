@@ -1,0 +1,59 @@
+{
+ "league": "Czech NBL",
+ "season": "2026-27",
+ "played": 90,
+ "with_attendance": 90,
+ "missing": 0,
+ "clubs": {
+  "BK ARMEX ENERGY Děčín": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "BK GAPA Hradec Králové": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "BK KVIS Pardubice": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "BK Loko BaliMania Plzeň": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "BK Olomoucko": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "BK Opava": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "NH Ostrava": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "PUMPA Basket Brno": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "SK Slavia Praha ERA NBK": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "SLUNETA Ústí nad Labem": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Sršni Photomate Písek": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "USK Praha": {
+   "played": 8,
+   "with_attendance": 8
+  }
+ },
+ "games": [],
+ "updated": "2026-12-07T00:40:54+00:00"
+}

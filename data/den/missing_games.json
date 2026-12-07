@@ -1,0 +1,207 @@
+{
+ "league": "Basketligaen",
+ "season": "2026-27",
+ "played": 69,
+ "with_attendance": 48,
+ "missing": 21,
+ "clubs": {
+  "BC Copenhagen": {
+   "played": 5,
+   "with_attendance": 4
+  },
+  "BK Vejen": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "BMS Herlev": {
+   "played": 7,
+   "with_attendance": 6
+  },
+  "Bakken Bears": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Bears Academy": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Gladsaxe Basketball Klub": {
+   "played": 7,
+   "with_attendance": 4
+  },
+  "Holbæk-Stenhus": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Horsens IC": {
+   "played": 5,
+   "with_attendance": 3
+  },
+  "Randers Cimbria": {
+   "played": 6,
+   "with_attendance": 1
+  },
+  "Svendborg Rabbits": {
+   "played": 5,
+   "with_attendance": 2
+  },
+  "Team FOG Næstved": {
+   "played": 6,
+   "with_attendance": 0
+  },
+  "Værløse Blue Hawks": {
+   "played": 6,
+   "with_attendance": 6
+  }
+ },
+ "games": [
+  {
+   "id": "up5k73i8gz",
+   "date": "2026-09-19",
+   "home": "Gladsaxe Basketball Klub",
+   "away": "Værløse Blue Hawks",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868125/data.json"
+  },
+  {
+   "id": "dp8f2paeat",
+   "date": "2026-09-23",
+   "home": "Randers Cimbria",
+   "away": "Svendborg Rabbits",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868133/data.json"
+  },
+  {
+   "id": "qdesnyjsik",
+   "date": "2026-09-24",
+   "home": "Team FOG Næstved",
+   "away": "Holbæk-Stenhus",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868134/data.json"
+  },
+  {
+   "id": "arup4e3wpq",
+   "date": "2026-09-26",
+   "home": "Svendborg Rabbits",
+   "away": "Holbæk-Stenhus",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868197/data.json"
+  },
+  {
+   "id": "vqn726wkr0",
+   "date": "2026-09-27",
+   "home": "Horsens IC",
+   "away": "Team FOG Næstved",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868194/data.json"
+  },
+  {
+   "id": "vbj56rom9q",
+   "date": "2026-09-30",
+   "home": "Team FOG Næstved",
+   "away": "BC Copenhagen",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868199/data.json"
+  },
+  {
+   "id": "f7mvjt0vyd",
+   "date": "2026-10-02",
+   "home": "Svendborg Rabbits",
+   "away": "BK Vejen",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868203/data.json"
+  },
+  {
+   "id": "yw6nymjki4",
+   "date": "2026-10-02",
+   "home": "Horsens IC",
+   "away": "Værløse Blue Hawks",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868201/data.json"
+  },
+  {
+   "id": "lpavqngykp",
+   "date": "2026-10-15",
+   "home": "Team FOG Næstved",
+   "away": "Svendborg Rabbits",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868211/data.json"
+  },
+  {
+   "id": "xdi5uyoteo",
+   "date": "2026-10-18",
+   "home": "Randers Cimbria",
+   "away": "BMS Herlev",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868212/data.json"
+  },
+  {
+   "id": "gwo9md94u6",
+   "date": "2026-10-28",
+   "home": "Team FOG Næstved",
+   "away": "Bears Academy",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868224/data.json"
+  },
+  {
+   "id": "hiq5q2rlth",
+   "date": "2026-10-30",
+   "home": "Randers Cimbria",
+   "away": "Gladsaxe Basketball Klub",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868226/data.json"
+  },
+  {
+   "id": "rnalyxy285",
+   "date": "2026-10-30",
+   "home": "BMS Herlev",
+   "away": "Værløse Blue Hawks",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868220/data.json"
+  },
+  {
+   "id": "eo3lt819xj",
+   "date": "2026-10-31",
+   "home": "BC Copenhagen",
+   "away": "Svendborg Rabbits",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868225/data.json"
+  },
+  {
+   "id": "bofu41y6f6",
+   "date": "2026-11-07",
+   "home": "Gladsaxe Basketball Klub",
+   "away": "Bears Academy",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868111/data.json"
+  },
+  {
+   "id": "b87ozppexy",
+   "date": "2026-11-08",
+   "home": "Team FOG Næstved",
+   "away": "Bakken Bears",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868237/data.json"
+  },
+  {
+   "id": "do3tbs7f0z",
+   "date": "2026-11-08",
+   "home": "Svendborg Rabbits",
+   "away": "Værløse Blue Hawks",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868243/data.json"
+  },
+  {
+   "id": "k2svipa4lp",
+   "date": "2026-11-12",
+   "home": "Randers Cimbria",
+   "away": "Team FOG Næstved",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868245/data.json"
+  },
+  {
+   "id": "bkkjiln1cq",
+   "date": "2026-11-17",
+   "home": "Team FOG Næstved",
+   "away": "Gladsaxe Basketball Klub",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868251/data.json"
+  },
+  {
+   "id": "kj0u5xhi6u",
+   "date": "2026-11-18",
+   "home": "Randers Cimbria",
+   "away": "Horsens IC",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868250/data.json"
+  },
+  {
+   "id": "rpf0axtm9u",
+   "date": "2026-12-02",
+   "home": "Gladsaxe Basketball Klub",
+   "away": "Horsens IC",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868239/data.json"
+  }
+ ],
+ "updated": "2026-12-07T00:40:54+00:00"
+}

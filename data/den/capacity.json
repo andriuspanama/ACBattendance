@@ -1,0 +1,496 @@
+{
+ "league": "Basketligaen",
+ "season": "2026-27",
+ "updated": "2026-12-07T00:40:47+00:00",
+ "clubs": [
+  {
+   "club": "BC Copenhagen",
+   "home_games_counted": 4,
+   "games_with_capacity": 1,
+   "capacity": 600,
+   "weighted_capacity": 600,
+   "filling_rate": 0.8167,
+   "arenas": [
+    {
+     "arena": "Valbyhallen",
+     "games": 3,
+     "capacity": null
+    },
+    {
+     "arena": "Nørrebrohallen",
+     "games": 1,
+     "capacity": 600
+    }
+   ]
+  },
+  {
+   "club": "BK Vejen",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 1250,
+   "weighted_capacity": 1250,
+   "filling_rate": 0.3211,
+   "arenas": [
+    {
+     "arena": "Vejen Idrætscenter",
+     "games": 7,
+     "capacity": 1250
+    }
+   ]
+  },
+  {
+   "club": "BMS Herlev",
+   "home_games_counted": 6,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Sportsworld Arena Herlev",
+     "games": 3,
+     "capacity": null
+    },
+    {
+     "arena": "Sportsworld Arena Skovlunde",
+     "games": 3,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Bakken Bears",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1800,
+   "weighted_capacity": 1800,
+   "filling_rate": 0.2772,
+   "arenas": [
+    {
+     "arena": "Vejlby-Risskov Hallen",
+     "games": 5,
+     "capacity": 1800
+    }
+   ]
+  },
+  {
+   "club": "Bears Academy",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1800,
+   "weighted_capacity": 1800,
+   "filling_rate": 0.0637,
+   "arenas": [
+    {
+     "arena": "Vejlby-Risskov Hallen",
+     "games": 5,
+     "capacity": 1800
+    }
+   ]
+  },
+  {
+   "club": "Gladsaxe Basketball Klub",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.2494,
+   "arenas": [
+    {
+     "arena": "Gladsaxe Sportscenter",
+     "games": 4,
+     "capacity": 1200
+    }
+   ]
+  },
+  {
+   "club": "Holbæk-Stenhus",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.2096,
+   "arenas": [
+    {
+     "arena": "Holbæk Sportsby",
+     "games": 5,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "Horsens IC",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 4000,
+   "weighted_capacity": 4000,
+   "filling_rate": 0.1436,
+   "arenas": [
+    {
+     "arena": "Forum Horsens",
+     "games": 3,
+     "capacity": 4000
+    }
+   ]
+  },
+  {
+   "club": "Randers Cimbria",
+   "home_games_counted": 1,
+   "games_with_capacity": 1,
+   "capacity": 3000,
+   "weighted_capacity": 3000,
+   "filling_rate": 0.1537,
+   "arenas": [
+    {
+     "arena": "Arena Randers",
+     "games": 1,
+     "capacity": 3000
+    }
+   ]
+  },
+  {
+   "club": "Svendborg Rabbits",
+   "home_games_counted": 2,
+   "games_with_capacity": 2,
+   "capacity": 3600,
+   "weighted_capacity": 3600,
+   "filling_rate": 0.3889,
+   "arenas": [
+    {
+     "arena": "Arena Svendborg",
+     "games": 2,
+     "capacity": 3600
+    }
+   ]
+  },
+  {
+   "club": "Værløse Blue Hawks",
+   "home_games_counted": 6,
+   "games_with_capacity": 5,
+   "capacity": 750,
+   "weighted_capacity": 750,
+   "filling_rate": 0.1995,
+   "arenas": [
+    {
+     "arena": "Søndersøhallen",
+     "games": 5,
+     "capacity": 750
+    },
+    {
+     "arena": "Farum Arena",
+     "games": 1,
+     "capacity": null
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [
+  {
+   "arena": "Sportsworld Arena Herlev",
+   "games": 3,
+   "clubs": [
+    "BMS Herlev"
+   ]
+  },
+  {
+   "arena": "Sportsworld Arena Skovlunde",
+   "games": 3,
+   "clubs": [
+    "BMS Herlev"
+   ]
+  },
+  {
+   "arena": "Valbyhallen",
+   "games": 3,
+   "clubs": [
+    "BC Copenhagen"
+   ]
+  },
+  {
+   "arena": "Farum Arena",
+   "games": 1,
+   "clubs": [
+    "Værløse Blue Hawks"
+   ]
+  }
+ ],
+ "last_attendance_game": "2026-12-03",
+ "games": {
+  "c4hh5nig6t": {
+   "arena": "Holbæk Sportsby",
+   "capacity": 1000
+  },
+  "txci4xk7iw": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
+  },
+  "up5k73i8gz": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "qzmpauky0w": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "wne7mp43me": {
+   "arena": "Nørrebrohallen",
+   "capacity": 600
+  },
+  "dp8f2paeat": {
+   "arena": "Arena Randers",
+   "capacity": 3000
+  },
+  "gsn9rnjz11": {
+   "arena": "Sportsworld Arena Herlev",
+   "capacity": null
+  },
+  "q6lz9gmnsi": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "qdesnyjsik": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
+  },
+  "zfxg9cxpvv": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "arup4e3wpq": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
+  },
+  "mtetgbj97u": {
+   "arena": "Sportsworld Arena Herlev",
+   "capacity": null
+  },
+  "pqwuz064r7": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "fasge1muvd": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "q2g1dotzwp": {
+   "arena": "Søndersøhallen",
+   "capacity": 750
+  },
+  "vqn726wkr0": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
+  },
+  "f85zbwoey0": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "vbj56rom9q": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
+  },
+  "rq50llkvvh": {
+   "arena": "Holbæk Sportsby",
+   "capacity": 1000
+  },
+  "f7mvjt0vyd": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
+  },
+  "yw6nymjki4": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
+  },
+  "xaybo1evbw": {
+   "arena": "Arena Randers",
+   "capacity": 3000
+  },
+  "rr6t2ppsgh": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "a2kt7prbif": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "b9a18xufup": {
+   "arena": "Sportsworld Arena Skovlunde",
+   "capacity": null
+  },
+  "ggg11bjnnq": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "pngpm1np86": {
+   "arena": "Valbyhallen",
+   "capacity": null
+  },
+  "xoqu2x6851": {
+   "arena": "Holbæk Sportsby",
+   "capacity": 1000
+  },
+  "c2somb9eh0": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
+  },
+  "lpavqngykp": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
+  },
+  "cde4wpaprz": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "jw538viw0g": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "uodvnshlus": {
+   "arena": "Søndersøhallen",
+   "capacity": 750
+  },
+  "xdi5uyoteo": {
+   "arena": "Arena Randers",
+   "capacity": 3000
+  },
+  "blhiuqttjk": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "ef279fc1fk": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
+  },
+  "z1l4pfdh6r": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
+  },
+  "fn29bjykq8": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "oj01tktwv7": {
+   "arena": "Søndersøhallen",
+   "capacity": 750
+  },
+  "wp1cmgyvzv": {
+   "arena": "Valbyhallen",
+   "capacity": null
+  },
+  "z2iv0ds8ka": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "gwo9md94u6": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
+  },
+  "kmfnl9a3i4": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "hiq5q2rlth": {
+   "arena": "Arena Randers",
+   "capacity": 3000
+  },
+  "rnalyxy285": {
+   "arena": "Sportsworld Arena Herlev",
+   "capacity": null
+  },
+  "yt52r1gr0n": {
+   "arena": "Holbæk Sportsby",
+   "capacity": 1000
+  },
+  "eo3lt819xj": {
+   "arena": "Valbyhallen",
+   "capacity": null
+  },
+  "cdzkvpm2al": {
+   "arena": "Søndersøhallen",
+   "capacity": 750
+  },
+  "j6aymony3a": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "pirg47ll94": {
+   "arena": "Sportsworld Arena Herlev",
+   "capacity": null
+  },
+  "zw38iibt8f": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "yoo9vpujpv": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "bofu41y6f6": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "fkqjnqfhul": {
+   "arena": "Valbyhallen",
+   "capacity": null
+  },
+  "b87ozppexy": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
+  },
+  "do3tbs7f0z": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
+  },
+  "trwg4ktorh": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
+  },
+  "k2svipa4lp": {
+   "arena": "Arena Randers",
+   "capacity": 3000
+  },
+  "lvp27gnb3e": {
+   "arena": "Sportsworld Arena Skovlunde",
+   "capacity": null
+  },
+  "anfof00w5j": {
+   "arena": "Holbæk Sportsby",
+   "capacity": 1000
+  },
+  "gneuqyiybz": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "jse30tz8fb": {
+   "arena": "Søndersøhallen",
+   "capacity": 750
+  },
+  "bkkjiln1cq": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
+  },
+  "boy8ubntha": {
+   "arena": "Sportsworld Arena Skovlunde",
+   "capacity": null
+  },
+  "kj0u5xhi6u": {
+   "arena": "Arena Randers",
+   "capacity": 3000
+  },
+  "kypsb6tc26": {
+   "arena": "Farum Arena",
+   "capacity": null
+  },
+  "rpf0axtm9u": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "w1pdzx8zwk": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  },
+  "fxfvaszseh": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
+  }
+ }
+}

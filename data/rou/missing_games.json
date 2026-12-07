@@ -1,0 +1,67 @@
+{
+ "league": "LNBM",
+ "season": "2026-27",
+ "played": 60,
+ "with_attendance": 60,
+ "missing": 0,
+ "clubs": {
+  "CS Dinamo Bucuresti": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "CS Rapid Bucuresti": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CS SCM Politehnica Timisoara": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CS Valcea 1924 Ramnicu Valcea": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CSM CSU Raiffeisen Oradea": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "CSM Corona Brasov": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CSM Galati": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "CSM Petrolul BBA Ploiesti": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CSM Targu Mures": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "CSO Voluntari": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CSU Sibiu": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "FC Arges Pitesti": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "SCM Universitatea Craiova": {
+   "played": 2,
+   "with_attendance": 2
+  },
+  "Steaua Bucuresti": {
+   "played": 4,
+   "with_attendance": 4
+  }
+ },
+ "games": [],
+ "updated": "2026-12-07T00:40:54+00:00"
+}
