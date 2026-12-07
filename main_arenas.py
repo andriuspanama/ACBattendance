@@ -117,7 +117,7 @@ def load_rows(text):
     c = {k: ci(*v) for k, v in {
         "league": ("league",), "arena": ("arena",), "aka": ("also known as",), "home": ("home clubs",),
         "main": ("main arena for",), "over": ("main arena override",), "city": ("city",),
-        "lat": ("latitude",), "lon": ("longitude",), "cap": ("capacity",)}.items()}
+        "lat": ("latitude",), "lon": ("longitude",), "cap": ("capacity",), "club": ("club",)}.items()}
     out = []
     for r in rows[1:]:
         g = lambda k: (r[c[k]].strip() if c[k] is not None and c[k] < len(r) else "")  # noqa: E731
@@ -128,6 +128,8 @@ def load_rows(text):
                     "aka": [fix_text(a.strip()) for a in g("aka").split(";") if a.strip()],
                     "home": _names(g("home")), "main": [n for n, _ in _names(g("main"))],
                     "over": [n for n, _ in _names(g("over"))], "lat": lat, "lon": lon,
+                    # stulpelis „Club“ – lygos duomenų pavadinimas(-ai), kai jis kitoks nei lapo (pvz. KLS „Spd Radnicki“)
+                    "club": [x.strip() for x in g("club").split(";") if x.strip()],
                     "capacity": to_int(g("cap"))})
     return out
 
@@ -196,6 +198,14 @@ def build(text, root=".", season="2026-27", now=""):
             exact = [n for n in pool if norm(n) == norm(club)] or [n for n in all_names if norm(n) == norm(club)]
             if exact:            # tikslus pavadinimas – net jei klubo eilutė pažymėta kita lyga (pvz. „Other“)
                 return exact[0]
+            # lygos pavadinimas įrašytas eilutės stulpelyje „Club“ – imamas tos eilutės „Main arena for“ klubas
+            for r in league_rows:
+                if r["main"] and any(norm(x) == norm(club) for x in r.get("club", [])):
+                    if len(r["main"]) == 1:
+                        return r["main"][0]
+                    c2 = sorted(((len(w & _words(n)), n) for n in r["main"]), reverse=True)
+                    if c2[0][0] and (len(c2) == 1 or c2[0][0] > c2[1][0]):
+                        return c2[0][1]
             for names in (mains, pool):
                 cands = sorted(((len(w & _words(n)), n) for n in names if w & _words(n)), reverse=True)
                 if cands and (len(cands) == 1 or cands[0][0] > cands[1][0]):
