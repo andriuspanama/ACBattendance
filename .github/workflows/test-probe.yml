@@ -16,4 +16,4 @@ jobs:
           pip install requests beautifulsoup4 playwright
           playwright install chromium --with-deps
       - run: |
-          for a in cze por rou hr sk jp kls; do python tools/probe_tmp.py $a || true; done
+          for a in por rou hr jp kls; do python tools/probe_tmp.py $a || true; done

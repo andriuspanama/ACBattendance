@@ -54,12 +54,12 @@ LEAGUES = {
     "aba":  ("ABA",              "basketball/europe/admiralbet-aba-league",   "data/aba/flashscore"),
     "ita":  ("LBA",              "basketball/italy/lega-a",                   "data/ita/flashscore"),
     "isr":  ("Winner League",    "basketball/israel/super-league",            "data/isr/flashscore"),
-    # Tik Flashscore (lankomumas ir arena – iš rungtynių puslapio „VENUE“), rezultatai tiesiai data/<aplankas>/
-    "cze":  ("Czech NBL",        "basketball/czech-republic/nbl",             "data/cze"),
-    "por":  ("LPB",              "basketball/portugal/lpb",                   "data/por"),
-    "swe":  ("Basketligan",      "basketball/sweden/basketligan",             "data/swe"),
-    "den":  ("Basketligaen",     "basketball/denmark/basketligaen",           "data/den"),
-    "rou":  ("LNBM",             "basketball/romania/divizia-a",              "data/rou"),
+    # Naujos lygos: oficialios svetainės (official_attendance.py) + Flashscore atsarginis šaltinis (arena – iš „VENUE“)
+    "cze":  ("Czech NBL",        "basketball/czech-republic/nbl",             "data/cze/flashscore"),
+    "por":  ("LPB",              "basketball/portugal/lpb",                   "data/por/flashscore"),
+    "swe":  ("Basketligan",      "basketball/sweden/basketligan",             "data/swe/flashscore"),
+    "den":  ("Basketligaen",     "basketball/denmark/basketligaen",           "data/den/flashscore"),
+    "rou":  ("LNBM",             "basketball/romania/divizia-a",              "data/rou/flashscore"),
 }
 
 MATCH_FIELDS = [
