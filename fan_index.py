@@ -19,7 +19,8 @@ Taisyklės (sutarta 2026-11-01):
       - < 85 %, bet lyga buvo 2025/26 modelyje (pvz. Italija) → 2025/26 bazė × vidutinis klubų pokytis
         (klubai, kurių duomenys yra abiem sezonais);
       - < 85 % ir lygos 2025/26 modelyje nebuvo (pvz. Graikija) → tik Europos indeksas.
-  * ABA klubai savo nacionalinėje lygoje indeksų negauna ir į aprėpties vardiklį neįtraukiami (sutarta 2026-12-07).
+  * ABA klubai nacionalinėje lygoje: jų lankomumas skaičiuojamas lygos aprėptyje ir bazėje (kitų klubų indeksams),
+    bet patys savų tos lygos indeksų negauna – jų indeksai ir profilis iš ABA (sutarta 2026-12-07).
   * Profilis – tik kai yra abu indeksai; ribos 0,9 / 1,1 (kaip Excel Method lape).
 """
 from __future__ import annotations
@@ -178,7 +179,7 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
                    "average": round(sum(rep) / len(rep)) if rep else None}
             rec["eligible"] = bool(p and rep and len(rep) >= 0.5 * g)
             if league != "ABA" and (nz(sheet) in aba_names or nz(t) in aba_names):
-                rec["eligible"] = False
+                rec["aba"] = True                    # lygos bazėje dalyvauja, bet savų šios lygos indeksų negauna
                 rec["note"] = "ABA club – its indexes use ABA attendance"
             if not p:
                 unmatched.append({"league": league, "club": t, "sheet_name": sheet})
@@ -187,14 +188,14 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
                 rec["filling_rate"] = cp["filling_rate"]
                 rec["arena_full"] = cp["filling_rate"] >= T["full_arena"]
             clubs.append(rec)
+        # ABA klubai (pvz. Cibona, Slovan) su paskelbtu nacionalinės lygos lankomumu skaičiuojami lygos aprėptyje
+        # ir tipiniame lygos lankomume/populiacijoje (tai tikros tos lygos rungtynės), bet patys šios lygos
+        # indeksų negauna – jų indeksai ir profilis skaičiuojami ABA lygoje
         elig = [c for c in clubs if c["eligible"]]
-        # ABA klubai (pvz. Cibona, Slovan) šios lygos indeksų negauna – jų indeksai skaičiuojami ABA lygoje,
-        # todėl į aprėpties vardiklį jie neįtraukiami (kitaip lyga be reikalo nukrenta žemiau 85 %)
-        base_n = len([c for c in clubs if not str(c.get("note", "")).startswith("ABA club")])
-        cov = len(elig) / base_n if base_n else 0
+        cov = len(elig) / len(clubs) if clubs else 0
         info = {"clubs": len(clubs), "eligible": len(elig), "coverage": round(cov, 3)}
-        if base_n != len(clubs):
-            info["aba_clubs_excluded"] = len(clubs) - base_n
+        if any(c.get("aba") for c in clubs):
+            info["aba_clubs_in_baseline"] = sum(1 for c in elig if c.get("aba"))
         # --- savos lygos bazė ---
         N = M = None
         if elig and cov >= model.get("coverage_threshold", 0.85):
@@ -223,7 +224,7 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
         out_leagues[league] = info
         # --- indeksai ---
         for c in clubs:
-            if not c["eligible"]:
+            if not c["eligible"] or c.get("aba"):
                 c["note"] = c.get("note") or ("no population in Populations tab" if c["population"] is None else
                              "no published attendance yet" if not c["reported_games"] else
                              "attendance published for under 50% of home games")
