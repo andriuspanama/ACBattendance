@@ -1334,25 +1334,34 @@ def run_rou(args) -> int:
         html = pg.content()
         teams = sorted(set(re.findall(rf"teamId=(\d+)&(?:amp;)?seasonId={FRB_SEASON}", html)))
         gids = set()
+        months = []          # sezono mėnesiai iki šio mėnesio (valdiklis „All months“ rodo tik 20 rungtynių)
+        y, m = int(ctx.start[:4]), int(ctx.start[5:7])
+        while f"{y:04d}-{m:02d}" <= today()[:7]:
+            months.append(datetime(y, m, 1).strftime("%B"))
+            y, m = (y + 1, 1) if m == 12 else (y, m + 1)
         for tid in teams:
-            try:
-                pg.goto(f"{FRB}/baschet/team/?teamId={tid}&seasonId={FRB_SEASON}", wait_until="networkidle", timeout=90000)
-                pg.wait_for_timeout(1000)
-                pg.click('[data-name="schedule_and_results"]')
-                pg.wait_for_timeout(3000)
-                for s in pg.query_selector_all("select"):
-                    opts = [o.inner_text().strip() for o in s.query_selector_all("option")]
-                    if "Sezon Regulat" in opts:
-                        s.select_option(label="Sezon Regulat"); pg.wait_for_timeout(2500)
-                for s in pg.query_selector_all("select"):
-                    opts = [o.inner_text().strip() for o in s.query_selector_all("option")]
-                    if "All months" in opts:
-                        s.select_option(label="All months"); pg.wait_for_timeout(3000)
-                found = set(re.findall(r"gameId=(\d+)", pg.content()))
-                gids |= found
-                print(f"  komanda {tid}: rungtynių {len(found)}")
-            except Exception as e:  # noqa: BLE001
-                print(f"  komanda {tid}: klaida {e}", file=sys.stderr)
+            found = set()
+            for attempt in (1, 2):
+                try:
+                    pg.goto(f"{FRB}/baschet/team/?teamId={tid}&seasonId={FRB_SEASON}", wait_until="networkidle", timeout=90000)
+                    pg.wait_for_timeout(1000)
+                    pg.click('[data-name="schedule_and_results"]', timeout=45000)
+                    pg.wait_for_timeout(3000)
+                    for s in pg.query_selector_all("select"):
+                        if "Sezon Regulat" in [o.inner_text().strip() for o in s.query_selector_all("option")]:
+                            s.select_option(label="Sezon Regulat")
+                            pg.wait_for_timeout(2500)
+                    for mon in months:
+                        for s in pg.query_selector_all("select"):
+                            if mon in [o.inner_text().strip() for o in s.query_selector_all("option")]:
+                                s.select_option(label=mon)
+                                pg.wait_for_timeout(2500)
+                                found |= set(re.findall(r"gameId=(\d+)", pg.content()))
+                    break
+                except Exception as e:  # noqa: BLE001
+                    print(f"  komanda {tid}: klaida ({attempt}) {e}", file=sys.stderr)
+            gids |= found
+            print(f"  komanda {tid}: rungtynių {len(found)}")
         print(f"LNBM: komandų {len(teams)}, reguliariojo sezono rungtynių {len(gids)}")
         br.close()
     sess = make_session(FRB + "/")
