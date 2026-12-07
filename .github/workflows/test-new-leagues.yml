@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  LEAGUES: "kls svk jpn"
+  LEAGUES: "hrv svk kls jpn cze por swe den rou"
   SEASON: "2026-27"
   SHEET_ID: "1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI"
 
