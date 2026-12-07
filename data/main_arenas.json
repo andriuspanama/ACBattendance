@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T12:34:17+00:00",
+ "updated": "2026-12-07T19:38:21+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1741,7 +1741,7 @@
    "city": "Gliwice",
    "lat": 50.28567,
    "lon": 18.68612,
-   "capacity": 13752,
+   "capacity": 1092,
    "league": "PLK",
    "source": "games",
    "games": 5,

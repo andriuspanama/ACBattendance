@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T12:34:23+00:00",
+ "updated": "2026-12-07T19:38:28+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -2427,7 +2427,7 @@
    "reported_games": 5,
    "average": 1604,
    "eligible": true,
-   "filling_rate": 0.1166,
+   "filling_rate": 0.4511,
    "arena_full": false,
    "expected_europe": 3484,
    "index_europe": 0.46,

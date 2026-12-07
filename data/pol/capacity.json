@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-07T12:34:17+00:00",
+ "updated": "2026-12-07T19:38:21+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -122,14 +122,19 @@
    "club": "Euvic GTK Gliwice",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 13752,
-   "weighted_capacity": 13752,
-   "filling_rate": 0.1166,
+   "capacity": 1092,
+   "weighted_capacity": 3556,
+   "filling_rate": 0.4511,
    "arenas": [
     {
      "arena": "Prezero Arena Gliwice",
-     "games": 5,
-     "capacity": 13752
+     "games": 4,
+     "capacity": 1092
+    },
+    {
+     "arena": "Prezero Arena Gliwice (main hall)",
+     "games": 1,
+     "capacity": 13387
     }
    ]
   },
@@ -288,8 +293,8 @@
    "capacity": 4119
   },
   "223462": {
-   "arena": "Prezero Arena Gliwice",
-   "capacity": 13752
+   "arena": "Prezero Arena Gliwice (main hall)",
+   "capacity": 13387
   },
   "223464": {
    "arena": "Polsat Plus Arena Gdynia",
@@ -337,7 +342,7 @@
   },
   "223477": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 13752
+   "capacity": 1092
   },
   "223479": {
    "arena": "HWS Centrum im.Z.Cybulskiego",
@@ -349,7 +354,7 @@
   },
   "223492": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 13752
+   "capacity": 1092
   },
   "223485": {
    "arena": "Centrum Rekreacyjno-Sportowe",
@@ -401,7 +406,7 @@
   },
   "223494": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 13752
+   "capacity": 1092
   },
   "223496": {
    "arena": "MOSiR Globus",
@@ -425,7 +430,7 @@
   },
   "223507": {
    "arena": "Prezero Arena Gliwice",
-   "capacity": 13752
+   "capacity": 1092
   },
   "223511": {
    "arena": "MOSiR Globus",
