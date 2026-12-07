@@ -436,38 +436,47 @@
         matches: ["./data/isr/matches.csv"]
       },
       cze: {
+        league: "Czech NBL",
         averages: ["./data/cze/attendance_averages.json"],
         matches: ["./data/cze/matches.csv"]
       },
       por: {
+        league: "LPB",
         averages: ["./data/por/attendance_averages.json"],
         matches: ["./data/por/matches.csv"]
       },
       swe: {
+        league: "Basketligan",
         averages: ["./data/swe/attendance_averages.json"],
         matches: ["./data/swe/matches.csv"]
       },
       den: {
+        league: "Basketligaen",
         averages: ["./data/den/attendance_averages.json"],
         matches: ["./data/den/matches.csv"]
       },
       rou: {
+        league: "LNBM",
         averages: ["./data/rou/attendance_averages.json"],
         matches: ["./data/rou/matches.csv"]
       },
       hrv: {
+        league: "Premijer liga",
         averages: ["./data/hrv/attendance_averages.json"],
         matches: ["./data/hrv/matches.csv"]
       },
       svk: {
+        league: "SBL",
         averages: ["./data/svk/attendance_averages.json"],
         matches: ["./data/svk/matches.csv"]
       },
       kls: {
+        league: "KLS",
         averages: ["./data/kls/attendance_averages.json"],
         matches: ["./data/kls/matches.csv"]
       },
       jpn: {
+        league: "B.Premier",
         averages: ["./data/jpn/attendance_averages.json"],
         matches: ["./data/jpn/matches.csv"]
       }
@@ -669,7 +678,7 @@
       const paths = DATA_PATHS[code];
       try {
         await loadSharedLogos();
-        const avgRes = await fetchFirst(paths.averages, code);
+        const avgRes = await fetchFirst(paths.averages, paths.league || code);
         if (!avgRes) throw new Error("Nerastas attendance_averages.json šiai lygai");
         const data = await avgRes.json();
         clubs = data.clubs || [];
