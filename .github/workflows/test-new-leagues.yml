@@ -1,5 +1,5 @@
 name: TEMP test – new leagues (branch only, delete before merge)
-# rerun: 2026-12-07 06:30 (KLS halls cleared)
+# rerun: 2026-12-07 (renamed KLS/Czech clubs in the sheet)
 
 on:
   push:
