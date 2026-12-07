@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T01:18:48+00:00",
+ "updated": "2026-12-07T01:24:54+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -3969,6 +3969,8 @@
    "reported_games": 9,
    "average": 4389,
    "eligible": false,
+   "filling_rate": 0.4713,
+   "arena_full": false,
    "note": "no population in Populations tab"
   },
   {
@@ -4049,6 +4051,8 @@
    "reported_games": 10,
    "average": 5679,
    "eligible": false,
+   "filling_rate": 0.9465,
+   "arena_full": true,
    "note": "no population in Populations tab"
   },
   {
@@ -4101,6 +4105,8 @@
    "reported_games": 11,
    "average": 5256,
    "eligible": false,
+   "filling_rate": 0.6257,
+   "arena_full": false,
    "note": "no population in Populations tab"
   },
   {
@@ -4163,6 +4169,8 @@
    "reported_games": 10,
    "average": 4580,
    "eligible": false,
+   "filling_rate": 0.9601,
+   "arena_full": true,
    "note": "no population in Populations tab"
   },
   {
@@ -4363,6 +4371,8 @@
    "reported_games": 4,
    "average": 175,
    "eligible": true,
+   "filling_rate": 0.1905,
+   "arena_full": false,
    "expected_europe": 4462,
    "index_europe": 0.039,
    "europe_reading": "Below other European leagues"
@@ -4391,6 +4401,8 @@
    "reported_games": 4,
    "average": 900,
    "eligible": true,
+   "filling_rate": 0.2602,
+   "arena_full": false,
    "expected_europe": 2440,
    "index_europe": 0.369,
    "europe_reading": "Below other European leagues"
@@ -4419,6 +4431,8 @@
    "reported_games": 5,
    "average": 190,
    "eligible": true,
+   "filling_rate": 0.1908,
+   "arena_full": false,
    "expected_europe": 2474,
    "index_europe": 0.077,
    "europe_reading": "Below other European leagues"
@@ -4923,7 +4937,7 @@
    "reported_games": 5,
    "average": 370,
    "eligible": true,
-   "filling_rate": 0.2373,
+   "filling_rate": 0.2508,
    "arena_full": false,
    "expected_europe": 2354,
    "index_europe": 0.157,

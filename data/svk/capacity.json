@@ -1,25 +1,20 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-07T01:18:37+00:00",
+ "updated": "2026-12-07T01:24:48+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
    "home_games_counted": 5,
-   "games_with_capacity": 4,
+   "games_with_capacity": 5,
    "capacity": 1475,
    "weighted_capacity": 1475,
-   "filling_rate": 0.2373,
+   "filling_rate": 0.2508,
    "arenas": [
     {
      "arena": "Mestská športová hala Komárno",
-     "games": 4,
+     "games": 5,
      "capacity": 1475
-    },
-    {
-     "arena": "City sports Hall",
-     "games": 1,
-     "capacity": null
     }
    ]
   },
@@ -181,13 +176,6 @@
    "clubs": [
     "Inter Basket"
    ]
-  },
-  {
-   "arena": "City sports Hall",
-   "games": 1,
-   "clubs": [
-    "BC Komárno"
-   ]
   }
  ],
  "last_attendance_game": "2026-12-05",
@@ -285,8 +273,8 @@
    "capacity": 2250
   },
   "134474": {
-   "arena": "City sports Hall",
-   "capacity": null
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
   },
   "134478": {
    "arena": "Mestská športová hala Nitra",

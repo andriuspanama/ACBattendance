@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T01:18:37+00:00",
+ "updated": "2026-12-07T01:24:48+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -373,8 +373,8 @@
    "capacity": 1475,
    "league": "SBL",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "BC Komárno"
   },
   "BC Kutaisi 2010": {
@@ -1988,6 +1988,18 @@
    "league": "Other",
    "source": "sheet"
   },
+  "Hiroshima Dragonflies": {
+   "arena": "Hiroshima Green Arena",
+   "city": "Hiroshima",
+   "lat": null,
+   "lon": null,
+   "capacity": 10000,
+   "league": "B.Premier",
+   "source": "games",
+   "games": 7,
+   "of_games": 9,
+   "league_name": "Hiroshima Dragonflies"
+  },
   "Hogsbo Basket": {
    "arena": "Gothia Arena",
    "city": "Göteborg",
@@ -2646,7 +2658,10 @@
    "lon": 20.661326,
    "capacity": 961,
    "league": "KLS",
-   "source": "sheet"
+   "source": "games",
+   "games": 3,
+   "of_games": 3,
+   "league_name": "Tamis"
   },
   "KK Triglav Kranj": {
    "arena": "Športna dvorana Planina",
@@ -3377,6 +3392,18 @@
    "league": "NB I/A",
    "source": "sheet"
   },
+  "Nagasaki Velca": {
+   "arena": "Happiness Arena",
+   "city": "Nagasaki",
+   "lat": null,
+   "lon": null,
+   "capacity": 6000,
+   "league": "B.Premier",
+   "source": "games",
+   "games": 10,
+   "of_games": 10,
+   "league_name": "Nagasaki Velca"
+  },
   "Nagoya Diamond Dolphins": {
    "arena": "IG Arena",
    "city": "Nagoya",
@@ -3507,7 +3534,10 @@
    "lon": 20.49298,
    "capacity": 700,
    "league": "KLS",
-   "source": "sheet"
+   "source": "games",
+   "games": 3,
+   "of_games": 3,
+   "league_name": "Okk Beograd"
   },
   "OKK Čačak 94": {
    "arena": "Hala Mladost Atenica",
@@ -3923,6 +3953,18 @@
    "of_games": 5,
    "league_name": "Rytas"
   },
+  "Ryukyu Golden Kings": {
+   "arena": "Okinawa Suntory Arena",
+   "city": "Okinawa",
+   "lat": null,
+   "lon": null,
+   "capacity": null,
+   "league": "B.Premier",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Ryukyu Golden Kings"
+  },
   "SC Braga": {
    "arena": "AMCO Arena",
    "city": "Braga",
@@ -4024,6 +4066,18 @@
    "capacity": 9000,
    "league": "Other",
    "source": "sheet"
+  },
+  "Saga Ballooners": {
+   "arena": "Saga Arena",
+   "city": "Saga",
+   "lat": null,
+   "lon": null,
+   "capacity": 8400,
+   "league": "B.Premier",
+   "source": "games",
+   "games": 11,
+   "of_games": 11,
+   "league_name": "Saga Ballooners"
   },
   "Saint - Quentin BB": {
    "arena": "Palais des Sports Pierre-Ratte",
@@ -4129,6 +4183,18 @@
    "games": 9,
    "of_games": 9,
    "league_name": "Shiga Lakes"
+  },
+  "Shimane Susanoo Magic": {
+   "arena": "Bandai Namco Arena Matsue",
+   "city": "Matsue",
+   "lat": null,
+   "lon": null,
+   "capacity": 4654,
+   "league": "B.Premier",
+   "source": "games",
+   "games": 10,
+   "of_games": 10,
+   "league_name": "Shimane Susanoo Magic"
   },
   "Shinshu Brave Warriors": {
    "arena": "White Ring",
@@ -5083,17 +5149,22 @@
    "Alvark Tokyo": "Alvark Tokyo",
    "Chibajets": "Chiba Jets Funabashi",
    "Gunma Crane Thunders": "Gunma Crane Thunders",
+   "Hiroshima Dragonflies": "Hiroshima Dragonflies",
    "Ibaraki Robots": "Ibaraki Robots",
    "Kawasaki Brave Thunders": "Kawasaki Brave Thunders",
    "Kobe Storks": "Kobe Storks",
    "Kyoto Hannaryz": "Kyoto Hannaryz",
    "Levanga Hokkaido": "Levanga Hokkaido",
+   "Nagasaki Velca": "Nagasaki Velca",
    "Nagoya Diamond Dolphins": "Nagoya Diamond Dolphins",
    "Osaka Evessa": "Osaka Evessa",
+   "Ryukyu Golden Kings": "Ryukyu Golden Kings",
+   "Saga Ballooners": "Saga Ballooners",
    "San-En Neophoenix": "San-en NeoPhoenix",
    "Seahorses Mikawa": "Seahorses Mikawa",
    "Sendai 89ers": "89ers Sendai",
    "Shiga Lakes": "Shiga Lakes",
+   "Shimane Susanoo Magic": "Shimane Susanoo Magic",
    "Shinshu Brave Warriors": "Shinshu Brave Warriors",
    "Tokyo Sunrockers": "Alvark Tokyo",
    "Toyama Grouses": "Toyama Grouses",

@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-07T01:07:45+00:00",
+  "updated": "2026-12-07T01:24:16+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -11,7 +11,13 @@
       "average": 1894,
       "total": 9470,
       "max": 2455,
-      "min": 1615
+      "min": 1615,
+      "arenas": [
+        {
+          "arena": "Veliki Park Sports Hall",
+          "games": 5
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -21,7 +27,13 @@
       "average": 900,
       "total": 3600,
       "max": 1000,
-      "min": 600
+      "min": 600,
+      "arenas": [
+        {
+          "arena": "Nova hala sportova",
+          "games": 3
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -41,7 +53,13 @@
       "average": 538,
       "total": 2150,
       "max": 650,
-      "min": 500
+      "min": 500,
+      "arenas": [
+        {
+          "arena": "Sports Center",
+          "games": 4
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -61,7 +79,13 @@
       "average": 490,
       "total": 1958,
       "max": 656,
-      "min": 170
+      "min": 170,
+      "arenas": [
+        {
+          "arena": "Cajetina Sports Hall",
+          "games": 3
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -71,7 +95,13 @@
       "average": 475,
       "total": 1900,
       "max": 550,
-      "min": 350
+      "min": 350,
+      "arenas": [
+        {
+          "arena": "SRC Kolubara",
+          "games": 2
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -101,7 +131,13 @@
       "average": 300,
       "total": 1500,
       "max": 300,
-      "min": 300
+      "min": 300,
+      "arenas": [
+        {
+          "arena": "Hala sportova 15. septembar",
+          "games": 2
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -111,7 +147,13 @@
       "average": 262,
       "total": 1050,
       "max": 400,
-      "min": 150
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Pinki Hall",
+          "games": 4
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -131,7 +173,13 @@
       "average": 190,
       "total": 950,
       "max": 200,
-      "min": 150
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Hala sportova Strelište",
+          "games": 3
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -151,7 +199,13 @@
       "average": 175,
       "total": 700,
       "max": 300,
-      "min": 50
+      "min": 50,
+      "arenas": [
+        {
+          "arena": "Dejan Milojevic Training Center",
+          "games": 3
+        }
+      ]
     },
     {
       "league": "KLS",
@@ -161,7 +215,13 @@
       "average": 130,
       "total": 650,
       "max": 200,
-      "min": 100
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "Hala SD Radnički",
+          "games": 3
+        }
+      ]
     }
   ]
 }

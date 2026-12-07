@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T01:24:48+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -10,7 +10,13 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "Hala SD Radnički",
+     "games": 3,
+     "capacity": null
+    }
+   ]
   },
   {
    "club": "Borac Zemun",
@@ -19,7 +25,13 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "Pinki Hall",
+     "games": 4,
+     "capacity": null
+    }
+   ]
   },
   {
    "club": "Cacak 94",
@@ -46,7 +58,13 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "Sports Center",
+     "games": 4,
+     "capacity": null
+    }
+   ]
   },
   {
    "club": "Kolubara",
@@ -55,7 +73,13 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "SRC Kolubara",
+     "games": 2,
+     "capacity": null
+    }
+   ]
   },
   {
    "club": "Metalac",
@@ -64,7 +88,13 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "Hala sportova 15. septembar",
+     "games": 2,
+     "capacity": null
+    }
+   ]
   },
   {
    "club": "Mladost Maxbet",
@@ -87,11 +117,17 @@
   {
    "club": "Okk Beograd",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
-   "arenas": []
+   "games_with_capacity": 3,
+   "capacity": 700,
+   "weighted_capacity": 700,
+   "filling_rate": 0.1905,
+   "arenas": [
+    {
+     "arena": "Dejan Milojević Training Center",
+     "games": 3,
+     "capacity": 700
+    }
+   ]
   },
   {
    "club": "Sloboda",
@@ -100,16 +136,28 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "Veliki Park Sports Hall",
+     "games": 5,
+     "capacity": null
+    }
+   ]
   },
   {
    "club": "Sloga",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
-   "arenas": []
+   "games_with_capacity": 3,
+   "capacity": 3331,
+   "weighted_capacity": 3331,
+   "filling_rate": 0.2602,
+   "arenas": [
+    {
+     "arena": "Nova hala sportova Kraljevo",
+     "games": 3,
+     "capacity": 3331
+    }
+   ]
   },
   {
    "club": "Spd Radnicki",
@@ -123,11 +171,17 @@
   {
    "club": "Tamis",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
-   "arenas": []
+   "games_with_capacity": 3,
+   "capacity": 961,
+   "weighted_capacity": 961,
+   "filling_rate": 0.1908,
+   "arenas": [
+    {
+     "arena": "Hala sportova Strelište",
+     "games": 3,
+     "capacity": 961
+    }
+   ]
   },
   {
    "club": "Vojvodina Mts",
@@ -145,30 +199,82 @@
    "capacity": null,
    "weighted_capacity": null,
    "filling_rate": null,
-   "arenas": []
+   "arenas": [
+    {
+     "arena": "Cajetina Sports Hall",
+     "games": 3,
+     "capacity": null
+    }
+   ]
   }
  ],
  "unknown_arenas": [
   {
    "arena": "(arena nenurodyta)",
-   "games": 72,
+   "games": 40,
    "clubs": [
     "Bkk Radnicki",
-    "Borac Zemun",
     "Cacak 94",
     "Dynamic Balkan Bet",
-    "Hercegovac Aling-Conel",
     "Kolubara",
     "Metalac",
     "Mladost Maxbet",
     "Nis Maxbet",
     "Okk Beograd",
-    "Sloboda",
     "Sloga",
     "Spd Radnicki",
     "Tamis",
     "Vojvodina Mts",
     "Zlatibor Mozzart"
+   ]
+  },
+  {
+   "arena": "Veliki Park Sports Hall",
+   "games": 5,
+   "clubs": [
+    "Sloboda"
+   ]
+  },
+  {
+   "arena": "Sports Center",
+   "games": 4,
+   "clubs": [
+    "Hercegovac Aling-Conel"
+   ]
+  },
+  {
+   "arena": "Pinki Hall",
+   "games": 4,
+   "clubs": [
+    "Borac Zemun"
+   ]
+  },
+  {
+   "arena": "Hala SD Radnički",
+   "games": 3,
+   "clubs": [
+    "Bkk Radnicki"
+   ]
+  },
+  {
+   "arena": "Cajetina Sports Hall",
+   "games": 3,
+   "clubs": [
+    "Zlatibor Mozzart"
+   ]
+  },
+  {
+   "arena": "Hala sportova 15. septembar",
+   "games": 2,
+   "clubs": [
+    "Metalac"
+   ]
+  },
+  {
+   "arena": "SRC Kolubara",
+   "games": 2,
+   "clubs": [
+    "Kolubara"
    ]
   }
  ],
@@ -187,7 +293,7 @@
    "capacity": null
   },
   "3": {
-   "arena": "",
+   "arena": "Hala SD Radnički",
    "capacity": null
   },
   "5": {
@@ -195,15 +301,15 @@
    "capacity": null
   },
   "7": {
-   "arena": "",
+   "arena": "Veliki Park Sports Hall",
    "capacity": null
   },
   "8": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
   },
   "1": {
-   "arena": "",
+   "arena": "Hala sportova 15. septembar",
    "capacity": null
   },
   "12": {
@@ -211,7 +317,7 @@
    "capacity": null
   },
   "11": {
-   "arena": "",
+   "arena": "Sports Center",
    "capacity": null
   },
   "15": {
@@ -227,8 +333,8 @@
    "capacity": null
   },
   "10": {
-   "arena": "",
-   "capacity": null
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
   },
   "14": {
    "arena": "",
@@ -247,7 +353,7 @@
    "capacity": null
   },
   "22": {
-   "arena": "",
+   "arena": "Veliki Park Sports Hall",
    "capacity": null
   },
   "17": {
@@ -255,15 +361,15 @@
    "capacity": null
   },
   "18": {
-   "arena": "",
+   "arena": "Hala SD Radnički",
    "capacity": null
   },
   "23": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
   },
   "24": {
-   "arena": "",
+   "arena": "Pinki Hall",
    "capacity": null
   },
   "19": {
@@ -271,7 +377,7 @@
    "capacity": null
   },
   "27": {
-   "arena": "",
+   "arena": "Cajetina Sports Hall",
    "capacity": null
   },
   "32": {
@@ -287,12 +393,12 @@
    "capacity": null
   },
   "26": {
-   "arena": "",
+   "arena": "Sports Center",
    "capacity": null
   },
   "28": {
-   "arena": "",
-   "capacity": null
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
   },
   "30": {
    "arena": "",
@@ -303,11 +409,11 @@
    "capacity": null
   },
   "33": {
-   "arena": "",
+   "arena": "Hala SD Radnički",
    "capacity": null
   },
   "37": {
-   "arena": "",
+   "arena": "Veliki Park Sports Hall",
    "capacity": null
   },
   "35": {
@@ -319,19 +425,19 @@
    "capacity": null
   },
   "38": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
   },
   "40": {
-   "arena": "",
-   "capacity": null
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
   },
   "34": {
    "arena": "",
    "capacity": null
   },
   "39": {
-   "arena": "",
+   "arena": "Pinki Hall",
    "capacity": null
   },
   "47": {
@@ -351,19 +457,19 @@
    "capacity": null
   },
   "43": {
-   "arena": "",
-   "capacity": null
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
   },
   "48": {
    "arena": "",
    "capacity": null
   },
   "42": {
-   "arena": "",
+   "arena": "Cajetina Sports Hall",
    "capacity": null
   },
   "44": {
-   "arena": "",
+   "arena": "SRC Kolubara",
    "capacity": null
   },
   "51": {
@@ -379,23 +485,23 @@
    "capacity": null
   },
   "52": {
-   "arena": "",
+   "arena": "Veliki Park Sports Hall",
    "capacity": null
   },
   "54": {
-   "arena": "",
+   "arena": "Pinki Hall",
    "capacity": null
   },
   "55": {
-   "arena": "",
-   "capacity": null
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
   },
   "53": {
    "arena": "",
    "capacity": null
   },
   "56": {
-   "arena": "",
+   "arena": "Sports Center",
    "capacity": null
   },
   "63": {
@@ -403,7 +509,7 @@
    "capacity": null
   },
   "59": {
-   "arena": "",
+   "arena": "SRC Kolubara",
    "capacity": null
   },
   "60": {
@@ -419,11 +525,11 @@
    "capacity": null
   },
   "58": {
-   "arena": "",
-   "capacity": null
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
   },
   "61": {
-   "arena": "",
+   "arena": "Hala sportova 15. septembar",
    "capacity": null
   },
   "62": {
@@ -435,11 +541,11 @@
    "capacity": null
   },
   "67": {
-   "arena": "",
+   "arena": "Veliki Park Sports Hall",
    "capacity": null
   },
   "71": {
-   "arena": "",
+   "arena": "Sports Center",
    "capacity": null
   },
   "66": {
@@ -451,7 +557,7 @@
    "capacity": null
   },
   "69": {
-   "arena": "",
+   "arena": "Pinki Hall",
    "capacity": null
   },
   "70": {
@@ -459,7 +565,7 @@
    "capacity": null
   },
   "72": {
-   "arena": "",
+   "arena": "Cajetina Sports Hall",
    "capacity": null
   }
  }
