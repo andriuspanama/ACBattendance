@@ -1,20 +1,20 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-07T06:05:36+00:00",
+ "updated": "2026-12-07T06:22:50+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 8000,
+   "weighted_capacity": 8000,
+   "filling_rate": 0.0163,
    "arenas": [
     {
-     "arena": "Hala SD Radnički",
+     "arena": "Košarkaška dvorana Aleksandar Nikolić",
      "games": 5,
-     "capacity": null
+     "capacity": 8000
     }
    ]
   },
@@ -51,30 +51,30 @@
   {
    "club": "Dynamic Balkan Bet",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 3000,
+   "weighted_capacity": 3000,
+   "filling_rate": 0.1469,
    "arenas": [
     {
-     "arena": "Dynamic Arena",
+     "arena": "Arena KK FMP",
      "games": 5,
-     "capacity": null
+     "capacity": 3000
     }
    ]
   },
   {
    "club": "Hercegovac Aling-Conel",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 900,
+   "weighted_capacity": 900,
+   "filling_rate": 0.5972,
    "arenas": [
     {
-     "arena": "Sports Center",
+     "arena": "Sportska hala Gajdobra",
      "games": 4,
-     "capacity": null
+     "capacity": 900
     }
    ]
   },
@@ -96,30 +96,30 @@
   {
    "club": "Metalac",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 2000,
+   "weighted_capacity": 2000,
+   "filling_rate": 0.15,
    "arenas": [
     {
-     "arena": "Hala sportova 15. septembar",
+     "arena": "Sportski centar Mionica",
      "games": 5,
-     "capacity": null
+     "capacity": 2000
     }
    ]
   },
   {
    "club": "Mladost Maxbet",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 2300,
+   "weighted_capacity": 2300,
+   "filling_rate": 0.0772,
    "arenas": [
     {
-     "arena": "Sportski centar Master",
+     "arena": "SC Pinki Zemun",
      "games": 4,
-     "capacity": null
+     "capacity": 2300
     }
    ]
   },
@@ -128,18 +128,13 @@
    "home_games_counted": 5,
    "games_with_capacity": 5,
    "capacity": 1000,
-   "weighted_capacity": 2520,
-   "filling_rate": 0.2024,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.51,
    "arenas": [
     {
      "arena": "Hala OŠ Dušan Radović",
-     "games": 3,
+     "games": 5,
      "capacity": 1000
-    },
-    {
-     "arena": "Hala Čair",
-     "games": 2,
-     "capacity": 4800
     }
    ]
   },
@@ -249,48 +244,12 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Dynamic Arena",
-   "games": 5,
-   "clubs": [
-    "Dynamic Balkan Bet"
-   ]
-  },
-  {
-   "arena": "Hala SD Radnički",
-   "games": 5,
-   "clubs": [
-    "Bkk Radnicki"
-   ]
-  },
-  {
-   "arena": "Hala sportova 15. septembar",
-   "games": 5,
-   "clubs": [
-    "Metalac"
-   ]
-  },
-  {
-   "arena": "Sports Center",
-   "games": 4,
-   "clubs": [
-    "Hercegovac Aling-Conel"
-   ]
-  },
-  {
-   "arena": "Sportski centar Master",
-   "games": 4,
-   "clubs": [
-    "Mladost Maxbet"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-05",
  "games": {
   "4": {
-   "arena": "Dynamic Arena",
-   "capacity": null
+   "arena": "Arena KK FMP",
+   "capacity": 3000
   },
   "6": {
    "arena": "Hala OŠ Dušan Radović",
@@ -301,8 +260,8 @@
    "capacity": 500
   },
   "3": {
-   "arena": "Hala SD Radnički",
-   "capacity": null
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
   },
   "5": {
    "arena": "Hala Jezero",
@@ -317,28 +276,28 @@
    "capacity": 961
   },
   "1": {
-   "arena": "Hala sportova 15. septembar",
-   "capacity": null
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
   },
   "12": {
    "arena": "Sportska hala Čajetina",
    "capacity": 712
   },
   "11": {
-   "arena": "Sports Center",
-   "capacity": null
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
   },
   "15": {
-   "arena": "Sportski centar Master",
-   "capacity": null
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
   },
   "13": {
    "arena": "Dejan Milojević Training Center",
    "capacity": 700
   },
   "16": {
-   "arena": "Hala sportova 15. septembar",
-   "capacity": null
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
   },
   "10": {
    "arena": "Nova hala sportova Kraljevo",
@@ -369,8 +328,8 @@
    "capacity": 500
   },
   "18": {
-   "arena": "Hala SD Radnički",
-   "capacity": null
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
   },
   "23": {
    "arena": "Hala sportova Strelište",
@@ -381,8 +340,8 @@
    "capacity": 2300
   },
   "19": {
-   "arena": "Dynamic Arena",
-   "capacity": null
+   "arena": "Arena KK FMP",
+   "capacity": 3000
   },
   "27": {
    "arena": "Sportska hala Čajetina",
@@ -401,24 +360,24 @@
    "capacity": 1700
   },
   "26": {
-   "arena": "Sports Center",
-   "capacity": null
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
   },
   "28": {
    "arena": "Dejan Milojević Training Center",
    "capacity": 700
   },
   "30": {
-   "arena": "Sportski centar Master",
-   "capacity": null
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
   },
   "31": {
-   "arena": "Hala sportova 15. septembar",
-   "capacity": null
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
   },
   "33": {
-   "arena": "Hala SD Radnički",
-   "capacity": null
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
   },
   "37": {
    "arena": "Hala Veliki park",
@@ -441,8 +400,8 @@
    "capacity": 3331
   },
   "34": {
-   "arena": "Dynamic Arena",
-   "capacity": null
+   "arena": "Arena KK FMP",
+   "capacity": 3000
   },
   "39": {
    "arena": "SC Pinki Zemun",
@@ -453,12 +412,12 @@
    "capacity": 500
   },
   "45": {
-   "arena": "Sportski centar Master",
-   "capacity": null
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
   },
   "46": {
-   "arena": "Hala sportova 15. septembar",
-   "capacity": null
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
   },
   "41": {
    "arena": "Hala Mladost Atenica",
@@ -469,8 +428,8 @@
    "capacity": 700
   },
   "48": {
-   "arena": "Hala SD Radnički",
-   "capacity": null
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
   },
   "42": {
    "arena": "Sportska hala Čajetina",
@@ -481,12 +440,12 @@
    "capacity": 1700
   },
   "51": {
-   "arena": "Hala Čair",
-   "capacity": 4800
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
   },
   "49": {
-   "arena": "Dynamic Arena",
-   "capacity": null
+   "arena": "Arena KK FMP",
+   "capacity": 3000
   },
   "50": {
    "arena": "Hala Jezero",
@@ -509,24 +468,24 @@
    "capacity": 961
   },
   "56": {
-   "arena": "Sports Center",
-   "capacity": null
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
   },
   "63": {
-   "arena": "Hala SD Radnički",
-   "capacity": null
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
   },
   "59": {
    "arena": "SRC Kolubara",
    "capacity": 1700
   },
   "60": {
-   "arena": "Sportski centar Master",
-   "capacity": null
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
   },
   "64": {
-   "arena": "Dynamic Arena",
-   "capacity": null
+   "arena": "Arena KK FMP",
+   "capacity": 3000
   },
   "57": {
    "arena": "Hala Mladost Atenica",
@@ -537,8 +496,8 @@
    "capacity": 700
   },
   "61": {
-   "arena": "Hala sportova 15. septembar",
-   "capacity": null
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
   },
   "62": {
    "arena": "SPC Vojvodina",
@@ -553,12 +512,12 @@
    "capacity": 2200
   },
   "71": {
-   "arena": "Sports Center",
-   "capacity": null
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
   },
   "66": {
-   "arena": "Hala Čair",
-   "capacity": 4800
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
   },
   "68": {
    "arena": "Hala sportova Strelište",
