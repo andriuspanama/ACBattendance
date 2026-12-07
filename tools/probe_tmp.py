@@ -12,28 +12,29 @@ def get(u, **kw):
 which = sys.argv[1:]
 if "hr" in which:
     sec("HR")
-    j = get("https://www.hks-cbf.hr/hks-statistika-podaci/49925/schedule.json?lang=hr").json()
-    h = j["html"]
-    ids = sorted(set(re.findall(r"match(?:/|%2F|\\/)(\d{6,})", h))); print("match ids", len(ids), ids[:3], ids[-3:])
-    i = h.find("2893811"); print("ROW", re.sub(r"\s+", " ", h[max(0,i-3000):i+1200]))
-    j2 = get("https://www.hks-cbf.hr/hks-statistika-podaci/49925/match/2893811/summary.json?lang=hr").json()
-    t = txt(j2["html"])
-    for k in ["Gledatelj", "gledatelj", "Attendance", "Publika", "Dvorana", "Lokacija"]:
-        i = t.find(k); print(k, t[max(0,i-300):i+200] if i >= 0 else "-")
-    print("livestats", sorted(set(re.findall(r"fibalivestats[^\"'\s<]+", j2["html"])))[:5])
-    k = t.find("KK"); print("SUMTEXT", t[k:k+1200])
+    for gid in ["2893811", "2893764"]:
+        r = get(f"https://fibalivestats.dcd.shared.geniussports.com/data/{gid}/data.json")
+        if r and r.status_code == 200:
+            j = r.json(); print(gid, "att", j.get("attendance"), "teams", [t.get("name") for t in (j.get("tm") or {}).values()], "venue", j.get("venue") or j.get("venueName"))
+if "sk" in which:
+    sec("SK")
+    r = get("https://sbl.slovakbasket.sk/sk/stats/match-list/11641/tipos-slovenska-basketbalova-liga?month=2026-10&listtype=grid&tournamentpartid=0&competitorid=0")
+    i = r.text.find("webcast/SBA/"); print("BLOCK", re.sub(r"\s+", " ", r.text[max(0,i-3500):i+300]))
+    fid = re.search(r"webcast/SBA/(\d+)", r.text).group(1)
+    r = get(f"https://fibalivestats.dcd.shared.geniussports.com/data/{fid}/data.json")
+    if r and r.status_code == 200: print("att", r.json().get("attendance"))
 if "kls" in which:
     sec("KLS")
-    for u in ["https://kss-live.com/s2627/ukkls/raspored.php", "https://kss-live.com/s2627/ukkls/kalendar.php", "https://kls.rs/kalendar/"]:
-        r = get(u)
-        if r and r.status_code == 200:
-            print(txt(r.text)[:1200]); print("iframes", re.findall(r'<iframe[^>]+src="([^"]+)"', r.text))
+    r = get("https://kss-live.com/s2627/ukkls/kalendar.php")
+    i = r.text.find("METALAC - CACAK"); i = i if i > 0 else r.text.find("METALAC"); print("KAL", re.sub(r"\s+", " ", r.text[max(0,i-800):i+800]))
     r = get("https://kss-live.com/s2627/ukkls/rezultati.php")
-    i = r.text.find("box.php?id=1"); print("ROWHTML", re.sub(r"\s+", " ", r.text[max(0,i-1200):i+400]))
+    i = r.text.find("box.php"); print("REZ", re.sub(r"\s+", " ", r.text[max(0,i-1200):i+600]))
 if "jp" in which:
     sec("JP")
-    r = get("https://www.bleague.jp/schedule/?year=2026&event=2&mon=all&fb=2&club=&ha=")
-    i = r.text.find("ScheduleKey=506379"); print("ROW", re.sub(r"\s+", " ", r.text[max(0,i-2000):i+300]))
-    print("forms", re.findall(r'name="(setu[^"]*|date[^"]*|from[^"]*|to[^"]*)"', r.text)[:20])
-    print("datelinks", sorted(set(re.findall(r'schedule/\?[^"\']*', r.text)))[:20])
-    print("dates", sorted(set(re.findall(r'data-date="([^"]+)"', r.text)))[:40])
+    for u in ["https://www.bleague.jp/annual_schedule/?year=2026&event=2", "https://www.bleague.jp/schedule/?year=2026&event=2&mon=10&fb=2&setu=1",
+              "https://www.bleague.jp/schedule/?year=2026&event=2&club=713&ha=1&mon=all&fb=2"]:
+        r = get(u)
+        if r:
+            ks = sorted({int(x) for x in re.findall(r"ScheduleKey=(\d+)", r.text)}); print("keys", len(ks), ks[:3], ks[-3:])
+            print("links", sorted(set(re.findall(r'href="([^"]*(?:csv|download|setu|annual)[^"]*)"', r.text)))[:20])
+            print("ids", re.findall(r'class="list-item" id="(\d+)"', r.text)[:5])
