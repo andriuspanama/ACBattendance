@@ -1,5 +1,5 @@
 league,season,match_id,date,home,away,attendance,source_url,checked_at,attempts,arena
-SBL,2026-27,0Su5Q1he,2026-11-07,Kosice Wolves,Handlova,,https://www.flashscore.com/match/basketball/kosice-wolves-G8nGeVIj/mbk-handlova-0UBR8aXF/?mid=0Su5Q1he,2026-12-07T00:48:10+00:00,1,Stara jazdiaren
+SBL,2026-27,0Su5Q1he,2026-11-07,Kosice Wolves,Handlova,,https://www.flashscore.com/match/basketball/kosice-wolves-G8nGeVIj/mbk-handlova-0UBR8aXF/?mid=0Su5Q1he,2026-12-07T01:07:40+00:00,2,Stara jazdiaren
 SBL,2026-27,0dLLU3Ll,2026-09-30,Lucenec,Slovan Bratislava,901,https://www.flashscore.com/match/basketball/bkm-lucenec-pnbXCK3a/slovan-bratislava-MwDN9uI9/?mid=0dLLU3Ll,2026-12-07T00:47:34+00:00,1,Sportova hala ARENA
 SBL,2026-27,2LFCnnAj,2026-10-24,Nitra Blue Wings,Levice,500,https://www.flashscore.com/match/basketball/levice-Ua8Kmbej/nitra-blue-wings-j3xf8RT6/?mid=2LFCnnAj,2026-12-07T00:48:33+00:00,1,Mestska hala Nitra
 SBL,2026-27,6gOTSsj1,2026-09-30,Handlova,Nitra Blue Wings,321,https://www.flashscore.com/match/basketball/mbk-handlova-0UBR8aXF/nitra-blue-wings-j3xf8RT6/?mid=6gOTSsj1,2026-12-07T00:48:45+00:00,1,Sportova hala Handlova
@@ -21,7 +21,7 @@ SBL,2026-27,KEPYlrzK,2026-10-03,Iskra Svit,Inter Basket,550,https://www.flashsco
 SBL,2026-27,KW6gJpoS,2026-10-30,Slovan Bratislava,Inter Basket,1173,https://www.flashscore.com/match/basketball/inter-basket-Ac8arC4d/slovan-bratislava-MwDN9uI9/?mid=KW6gJpoS,2026-12-07T00:47:58+00:00,1,GoPass Arena
 SBL,2026-27,MJoRXq0L,2026-10-10,Prievidza,Inter Basket,1519,https://www.flashscore.com/match/basketball/bc-prievidza-0Awz50IM/inter-basket-Ac8arC4d/?mid=MJoRXq0L,2026-12-07T00:46:08+00:00,1,Sportova hala
 SBL,2026-27,MwhRxWsI,2026-10-27,Iskra Svit,Slovan Bratislava,620,https://www.flashscore.com/match/basketball/bk-iskra-svit-zDoETLRJ/slovan-bratislava-MwDN9uI9/?mid=MwhRxWsI,2026-12-07T00:47:03+00:00,1,Iskra Arena
-SBL,2026-27,OAECs0Sg,2026-10-03,Kosice Wolves,Prievidza,,https://www.flashscore.com/match/basketball/bc-prievidza-0Awz50IM/kosice-wolves-G8nGeVIj/?mid=OAECs0Sg,2026-12-07T00:46:16+00:00,1,Stara jazdiaren
+SBL,2026-27,OAECs0Sg,2026-10-03,Kosice Wolves,Prievidza,,https://www.flashscore.com/match/basketball/bc-prievidza-0Awz50IM/kosice-wolves-G8nGeVIj/?mid=OAECs0Sg,2026-12-07T01:07:37+00:00,2,Stara jazdiaren
 SBL,2026-27,OEStIQyq,2026-09-26,Spisski Rytieri,Iskra Svit,1000,https://www.flashscore.com/match/basketball/bk-iskra-svit-zDoETLRJ/spisski-rytieri-8j7OnIAd/?mid=OEStIQyq,2026-12-07T00:47:12+00:00,1,Sportova hala Spisska Nova Ves
 SBL,2026-27,OSeXB2w2,2026-11-07,Levice,Iskra Svit,1031,https://www.flashscore.com/match/basketball/bk-iskra-svit-zDoETLRJ/levice-Ua8Kmbej/?mid=OSeXB2w2,2026-12-07T00:46:52+00:00,1,Haleon Arena
 SBL,2026-27,QFfnQhbC,2026-11-14,Spisski Rytieri,Kosice Wolves,410,https://www.flashscore.com/match/basketball/kosice-wolves-G8nGeVIj/spisski-rytieri-8j7OnIAd/?mid=QFfnQhbC,2026-12-07T00:48:26+00:00,1,Sportova hala Spisska Nova Ves
@@ -40,7 +40,7 @@ SBL,2026-27,dSQlG46e,2026-09-26,Komarno,Inter Basket,350,https://www.flashscore.
 SBL,2026-27,dz5UfPK0,2026-11-18,Slovan Bratislava,Iskra Svit,320,https://www.flashscore.com/match/basketball/bk-iskra-svit-zDoETLRJ/slovan-bratislava-MwDN9uI9/?mid=dz5UfPK0,2026-12-07T00:47:07+00:00,1,GoPass Arena
 SBL,2026-27,h2xcSNNr,2026-11-07,Nitra Blue Wings,Spisski Rytieri,224,https://www.flashscore.com/match/basketball/nitra-blue-wings-j3xf8RT6/spisski-rytieri-8j7OnIAd/?mid=h2xcSNNr,2026-12-07T00:49:01+00:00,1,Mestska hala Nitra
 SBL,2026-27,hCoH15i2,2026-09-26,Levice,Handlova,1163,https://www.flashscore.com/match/basketball/levice-Ua8Kmbej/mbk-handlova-0UBR8aXF/?mid=hCoH15i2,2026-12-07T00:48:29+00:00,1,Haleon Arena
-SBL,2026-27,hWyBNnEL,2026-09-24,Kosice Wolves,Slovan Bratislava,,https://www.flashscore.com/match/basketball/kosice-wolves-G8nGeVIj/slovan-bratislava-MwDN9uI9/?mid=hWyBNnEL,2026-12-07T00:48:21+00:00,1,Stara jazdiaren
+SBL,2026-27,hWyBNnEL,2026-09-24,Kosice Wolves,Slovan Bratislava,,https://www.flashscore.com/match/basketball/kosice-wolves-G8nGeVIj/slovan-bratislava-MwDN9uI9/?mid=hWyBNnEL,2026-12-07T01:07:44+00:00,2,Stara jazdiaren
 SBL,2026-27,jcG4qMcs,2026-10-06,Slovan Bratislava,Spisski Rytieri,823,https://www.flashscore.com/match/basketball/slovan-bratislava-MwDN9uI9/spisski-rytieri-8j7OnIAd/?mid=jcG4qMcs,2026-12-07T00:49:05+00:00,1,GoPass Arena
 SBL,2026-27,l6mJZ5V8,2026-11-06,Komarno,Slovan Bratislava,400,https://www.flashscore.com/match/basketball/bc-komarno-ED9FB1mc/slovan-bratislava-MwDN9uI9/?mid=l6mJZ5V8,2026-12-07T00:45:52+00:00,1,City sports Hall
 SBL,2026-27,lQgJvhD5,2026-11-21,Komarno,Prievidza,350,https://www.flashscore.com/match/basketball/bc-komarno-ED9FB1mc/bc-prievidza-0Awz50IM/?mid=lQgJvhD5,2026-12-07T00:45:21+00:00,1,City sports Hall

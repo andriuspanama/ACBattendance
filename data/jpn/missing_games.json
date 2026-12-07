@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 199,
- "with_attendance": 199,
+ "played": 248,
+ "with_attendance": 248,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -25,6 +25,10 @@
    "played": 11,
    "with_attendance": 11
   },
+  "Hiroshima Dragonflies": {
+   "played": 9,
+   "with_attendance": 9
+  },
   "Ibaraki Robots": {
    "played": 10,
    "with_attendance": 10
@@ -45,6 +49,10 @@
    "played": 10,
    "with_attendance": 10
   },
+  "Nagasaki Velca": {
+   "played": 10,
+   "with_attendance": 10
+  },
   "Nagoya Diamond Dolphins": {
    "played": 5,
    "with_attendance": 5
@@ -52,6 +60,14 @@
   "Osaka Evessa": {
    "played": 9,
    "with_attendance": 9
+  },
+  "Ryukyu Golden Kings": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "Saga Ballooners": {
+   "played": 11,
+   "with_attendance": 11
   },
   "San-En Neophoenix": {
    "played": 1,
@@ -61,13 +77,17 @@
    "played": 7,
    "with_attendance": 7
   },
-  "Sendai 89Ers": {
+  "Sendai 89ers": {
    "played": 11,
    "with_attendance": 11
   },
   "Shiga Lakes": {
    "played": 9,
    "with_attendance": 9
+  },
+  "Shimane Susanoo Magic": {
+   "played": 10,
+   "with_attendance": 10
   },
   "Shinshu Brave Warriors": {
    "played": 9,
@@ -91,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-07T01:02:37+00:00"
+ "updated": "2026-12-07T01:18:47+00:00"
 }

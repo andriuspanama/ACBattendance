@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-07T00:49:06+00:00",
+  "updated": "2026-12-07T01:07:44+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -50,7 +50,7 @@
           "games": 6
         },
         {
-          "arena": "Kontumácia bez priznania bodu",
+          "arena": "GoPass Arena",
           "games": 1
         }
       ]
@@ -150,7 +150,7 @@
           "games": 4
         },
         {
-          "arena": "Kontumácia bez priznania bodu",
+          "arena": "City sports Hall",
           "games": 1
         }
       ]

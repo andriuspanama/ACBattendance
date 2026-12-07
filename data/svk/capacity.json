@@ -1,23 +1,23 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T01:18:37+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 1475,
+   "weighted_capacity": 1475,
+   "filling_rate": 0.2373,
    "arenas": [
     {
      "arena": "Mestská športová hala Komárno",
      "games": 4,
-     "capacity": null
+     "capacity": 1475
     },
     {
-     "arena": "Kontumácia bez priznania bodu",
+     "arena": "City sports Hall",
      "games": 1,
      "capacity": null
     }
@@ -41,20 +41,15 @@
   {
    "club": "BC SLOVAN Bratislava",
    "home_games_counted": 7,
-   "games_with_capacity": 6,
+   "games_with_capacity": 7,
    "capacity": 3200,
    "weighted_capacity": 3200,
-   "filling_rate": 0.2749,
+   "filling_rate": 0.2724,
    "arenas": [
     {
      "arena": "GOPASS Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 3200
-    },
-    {
-     "arena": "Kontumácia bez priznania bodu",
-     "games": 1,
-     "capacity": null
     }
    ]
   },
@@ -106,15 +101,15 @@
   {
    "club": "Košice Wolves",
    "home_games_counted": 2,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 2,
+   "capacity": 850,
+   "weighted_capacity": 850,
+   "filling_rate": 0.4706,
    "arenas": [
     {
      "arena": "Stará jazdiareň Košice",
      "games": 2,
-     "capacity": null
+     "capacity": 850
     }
    ]
   },
@@ -188,25 +183,10 @@
    ]
   },
   {
-   "arena": "Mestská športová hala Komárno",
-   "games": 4,
+   "arena": "City sports Hall",
+   "games": 1,
    "clubs": [
     "BC Komárno"
-   ]
-  },
-  {
-   "arena": "Kontumácia bez priznania bodu",
-   "games": 2,
-   "clubs": [
-    "BC Komárno",
-    "BC SLOVAN Bratislava"
-   ]
-  },
-  {
-   "arena": "Stará jazdiareň Košice",
-   "games": 2,
-   "clubs": [
-    "Košice Wolves"
    ]
   }
  ],
@@ -214,7 +194,7 @@
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
-   "capacity": null
+   "capacity": 850
   },
   "134448": {
    "arena": "Športová hala Levice",
@@ -226,7 +206,7 @@
   },
   "134452": {
    "arena": "Mestská športová hala Komárno",
-   "capacity": null
+   "capacity": 1475
   },
   "134449": {
    "arena": "Niké Aréna",
@@ -262,23 +242,23 @@
   },
   "134463": {
    "arena": "Stará jazdiareň Košice",
-   "capacity": null
+   "capacity": 850
   },
   "134464": {
    "arena": "Športová hala ARÉNA",
    "capacity": 900
   },
   "134462": {
-   "arena": "Kontumácia bez priznania bodu",
-   "capacity": null
+   "arena": "GOPASS Arena",
+   "capacity": 3200
   },
   "134466": {
    "arena": "Stará jazdiareň Košice",
-   "capacity": null
+   "capacity": 850
   },
   "134468": {
    "arena": "Mestská športová hala Komárno",
-   "capacity": null
+   "capacity": 1475
   },
   "134469": {
    "arena": "Mestská športová hala Nitra",
@@ -305,7 +285,7 @@
    "capacity": 2250
   },
   "134474": {
-   "arena": "Kontumácia bez priznania bodu",
+   "arena": "City sports Hall",
    "capacity": null
   },
   "134478": {
@@ -322,7 +302,7 @@
   },
   "134481": {
    "arena": "Stará jazdiareň Košice",
-   "capacity": null
+   "capacity": 850
   },
   "134482": {
    "arena": "Športová hala Vietnamská Bratislava",
@@ -354,7 +334,7 @@
   },
   "134491": {
    "arena": "Mestská športová hala Komárno",
-   "capacity": null
+   "capacity": 1475
   },
   "134490": {
    "arena": "Športová hala Levice",
@@ -366,7 +346,7 @@
   },
   "134494": {
    "arena": "Stará jazdiareň Košice",
-   "capacity": null
+   "capacity": 850
   },
   "134564": {
    "arena": "Športová hala Vietnamská Bratislava",
@@ -406,7 +386,7 @@
   },
   "134505": {
    "arena": "Mestská športová hala Komárno",
-   "capacity": null
+   "capacity": 1475
   },
   "134502": {
    "arena": "Športová hala Levice",

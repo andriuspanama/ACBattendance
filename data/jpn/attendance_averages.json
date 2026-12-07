@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-07T00:54:08+00:00",
+  "updated": "2026-12-07T01:10:11+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -58,6 +58,22 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
+      "club": "Ryukyu Golden Kings",
+      "home_games_counted": 9,
+      "average": 7975,
+      "total": 71776,
+      "max": 8601,
+      "min": 7302,
+      "arenas": [
+        {
+          "arena": "Okinawa Suntory Arena",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
       "club": "Tokyo Sunrockers",
       "home_games_counted": 11,
       "average": 7792,
@@ -100,6 +116,38 @@
         {
           "arena": "Hokkai Kita-Yale",
           "games": 10
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Nagasaki Velca",
+      "home_games_counted": 10,
+      "average": 5679,
+      "total": 56788,
+      "max": 5857,
+      "min": 5377,
+      "arenas": [
+        {
+          "arena": "Happiness Arena",
+          "games": 10
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Saga Ballooners",
+      "home_games_counted": 11,
+      "average": 5256,
+      "total": 57812,
+      "max": 7903,
+      "min": 3586,
+      "arenas": [
+        {
+          "arena": "Saga Arena",
+          "games": 11
         }
       ]
     },
@@ -158,6 +206,22 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
+      "club": "Shimane Susanoo Magic",
+      "home_games_counted": 10,
+      "average": 4580,
+      "total": 45801,
+      "max": 5008,
+      "min": 4037,
+      "arenas": [
+        {
+          "arena": "Bandai Namco Arena Matsue",
+          "games": 10
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
       "club": "Toyama Grouses",
       "home_games_counted": 9,
       "average": 4562,
@@ -174,7 +238,7 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
-      "club": "Sendai 89Ers",
+      "club": "Sendai 89ers",
       "home_games_counted": 11,
       "average": 4526,
       "total": 49786,
@@ -216,6 +280,30 @@
         {
           "arena": "Shiga Daihatsu Arena",
           "games": 9
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Hiroshima Dragonflies",
+      "home_games_counted": 9,
+      "average": 4389,
+      "total": 39505,
+      "max": 5558,
+      "min": 3354,
+      "arenas": [
+        {
+          "arena": "Hiroshima Green Arena",
+          "games": 7
+        },
+        {
+          "arena": "Hiroshima Sun Plaza Hall",
+          "games": 1
+        },
+        {
+          "arena": "Fpco Arena Fukuyama",
+          "games": 1
         }
       ]
     },

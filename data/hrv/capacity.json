@@ -1,20 +1,20 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-07T01:18:37+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 500,
+   "weighted_capacity": 500,
+   "filling_rate": 0.8,
    "arenas": [
     {
-     "arena": "GŠD Ivica Glavan-Ićo",
+     "arena": "Ivica Glavan Ico Sports Hall",
      "games": 5,
-     "capacity": null
+     "capacity": 500
     }
    ]
   },
@@ -51,10 +51,10 @@
   {
    "club": "KK Dinamo Zagreb",
    "home_games_counted": 6,
-   "games_with_capacity": 4,
+   "games_with_capacity": 6,
    "capacity": 5400,
-   "weighted_capacity": 5400,
-   "filling_rate": 0.0463,
+   "weighted_capacity": 4267,
+   "filling_rate": 0.0625,
    "arenas": [
     {
      "arena": "Košarkaški centar Dražen Petrović",
@@ -62,9 +62,9 @@
      "capacity": 5400
     },
     {
-     "arena": "SD Dubrava",
+     "arena": "Sportska dvorana Dubrava",
      "games": 2,
-     "capacity": null
+     "capacity": 2000
     }
    ]
   },
@@ -121,15 +121,15 @@
   {
    "club": "KK Samobor",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 700,
+   "weighted_capacity": 700,
+   "filling_rate": 0.3,
    "arenas": [
     {
      "arena": "Sportska dvorana Samobor",
      "games": 5,
-     "capacity": null
+     "capacity": 700
     }
    ]
   },
@@ -151,10 +151,10 @@
   {
    "club": "KK Virtus Zagreb",
    "home_games_counted": 5,
-   "games_with_capacity": 4,
+   "games_with_capacity": 5,
    "capacity": 5400,
-   "weighted_capacity": 5400,
-   "filling_rate": 0.0324,
+   "weighted_capacity": 4580,
+   "filling_rate": 0.0415,
    "arenas": [
     {
      "arena": "Košarkaški centar Dražen Petrović",
@@ -162,9 +162,9 @@
      "capacity": 5400
     },
     {
-     "arena": "SD Sutinska vrela",
+     "arena": "Sportska dvorana Sutinska vrela",
      "games": 1,
-     "capacity": null
+     "capacity": 1300
     }
    ]
   },
@@ -199,41 +199,12 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "GŠD Ivica Glavan-Ićo",
-   "games": 5,
-   "clubs": [
-    "KK Alkar"
-   ]
-  },
-  {
-   "arena": "Sportska dvorana Samobor",
-   "games": 5,
-   "clubs": [
-    "KK Samobor"
-   ]
-  },
-  {
-   "arena": "SD Dubrava",
-   "games": 2,
-   "clubs": [
-    "KK Dinamo Zagreb"
-   ]
-  },
-  {
-   "arena": "SD Sutinska vrela",
-   "games": 1,
-   "clubs": [
-    "KK Virtus Zagreb"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-06",
  "games": {
   "2893765": {
-   "arena": "SD Dubrava",
-   "capacity": null
+   "arena": "Sportska dvorana Dubrava",
+   "capacity": 2000
   },
   "2893767": {
    "arena": "Športska dvorana Gospino polje",
@@ -252,8 +223,8 @@
    "capacity": 8500
   },
   "2893775": {
-   "arena": "GŠD Ivica Glavan-Ićo",
-   "capacity": null
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
   },
   "2893777": {
    "arena": "Košarkaški centar Dražen Petrović",
@@ -277,11 +248,11 @@
   },
   "2893764": {
    "arena": "Sportska dvorana Samobor",
-   "capacity": null
+   "capacity": 700
   },
   "2893782": {
    "arena": "Sportska dvorana Samobor",
-   "capacity": null
+   "capacity": 700
   },
   "2893774": {
    "arena": "Športska dvorana Gospino polje",
@@ -292,16 +263,16 @@
    "capacity": 2000
   },
   "2893780": {
-   "arena": "GŠD Ivica Glavan-Ićo",
-   "capacity": null
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
   },
   "2893776": {
    "arena": "Centar Zamet",
    "capacity": 2350
   },
   "2893779": {
-   "arena": "SD Sutinska vrela",
-   "capacity": null
+   "arena": "Sportska dvorana Sutinska vrela",
+   "capacity": 1300
   },
   "2893786": {
    "arena": "Sportska dvorana Kostrena",
@@ -329,7 +300,7 @@
   },
   "2893785": {
    "arena": "Sportska dvorana Samobor",
-   "capacity": null
+   "capacity": 700
   },
   "2893800": {
    "arena": "Dvorana Krešimir Ćosić",
@@ -340,8 +311,8 @@
    "capacity": 2000
   },
   "2893781": {
-   "arena": "GŠD Ivica Glavan-Ićo",
-   "capacity": null
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
   },
   "2893783": {
    "arena": "Košarkaški centar Dražen Petrović",
@@ -352,8 +323,8 @@
    "capacity": 1000
   },
   "2893793": {
-   "arena": "SD Dubrava",
-   "capacity": null
+   "arena": "Sportska dvorana Dubrava",
+   "capacity": 2000
   },
   "2893795": {
    "arena": "Športska dvorana Gospino polje",
@@ -385,15 +356,15 @@
   },
   "2893804": {
    "arena": "Sportska dvorana Samobor",
-   "capacity": null
+   "capacity": 700
   },
   "2893805": {
    "arena": "Sportska dvorana Kostrena",
    "capacity": 2000
   },
   "2893802": {
-   "arena": "GŠD Ivica Glavan-Ićo",
-   "capacity": null
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
   },
   "2893801": {
    "arena": "Dvorana Krešimir Ćosić",
@@ -433,11 +404,11 @@
   },
   "2893823": {
    "arena": "Sportska dvorana Samobor",
-   "capacity": null
+   "capacity": 700
   },
   "2893816": {
-   "arena": "GŠD Ivica Glavan-Ićo",
-   "capacity": null
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
   },
   "2893825": {
    "arena": "Sportska dvorana Kostrena",
