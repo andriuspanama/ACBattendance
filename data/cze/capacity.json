@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-07T00:40:47+00:00",
+ "updated": "2026-12-07T01:02:22+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -36,15 +36,15 @@
   {
    "club": "BK KVIS Pardubice",
    "home_games_counted": 8,
-   "games_with_capacity": 1,
-   "capacity": 10300,
-   "weighted_capacity": 10300,
-   "filling_rate": 0.2466,
+   "games_with_capacity": 8,
+   "capacity": 1400,
+   "weighted_capacity": 2512,
+   "filling_rate": 0.4443,
    "arenas": [
     {
-     "arena": "hala Gymnázium",
+     "arena": "Sportovní hala Dašická",
      "games": 7,
-     "capacity": null
+     "capacity": 1400
     },
     {
      "arena": "Enteria arena",
@@ -106,15 +106,15 @@
   {
    "club": "NH Ostrava",
    "home_games_counted": 8,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 8,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.4538,
    "arenas": [
     {
-     "arena": "SH Ostrava-Tatran",
+     "arena": "Hala Tatran",
      "games": 8,
-     "capacity": null
+     "capacity": 1700
     }
    ]
   },
@@ -136,15 +136,15 @@
   {
    "club": "SK Slavia Praha ERA NBK",
    "home_games_counted": 7,
-   "games_with_capacity": 1,
-   "capacity": 1000,
-   "weighted_capacity": 1000,
-   "filling_rate": 0.666,
+   "games_with_capacity": 7,
+   "capacity": 2500,
+   "weighted_capacity": 2286,
+   "filling_rate": 0.2587,
    "arenas": [
     {
-     "arena": "SH Královka",
+     "arena": "Královka Arena",
      "games": 6,
-     "capacity": null
+     "capacity": 2500
     },
     {
      "arena": "Sportovní centrum Nymburk",
@@ -186,48 +186,20 @@
   {
    "club": "USK Praha",
    "home_games_counted": 8,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 8,
+   "capacity": 1300,
+   "weighted_capacity": 1300,
+   "filling_rate": 0.598,
    "arenas": [
     {
-     "arena": "SH Folimanka",
+     "arena": "Sportovní hala Folimanka",
      "games": 8,
-     "capacity": null
+     "capacity": 1300
     }
    ]
   }
  ],
  "unknown_arenas": [
-  {
-   "arena": "SH Folimanka",
-   "games": 8,
-   "clubs": [
-    "USK Praha"
-   ]
-  },
-  {
-   "arena": "SH Ostrava-Tatran",
-   "games": 8,
-   "clubs": [
-    "NH Ostrava"
-   ]
-  },
-  {
-   "arena": "hala Gymnázium",
-   "games": 7,
-   "clubs": [
-    "BK KVIS Pardubice"
-   ]
-  },
-  {
-   "arena": "SH Královka",
-   "games": 6,
-   "clubs": [
-    "SK Slavia Praha ERA NBK"
-   ]
-  },
   {
    "arena": "SH Gymnázia Olomouc",
    "games": 1,
@@ -243,16 +215,16 @@
    "capacity": 1350
   },
   "544548": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544549": {
    "arena": "Víceúčelová hala Opava",
    "capacity": 3006
   },
   "544550": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544546": {
    "arena": "Sportcentrum Sluneta",
@@ -271,12 +243,12 @@
    "capacity": 2100
   },
   "544554": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544555": {
-   "arena": "SH Královka",
-   "capacity": null
+   "arena": "Královka Arena",
+   "capacity": 2500
   },
   "544556": {
    "arena": "ARMEX ENERGY Sportcentrum",
@@ -287,8 +259,8 @@
    "capacity": 1500
   },
   "544559": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544560": {
    "arena": "Víceúčelová hala Opava",
@@ -315,12 +287,12 @@
    "capacity": 350
   },
   "544565": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544566": {
-   "arena": "SH Královka",
-   "capacity": null
+   "arena": "Královka Arena",
+   "capacity": 2500
   },
   "544567": {
    "arena": "ARMEX ENERGY Sportcentrum",
@@ -335,8 +307,8 @@
    "capacity": 1350
   },
   "544570": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544571": {
    "arena": "Víceúčelová hala Opava",
@@ -347,8 +319,8 @@
    "capacity": 600
   },
   "544575": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544572": {
    "arena": "Sportcentrum Sluneta",
@@ -359,16 +331,16 @@
    "capacity": 2100
   },
   "544577": {
-   "arena": "SH Královka",
-   "capacity": null
+   "arena": "Královka Arena",
+   "capacity": 2500
   },
   "544578": {
    "arena": "GAPA aréna (Sportovní hala Třebeš)",
    "capacity": 600
   },
   "544581": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544579": {
    "arena": "Sportcentrum Sluneta",
@@ -379,8 +351,8 @@
    "capacity": 1350
   },
   "544619": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544584": {
    "arena": "SH Gymnázia Olomouc",
@@ -395,12 +367,12 @@
    "capacity": 600
   },
   "544586": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544587": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544583": {
    "arena": "STAREZ ARÉNA Vodova",
@@ -415,8 +387,8 @@
    "capacity": 1200
   },
   "544592": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544593": {
    "arena": "Víceúčelová hala Opava",
@@ -439,24 +411,24 @@
    "capacity": 600
   },
   "544597": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544598": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544621": {
    "arena": "Víceúčelová hala Opava",
    "capacity": 3006
   },
   "544602": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544603": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544600": {
    "arena": "Sportovní hala Sokol Písek",
@@ -471,8 +443,8 @@
    "capacity": 3006
   },
   "544599": {
-   "arena": "SH Královka",
-   "capacity": null
+   "arena": "Královka Arena",
+   "capacity": 2500
   },
   "544605": {
    "arena": "STAREZ ARÉNA Vodova",
@@ -487,12 +459,12 @@
    "capacity": 2900
   },
   "544608": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544609": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544611": {
    "arena": "ARMEX ENERGY Sportcentrum",
@@ -511,8 +483,8 @@
    "capacity": 1200
   },
   "544615": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544616": {
    "arena": "STAREZ ARÉNA Vodova",
@@ -527,8 +499,8 @@
    "capacity": 350
   },
   "544614": {
-   "arena": "SH Královka",
-   "capacity": null
+   "arena": "Královka Arena",
+   "capacity": 2500
   },
   "544618": {
    "arena": "GAPA aréna (Sportovní hala Třebeš)",
@@ -539,8 +511,8 @@
    "capacity": 2900
   },
   "544622": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   },
   "544623": {
    "arena": "Městská sportovní hala Plzeň",
@@ -551,16 +523,16 @@
    "capacity": 1200
   },
   "544627": {
-   "arena": "SH Královka",
-   "capacity": null
+   "arena": "Královka Arena",
+   "capacity": 2500
   },
   "544628": {
-   "arena": "SH Ostrava-Tatran",
-   "capacity": null
+   "arena": "Hala Tatran",
+   "capacity": 1700
   },
   "544629": {
-   "arena": "hala Gymnázium",
-   "capacity": null
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   },
   "544624": {
    "arena": "Sportovní hala Sokol Písek",
@@ -595,8 +567,8 @@
    "capacity": 3006
   },
   "544635": {
-   "arena": "SH Folimanka",
-   "capacity": null
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
   }
  }
 }

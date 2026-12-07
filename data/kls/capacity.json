@@ -1,0 +1,466 @@
+{
+ "league": "KLS",
+ "season": "2026-27",
+ "updated": "2026-12-07T01:02:22+00:00",
+ "clubs": [
+  {
+   "club": "Bkk Radnicki",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Borac Zemun",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Cacak 94",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Dynamic Balkan Bet",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Hercegovac Aling-Conel",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Kolubara",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Metalac",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Mladost Maxbet",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Nis Maxbet",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Okk Beograd",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Sloboda",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Sloga",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Spd Radnicki",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Tamis",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Vojvodina Mts",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  },
+  {
+   "club": "Zlatibor Mozzart",
+   "home_games_counted": 4,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": []
+  }
+ ],
+ "unknown_arenas": [
+  {
+   "arena": "(arena nenurodyta)",
+   "games": 72,
+   "clubs": [
+    "Bkk Radnicki",
+    "Borac Zemun",
+    "Cacak 94",
+    "Dynamic Balkan Bet",
+    "Hercegovac Aling-Conel",
+    "Kolubara",
+    "Metalac",
+    "Mladost Maxbet",
+    "Nis Maxbet",
+    "Okk Beograd",
+    "Sloboda",
+    "Sloga",
+    "Spd Radnicki",
+    "Tamis",
+    "Vojvodina Mts",
+    "Zlatibor Mozzart"
+   ]
+  }
+ ],
+ "last_attendance_game": "2026-12-05",
+ "games": {
+  "4": {
+   "arena": "",
+   "capacity": null
+  },
+  "6": {
+   "arena": "",
+   "capacity": null
+  },
+  "2": {
+   "arena": "",
+   "capacity": null
+  },
+  "3": {
+   "arena": "",
+   "capacity": null
+  },
+  "5": {
+   "arena": "",
+   "capacity": null
+  },
+  "7": {
+   "arena": "",
+   "capacity": null
+  },
+  "8": {
+   "arena": "",
+   "capacity": null
+  },
+  "1": {
+   "arena": "",
+   "capacity": null
+  },
+  "12": {
+   "arena": "",
+   "capacity": null
+  },
+  "11": {
+   "arena": "",
+   "capacity": null
+  },
+  "15": {
+   "arena": "",
+   "capacity": null
+  },
+  "13": {
+   "arena": "",
+   "capacity": null
+  },
+  "16": {
+   "arena": "",
+   "capacity": null
+  },
+  "10": {
+   "arena": "",
+   "capacity": null
+  },
+  "14": {
+   "arena": "",
+   "capacity": null
+  },
+  "9": {
+   "arena": "",
+   "capacity": null
+  },
+  "21": {
+   "arena": "",
+   "capacity": null
+  },
+  "20": {
+   "arena": "",
+   "capacity": null
+  },
+  "22": {
+   "arena": "",
+   "capacity": null
+  },
+  "17": {
+   "arena": "",
+   "capacity": null
+  },
+  "18": {
+   "arena": "",
+   "capacity": null
+  },
+  "23": {
+   "arena": "",
+   "capacity": null
+  },
+  "24": {
+   "arena": "",
+   "capacity": null
+  },
+  "19": {
+   "arena": "",
+   "capacity": null
+  },
+  "27": {
+   "arena": "",
+   "capacity": null
+  },
+  "32": {
+   "arena": "",
+   "capacity": null
+  },
+  "25": {
+   "arena": "",
+   "capacity": null
+  },
+  "29": {
+   "arena": "",
+   "capacity": null
+  },
+  "26": {
+   "arena": "",
+   "capacity": null
+  },
+  "28": {
+   "arena": "",
+   "capacity": null
+  },
+  "30": {
+   "arena": "",
+   "capacity": null
+  },
+  "31": {
+   "arena": "",
+   "capacity": null
+  },
+  "33": {
+   "arena": "",
+   "capacity": null
+  },
+  "37": {
+   "arena": "",
+   "capacity": null
+  },
+  "35": {
+   "arena": "",
+   "capacity": null
+  },
+  "36": {
+   "arena": "",
+   "capacity": null
+  },
+  "38": {
+   "arena": "",
+   "capacity": null
+  },
+  "40": {
+   "arena": "",
+   "capacity": null
+  },
+  "34": {
+   "arena": "",
+   "capacity": null
+  },
+  "39": {
+   "arena": "",
+   "capacity": null
+  },
+  "47": {
+   "arena": "",
+   "capacity": null
+  },
+  "45": {
+   "arena": "",
+   "capacity": null
+  },
+  "46": {
+   "arena": "",
+   "capacity": null
+  },
+  "41": {
+   "arena": "",
+   "capacity": null
+  },
+  "43": {
+   "arena": "",
+   "capacity": null
+  },
+  "48": {
+   "arena": "",
+   "capacity": null
+  },
+  "42": {
+   "arena": "",
+   "capacity": null
+  },
+  "44": {
+   "arena": "",
+   "capacity": null
+  },
+  "51": {
+   "arena": "",
+   "capacity": null
+  },
+  "49": {
+   "arena": "",
+   "capacity": null
+  },
+  "50": {
+   "arena": "",
+   "capacity": null
+  },
+  "52": {
+   "arena": "",
+   "capacity": null
+  },
+  "54": {
+   "arena": "",
+   "capacity": null
+  },
+  "55": {
+   "arena": "",
+   "capacity": null
+  },
+  "53": {
+   "arena": "",
+   "capacity": null
+  },
+  "56": {
+   "arena": "",
+   "capacity": null
+  },
+  "63": {
+   "arena": "",
+   "capacity": null
+  },
+  "59": {
+   "arena": "",
+   "capacity": null
+  },
+  "60": {
+   "arena": "",
+   "capacity": null
+  },
+  "64": {
+   "arena": "",
+   "capacity": null
+  },
+  "57": {
+   "arena": "",
+   "capacity": null
+  },
+  "58": {
+   "arena": "",
+   "capacity": null
+  },
+  "61": {
+   "arena": "",
+   "capacity": null
+  },
+  "62": {
+   "arena": "",
+   "capacity": null
+  },
+  "65": {
+   "arena": "",
+   "capacity": null
+  },
+  "67": {
+   "arena": "",
+   "capacity": null
+  },
+  "71": {
+   "arena": "",
+   "capacity": null
+  },
+  "66": {
+   "arena": "",
+   "capacity": null
+  },
+  "68": {
+   "arena": "",
+   "capacity": null
+  },
+  "69": {
+   "arena": "",
+   "capacity": null
+  },
+  "70": {
+   "arena": "",
+   "capacity": null
+  },
+  "72": {
+   "arena": "",
+   "capacity": null
+  }
+ }
+}

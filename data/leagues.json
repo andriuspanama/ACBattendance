@@ -100,6 +100,27 @@
    "capacity": true
   },
   {
+   "dir": "data/hrv",
+   "league": "Premijer liga",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
+   "dir": "data/jpn",
+   "league": "B.Premier",
+   "season": "2026-27",
+   "clubs": 21,
+   "capacity": true
+  },
+  {
+   "dir": "data/kls",
+   "league": "KLS",
+   "season": "2026-27",
+   "clubs": 16,
+   "capacity": true
+  },
+  {
    "dir": "data/por",
    "league": "LPB",
    "season": "2026-27",
@@ -111,6 +132,13 @@
    "league": "LNBM",
    "season": "2026-27",
    "clubs": 14,
+   "capacity": true
+  },
+  {
+   "dir": "data/svk",
+   "league": "SBL",
+   "season": "2026-27",
+   "clubs": 11,
    "capacity": true
   },
   {

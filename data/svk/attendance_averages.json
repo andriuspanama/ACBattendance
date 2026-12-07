@@ -1,0 +1,191 @@
+{
+  "league": "SBL",
+  "season": "2026-27",
+  "updated": "2026-12-07T00:49:06+00:00",
+  "clubs": [
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "BC Prievidza",
+      "home_games_counted": 5,
+      "average": 1707,
+      "total": 8536,
+      "max": 2146,
+      "min": 1519,
+      "arenas": [
+        {
+          "arena": "Športová hala Prievidza",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "Patrioti Levice",
+      "home_games_counted": 6,
+      "average": 1012,
+      "total": 6075,
+      "max": 1163,
+      "min": 882,
+      "arenas": [
+        {
+          "arena": "Haleon Aréna Levice",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "BC SLOVAN Bratislava",
+      "home_games_counted": 7,
+      "average": 872,
+      "total": 6102,
+      "max": 1258,
+      "min": 320,
+      "arenas": [
+        {
+          "arena": "Gopass aréna Bratislava",
+          "games": 6
+        },
+        {
+          "arena": "Kontumácia bez priznania bodu",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "BKM Lučenec",
+      "home_games_counted": 5,
+      "average": 842,
+      "total": 4211,
+      "max": 910,
+      "min": 800,
+      "arenas": [
+        {
+          "arena": "Športová hala ARENA Lučenec",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "Spišskí Rytieri",
+      "home_games_counted": 4,
+      "average": 628,
+      "total": 2510,
+      "max": 1000,
+      "min": 410,
+      "arenas": [
+        {
+          "arena": "Mestská športová hala Spišská Nová Ves",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "Iskra Svit",
+      "home_games_counted": 6,
+      "average": 512,
+      "total": 3070,
+      "max": 620,
+      "min": 400,
+      "arenas": [
+        {
+          "arena": "Iskra Aréna Svit",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "MBK Baník Handlová",
+      "home_games_counted": 4,
+      "average": 479,
+      "total": 1917,
+      "max": 830,
+      "min": 321,
+      "arenas": [
+        {
+          "arena": "Športová hala Handlová",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "Košice Wolves",
+      "home_games_counted": 2,
+      "average": 400,
+      "total": 800,
+      "max": 500,
+      "min": 300,
+      "arenas": [
+        {
+          "arena": "Stará jazdiareň Košice",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "BC Komárno",
+      "home_games_counted": 5,
+      "average": 370,
+      "total": 1850,
+      "max": 450,
+      "min": 300,
+      "arenas": [
+        {
+          "arena": "Mestská športová hala Komárno",
+          "games": 4
+        },
+        {
+          "arena": "Kontumácia bez priznania bodu",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "Nitra Blue Wings",
+      "home_games_counted": 6,
+      "average": 316,
+      "total": 1894,
+      "max": 500,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Mestská športová hala Nitra",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
+      "club": "Inter Basket",
+      "home_games_counted": 5,
+      "average": 250,
+      "total": 1250,
+      "max": 250,
+      "min": 250,
+      "arenas": [
+        {
+          "arena": "Športová hala Vietnamská Bratislava",
+          "games": 5
+        }
+      ]
+    }
+  ]
+}

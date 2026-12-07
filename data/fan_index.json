@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T00:40:54+00:00",
+ "updated": "2026-12-07T01:02:38+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -127,6 +127,24 @@
    "coverage": 0.75,
    "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
   },
+  "Premijer liga": {
+   "clubs": 12,
+   "eligible": 10,
+   "coverage": 0.833,
+   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
+  },
+  "B.Premier": {
+   "clubs": 26,
+   "eligible": 0,
+   "coverage": 0.0,
+   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
+  },
+  "KLS": {
+   "clubs": 16,
+   "eligible": 0,
+   "coverage": 0.0,
+   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
+  },
   "LPB": {
    "clubs": 12,
    "eligible": 11,
@@ -137,11 +155,17 @@
   },
   "LNBM": {
    "clubs": 14,
-   "eligible": 12,
-   "coverage": 0.857,
+   "eligible": 14,
+   "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 598,
-   "typical_population": 261707
+   "typical_attendance": 557,
+   "typical_population": 268462
+  },
+  "SBL": {
+   "clubs": 11,
+   "eligible": 6,
+   "coverage": 0.545,
+   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
   },
   "Basketligan": {
    "clubs": 11,
@@ -3325,7 +3349,7 @@
    "reported_games": 8,
    "average": 1116,
    "eligible": true,
-   "filling_rate": 0.2466,
+   "filling_rate": 0.4443,
    "arena_full": false,
    "expected_europe": 2893,
    "index_europe": 0.386,
@@ -3397,6 +3421,8 @@
    "reported_games": 8,
    "average": 772,
    "eligible": true,
+   "filling_rate": 0.4538,
+   "arena_full": false,
    "expected_europe": 3807,
    "index_europe": 0.203,
    "expected_league": 743,
@@ -3431,7 +3457,7 @@
    "reported_games": 7,
    "average": 591,
    "eligible": true,
-   "filling_rate": 0.666,
+   "filling_rate": 0.2587,
    "arena_full": false,
    "expected_europe": 4668,
    "index_europe": 0.127,
@@ -3485,6 +3511,8 @@
    "reported_games": 8,
    "average": 777,
    "eligible": true,
+   "filling_rate": 0.598,
+   "arena_full": false,
    "expected_europe": 4668,
    "index_europe": 0.166,
    "expected_league": 823,
@@ -3501,7 +3529,7 @@
    "reported_games": 4,
    "average": 444,
    "eligible": true,
-   "filling_rate": 0.8167,
+   "filling_rate": 0.114,
    "arena_full": false,
    "expected_europe": 4564,
    "index_europe": 0.097,
@@ -3533,6 +3561,8 @@
    "reported_games": 6,
    "average": 195,
    "eligible": true,
+   "filling_rate": 0.111,
+   "arena_full": false,
    "expected_europe": 1523,
    "index_europe": 0.128,
    "europe_reading": "Below other European leagues"
@@ -3672,6 +3702,694 @@
    "expected_europe": 1739,
    "index_europe": 0.121,
    "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Alkar",
+   "club": "KK Alkar",
+   "population": 23452.0,
+   "area": "Sinj town",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 400,
+   "eligible": true,
+   "expected_europe": 1291,
+   "index_europe": 0.31,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Cibona",
+   "club": "KK Cibona",
+   "population": 1225505.0,
+   "area": "Zagreb",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 362,
+   "eligible": false,
+   "note": "ABA club – its indexes use ABA attendance",
+   "filling_rate": 0.0671,
+   "arena_full": false
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK DepoLink Škrljevo",
+   "club": "KK Škrljevo",
+   "population": 7573.0,
+   "area": "Bakar municipality",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 475,
+   "eligible": true,
+   "filling_rate": 0.2375,
+   "arena_full": false,
+   "expected_europe": 452,
+   "index_europe": 1.05,
+   "europe_reading": "In line with other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Dinamo Zagreb",
+   "club": "KK Dinamo Zagreb",
+   "population": 1225505.0,
+   "area": "Zagreb FUA",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 267,
+   "eligible": true,
+   "filling_rate": 0.0463,
+   "arena_full": false,
+   "expected_europe": 4228,
+   "index_europe": 0.063,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Dubrava",
+   "club": "KK Dubrava",
+   "population": 1225505.0,
+   "area": "Zagreb FUA",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 275,
+   "eligible": true,
+   "filling_rate": 0.1375,
+   "arena_full": false,
+   "expected_europe": 4228,
+   "index_europe": 0.065,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Dubrovnik",
+   "club": "KK Dubrovnik",
+   "population": 41562.0,
+   "area": "Dubrovnik city",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 233,
+   "eligible": true,
+   "filling_rate": 0.1667,
+   "arena_full": false,
+   "expected_europe": 1716,
+   "index_europe": 0.136,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Kvarner",
+   "club": "KK Kvarner 2010",
+   "population": 188209.0,
+   "area": "Rijeka FUA",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 183,
+   "eligible": true,
+   "filling_rate": 0.0965,
+   "arena_full": false,
+   "expected_europe": 2837,
+   "index_europe": 0.065,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Samobor",
+   "club": "KK Samobor",
+   "population": 37435.0,
+   "area": "Samobor town",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 210,
+   "eligible": true,
+   "expected_europe": 1639,
+   "index_europe": 0.128,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Split",
+   "club": "KK Split",
+   "population": 315445.0,
+   "area": "Split FUA",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 850,
+   "eligible": true,
+   "filling_rate": 0.2429,
+   "arena_full": false,
+   "expected_europe": 3220,
+   "index_europe": 0.264,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Virtus Zagreb",
+   "club": "KK Dinamo Zagreb",
+   "population": 1225505.0,
+   "area": "Zagreb FUA",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 190,
+   "eligible": true,
+   "filling_rate": 0.0324,
+   "arena_full": false,
+   "expected_europe": 4228,
+   "index_europe": 0.045,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Zabok",
+   "club": "KK Zabok",
+   "population": 8656.0,
+   "area": "Zabok town",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 400,
+   "eligible": true,
+   "filling_rate": 0.1333,
+   "arena_full": false,
+   "expected_europe": 552,
+   "index_europe": 0.725,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "Premijer liga",
+   "league_name": "KK Zadar",
+   "club": "KK Zadar",
+   "population": 132350.0,
+   "area": "Zadar",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 850,
+   "eligible": false,
+   "note": "ABA club – its indexes use ABA attendance",
+   "filling_rate": 0.1,
+   "arena_full": false
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Akita Northern Happinets",
+   "club": "Akita Northern Happinets",
+   "population": null,
+   "area": "",
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 3818,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Altiri Chiba",
+   "club": "Altiri Chiba",
+   "population": null,
+   "area": "",
+   "home_games": 8,
+   "reported_games": 8,
+   "average": 4428,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Alvark Tokyo",
+   "club": "Alvark Tokyo",
+   "population": null,
+   "area": "",
+   "home_games": 12,
+   "reported_games": 12,
+   "average": 8670,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Chibajets",
+   "club": "Chibajets",
+   "population": null,
+   "area": "",
+   "home_games": 13,
+   "reported_games": 13,
+   "average": 9299,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Gunma Crane Thunders",
+   "club": "Gunma Crane Thunders",
+   "population": null,
+   "area": "",
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 5083,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Hiroshima Dragonflies",
+   "club": "Hiroshima Dragonflies",
+   "population": null,
+   "area": "",
+   "home_games": 0,
+   "reported_games": 0,
+   "average": null,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Ibaraki Robots",
+   "club": "Ibaraki Robots",
+   "population": null,
+   "area": "",
+   "home_games": 10,
+   "reported_games": 10,
+   "average": 4244,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Kawasaki Brave Thunders",
+   "club": "Kawasaki Brave Thunders",
+   "population": null,
+   "area": "",
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 4378,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Kobe Storks",
+   "club": "Kobe Storks",
+   "population": null,
+   "area": "",
+   "home_games": 10,
+   "reported_games": 10,
+   "average": 6880,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Kyoto Hannaryz",
+   "club": "Kyoto Hannaryz",
+   "population": null,
+   "area": "",
+   "home_games": 12,
+   "reported_games": 12,
+   "average": 4051,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Levanga Hokkaido",
+   "club": "Levanga Hokkaido",
+   "population": null,
+   "area": "",
+   "home_games": 10,
+   "reported_games": 10,
+   "average": 5748,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Nagasaki Velca",
+   "club": "Nagasaki Velca",
+   "population": null,
+   "area": "",
+   "home_games": 0,
+   "reported_games": 0,
+   "average": null,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Nagoya Diamond Dolphins",
+   "club": "Nagoya Diamond Dolphins",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 11506,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Osaka Evessa",
+   "club": "Osaka Evessa",
+   "population": null,
+   "area": "",
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 4087,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Ryukyu Golden Kings",
+   "club": "Ryukyu Golden Kings",
+   "population": null,
+   "area": "",
+   "home_games": 0,
+   "reported_games": 0,
+   "average": null,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Saga Ballooners",
+   "club": "Saga Ballooners",
+   "population": null,
+   "area": "",
+   "home_games": 0,
+   "reported_games": 0,
+   "average": null,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "San-En Neophoenix",
+   "club": "San-En Neophoenix",
+   "population": null,
+   "area": "",
+   "home_games": 1,
+   "reported_games": 1,
+   "average": 4830,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Seahorses Mikawa",
+   "club": "Seahorses Mikawa",
+   "population": null,
+   "area": "",
+   "home_games": 7,
+   "reported_games": 7,
+   "average": 2211,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Sendai 89Ers",
+   "club": "Sendai 89Ers",
+   "population": null,
+   "area": "",
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 4526,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Shiga Lakes",
+   "club": "Shiga Lakes",
+   "population": null,
+   "area": "",
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 4400,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Shimane Susanoo Magic",
+   "club": "Shimane Susanoo Magic",
+   "population": null,
+   "area": "",
+   "home_games": 0,
+   "reported_games": 0,
+   "average": null,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Shinshu Brave Warriors",
+   "club": "Shinshu Brave Warriors",
+   "population": null,
+   "area": "",
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 3532,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Tokyo Sunrockers",
+   "club": "Tokyo Sunrockers",
+   "population": null,
+   "area": "",
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 7792,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Toyama Grouses",
+   "club": "Toyama Grouses",
+   "population": null,
+   "area": "",
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 4562,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Utsunomiya Brex",
+   "club": "Utsunomiya Brex",
+   "population": null,
+   "area": "",
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 4586,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "B.Premier",
+   "league_name": "Yokohama B-Corsairs",
+   "club": "Yokohama B-Corsairs",
+   "population": null,
+   "area": "",
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 4352,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Bkk Radnicki",
+   "club": "BKK Radnički",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 130,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Borac Zemun",
+   "club": "KK Borac Zemun",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 262,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Cacak 94",
+   "club": "OKK Čačak 94",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 200,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Dynamic Balkan Bet",
+   "club": "KK Dynamic BG",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 441,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Hercegovac Aling-Conel",
+   "club": "KK Hercegovac",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 538,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Kolubara",
+   "club": "Kolubara",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 475,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Metalac",
+   "club": "KK Metalac Valjevo",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 300,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Mladost Maxbet",
+   "club": "KK Mladost Zemun",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 178,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Nis Maxbet",
+   "club": "KK Niš",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 510,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Okk Beograd",
+   "club": "OKK Beograd",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 175,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Sloboda",
+   "club": "Sloboda",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 1894,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Sloga",
+   "club": "KK Sloga",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 900,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Spd Radnicki",
+   "club": "BKK Radnički",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 700,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Tamis",
+   "club": "KK Tamiš",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 190,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Vojvodina Mts",
+   "club": "Vojvodina Mts",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 390,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "KLS",
+   "league_name": "Zlatibor Mozzart",
+   "club": "KK Zlatibor",
+   "population": null,
+   "area": "",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 490,
+   "eligible": false,
+   "note": "no population in Populations tab"
   },
   {
    "league": "LPB",
@@ -3859,6 +4577,8 @@
    "reported_games": 3,
    "average": 618,
    "eligible": true,
+   "filling_rate": 0.1546,
+   "arena_full": false,
    "expected_europe": 2103,
    "index_europe": 0.294,
    "expected_league": 375,
@@ -3886,14 +4606,20 @@
   {
    "league": "LNBM",
    "league_name": "CS Dinamo Bucuresti",
-   "club": "CS Dinamo Bucuresti",
-   "population": null,
-   "area": "",
+   "club": "CS Dinamo Bucharest",
+   "population": 2478618.0,
+   "area": "București FUA",
    "home_games": 4,
    "reported_games": 4,
    "average": 439,
-   "eligible": false,
-   "note": "no population in Populations tab"
+   "eligible": true,
+   "filling_rate": 0.1731,
+   "arena_full": false,
+   "expected_europe": 4751,
+   "index_europe": 0.092,
+   "expected_league": 679,
+   "index_league": 0.647,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "LNBM",
@@ -3905,10 +4631,12 @@
    "reported_games": 5,
    "average": 351,
    "eligible": true,
+   "filling_rate": 0.2343,
+   "arena_full": false,
    "expected_europe": 4751,
    "index_europe": 0.074,
-   "expected_league": 730,
-   "index_league": 0.481,
+   "expected_league": 679,
+   "index_league": 0.517,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3921,10 +4649,12 @@
    "reported_games": 5,
    "average": 470,
    "eligible": true,
+   "filling_rate": 0.3357,
+   "arena_full": false,
    "expected_europe": 3327,
    "index_europe": 0.141,
-   "expected_league": 616,
-   "index_league": 0.763,
+   "expected_league": 573,
+   "index_league": 0.821,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3937,10 +4667,12 @@
    "reported_games": 5,
    "average": 1182,
    "eligible": true,
+   "filling_rate": 0.5278,
+   "arena_full": false,
    "expected_europe": 2598,
    "index_europe": 0.455,
-   "expected_league": 564,
-   "index_league": 2.095,
+   "expected_league": 525,
+   "index_league": 2.253,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3957,8 +4689,8 @@
    "arena_full": false,
    "expected_europe": 3017,
    "index_europe": 0.393,
-   "expected_league": 593,
-   "index_league": 1.999,
+   "expected_league": 552,
+   "index_league": 2.15,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3971,10 +4703,12 @@
    "reported_games": 5,
    "average": 227,
    "eligible": true,
+   "filling_rate": 0.1338,
+   "arena_full": false,
    "expected_europe": 3400,
    "index_europe": 0.067,
-   "expected_league": 621,
-   "index_league": 0.366,
+   "expected_league": 578,
+   "index_league": 0.393,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3991,21 +4725,27 @@
    "arena_full": false,
    "expected_europe": 3238,
    "index_europe": 0.062,
-   "expected_league": 609,
-   "index_league": 0.328,
+   "expected_league": 566,
+   "index_league": 0.353,
    "profile": "Below own league and other European leagues"
   },
   {
    "league": "LNBM",
    "league_name": "CSM Petrolul BBA Ploiesti",
-   "club": "CSM Petrolul BBA Ploiesti",
-   "population": null,
-   "area": "",
+   "club": "CSU Ploiesti",
+   "population": 289394.0,
+   "area": "Ploiești FUA",
    "home_games": 5,
    "reported_games": 5,
    "average": 336,
-   "eligible": false,
-   "note": "no population in Populations tab"
+   "eligible": true,
+   "filling_rate": 0.1107,
+   "arena_full": false,
+   "expected_europe": 3157,
+   "index_europe": 0.106,
+   "expected_league": 561,
+   "index_league": 0.599,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "LNBM",
@@ -4021,8 +4761,8 @@
    "arena_full": false,
    "expected_europe": 2804,
    "index_europe": 0.449,
-   "expected_league": 578,
-   "index_league": 2.179,
+   "expected_league": 538,
+   "index_league": 2.343,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4035,10 +4775,12 @@
    "reported_games": 5,
    "average": 271,
    "eligible": true,
+   "filling_rate": 0.2306,
+   "arena_full": false,
    "expected_europe": 1813,
    "index_europe": 0.149,
-   "expected_league": 514,
-   "index_league": 0.528,
+   "expected_league": 478,
+   "index_league": 0.567,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4051,10 +4793,12 @@
    "reported_games": 4,
    "average": 1418,
    "eligible": true,
+   "filling_rate": 0.7662,
+   "arena_full": false,
    "expected_europe": 2937,
    "index_europe": 0.483,
-   "expected_league": 588,
-   "index_league": 2.414,
+   "expected_league": 546,
+   "index_league": 2.595,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4067,30 +4811,30 @@
    "reported_games": 4,
    "average": 1847,
    "eligible": true,
-   "filling_rate": 0.3769,
+   "filling_rate": 0.895,
    "arena_full": false,
    "expected_europe": 2933,
    "index_europe": 0.63,
-   "expected_league": 587,
-   "index_league": 3.145,
+   "expected_league": 546,
+   "index_league": 3.382,
    "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "LNBM",
    "league_name": "SCM Universitatea Craiova",
-   "club": "SCM Timisoara",
-   "population": 364325.0,
-   "area": "Timișoara FUA",
+   "club": "SCM Universitatea Craiova",
+   "population": 321329.0,
+   "area": "Craiova FUA",
    "home_games": 2,
    "reported_games": 2,
    "average": 318,
    "eligible": true,
    "filling_rate": 0.0754,
    "arena_full": false,
-   "expected_europe": 3327,
-   "index_europe": 0.096,
-   "expected_league": 616,
-   "index_league": 0.517,
+   "expected_europe": 3234,
+   "index_europe": 0.098,
+   "expected_league": 566,
+   "index_league": 0.562,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4107,9 +4851,169 @@
    "arena_full": false,
    "expected_europe": 4751,
    "index_europe": 0.042,
-   "expected_league": 730,
-   "index_league": 0.274,
+   "expected_league": 679,
+   "index_league": 0.295,
    "profile": "Below own league and other European leagues"
+  },
+  {
+   "league": "SBL",
+   "league_name": "BC Komárno",
+   "club": "BC Komarno",
+   "population": 98217.0,
+   "area": "Komárno district (okres)",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 370,
+   "eligible": true,
+   "expected_europe": 2354,
+   "index_europe": 0.157,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "SBL",
+   "league_name": "BC Prievidza",
+   "club": "BC Prievidza",
+   "population": 126771.0,
+   "area": "Prievidza district (okres)",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 1707,
+   "eligible": true,
+   "filling_rate": 0.5021,
+   "arena_full": false,
+   "expected_europe": 2544,
+   "index_europe": 0.671,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "SBL",
+   "league_name": "BC SLOVAN Bratislava",
+   "club": "BC Slovan Bratislava",
+   "population": 723714.0,
+   "area": "Bratislava",
+   "home_games": 7,
+   "reported_games": 7,
+   "average": 872,
+   "eligible": false,
+   "note": "ABA club – its indexes use ABA attendance",
+   "filling_rate": 0.2749,
+   "arena_full": false
+  },
+  {
+   "league": "SBL",
+   "league_name": "BKM Lučenec",
+   "club": "BKM Lučenec",
+   "population": 68259.0,
+   "area": "Lučenec district (okres)",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 842,
+   "eligible": true,
+   "filling_rate": 0.9335,
+   "arena_full": true,
+   "expected_europe": 2084,
+   "index_europe": 0.404,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "SBL",
+   "league_name": "Inter Basket",
+   "club": "Inter Basket",
+   "population": null,
+   "area": "",
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 250,
+   "eligible": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "SBL",
+   "league_name": "Iskra Svit",
+   "club": "Iskra Svit",
+   "population": null,
+   "area": "",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 512,
+   "eligible": false,
+   "filling_rate": 0.731,
+   "arena_full": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "SBL",
+   "league_name": "Košice Wolves",
+   "club": "Košice Wolves",
+   "population": 356695.0,
+   "area": "Košice FUA",
+   "home_games": 5,
+   "reported_games": 2,
+   "average": 400,
+   "eligible": false,
+   "note": "attendance published for under 50% of home games"
+  },
+  {
+   "league": "SBL",
+   "league_name": "MBK Baník Handlová",
+   "club": "MBK Banik Handlova",
+   "population": 16890.0,
+   "area": "Handlová town",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 479,
+   "eligible": true,
+   "filling_rate": 0.3994,
+   "arena_full": false,
+   "expected_europe": 1048,
+   "index_europe": 0.457,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "SBL",
+   "league_name": "Nitra Blue Wings",
+   "club": "Nitra Blue Wings",
+   "population": 164580.0,
+   "area": "Nitra FUA",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 316,
+   "eligible": true,
+   "filling_rate": 0.1578,
+   "arena_full": false,
+   "expected_europe": 2738,
+   "index_europe": 0.115,
+   "europe_reading": "Below other European leagues"
+  },
+  {
+   "league": "SBL",
+   "league_name": "Patrioti Levice",
+   "club": "Patrioti Levice",
+   "population": null,
+   "area": "",
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 1012,
+   "eligible": false,
+   "filling_rate": 0.45,
+   "arena_full": false,
+   "note": "no population in Populations tab"
+  },
+  {
+   "league": "SBL",
+   "league_name": "Spišskí Rytieri",
+   "club": "Spišski Rytieri",
+   "population": 98622.0,
+   "area": "Spišská Nová Ves district (okres)",
+   "home_games": 4,
+   "reported_games": 4,
+   "average": 628,
+   "eligible": true,
+   "filling_rate": 0.5409,
+   "arena_full": false,
+   "expected_europe": 2358,
+   "index_europe": 0.266,
+   "europe_reading": "Below other European leagues"
   },
   {
    "league": "Basketligan",
@@ -4229,6 +5133,8 @@
    "reported_games": 7,
    "average": 791,
    "eligible": true,
+   "filling_rate": 0.659,
+   "arena_full": false,
    "expected_europe": 1510,
    "index_europe": 0.524,
    "expected_league": 861,
@@ -4310,14 +5216,229 @@
  ],
  "unmatched": [
   {
-   "league": "LNBM",
-   "club": "CS Dinamo Bucuresti",
-   "sheet_name": "CS Dinamo Bucuresti"
+   "league": "B.Premier",
+   "club": "Akita Northern Happinets",
+   "sheet_name": "Akita Northern Happinets"
   },
   {
-   "league": "LNBM",
-   "club": "CSM Petrolul BBA Ploiesti",
-   "sheet_name": "CSM Petrolul BBA Ploiesti"
+   "league": "B.Premier",
+   "club": "Altiri Chiba",
+   "sheet_name": "Altiri Chiba"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Alvark Tokyo",
+   "sheet_name": "Alvark Tokyo"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Chibajets",
+   "sheet_name": "Chibajets"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Gunma Crane Thunders",
+   "sheet_name": "Gunma Crane Thunders"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Hiroshima Dragonflies",
+   "sheet_name": "Hiroshima Dragonflies"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Ibaraki Robots",
+   "sheet_name": "Ibaraki Robots"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Kawasaki Brave Thunders",
+   "sheet_name": "Kawasaki Brave Thunders"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Kobe Storks",
+   "sheet_name": "Kobe Storks"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Kyoto Hannaryz",
+   "sheet_name": "Kyoto Hannaryz"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Levanga Hokkaido",
+   "sheet_name": "Levanga Hokkaido"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Nagasaki Velca",
+   "sheet_name": "Nagasaki Velca"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Nagoya Diamond Dolphins",
+   "sheet_name": "Nagoya Diamond Dolphins"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Osaka Evessa",
+   "sheet_name": "Osaka Evessa"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Ryukyu Golden Kings",
+   "sheet_name": "Ryukyu Golden Kings"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Saga Ballooners",
+   "sheet_name": "Saga Ballooners"
+  },
+  {
+   "league": "B.Premier",
+   "club": "San-En Neophoenix",
+   "sheet_name": "San-En Neophoenix"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Seahorses Mikawa",
+   "sheet_name": "Seahorses Mikawa"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Sendai 89Ers",
+   "sheet_name": "Sendai 89Ers"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Shiga Lakes",
+   "sheet_name": "Shiga Lakes"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Shimane Susanoo Magic",
+   "sheet_name": "Shimane Susanoo Magic"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Shinshu Brave Warriors",
+   "sheet_name": "Shinshu Brave Warriors"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Tokyo Sunrockers",
+   "sheet_name": "Tokyo Sunrockers"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Toyama Grouses",
+   "sheet_name": "Toyama Grouses"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Utsunomiya Brex",
+   "sheet_name": "Utsunomiya Brex"
+  },
+  {
+   "league": "B.Premier",
+   "club": "Yokohama B-Corsairs",
+   "sheet_name": "Yokohama B-Corsairs"
+  },
+  {
+   "league": "KLS",
+   "club": "Bkk Radnicki",
+   "sheet_name": "BKK Radnički"
+  },
+  {
+   "league": "KLS",
+   "club": "Borac Zemun",
+   "sheet_name": "KK Borac Zemun"
+  },
+  {
+   "league": "KLS",
+   "club": "Cacak 94",
+   "sheet_name": "OKK Čačak 94"
+  },
+  {
+   "league": "KLS",
+   "club": "Dynamic Balkan Bet",
+   "sheet_name": "KK Dynamic BG"
+  },
+  {
+   "league": "KLS",
+   "club": "Hercegovac Aling-Conel",
+   "sheet_name": "KK Hercegovac"
+  },
+  {
+   "league": "KLS",
+   "club": "Kolubara",
+   "sheet_name": "Kolubara"
+  },
+  {
+   "league": "KLS",
+   "club": "Metalac",
+   "sheet_name": "KK Metalac Valjevo"
+  },
+  {
+   "league": "KLS",
+   "club": "Mladost Maxbet",
+   "sheet_name": "KK Mladost Zemun"
+  },
+  {
+   "league": "KLS",
+   "club": "Nis Maxbet",
+   "sheet_name": "KK Niš"
+  },
+  {
+   "league": "KLS",
+   "club": "Okk Beograd",
+   "sheet_name": "OKK Beograd"
+  },
+  {
+   "league": "KLS",
+   "club": "Sloboda",
+   "sheet_name": "Sloboda"
+  },
+  {
+   "league": "KLS",
+   "club": "Sloga",
+   "sheet_name": "KK Sloga"
+  },
+  {
+   "league": "KLS",
+   "club": "Spd Radnicki",
+   "sheet_name": "BKK Radnički"
+  },
+  {
+   "league": "KLS",
+   "club": "Tamis",
+   "sheet_name": "KK Tamiš"
+  },
+  {
+   "league": "KLS",
+   "club": "Vojvodina Mts",
+   "sheet_name": "Vojvodina Mts"
+  },
+  {
+   "league": "KLS",
+   "club": "Zlatibor Mozzart",
+   "sheet_name": "KK Zlatibor"
+  },
+  {
+   "league": "SBL",
+   "club": "Inter Basket",
+   "sheet_name": "Inter Basket"
+  },
+  {
+   "league": "SBL",
+   "club": "Iskra Svit",
+   "sheet_name": "Iskra Svit"
+  },
+  {
+   "league": "SBL",
+   "club": "Patrioti Levice",
+   "sheet_name": "Patrioti Levice"
   }
  ]
 }

@@ -1,0 +1,95 @@
+{
+ "league": "B.Premier",
+ "season": "2026-27",
+ "played": 199,
+ "with_attendance": 199,
+ "missing": 0,
+ "clubs": {
+  "Akita Northern Happinets": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "Altiri Chiba": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Alvark Tokyo": {
+   "played": 12,
+   "with_attendance": 12
+  },
+  "Chibajets": {
+   "played": 13,
+   "with_attendance": 13
+  },
+  "Gunma Crane Thunders": {
+   "played": 11,
+   "with_attendance": 11
+  },
+  "Ibaraki Robots": {
+   "played": 10,
+   "with_attendance": 10
+  },
+  "Kawasaki Brave Thunders": {
+   "played": 11,
+   "with_attendance": 11
+  },
+  "Kobe Storks": {
+   "played": 10,
+   "with_attendance": 10
+  },
+  "Kyoto Hannaryz": {
+   "played": 12,
+   "with_attendance": 12
+  },
+  "Levanga Hokkaido": {
+   "played": 10,
+   "with_attendance": 10
+  },
+  "Nagoya Diamond Dolphins": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Osaka Evessa": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "San-En Neophoenix": {
+   "played": 1,
+   "with_attendance": 1
+  },
+  "Seahorses Mikawa": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Sendai 89Ers": {
+   "played": 11,
+   "with_attendance": 11
+  },
+  "Shiga Lakes": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "Shinshu Brave Warriors": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "Tokyo Sunrockers": {
+   "played": 11,
+   "with_attendance": 11
+  },
+  "Toyama Grouses": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "Utsunomiya Brex": {
+   "played": 11,
+   "with_attendance": 11
+  },
+  "Yokohama B-Corsairs": {
+   "played": 11,
+   "with_attendance": 11
+  }
+ },
+ "games": [],
+ "updated": "2026-12-07T01:02:37+00:00"
+}

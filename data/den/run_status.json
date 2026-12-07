@@ -3,8 +3,10 @@
  "source": "basketligaen.dk + FIBA LiveStats",
  "ok": true,
  "error": "",
- "notes": [],
+ "notes": [
+  "Patikrinta 21 sužaistų rungtynių, bet nė vienose nerasta lankomumo"
+ ],
  "last_ok": "2026-12-07T00:35:14+00:00",
  "last_new_attendance": "2026-12-07T00:35:14+00:00",
- "run_at": "2026-12-07T00:35:14+00:00"
+ "run_at": "2026-12-07T00:55:14+00:00"
 }

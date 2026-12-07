@@ -1,0 +1,77 @@
+{
+ "league": "SBL",
+ "season": "2026-27",
+ "played": 58,
+ "with_attendance": 55,
+ "missing": 3,
+ "clubs": {
+  "BC Komárno": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "BC Prievidza": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "BC SLOVAN Bratislava": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "BKM Lučenec": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Inter Basket": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Iskra Svit": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Košice Wolves": {
+   "played": 5,
+   "with_attendance": 2
+  },
+  "MBK Baník Handlová": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Nitra Blue Wings": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Patrioti Levice": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Spišskí Rytieri": {
+   "played": 4,
+   "with_attendance": 4
+  }
+ },
+ "games": [
+  {
+   "id": "134450",
+   "date": "2026-09-24",
+   "home": "Košice Wolves",
+   "away": "BC SLOVAN Bratislava",
+   "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134450/overview"
+  },
+  {
+   "id": "134463",
+   "date": "2026-10-03",
+   "home": "Košice Wolves",
+   "away": "BC Prievidza",
+   "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134463/overview"
+  },
+  {
+   "id": "134494",
+   "date": "2026-11-07",
+   "home": "Košice Wolves",
+   "away": "MBK Baník Handlová",
+   "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134494/overview"
+  }
+ ],
+ "updated": "2026-12-07T01:02:37+00:00"
+}

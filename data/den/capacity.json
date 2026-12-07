@@ -1,20 +1,20 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-07T00:40:47+00:00",
+ "updated": "2026-12-07T01:02:22+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
    "home_games_counted": 4,
-   "games_with_capacity": 1,
-   "capacity": 600,
-   "weighted_capacity": 600,
-   "filling_rate": 0.8167,
+   "games_with_capacity": 4,
+   "capacity": 5000,
+   "weighted_capacity": 3900,
+   "filling_rate": 0.114,
    "arenas": [
     {
      "arena": "Valbyhallen",
      "games": 3,
-     "capacity": null
+     "capacity": 5000
     },
     {
      "arena": "Nørrebrohallen",
@@ -41,15 +41,15 @@
   {
    "club": "BMS Herlev",
    "home_games_counted": 6,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 3,
+   "capacity": 2000,
+   "weighted_capacity": 2000,
+   "filling_rate": 0.111,
    "arenas": [
     {
-     "arena": "Sportsworld Arena Herlev",
+     "arena": "Herlevhallen",
      "games": 3,
-     "capacity": null
+     "capacity": 2000
     },
     {
      "arena": "Sportsworld Arena Skovlunde",
@@ -186,24 +186,10 @@
  ],
  "unknown_arenas": [
   {
-   "arena": "Sportsworld Arena Herlev",
-   "games": 3,
-   "clubs": [
-    "BMS Herlev"
-   ]
-  },
-  {
    "arena": "Sportsworld Arena Skovlunde",
    "games": 3,
    "clubs": [
     "BMS Herlev"
-   ]
-  },
-  {
-   "arena": "Valbyhallen",
-   "games": 3,
-   "clubs": [
-    "BC Copenhagen"
    ]
   },
   {
@@ -241,8 +227,8 @@
    "capacity": 3000
   },
   "gsn9rnjz11": {
-   "arena": "Sportsworld Arena Herlev",
-   "capacity": null
+   "arena": "Herlevhallen",
+   "capacity": 2000
   },
   "q6lz9gmnsi": {
    "arena": "Vejen Idrætscenter",
@@ -261,8 +247,8 @@
    "capacity": 3600
   },
   "mtetgbj97u": {
-   "arena": "Sportsworld Arena Herlev",
-   "capacity": null
+   "arena": "Herlevhallen",
+   "capacity": 2000
   },
   "pqwuz064r7": {
    "arena": "Gladsaxe Sportscenter",
@@ -322,7 +308,7 @@
   },
   "pngpm1np86": {
    "arena": "Valbyhallen",
-   "capacity": null
+   "capacity": 5000
   },
   "xoqu2x6851": {
    "arena": "Holbæk Sportsby",
@@ -374,7 +360,7 @@
   },
   "wp1cmgyvzv": {
    "arena": "Valbyhallen",
-   "capacity": null
+   "capacity": 5000
   },
   "z2iv0ds8ka": {
    "arena": "Vejlby-Risskov Hallen",
@@ -393,8 +379,8 @@
    "capacity": 3000
   },
   "rnalyxy285": {
-   "arena": "Sportsworld Arena Herlev",
-   "capacity": null
+   "arena": "Herlevhallen",
+   "capacity": 2000
   },
   "yt52r1gr0n": {
    "arena": "Holbæk Sportsby",
@@ -402,7 +388,7 @@
   },
   "eo3lt819xj": {
    "arena": "Valbyhallen",
-   "capacity": null
+   "capacity": 5000
   },
   "cdzkvpm2al": {
    "arena": "Søndersøhallen",
@@ -413,8 +399,8 @@
    "capacity": 1200
   },
   "pirg47ll94": {
-   "arena": "Sportsworld Arena Herlev",
-   "capacity": null
+   "arena": "Herlevhallen",
+   "capacity": 2000
   },
   "zw38iibt8f": {
    "arena": "Vejlby-Risskov Hallen",
@@ -430,7 +416,7 @@
   },
   "fkqjnqfhul": {
    "arena": "Valbyhallen",
-   "capacity": null
+   "capacity": 5000
   },
   "b87ozppexy": {
    "arena": "Arena Næstved",

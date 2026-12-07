@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-07T00:40:47+00:00",
+ "updated": "2026-12-07T01:02:22+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -161,15 +161,15 @@
   {
    "club": "UD Oliveirense",
    "home_games_counted": 3,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 3,
+   "capacity": 4000,
+   "weighted_capacity": 4000,
+   "filling_rate": 0.1546,
    "arenas": [
     {
-     "arena": "Simoldes Arena",
+     "arena": "Pavilhão Dr. Salvador Machado",
      "games": 3,
-     "capacity": null
+     "capacity": 4000
     }
    ]
   },
@@ -190,13 +190,6 @@
   }
  ],
  "unknown_arenas": [
-  {
-   "arena": "Simoldes Arena",
-   "games": 3,
-   "clubs": [
-    "UD Oliveirense"
-   ]
-  },
   {
    "arena": "Pavilhão Desportivo dos Lombos",
    "games": 1,
@@ -284,8 +277,8 @@
    "capacity": 3001
   },
   "414107": {
-   "arena": "Simoldes Arena",
-   "capacity": null
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
   },
   "414108": {
    "arena": "Pavilhão Henrique Miranda",
@@ -332,8 +325,8 @@
    "capacity": 3001
   },
   "414118": {
-   "arena": "Simoldes Arena",
-   "capacity": null
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
   },
   "414119": {
    "arena": "Pavilhão Henrique Miranda",
@@ -376,8 +369,8 @@
    "capacity": 3001
   },
   "414129": {
-   "arena": "Simoldes Arena",
-   "capacity": null
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
   },
   "414130": {
    "arena": "Pavilhão Desportivo dos Lombos",

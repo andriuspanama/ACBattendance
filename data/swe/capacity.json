@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-07T00:40:47+00:00",
+ "updated": "2026-12-07T01:02:22+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -96,15 +96,15 @@
   {
    "club": "Nässjö Basket",
    "home_games_counted": 7,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 7,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.659,
    "arenas": [
     {
-     "arena": "Sporthallen",
+     "arena": "Nässjö Sporthall",
      "games": 7,
-     "capacity": null
+     "capacity": 1200
     }
    ]
   },
@@ -169,15 +169,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Sporthallen",
-   "games": 7,
-   "clubs": [
-    "Nässjö Basket"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-05",
  "games": {
   "fv94i5i60o": {
@@ -213,8 +205,8 @@
    "capacity": 1700
   },
   "o988wot30k": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "trgyd7q288": {
    "arena": "Gothia Arena",
@@ -281,8 +273,8 @@
    "capacity": 3500
   },
   "skwnzabr1j": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "yj8b2en96j": {
    "arena": "Täljehallen",
@@ -297,8 +289,8 @@
    "capacity": 3000
   },
   "c95mrrs82i": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "obdd3ru08z": {
    "arena": "Fyrishov",
@@ -329,8 +321,8 @@
    "capacity": 2100
   },
   "il9t2qwy2y": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "rurvbtapto": {
    "arena": "Umeå Energi Arena",
@@ -373,8 +365,8 @@
    "capacity": 2700
   },
   "rivtv8r3bo": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "y3i2yq8hxx": {
    "arena": "Boråshallen",
@@ -401,8 +393,8 @@
    "capacity": 1700
   },
   "p3ufgro3ul": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "rz3mhm35do": {
    "arena": "Fyrishov",
@@ -473,8 +465,8 @@
    "capacity": 2200
   },
   "lj4loc8c6q": {
-   "arena": "Sporthallen",
-   "capacity": null
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
   },
   "urk3r0inb0": {
    "arena": "Fyrishov",

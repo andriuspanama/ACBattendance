@@ -1,65 +1,65 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-07T00:40:47+00:00",
+ "updated": "2026-12-07T01:02:22+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 2538,
+   "weighted_capacity": 2538,
+   "filling_rate": 0.1731,
    "arenas": [
     {
-     "arena": "Dinamo Bucuresti",
+     "arena": "Sala Polivalentă Dinamo",
      "games": 4,
-     "capacity": null
+     "capacity": 2538
     }
    ]
   },
   {
    "club": "CS Rapid Bucuresti",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 1500,
+   "weighted_capacity": 1500,
+   "filling_rate": 0.2343,
    "arenas": [
     {
-     "arena": "Rapid Bucuresti",
+     "arena": "Sala Polivalentă Rapid",
      "games": 5,
-     "capacity": null
+     "capacity": 1500
     }
    ]
   },
   {
    "club": "CS SCM Politehnica Timisoara",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 1400,
+   "weighted_capacity": 1400,
+   "filling_rate": 0.3357,
    "arenas": [
     {
-     "arena": "Constantin Jude Timisoara",
+     "arena": "Sala Constantin Jude",
      "games": 5,
-     "capacity": null
+     "capacity": 1400
     }
    ]
   },
   {
    "club": "CS Valcea 1924 Ramnicu Valcea",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 2239,
+   "weighted_capacity": 2239,
+   "filling_rate": 0.5278,
    "arenas": [
     {
-     "arena": "Traian Ramnicu Valcea",
+     "arena": "Sala Sporturilor Traian",
      "games": 5,
-     "capacity": null
+     "capacity": 2239
     }
    ]
   },
@@ -86,15 +86,15 @@
   {
    "club": "CSM Corona Brasov",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.1338,
    "arenas": [
     {
-     "arena": "DP Colibasi Brasov",
+     "arena": "Sala Sporturilor Dumitru Popescu Colibași",
      "games": 5,
-     "capacity": null
+     "capacity": 1700
     }
    ]
   },
@@ -116,15 +116,15 @@
   {
    "club": "CSM Petrolul BBA Ploiesti",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 3500,
+   "weighted_capacity": 3500,
+   "filling_rate": 0.1107,
    "arenas": [
     {
-     "arena": "Olimpia Ploiesti",
+     "arena": "Sala Sporturilor Olimpia",
      "games": 4,
-     "capacity": null
+     "capacity": 3500
     },
     {
      "arena": "Arena de Baschet Bucuresti",
@@ -151,30 +151,30 @@
   {
    "club": "CSO Voluntari",
    "home_games_counted": 5,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 5,
+   "capacity": 1176,
+   "weighted_capacity": 1176,
+   "filling_rate": 0.2306,
    "arenas": [
     {
-     "arena": "Gabriela Szabo Voluntari",
+     "arena": "Sala Gabriela Szabo",
      "games": 5,
-     "capacity": null
+     "capacity": 1176
     }
    ]
   },
   {
    "club": "CSU Sibiu",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 1850,
+   "weighted_capacity": 1850,
+   "filling_rate": 0.7662,
    "arenas": [
     {
-     "arena": "Transilvania Sibiu",
+     "arena": "Sala Transilvania",
      "games": 4,
-     "capacity": null
+     "capacity": 1850
     }
    ]
   },
@@ -182,14 +182,14 @@
    "club": "FC Arges Pitesti",
    "home_games_counted": 4,
    "games_with_capacity": 4,
-   "capacity": 4900,
-   "weighted_capacity": 4900,
-   "filling_rate": 0.3769,
+   "capacity": 2000,
+   "weighted_capacity": 2064,
+   "filling_rate": 0.895,
    "arenas": [
     {
-     "arena": "Pitești Arena",
+     "arena": "Sala Sporturilor Trivale",
      "games": 4,
-     "capacity": 4900
+     "capacity": 2000
     }
    ]
   },
@@ -226,62 +226,6 @@
  ],
  "unknown_arenas": [
   {
-   "arena": "Rapid Bucuresti",
-   "games": 5,
-   "clubs": [
-    "CS Rapid Bucuresti"
-   ]
-  },
-  {
-   "arena": "Gabriela Szabo Voluntari",
-   "games": 5,
-   "clubs": [
-    "CSO Voluntari"
-   ]
-  },
-  {
-   "arena": "DP Colibasi Brasov",
-   "games": 5,
-   "clubs": [
-    "CSM Corona Brasov"
-   ]
-  },
-  {
-   "arena": "Constantin Jude Timisoara",
-   "games": 5,
-   "clubs": [
-    "CS SCM Politehnica Timisoara"
-   ]
-  },
-  {
-   "arena": "Traian Ramnicu Valcea",
-   "games": 5,
-   "clubs": [
-    "CS Valcea 1924 Ramnicu Valcea"
-   ]
-  },
-  {
-   "arena": "Transilvania Sibiu",
-   "games": 4,
-   "clubs": [
-    "CSU Sibiu"
-   ]
-  },
-  {
-   "arena": "Dinamo Bucuresti",
-   "games": 4,
-   "clubs": [
-    "CS Dinamo Bucuresti"
-   ]
-  },
-  {
-   "arena": "Olimpia Ploiesti",
-   "games": 4,
-   "clubs": [
-    "CSM Petrolul BBA Ploiesti"
-   ]
-  },
-  {
    "arena": "Arena de Baschet Bucuresti",
    "games": 1,
    "clubs": [
@@ -292,36 +236,36 @@
  "last_attendance_game": "2026-12-06",
  "games": {
   "6189487": {
-   "arena": "Rapid Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
   },
   "6189489": {
-   "arena": "Pitești Arena",
-   "capacity": 4900
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
   },
   "6189490": {
-   "arena": "Gabriela Szabo Voluntari",
-   "capacity": null
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
   },
   "6189491": {
    "arena": "Sala Sporturilor Dunărea",
    "capacity": 1500
   },
   "6189493": {
-   "arena": "DP Colibasi Brasov",
-   "capacity": null
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
   },
   "6189492": {
-   "arena": "Constantin Jude Timisoara",
-   "capacity": null
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
   },
   "6189488": {
-   "arena": "Traian Ramnicu Valcea",
-   "capacity": null
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
   },
   "6189495": {
-   "arena": "Transilvania Sibiu",
-   "capacity": null
+   "arena": "Sala Transilvania",
+   "capacity": 1850
   },
   "6189496": {
    "arena": "Arena de Baschet Bucuresti",
@@ -336,8 +280,8 @@
    "capacity": 2000
   },
   "6189500": {
-   "arena": "Constantin Jude Timisoara",
-   "capacity": null
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
   },
   "6189499": {
    "arena": "Sala Polivalentă Craiova",
@@ -352,108 +296,108 @@
    "capacity": 500
   },
   "6189503": {
-   "arena": "Dinamo Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
   },
   "6189504": {
-   "arena": "Traian Ramnicu Valcea",
-   "capacity": null
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
   },
   "6189505": {
-   "arena": "Pitești Arena",
-   "capacity": 4900
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
   },
   "6189506": {
-   "arena": "Gabriela Szabo Voluntari",
-   "capacity": null
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
   },
   "6189507": {
    "arena": "Sala Sporturilor Dunărea",
    "capacity": 1500
   },
   "6189501": {
-   "arena": "Rapid Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
   },
   "6189510": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
   },
   "6189512": {
-   "arena": "DP Colibasi Brasov",
-   "capacity": null
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
   },
   "6189508": {
-   "arena": "Olimpia Ploiesti",
-   "capacity": null
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
   },
   "6189509": {
    "arena": "Oradea Arena",
    "capacity": 5200
   },
   "6189514": {
-   "arena": "Gabriela Szabo Voluntari",
-   "capacity": null
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
   },
   "6189513": {
-   "arena": "Constantin Jude Timisoara",
-   "capacity": null
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
   },
   "6189515": {
-   "arena": "Rapid Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
   },
   "6189516": {
-   "arena": "Olimpia Ploiesti",
-   "capacity": null
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
   },
   "6189518": {
    "arena": "Sala Mihai Viteazu",
    "capacity": 500
   },
   "6189520": {
-   "arena": "Traian Ramnicu Valcea",
-   "capacity": null
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
   },
   "6189521": {
-   "arena": "Pitești Arena",
-   "capacity": 4900
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
   },
   "6189517": {
-   "arena": "Transilvania Sibiu",
-   "capacity": null
+   "arena": "Sala Transilvania",
+   "capacity": 1850
   },
   "6189519": {
-   "arena": "Dinamo Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
   },
   "6189526": {
    "arena": "Sala Sporturilor Dunărea",
    "capacity": 1500
   },
   "6189528": {
-   "arena": "Traian Ramnicu Valcea",
-   "capacity": null
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
   },
   "6189524": {
-   "arena": "DP Colibasi Brasov",
-   "capacity": null
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
   },
   "6189525": {
-   "arena": "Constantin Jude Timisoara",
-   "capacity": null
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
   },
   "6189527": {
-   "arena": "Gabriela Szabo Voluntari",
-   "capacity": null
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
   },
   "6189522": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
   },
   "6189533": {
-   "arena": "Transilvania Sibiu",
-   "capacity": null
+   "arena": "Sala Transilvania",
+   "capacity": 1850
   },
   "6189530": {
    "arena": "Sala Sporturilor Târgu Mureș",
@@ -464,72 +408,72 @@
    "capacity": 5200
   },
   "6189532": {
-   "arena": "Olimpia Ploiesti",
-   "capacity": null
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
   },
   "6189529": {
-   "arena": "Rapid Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
   },
   "6189534": {
    "arena": "Sala Mihai Viteazu",
    "capacity": 500
   },
   "6189535": {
-   "arena": "Dinamo Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
   },
   "6189536": {
-   "arena": "DP Colibasi Brasov",
-   "capacity": null
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
   },
   "6189538": {
    "arena": "Sala Sporturilor Dunărea",
    "capacity": 1500
   },
   "6189540": {
-   "arena": "Pitești Arena",
-   "capacity": 4900
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
   },
   "6189541": {
-   "arena": "Traian Ramnicu Valcea",
-   "capacity": null
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
   },
   "6189542": {
-   "arena": "Dinamo Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
   },
   "6189537": {
-   "arena": "Constantin Jude Timisoara",
-   "capacity": null
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
   },
   "6189539": {
-   "arena": "Gabriela Szabo Voluntari",
-   "capacity": null
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
   },
   "6189547": {
    "arena": "Arena Antonio Alexe",
    "capacity": 2500
   },
   "6189543": {
-   "arena": "Rapid Bucuresti",
-   "capacity": null
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
   },
   "6189545": {
    "arena": "Sala Polivalentă Craiova",
    "capacity": 4215
   },
   "6189549": {
-   "arena": "Olimpia Ploiesti",
-   "capacity": null
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
   },
   "6189550": {
-   "arena": "Transilvania Sibiu",
-   "capacity": null
+   "arena": "Sala Transilvania",
+   "capacity": 1850
   },
   "6189544": {
-   "arena": "DP Colibasi Brasov",
-   "capacity": null
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
   }
  }
 }

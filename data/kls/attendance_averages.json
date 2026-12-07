@@ -1,0 +1,167 @@
+{
+  "league": "KLS",
+  "season": "2026-27",
+  "updated": "2026-12-07T00:49:32+00:00",
+  "clubs": [
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Sloboda",
+      "home_games_counted": 5,
+      "average": 1894,
+      "total": 9470,
+      "max": 2455,
+      "min": 1615
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Sloga",
+      "home_games_counted": 4,
+      "average": 900,
+      "total": 3600,
+      "max": 1000,
+      "min": 600
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Spd Radnicki",
+      "home_games_counted": 5,
+      "average": 700,
+      "total": 3500,
+      "max": 1000,
+      "min": 500
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Hercegovac Aling-Conel",
+      "home_games_counted": 4,
+      "average": 538,
+      "total": 2150,
+      "max": 650,
+      "min": 500
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Nis Maxbet",
+      "home_games_counted": 5,
+      "average": 510,
+      "total": 2550,
+      "max": 800,
+      "min": 300
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Zlatibor Mozzart",
+      "home_games_counted": 4,
+      "average": 490,
+      "total": 1958,
+      "max": 656,
+      "min": 170
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Kolubara",
+      "home_games_counted": 4,
+      "average": 475,
+      "total": 1900,
+      "max": 550,
+      "min": 350
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Dynamic Balkan Bet",
+      "home_games_counted": 5,
+      "average": 441,
+      "total": 2203,
+      "max": 500,
+      "min": 350
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Vojvodina Mts",
+      "home_games_counted": 5,
+      "average": 390,
+      "total": 1950,
+      "max": 500,
+      "min": 250
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Metalac",
+      "home_games_counted": 5,
+      "average": 300,
+      "total": 1500,
+      "max": 300,
+      "min": 300
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Borac Zemun",
+      "home_games_counted": 4,
+      "average": 262,
+      "total": 1050,
+      "max": 400,
+      "min": 150
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Cacak 94",
+      "home_games_counted": 4,
+      "average": 200,
+      "total": 800,
+      "max": 300,
+      "min": 150
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Tamis",
+      "home_games_counted": 5,
+      "average": 190,
+      "total": 950,
+      "max": 200,
+      "min": 150
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Mladost Maxbet",
+      "home_games_counted": 4,
+      "average": 178,
+      "total": 710,
+      "max": 200,
+      "min": 150
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Okk Beograd",
+      "home_games_counted": 4,
+      "average": 175,
+      "total": 700,
+      "max": 300,
+      "min": 50
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Bkk Radnicki",
+      "home_games_counted": 5,
+      "average": 130,
+      "total": 650,
+      "max": 200,
+      "min": 100
+    }
+  ]
+}

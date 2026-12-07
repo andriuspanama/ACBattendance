@@ -1,0 +1,1312 @@
+{
+ "league": "B.Premier",
+ "season": "2026-27",
+ "updated": "2026-12-07T01:02:22+00:00",
+ "clubs": [
+  {
+   "club": "Akita Northern Happinets",
+   "home_games_counted": 9,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Cna Arena ☆ Akita",
+     "games": 9,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Altiri Chiba",
+   "home_games_counted": 8,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Chibagin Arena",
+     "games": 8,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Alvark Tokyo",
+   "home_games_counted": 12,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Toyota Arena Tokyo",
+     "games": 12,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Chibajets",
+   "home_games_counted": 13,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Lala Arena Tokyo-Bay",
+     "games": 12,
+     "capacity": null
+    },
+    {
+     "arena": "Funabashi Arena",
+     "games": 1,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Gunma Crane Thunders",
+   "home_games_counted": 11,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Openhouse Arena Ota",
+     "games": 11,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Ibaraki Robots",
+   "home_games_counted": 10,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Adastria Mito Arena",
+     "games": 10,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Kawasaki Brave Thunders",
+   "home_games_counted": 11,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Tokyu Dresser Todoroki Arena",
+     "games": 11,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Kobe Storks",
+   "home_games_counted": 10,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Glion Arena Kobe",
+     "games": 10,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Kyoto Hannaryz",
+   "home_games_counted": 12,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Nissin Electric Arena Kyoto",
+     "games": 12,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Levanga Hokkaido",
+   "home_games_counted": 10,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Hokkai Kita-Yale",
+     "games": 10,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Nagoya Diamond Dolphins",
+   "home_games_counted": 5,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Ig Arena",
+     "games": 5,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Osaka Evessa",
+   "home_games_counted": 9,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Ookini Arena Maishima",
+     "games": 8,
+     "capacity": null
+    },
+    {
+     "arena": "Asue Arena Osaka",
+     "games": 1,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "San-En Neophoenix",
+   "home_games_counted": 1,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Toyohashi City Gymnasium",
+     "games": 1,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Seahorses Mikawa",
+   "home_games_counted": 7,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Kariyashi Taiikukan",
+     "games": 6,
+     "capacity": null
+    },
+    {
+     "arena": "Wing Arena Kariya",
+     "games": 1,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Sendai 89Ers",
+   "home_games_counted": 11,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Xebio Arena Sendai",
+     "games": 11,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Shiga Lakes",
+   "home_games_counted": 9,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Shiga Daihatsu Arena",
+     "games": 9,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Shinshu Brave Warriors",
+   "home_games_counted": 9,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "White Ring",
+     "games": 9,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Tokyo Sunrockers",
+   "home_games_counted": 11,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Toyota Arena Tokyo",
+     "games": 11,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Toyama Grouses",
+   "home_games_counted": 9,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Ykk Ap Arena",
+     "games": 9,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Utsunomiya Brex",
+   "home_games_counted": 11,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Tochigin Brex Arena Utsunomiya",
+     "games": 9,
+     "capacity": null
+    },
+    {
+     "arena": "Nikkan Arena Tochigi",
+     "games": 2,
+     "capacity": null
+    }
+   ]
+  },
+  {
+   "club": "Yokohama B-Corsairs",
+   "home_games_counted": 11,
+   "games_with_capacity": 0,
+   "capacity": null,
+   "weighted_capacity": null,
+   "filling_rate": null,
+   "arenas": [
+    {
+     "arena": "Yokohama Buntai",
+     "games": 11,
+     "capacity": null
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [
+  {
+   "arena": "Toyota Arena Tokyo",
+   "games": 23,
+   "clubs": [
+    "Alvark Tokyo",
+    "Tokyo Sunrockers"
+   ]
+  },
+  {
+   "arena": "Nissin Electric Arena Kyoto",
+   "games": 12,
+   "clubs": [
+    "Kyoto Hannaryz"
+   ]
+  },
+  {
+   "arena": "Lala Arena Tokyo-Bay",
+   "games": 12,
+   "clubs": [
+    "Chibajets"
+   ]
+  },
+  {
+   "arena": "Openhouse Arena Ota",
+   "games": 11,
+   "clubs": [
+    "Gunma Crane Thunders"
+   ]
+  },
+  {
+   "arena": "Xebio Arena Sendai",
+   "games": 11,
+   "clubs": [
+    "Sendai 89Ers"
+   ]
+  },
+  {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "games": 11,
+   "clubs": [
+    "Kawasaki Brave Thunders"
+   ]
+  },
+  {
+   "arena": "Yokohama Buntai",
+   "games": 11,
+   "clubs": [
+    "Yokohama B-Corsairs"
+   ]
+  },
+  {
+   "arena": "Adastria Mito Arena",
+   "games": 10,
+   "clubs": [
+    "Ibaraki Robots"
+   ]
+  },
+  {
+   "arena": "Hokkai Kita-Yale",
+   "games": 10,
+   "clubs": [
+    "Levanga Hokkaido"
+   ]
+  },
+  {
+   "arena": "Glion Arena Kobe",
+   "games": 10,
+   "clubs": [
+    "Kobe Storks"
+   ]
+  },
+  {
+   "arena": "White Ring",
+   "games": 9,
+   "clubs": [
+    "Shinshu Brave Warriors"
+   ]
+  },
+  {
+   "arena": "Ykk Ap Arena",
+   "games": 9,
+   "clubs": [
+    "Toyama Grouses"
+   ]
+  },
+  {
+   "arena": "Shiga Daihatsu Arena",
+   "games": 9,
+   "clubs": [
+    "Shiga Lakes"
+   ]
+  },
+  {
+   "arena": "Cna Arena ☆ Akita",
+   "games": 9,
+   "clubs": [
+    "Akita Northern Happinets"
+   ]
+  },
+  {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "games": 9,
+   "clubs": [
+    "Utsunomiya Brex"
+   ]
+  },
+  {
+   "arena": "Chibagin Arena",
+   "games": 8,
+   "clubs": [
+    "Altiri Chiba"
+   ]
+  },
+  {
+   "arena": "Ookini Arena Maishima",
+   "games": 8,
+   "clubs": [
+    "Osaka Evessa"
+   ]
+  },
+  {
+   "arena": "Kariyashi Taiikukan",
+   "games": 6,
+   "clubs": [
+    "Seahorses Mikawa"
+   ]
+  },
+  {
+   "arena": "Ig Arena",
+   "games": 5,
+   "clubs": [
+    "Nagoya Diamond Dolphins"
+   ]
+  },
+  {
+   "arena": "Nikkan Arena Tochigi",
+   "games": 2,
+   "clubs": [
+    "Utsunomiya Brex"
+   ]
+  },
+  {
+   "arena": "Asue Arena Osaka",
+   "games": 1,
+   "clubs": [
+    "Osaka Evessa"
+   ]
+  },
+  {
+   "arena": "Toyohashi City Gymnasium",
+   "games": 1,
+   "clubs": [
+    "San-En Neophoenix"
+   ]
+  },
+  {
+   "arena": "Wing Arena Kariya",
+   "games": 1,
+   "clubs": [
+    "Seahorses Mikawa"
+   ]
+  },
+  {
+   "arena": "Funabashi Arena",
+   "games": 1,
+   "clubs": [
+    "Chibajets"
+   ]
+  }
+ ],
+ "last_attendance_game": "2026-12-06",
+ "games": {
+  "506381": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506389": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506380": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506379": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506382": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506383": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506386": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506387": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506388": {
+   "arena": "Nikkan Arena Tochigi",
+   "capacity": null
+  },
+  "506390": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506391": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506392": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506393": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506398": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506394": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506395": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506396": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506397": {
+   "arena": "Nikkan Arena Tochigi",
+   "capacity": null
+  },
+  "506399": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506400": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506401": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506402": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506406": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506405": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506408": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506409": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506410": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506411": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506412": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506413": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506414": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506415": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506418": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506419": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506420": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506421": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506422": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506423": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506424": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506425": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506426": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506427": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506431": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506432": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506433": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506434": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506435": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506437": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506438": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506439": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506442": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506443": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506444": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506445": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506446": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506447": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506448": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506449": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506450": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506454": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506455": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506456": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506457": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506458": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506459": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506460": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506461": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506464": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506465": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506467": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506468": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506469": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506470": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506471": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506472": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506473": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506474": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506475": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506476": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506477": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506478": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506479": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506480": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506481": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506486": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506487": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506488": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506489": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506490": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506491": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506495": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506496": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506497": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506498": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506500": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506501": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506502": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506503": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506504": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506505": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506506": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506508": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506509": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506510": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506511": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506512": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506513": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506514": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506515": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506519": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506520": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506521": {
+   "arena": "Ig Arena",
+   "capacity": null
+  },
+  "506522": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506523": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506524": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506525": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506526": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506527": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506528": {
+   "arena": "Kariyashi Taiikukan",
+   "capacity": null
+  },
+  "506529": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506532": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506533": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506534": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506535": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506536": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506537": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506538": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506539": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506540": {
+   "arena": "Kariyashi Taiikukan",
+   "capacity": null
+  },
+  "506541": {
+   "arena": "Ig Arena",
+   "capacity": null
+  },
+  "506542": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506545": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506546": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506547": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506548": {
+   "arena": "Kariyashi Taiikukan",
+   "capacity": null
+  },
+  "506549": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506551": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506552": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506553": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506554": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506555": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  },
+  "506556": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506557": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506558": {
+   "arena": "Kariyashi Taiikukan",
+   "capacity": null
+  },
+  "506560": {
+   "arena": "Adastria Mito Arena",
+   "capacity": null
+  },
+  "506561": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506562": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506563": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506566": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506567": {
+   "arena": "Kariyashi Taiikukan",
+   "capacity": null
+  },
+  "506568": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506569": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506570": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506571": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506572": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506573": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506575": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506576": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506577": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506579": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506580": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506581": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": null
+  },
+  "506582": {
+   "arena": "White Ring",
+   "capacity": null
+  },
+  "506583": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506585": {
+   "arena": "Chibagin Arena",
+   "capacity": null
+  },
+  "506586": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506587": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506588": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506589": {
+   "arena": "Kariyashi Taiikukan",
+   "capacity": null
+  },
+  "506590": {
+   "arena": "Hokkai Kita-Yale",
+   "capacity": null
+  },
+  "506591": {
+   "arena": "Cna Arena ☆ Akita",
+   "capacity": null
+  },
+  "506593": {
+   "arena": "Ig Arena",
+   "capacity": null
+  },
+  "506595": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506596": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506597": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506598": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506602": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": null
+  },
+  "506603": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506604": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506605": {
+   "arena": "Lala Arena Tokyo-Bay",
+   "capacity": null
+  },
+  "506606": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506607": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506608": {
+   "arena": "Ig Arena",
+   "capacity": null
+  },
+  "506609": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506610": {
+   "arena": "Asue Arena Osaka",
+   "capacity": null
+  },
+  "506611": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506612": {
+   "arena": "Yokohama Buntai",
+   "capacity": null
+  },
+  "506613": {
+   "arena": "Toyohashi City Gymnasium",
+   "capacity": null
+  },
+  "506614": {
+   "arena": "Wing Arena Kariya",
+   "capacity": null
+  },
+  "506615": {
+   "arena": "Ig Arena",
+   "capacity": null
+  },
+  "506616": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": null
+  },
+  "506618": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": null
+  },
+  "506619": {
+   "arena": "Funabashi Arena",
+   "capacity": null
+  },
+  "506620": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": null
+  },
+  "506621": {
+   "arena": "Glion Arena Kobe",
+   "capacity": null
+  },
+  "506622": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": null
+  },
+  "506623": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": null
+  },
+  "506624": {
+   "arena": "Ykk Ap Arena",
+   "capacity": null
+  },
+  "506625": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": null
+  }
+ }
+}
