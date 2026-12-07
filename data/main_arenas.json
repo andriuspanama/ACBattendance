@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-07T06:05:36+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2422,6 +2422,18 @@
    "capacity": 2500,
    "league": "Other",
    "source": "sheet"
+  },
+  "KK Kolubara": {
+   "arena": "SRC Kolubara",
+   "city": "Lazarevac",
+   "lat": 44.383889,
+   "lon": 20.26625,
+   "capacity": 1700,
+   "league": "KLS",
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Kolubara"
   },
   "KK Kotor": {
    "arena": "Srednja pomorska škola",
@@ -5231,6 +5243,7 @@
    "Cacak 94": "OKK Čačak 94",
    "Dynamic Balkan Bet": "KK Dynamic BG",
    "Hercegovac Aling-Conel": "KK Hercegovac",
+   "Kolubara": "KK Kolubara",
    "Metalac": "KK Metalac Valjevo",
    "Mladost Maxbet": "KK Mladost Zemun",
    "Nis Maxbet": "KK Niš",

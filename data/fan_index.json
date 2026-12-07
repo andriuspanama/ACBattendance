@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T05:43:27+00:00",
+ "updated": "2026-12-07T06:05:43+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -143,9 +143,11 @@
   },
   "KLS": {
    "clubs": 16,
-   "eligible": 13,
-   "coverage": 0.812,
-   "method": "Europe index only (league not in the 2025/26 model, coverage below threshold)"
+   "eligible": 16,
+   "coverage": 1.0,
+   "method": "this season",
+   "typical_attendance": 452,
+   "typical_population": 118961
   },
   "LPB": {
    "clubs": 12,
@@ -4365,83 +4367,103 @@
    "league": "KLS",
    "league_name": "Bkk Radnicki",
    "club": "BKK Radnički",
-   "population": 1681405.0,
-   "area": "City of Belgrade",
+   "population": 1685563.0,
+   "area": "Belgrade (City of Belgrade)",
    "home_games": 5,
    "reported_games": 5,
    "average": 130,
    "eligible": true,
-   "expected_europe": 4462,
+   "expected_europe": 4464,
    "index_europe": 0.029,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 572,
+   "index_league": 0.227,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Borac Zemun",
    "club": "KK Borac Zemun",
-   "population": 1681405.0,
-   "area": "City of Belgrade",
+   "population": 1685563.0,
+   "area": "Belgrade (City of Belgrade)",
    "home_games": 4,
    "reported_games": 4,
    "average": 262,
    "eligible": true,
    "filling_rate": 0.1141,
    "arena_full": false,
-   "expected_europe": 4462,
+   "expected_europe": 4464,
    "index_europe": 0.059,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 572,
+   "index_league": 0.458,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Cacak 94",
    "club": "OKK Čačak 94",
-   "population": 105612.0,
-   "area": "City of Čačak",
+   "population": 106453.0,
+   "area": "Čačak (City of Čačak)",
    "home_games": 4,
    "reported_games": 4,
    "average": 200,
    "eligible": true,
-   "expected_europe": 2408,
+   "filling_rate": 0.2,
+   "arena_full": false,
+   "expected_europe": 2414,
    "index_europe": 0.083,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 448,
+   "index_league": 0.447,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Dynamic Balkan Bet",
    "club": "KK Dynamic BG",
-   "population": 1681405.0,
-   "area": "City of Belgrade",
+   "population": 1685563.0,
+   "area": "Belgrade (City of Belgrade)",
    "home_games": 5,
    "reported_games": 5,
    "average": 441,
    "eligible": true,
-   "expected_europe": 4462,
+   "expected_europe": 4464,
    "index_europe": 0.099,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 572,
+   "index_league": 0.77,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Hercegovac Aling-Conel",
    "club": "KK Hercegovac",
-   "population": null,
-   "area": "",
+   "population": 48265.0,
+   "area": "Bačka Palanka municipality (2022 census)",
    "home_games": 4,
    "reported_games": 4,
    "average": 538,
-   "eligible": false,
-   "note": "no population in Populations tab"
+   "eligible": true,
+   "expected_europe": 1827,
+   "index_europe": 0.294,
+   "expected_league": 417,
+   "index_league": 1.289,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Kolubara",
-   "club": "Kolubara",
-   "population": null,
-   "area": "",
+   "club": "KK Kolubara",
+   "population": 55146.0,
+   "area": "Lazarevac municipality (2022 census)",
    "home_games": 4,
    "reported_games": 4,
    "average": 475,
-   "eligible": false,
-   "note": "no population in Populations tab"
+   "eligible": true,
+   "filling_rate": 0.2794,
+   "arena_full": false,
+   "expected_europe": 1926,
+   "index_europe": 0.247,
+   "expected_league": 422,
+   "index_league": 1.125,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "KLS",
@@ -4455,21 +4477,25 @@
    "eligible": true,
    "expected_europe": 2222,
    "index_europe": 0.135,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 438,
+   "index_league": 0.686,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Mladost Maxbet",
    "club": "KK Mladost Zemun",
-   "population": 1681405.0,
-   "area": "City of Belgrade",
+   "population": 1685563.0,
+   "area": "Belgrade (City of Belgrade)",
    "home_games": 4,
    "reported_games": 4,
    "average": 178,
    "eligible": true,
-   "expected_europe": 4462,
+   "expected_europe": 4464,
    "index_europe": 0.04,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 572,
+   "index_league": 0.311,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
@@ -4481,27 +4507,31 @@
    "reported_games": 5,
    "average": 510,
    "eligible": true,
-   "filling_rate": 0.1853,
+   "filling_rate": 0.2024,
    "arena_full": false,
    "expected_europe": 3046,
    "index_europe": 0.167,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 483,
+   "index_league": 1.056,
+   "profile": "In line with own league, below other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Okk Beograd",
    "club": "OKK Beograd",
-   "population": 1681405.0,
-   "area": "City of Belgrade",
+   "population": 1685563.0,
+   "area": "Belgrade (City of Belgrade)",
    "home_games": 4,
    "reported_games": 4,
    "average": 175,
    "eligible": true,
    "filling_rate": 0.25,
    "arena_full": false,
-   "expected_europe": 4462,
+   "expected_europe": 4464,
    "index_europe": 0.039,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 572,
+   "index_league": 0.306,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
@@ -4517,7 +4547,9 @@
    "arena_full": false,
    "expected_europe": 2103,
    "index_europe": 0.901,
-   "europe_reading": "In line with other European leagues"
+   "expected_league": 431,
+   "index_league": 4.391,
+   "profile": "Strong in own league, in line with other European leagues"
   },
   {
    "league": "KLS",
@@ -4533,7 +4565,9 @@
    "arena_full": false,
    "expected_europe": 2440,
    "index_europe": 0.369,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 449,
+   "index_league": 2.004,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "KLS",
@@ -4545,11 +4579,13 @@
    "reported_games": 5,
    "average": 700,
    "eligible": true,
-   "filling_rate": 0.141,
+   "filling_rate": 0.1316,
    "arena_full": false,
    "expected_europe": 2767,
    "index_europe": 0.253,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 467,
+   "index_league": 1.499,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "KLS",
@@ -4565,7 +4601,9 @@
    "arena_full": false,
    "expected_europe": 2474,
    "index_europe": 0.077,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 451,
+   "index_league": 0.421,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
@@ -4581,21 +4619,27 @@
    "arena_full": false,
    "expected_europe": 3337,
    "index_europe": 0.117,
-   "europe_reading": "Below other European leagues"
+   "expected_league": 500,
+   "index_league": 0.78,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "KLS",
    "league_name": "Zlatibor Mozzart",
    "club": "KK Zlatibor",
-   "population": null,
-   "area": "",
+   "population": 14585.0,
+   "area": "Čajetina municipality (2022 census)",
    "home_games": 4,
    "reported_games": 4,
    "average": 490,
-   "eligible": false,
+   "eligible": true,
    "filling_rate": 0.6875,
    "arena_full": false,
-   "note": "no population in Populations tab"
+   "expected_europe": 939,
+   "index_europe": 0.522,
+   "expected_league": 375,
+   "index_league": 1.306,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "LPB",
@@ -5432,21 +5476,5 @@
    "profile": "Below own league and other European leagues"
   }
  ],
- "unmatched": [
-  {
-   "league": "KLS",
-   "club": "Hercegovac Aling-Conel",
-   "sheet_name": "KK Hercegovac"
-  },
-  {
-   "league": "KLS",
-   "club": "Kolubara",
-   "sheet_name": "Kolubara"
-  },
-  {
-   "league": "KLS",
-   "club": "Zlatibor Mozzart",
-   "sheet_name": "KK Zlatibor"
-  }
- ]
+ "unmatched": []
 }

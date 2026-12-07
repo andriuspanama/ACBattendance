@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-07T06:05:36+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -36,11 +36,17 @@
   {
    "club": "Cacak 94",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
-   "arenas": []
+   "games_with_capacity": 4,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.2,
+   "arenas": [
+    {
+     "arena": "Hala Mladost Atenica",
+     "games": 4,
+     "capacity": 1000
+    }
+   ]
   },
   {
    "club": "Dynamic Balkan Bet",
@@ -75,15 +81,15 @@
   {
    "club": "Kolubara",
    "home_games_counted": 4,
-   "games_with_capacity": 0,
-   "capacity": null,
-   "weighted_capacity": null,
-   "filling_rate": null,
+   "games_with_capacity": 4,
+   "capacity": 1700,
+   "weighted_capacity": 1700,
+   "filling_rate": 0.2794,
    "arenas": [
     {
      "arena": "SRC Kolubara",
      "games": 4,
-     "capacity": null
+     "capacity": 1700
     }
    ]
   },
@@ -120,14 +126,14 @@
   {
    "club": "Nis Maxbet",
    "home_games_counted": 5,
-   "games_with_capacity": 4,
+   "games_with_capacity": 5,
    "capacity": 1000,
-   "weighted_capacity": 2900,
-   "filling_rate": 0.1853,
+   "weighted_capacity": 2520,
+   "filling_rate": 0.2024,
    "arenas": [
     {
      "arena": "Hala OŠ Dušan Radović",
-     "games": 2,
+     "games": 3,
      "capacity": 1000
     },
     {
@@ -185,14 +191,14 @@
   {
    "club": "Spd Radnicki",
    "home_games_counted": 5,
-   "games_with_capacity": 4,
+   "games_with_capacity": 5,
    "capacity": 5320,
    "weighted_capacity": 5320,
-   "filling_rate": 0.141,
+   "filling_rate": 0.1316,
    "arenas": [
     {
      "arena": "Hala Jezero",
-     "games": 4,
+     "games": 5,
      "capacity": 5320
     }
    ]
@@ -245,15 +251,6 @@
  ],
  "unknown_arenas": [
   {
-   "arena": "(arena nenurodyta)",
-   "games": 6,
-   "clubs": [
-    "Cacak 94",
-    "Nis Maxbet",
-    "Spd Radnicki"
-   ]
-  },
-  {
    "arena": "Dynamic Arena",
    "games": 5,
    "clubs": [
@@ -286,13 +283,6 @@
    "games": 4,
    "clubs": [
     "Mladost Maxbet"
-   ]
-  },
-  {
-   "arena": "SRC Kolubara",
-   "games": 4,
-   "clubs": [
-    "Kolubara"
    ]
   }
  ],
@@ -356,11 +346,11 @@
   },
   "14": {
    "arena": "SRC Kolubara",
-   "capacity": null
+   "capacity": 1700
   },
   "9": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
   },
   "21": {
    "arena": "Hala OŠ Dušan Radović",
@@ -403,12 +393,12 @@
    "capacity": 500
   },
   "25": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
   },
   "29": {
    "arena": "SRC Kolubara",
-   "capacity": null
+   "capacity": 1700
   },
   "26": {
    "arena": "Sports Center",
@@ -439,8 +429,8 @@
    "capacity": 5320
   },
   "36": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
   },
   "38": {
    "arena": "Hala sportova Strelište",
@@ -471,8 +461,8 @@
    "capacity": null
   },
   "41": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
   },
   "43": {
    "arena": "Dejan Milojević Training Center",
@@ -488,7 +478,7 @@
   },
   "44": {
    "arena": "SRC Kolubara",
-   "capacity": null
+   "capacity": 1700
   },
   "51": {
    "arena": "Hala Čair",
@@ -499,8 +489,8 @@
    "capacity": null
   },
   "50": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala Jezero",
+   "capacity": 5320
   },
   "52": {
    "arena": "Hala Veliki park",
@@ -528,7 +518,7 @@
   },
   "59": {
    "arena": "SRC Kolubara",
-   "capacity": null
+   "capacity": 1700
   },
   "60": {
    "arena": "Sportski centar Master",
@@ -539,8 +529,8 @@
    "capacity": null
   },
   "57": {
-   "arena": "",
-   "capacity": null
+   "arena": "Hala Mladost Atenica",
+   "capacity": 1000
   },
   "58": {
    "arena": "Dejan Milojević Training Center",
