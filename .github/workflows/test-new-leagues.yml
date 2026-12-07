@@ -1,5 +1,5 @@
 name: TEMP test – new leagues (branch only, delete before merge)
-# rerun: sheet updated 2026-12-07 (Sunrockers rename, capacities, Japan populations)
+# rerun: sheet updated 2026-12-07 06:20 (KLS Club column, Kolubara row, photos)
 
 on:
   push:
