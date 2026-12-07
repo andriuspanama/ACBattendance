@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T01:24:48+00:00",
+ "updated": "2026-12-07T01:38:22+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2229,7 +2229,10 @@
    "lon": 20.411088,
    "capacity": 2300,
    "league": "KLS",
-   "source": "sheet"
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Borac Zemun"
   },
   "KK Borac Čačak": {
    "arena": "Dvorana Borac",
@@ -2520,13 +2523,16 @@
    "source": "sheet"
   },
   "KK Niš": {
-   "arena": "Hala OŠ Dušan Radović",
+   "arena": "Hala Čair",
    "city": "Niš",
-   "lat": 43.3195518,
-   "lon": 21.9313727,
-   "capacity": 1000,
+   "lat": null,
+   "lon": null,
+   "capacity": 4800,
    "league": "KLS",
-   "source": "sheet"
+   "source": "games",
+   "games": 2,
+   "of_games": 4,
+   "league_name": "Nis Maxbet"
   },
   "KK Partizan": {
    "arena": "Hala sportova Ranko Žeravica",
@@ -2576,6 +2582,18 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Radnički Kragujevac": {
+   "arena": "Hala Jezero",
+   "city": "Kragujevac",
+   "lat": null,
+   "lon": null,
+   "capacity": 5320,
+   "league": "KLS",
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Spd Radnicki"
+  },
   "KK Rogaška": {
    "arena": "Športna dvorana Rogaška Slatina",
    "city": "Rogaška Slatina",
@@ -2597,6 +2615,18 @@
    "of_games": 5,
    "league_name": "KK Samobor"
   },
+  "KK Sloboda": {
+   "arena": "Hala Veliki park",
+   "city": "Užice",
+   "lat": null,
+   "lon": null,
+   "capacity": 2200,
+   "league": "KLS",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Sloboda"
+  },
   "KK Sloga": {
    "arena": "Nova hala sportova Kraljevo",
    "city": "Kraljevo",
@@ -2604,7 +2634,10 @@
    "lon": 20.6938419,
    "capacity": 3331,
    "league": "KLS",
-   "source": "sheet"
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Sloga"
   },
   "KK Spartak Subotica": {
    "arena": "Hala Sportova Dudova šuma",
@@ -2659,8 +2692,8 @@
    "capacity": 961,
    "league": "KLS",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Tamis"
   },
   "KK Triglav Kranj": {
@@ -2692,6 +2725,18 @@
    "capacity": 3100,
    "league": "Other",
    "source": "sheet"
+  },
+  "KK Vojvodina": {
+   "arena": "SPC Vojvodina",
+   "city": "Novi Sad",
+   "lat": null,
+   "lon": null,
+   "capacity": null,
+   "league": "KLS",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Vojvodina Mts"
   },
   "KK Vrijednosnice Osijek": {
    "arena": "Dvorana Gradski vrt",
@@ -2733,7 +2778,10 @@
    "lon": 19.7191501,
    "capacity": 712,
    "league": "KLS",
-   "source": "sheet"
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Zlatibor Mozzart"
   },
   "KK Zlatorog Laško": {
    "arena": "Tri Lilije Hall",
@@ -3535,8 +3583,8 @@
    "capacity": 700,
    "league": "KLS",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "Okk Beograd"
   },
   "OKK Čačak 94": {
@@ -5181,9 +5229,11 @@
    "Mladost Maxbet": "KK Mladost Zemun",
    "Nis Maxbet": "KK Niš",
    "Okk Beograd": "OKK Beograd",
+   "Sloboda": "KK Sloboda",
    "Sloga": "KK Sloga",
-   "Spd Radnicki": "BKK Radnički",
+   "Spd Radnicki": "KK Radnički Kragujevac",
    "Tamis": "KK Tamiš",
+   "Vojvodina Mts": "KK Vojvodina",
    "Zlatibor Mozzart": "KK Zlatibor"
   },
   "LPB": {

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T01:24:54+00:00",
+ "updated": "2026-12-07T01:38:30+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -4263,6 +4263,8 @@
    "reported_games": 4,
    "average": 262,
    "eligible": true,
+   "filling_rate": 0.1141,
+   "arena_full": false,
    "expected_europe": 4462,
    "index_europe": 0.059,
    "europe_reading": "Below other European leagues"
@@ -4357,6 +4359,8 @@
    "reported_games": 5,
    "average": 510,
    "eligible": true,
+   "filling_rate": 0.1853,
+   "arena_full": false,
    "expected_europe": 3046,
    "index_europe": 0.167,
    "europe_reading": "Below other European leagues"
@@ -4371,7 +4375,7 @@
    "reported_games": 4,
    "average": 175,
    "eligible": true,
-   "filling_rate": 0.1905,
+   "filling_rate": 0.25,
    "arena_full": false,
    "expected_europe": 4462,
    "index_europe": 0.039,
@@ -4387,6 +4391,8 @@
    "reported_games": 5,
    "average": 1894,
    "eligible": true,
+   "filling_rate": 0.8414,
+   "arena_full": false,
    "expected_europe": 2103,
    "index_europe": 0.901,
    "europe_reading": "In line with other European leagues"
@@ -4401,7 +4407,7 @@
    "reported_games": 4,
    "average": 900,
    "eligible": true,
-   "filling_rate": 0.2602,
+   "filling_rate": 0.2702,
    "arena_full": false,
    "expected_europe": 2440,
    "index_europe": 0.369,
@@ -4410,15 +4416,17 @@
   {
    "league": "KLS",
    "league_name": "Spd Radnicki",
-   "club": "BKK Radnički",
-   "population": 1681405.0,
-   "area": "City of Belgrade",
+   "club": "KK Radnički Kragujevac",
+   "population": 171186.0,
+   "area": "City of Kragujevac",
    "home_games": 5,
    "reported_games": 5,
    "average": 700,
    "eligible": true,
-   "expected_europe": 4462,
-   "index_europe": 0.157,
+   "filling_rate": 0.141,
+   "arena_full": false,
+   "expected_europe": 2767,
+   "index_europe": 0.253,
    "europe_reading": "Below other European leagues"
   },
   {
@@ -4431,7 +4439,7 @@
    "reported_games": 5,
    "average": 190,
    "eligible": true,
-   "filling_rate": 0.1908,
+   "filling_rate": 0.1977,
    "arena_full": false,
    "expected_europe": 2474,
    "index_europe": 0.077,
@@ -4461,6 +4469,8 @@
    "reported_games": 4,
    "average": 490,
    "eligible": false,
+   "filling_rate": 0.6875,
+   "arena_full": false,
    "note": "no population in Populations tab"
   },
   {
