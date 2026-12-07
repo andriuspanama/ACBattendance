@@ -189,11 +189,12 @@ def build(text, root=".", season="2026-27", now=""):
         L = norm(league)
         league_rows = [r for r in rows if norm(r["league"]) == L]
         pool = {n for r in league_rows for n, k in r["home"]} | {n for r in league_rows for n in r["main"]}
+        all_names = {n for r in rows for n, k in r["home"]} | {n for r in rows for n in r["main"]}
         def link(club, mains):
             """lygos pavadinimas -> Budgets pavadinimas"""
             w = _words(club)
-            exact = [n for n in pool if norm(n) == norm(club)]
-            if exact:
+            exact = [n for n in pool if norm(n) == norm(club)] or [n for n in all_names if norm(n) == norm(club)]
+            if exact:            # tikslus pavadinimas – net jei klubo eilutė pažymėta kita lyga (pvz. „Other“)
                 return exact[0]
             for names in (mains, pool):
                 cands = sorted(((len(w & _words(n)), n) for n in names if w & _words(n)), reverse=True)
