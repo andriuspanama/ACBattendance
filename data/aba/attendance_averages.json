@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-07T08:36:11+00:00",
+  "updated": "2026-12-08T02:19:30+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -43,15 +43,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Zadar",
-      "home_games_counted": 3,
-      "average": 2900,
-      "total": 8700,
+      "home_games_counted": 4,
+      "average": 2800,
+      "total": 11200,
       "max": 5500,
       "min": 1200,
       "arenas": [
         {
           "arena": "Dvorana Krešimir Ćosić",
-          "games": 3
+          "games": 4
         }
       ]
     },
