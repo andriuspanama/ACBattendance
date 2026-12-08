@@ -1,7 +1,7 @@
 {
   "league": "BSL",
   "season": "2026-27",
-  "updated": "2026-12-07T07:59:43+00:00",
+  "updated": "2026-12-08T01:55:51+00:00",
   "clubs": [
     {
       "league": "BSL",
@@ -86,6 +86,22 @@
     {
       "league": "BSL",
       "season": "2026-27",
+      "club": "Pizzabulls Bordo Bandırma",
+      "home_games_counted": 5,
+      "average": 2705,
+      "total": 13523,
+      "max": 3450,
+      "min": 1900,
+      "arenas": [
+        {
+          "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
       "club": "Glint Çayırova Belediyesi",
       "home_games_counted": 5,
       "average": 2628,
@@ -112,22 +128,6 @@
         {
           "arena": "Sinan Erdem Spor Salonu",
           "games": 5
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
-      "club": "Pizzabulls Bordo Bandırma",
-      "home_games_counted": 4,
-      "average": 2518,
-      "total": 10073,
-      "max": 3310,
-      "min": 1900,
-      "arenas": [
-        {
-          "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
-          "games": 4
         }
       ]
     },
