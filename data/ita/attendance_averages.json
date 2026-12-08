@@ -1,7 +1,7 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-07T08:37:03+00:00",
+  "updated": "2026-12-08T02:20:30+00:00",
   "clubs": [
     {
       "league": "LBA",
@@ -95,15 +95,15 @@
       "league": "LBA",
       "season": "2026-27",
       "club": "Nutribullet Treviso Basket",
-      "home_games_counted": 4,
-      "average": 4324,
-      "total": 17297,
-      "max": 4801,
+      "home_games_counted": 5,
+      "average": 4499,
+      "total": 22495,
+      "max": 5198,
       "min": 3840,
       "arenas": [
         {
           "arena": "Palaverde",
-          "games": 4
+          "games": 5
         }
       ]
     },
