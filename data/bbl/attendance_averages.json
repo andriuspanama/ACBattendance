@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-07T08:42:04+00:00",
+  "updated": "2026-12-08T02:24:14+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -92,15 +92,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "ratiopharm ulm",
-      "home_games_counted": 4,
-      "average": 4493,
-      "total": 17973,
+      "home_games_counted": 5,
+      "average": 4491,
+      "total": 22454,
       "max": 4961,
       "min": 4163,
       "arenas": [
         {
           "arena": "ratiopharm arena Ulm",
-          "games": 4,
+          "games": 5,
           "capacity": 6000
         }
       ]
