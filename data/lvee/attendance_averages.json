@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-07T08:35:56+00:00",
+  "updated": "2026-12-08T02:19:17+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -243,18 +243,18 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Latvijas Universitāte",
-      "home_games_counted": 2,
-      "average": 164,
-      "total": 328,
+      "home_games_counted": 3,
+      "average": 158,
+      "total": 475,
       "max": 203,
       "min": 125,
       "arenas": [
         {
-          "arena": "Marupe SC",
-          "games": 1
+          "arena": "O. Kalpaka RTDP",
+          "games": 2
         },
         {
-          "arena": "O. Kalpaka RTDP",
+          "arena": "Marupe SC",
           "games": 1
         }
       ]
