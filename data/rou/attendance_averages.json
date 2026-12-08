@@ -1,7 +1,7 @@
 {
   "league": "LNBM",
   "season": "2026-27",
-  "updated": "2026-12-07T09:04:50+00:00",
+  "updated": "2026-12-08T02:49:35+00:00",
   "clubs": [
     {
       "league": "LNBM",
@@ -39,15 +39,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CSM Targu Mures",
-      "home_games_counted": 4,
-      "average": 1260,
-      "total": 5040,
-      "max": 1520,
+      "home_games_counted": 5,
+      "average": 1318,
+      "total": 6590,
+      "max": 1550,
       "min": 1050,
       "arenas": [
         {
           "arena": "Sporturilor Targu Mures",
-          "games": 4
+          "games": 5
         }
       ]
     },
