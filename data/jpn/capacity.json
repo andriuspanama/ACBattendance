@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-07T12:34:17+00:00",
+ "updated": "2026-12-08T02:56:12+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Alvark Tokyo",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.867,
+   "filling_rate": 0.8576,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 12,
+     "games": 13,
      "capacity": 10000
     }
    ]
@@ -85,15 +85,15 @@
   },
   {
    "club": "Hiroshima Dragonflies",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 10000,
-   "weighted_capacity": 8857,
-   "filling_rate": 0.4956,
+   "weighted_capacity": 8972,
+   "filling_rate": 0.477,
    "arenas": [
     {
      "arena": "Hiroshima Green Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 10000
     },
     {
@@ -140,15 +140,15 @@
   },
   {
    "club": "Kobe Storks",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.688,
+   "filling_rate": 0.6649,
    "arenas": [
     {
      "arena": "Glion Arena Kobe",
-     "games": 10,
+     "games": 11,
      "capacity": 10000
     }
    ]
@@ -345,15 +345,15 @@
   },
   {
    "club": "Shinshu Brave Warriors",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.7063,
+   "filling_rate": 0.7344,
    "arenas": [
     {
      "arena": "White Ring",
-     "games": 9,
+     "games": 10,
      "capacity": 5000
     }
    ]
@@ -410,22 +410,22 @@
   },
   {
    "club": "Yokohama B-Corsairs",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8703,
+   "filling_rate": 0.8656,
    "arenas": [
     {
      "arena": "Yokohama Buntai",
-     "games": 11,
+     "games": 12,
      "capacity": 5000
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-07",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1418,6 +1418,26 @@
   "506627": {
    "arena": "Happiness Arena",
    "capacity": 6000
+  },
+  "506628": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
+  "506629": {
+   "arena": "Yokohama Buntai",
+   "capacity": 5000
+  },
+  "506630": {
+   "arena": "White Ring",
+   "capacity": 5000
+  },
+  "506631": {
+   "arena": "Glion Arena Kobe",
+   "capacity": 10000
+  },
+  "506632": {
+   "arena": "Hiroshima Green Arena",
+   "capacity": 10000
   }
  }
 }

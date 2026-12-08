@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 63,
- "with_attendance": 63,
+ "played": 65,
+ "with_attendance": 65,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -10,8 +10,8 @@
    "with_attendance": 4
   },
   "Anwil Włocławek": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Arriva Lotto Twarde Pierniki Toruń": {
    "played": 4,
@@ -26,8 +26,8 @@
    "with_attendance": 5
   },
   "Energa Czarni Słupsk": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Energa Trefl Sopot": {
    "played": 3,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-08T02:56:18+00:00"
 }

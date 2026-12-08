@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-08T02:56:12+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -115,15 +115,15 @@
   },
   {
    "club": "Nutribullet Treviso Basket",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5344,
    "weighted_capacity": 5344,
-   "filling_rate": 0.8092,
+   "filling_rate": 0.8419,
    "arenas": [
     {
      "arena": "Palaverde",
-     "games": 4,
+     "games": 5,
      "capacity": 5344
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-07",
  "games": {
   "25602": {
    "arena": "Palaverde",
@@ -492,6 +492,10 @@
   "25439": {
    "arena": "PalaCarnera Credifriuli",
    "capacity": 3500
+  },
+  "25434": {
+   "arena": "Palaverde",
+   "capacity": 5344
   }
  }
 }

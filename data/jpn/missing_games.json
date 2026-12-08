@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 248,
- "with_attendance": 248,
+ "played": 253,
+ "with_attendance": 253,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -14,8 +14,8 @@
    "with_attendance": 8
   },
   "Alvark Tokyo": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Chibajets": {
    "played": 13,
@@ -26,8 +26,8 @@
    "with_attendance": 11
   },
   "Hiroshima Dragonflies": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Ibaraki Robots": {
    "played": 10,
@@ -38,8 +38,8 @@
    "with_attendance": 11
   },
   "Kobe Storks": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Kyoto Hannaryz": {
    "played": 12,
@@ -90,8 +90,8 @@
    "with_attendance": 10
   },
   "Shinshu Brave Warriors": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Tokyo Sunrockers": {
    "played": 11,
@@ -106,10 +106,10 @@
    "with_attendance": 11
   },
   "Yokohama B-Corsairs": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   }
  },
  "games": [],
- "updated": "2026-12-07T01:18:47+00:00"
+ "updated": "2026-12-08T02:56:18+00:00"
 }

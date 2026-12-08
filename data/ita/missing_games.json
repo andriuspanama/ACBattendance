@@ -1,8 +1,8 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 79,
- "with_attendance": 44,
+ "played": 80,
+ "with_attendance": 45,
  "missing": 35,
  "clubs": {
   "APU Old Wild West Udine": {
@@ -42,8 +42,8 @@
    "with_attendance": 2
   },
   "Nutribullet Treviso Basket": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Openjobmetis Varese": {
    "played": 5,
@@ -317,5 +317,5 @@
    "url": "https://www.legabasket.it/game/25439"
   }
  ],
- "updated": "2026-12-07T00:08:25+00:00"
+ "updated": "2026-12-08T02:56:18+00:00"
 }

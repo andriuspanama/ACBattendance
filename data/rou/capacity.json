@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-08T02:56:12+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -135,15 +135,15 @@
   },
   {
    "club": "CSM Targu Mures",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2000,
    "weighted_capacity": 2000,
-   "filling_rate": 0.63,
+   "filling_rate": 0.659,
    "arenas": [
     {
      "arena": "Sala Sporturilor Târgu Mureș",
-     "games": 4,
+     "games": 5,
      "capacity": 2000
     }
    ]
@@ -225,7 +225,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-07",
  "games": {
   "6189487": {
    "arena": "Sala Polivalentă Rapid",
@@ -466,6 +466,10 @@
   "6189544": {
    "arena": "Sala Sporturilor Dumitru Popescu Colibași",
    "capacity": 1700
+  },
+  "6189546": {
+   "arena": "Sala Sporturilor Târgu Mureș",
+   "capacity": 2000
   }
  }
 }

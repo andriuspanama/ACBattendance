@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 97,
- "with_attendance": 97,
+ "played": 98,
+ "with_attendance": 98,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -74,10 +74,10 @@
    "with_attendance": 5
   },
   "ratiopharm ulm": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   }
  },
  "games": [],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-08T02:56:18+00:00"
 }

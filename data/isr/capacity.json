@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-07T12:34:17+00:00",
+ "updated": "2026-12-08T02:56:12+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -590,8 +590,8 @@
    "capacity": 5337
   },
   "26738": {
-   "arena": "",
-   "capacity": null
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26739": {
    "arena": "Shlomo Group Arena",
@@ -602,8 +602,8 @@
    "capacity": 1200
   },
   "26742": {
-   "arena": "",
-   "capacity": null
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
   },
   "26743": {
    "arena": "HaKiriya Arena",
@@ -630,20 +630,20 @@
    "capacity": 2069
   },
   "26749": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26750": {
-   "arena": "",
-   "capacity": null
+   "arena": "Begin Arena",
+   "capacity": 1374
   },
   "26751": {
    "arena": "Pais Arena Jerusalem",
    "capacity": 11600
   },
   "26752": {
-   "arena": "",
-   "capacity": null
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
   },
   "26753": {
    "arena": "HaKiriya Arena",
@@ -662,16 +662,16 @@
    "capacity": 1620
   },
   "26757": {
-   "arena": "",
-   "capacity": null
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26758": {
    "arena": "Beit Maccabi Rishon LeZion",
    "capacity": 1620
   },
   "26759": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26760": {
    "arena": "Shlomo Group Arena",
@@ -706,12 +706,12 @@
    "capacity": 5337
   },
   "26775": {
-   "arena": "",
-   "capacity": null
+   "arena": "Begin Arena",
+   "capacity": 1374
   },
   "26776": {
-   "arena": "",
-   "capacity": null
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26777": {
    "arena": "",
@@ -726,8 +726,8 @@
    "capacity": 2069
   },
   "26780": {
-   "arena": "",
-   "capacity": null
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26781": {
    "arena": "Shlomo Group Arena",
@@ -742,8 +742,8 @@
    "capacity": 1620
   },
   "26784": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26785": {
    "arena": "",
@@ -758,8 +758,8 @@
    "capacity": 1240
   },
   "26788": {
-   "arena": "",
-   "capacity": null
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
   },
   "26789": {
    "arena": "Menora Mivtachim Arena",
@@ -786,12 +786,12 @@
    "capacity": 3536
   },
   "26795": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26796": {
-   "arena": "",
-   "capacity": null
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26797": {
    "arena": "HaYovel Herzliya",
@@ -802,8 +802,8 @@
    "capacity": 5337
   },
   "26799": {
-   "arena": "",
-   "capacity": null
+   "arena": "Begin Arena",
+   "capacity": 1374
   },
   "26800": {
    "arena": "Shlomo Group Arena",
@@ -826,12 +826,12 @@
    "capacity": 2069
   },
   "26805": {
-   "arena": "",
-   "capacity": null
+   "arena": "HaKiriya Arena",
+   "capacity": 2009
   },
   "26806": {
-   "arena": "",
-   "capacity": null
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
   },
   "26807": {
    "arena": "Shlomo Group Arena",
@@ -842,8 +842,8 @@
    "capacity": 1240
   },
   "26809": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26810": {
    "arena": "Remez Hall",
@@ -858,12 +858,12 @@
    "capacity": 1300
   },
   "26813": {
-   "arena": "",
-   "capacity": null
+   "arena": "Begin Arena",
+   "capacity": 1374
   },
   "26814": {
-   "arena": "",
-   "capacity": null
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
   },
   "26815": {
    "arena": "Holon Toto Hall",
@@ -902,36 +902,36 @@
    "capacity": 1300
   },
   "26824": {
-   "arena": "",
-   "capacity": null
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26825": {
    "arena": "Haim Ohayon Hall (Gan Ner Sports Hall)",
    "capacity": 2069
   },
   "26826": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26827": {
    "arena": "HaKiriya Arena",
    "capacity": 2009
   },
   "26828": {
-   "arena": "",
-   "capacity": null
+   "arena": "Begin Arena",
+   "capacity": 1374
   },
   "26829": {
-   "arena": "",
-   "capacity": null
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26830": {
    "arena": "Beit Maccabi Rishon LeZion",
    "capacity": 1620
   },
   "26831": {
-   "arena": "",
-   "capacity": null
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
   },
   "26832": {
    "arena": "Menora Mivtachim Arena",

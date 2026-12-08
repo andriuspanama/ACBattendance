@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-07T21:26:35+00:00",
+ "updated": "2026-12-08T02:56:12+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -320,22 +320,22 @@
   },
   {
    "club": "Zadar",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 8500,
    "weighted_capacity": 8500,
-   "filling_rate": 0.3412,
+   "filling_rate": 0.3294,
    "arenas": [
     {
      "arena": "Dvorana Krešimir Ćosić",
-     "games": 3,
+     "games": 4,
      "capacity": 8500
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-07",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -688,6 +688,10 @@
   "99": {
    "arena": "Zetra Olympic Hall",
    "capacity": 12000
+  },
+  "98": {
+   "arena": "Dvorana Krešimir Ćosić",
+   "capacity": 8500
   }
  }
 }
