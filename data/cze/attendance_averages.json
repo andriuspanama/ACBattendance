@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-07T08:56:05+00:00",
+  "updated": "2026-12-08T02:40:23+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -175,15 +175,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK Olomoucko",
-      "home_games_counted": 7,
-      "average": 387,
-      "total": 2709,
+      "home_games_counted": 8,
+      "average": 385,
+      "total": 3079,
       "max": 520,
       "min": 150,
       "arenas": [
         {
           "arena": "Sportcentrum DDM 1",
-          "games": 6
+          "games": 7
         },
         {
           "arena": "SH Gymnázia Olomouc",
