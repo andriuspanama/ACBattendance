@@ -1,16 +1,16 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 90,
- "with_attendance": 90,
- "missing": 0,
+ "played": 93,
+ "with_attendance": 92,
+ "missing": 1,
  "clubs": {
   "Asisa Joventut": {
    "played": 4,
    "with_attendance": 4
   },
   "Barca": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Casademont Zaragoza": {
@@ -30,16 +30,16 @@
    "with_attendance": 6
   },
   "Kosner Baskonia": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "La Laguna Tenerife": {
    "played": 5,
    "with_attendance": 5
   },
   "Leyma Coruna": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Monbus Obradoiro": {
    "played": 5,
@@ -78,6 +78,14 @@
    "with_attendance": 5
   }
  },
- "games": [],
- "updated": "2026-12-06T21:15:08+00:00"
+ "games": [
+  {
+   "id": "105465",
+   "date": "",
+   "home": "Barca",
+   "away": "Ilerna Lleida",
+   "url": "https://live.acb.com/partidos/barca-vs-ilerna-lleida-105465/resumen"
+  }
+ ],
+ "updated": "2026-12-08T19:28:45+00:00"
 }

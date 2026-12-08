@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-08T19:28:36+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -847,8 +847,8 @@
    "capacity": 9300,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Leyma Coruna"
   },
   "Basquet Girona": {
@@ -3100,8 +3100,8 @@
    "capacity": 1950,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Lahti Basketball"
   },
   "Latvijas Universitate": {
@@ -4159,8 +4159,8 @@
    "capacity": 15504,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Kosner Baskonia"
   },
   "Scafati Basket": {
@@ -4489,8 +4489,8 @@
    "capacity": 1570,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Tapiolan Honka"
   },
   "Tartu Ulikool": {

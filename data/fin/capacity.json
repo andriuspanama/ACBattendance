@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-05T21:16:09+00:00",
+ "updated": "2026-12-08T19:28:36+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -130,15 +130,15 @@
   },
   {
    "club": "Lahti Basketball",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1950,
    "weighted_capacity": 1950,
-   "filling_rate": 0.575,
+   "filling_rate": 0.5599,
    "arenas": [
     {
      "arena": "Luhta Areena",
-     "games": 6,
+     "games": 7,
      "capacity": 1950
     }
    ]
@@ -175,22 +175,22 @@
   },
   {
    "club": "Tapiolan Honka",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1570,
    "weighted_capacity": 1570,
-   "filling_rate": 0.6151,
+   "filling_rate": 0.611,
    "arenas": [
     {
      "arena": "Tapiolan Liikuntahalli",
-     "games": 6,
+     "games": 7,
      "capacity": 1570
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-08",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -503,6 +503,14 @@
   "b7c285b5-a1e7-11f1-b615-15f95441fd44": {
    "arena": "Wintteri",
    "capacity": 1700
+  },
+  "b95fd4a0-a1e7-11f1-9e24-07d05e571f62": {
+   "arena": "Luhta Areena",
+   "capacity": 1950
+  },
+  "bbeb3a57-a1e7-11f1-9068-e57e426eb1e8": {
+   "arena": "Tapiolan Liikuntahalli",
+   "capacity": 1570
   }
  }
 }

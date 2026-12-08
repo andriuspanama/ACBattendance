@@ -1,10 +1,10 @@
 {
  "league": "LKL",
  "source": "lkl.lt (arenos)",
- "ok": true,
- "error": "",
+ "ok": false,
+ "error": "lkl.lt atsisakė duoti puslapį (HTTP 403) – greičiausiai laiko robotu; kitas bandymas po 3 d.",
  "notes": [],
  "last_ok": "2026-12-07T21:26:35+00:00",
  "last_new_attendance": null,
- "run_at": "2026-12-07T21:26:35+00:00"
+ "run_at": "2026-12-08T19:28:35+00:00"
 }
