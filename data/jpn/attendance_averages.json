@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-07T09:08:04+00:00",
+  "updated": "2026-12-08T02:52:34+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -43,15 +43,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Alvark Tokyo",
-      "home_games_counted": 12,
-      "average": 8670,
-      "total": 104046,
+      "home_games_counted": 13,
+      "average": 8576,
+      "total": 111491,
       "max": 9591,
-      "min": 7693,
+      "min": 7445,
       "arenas": [
         {
           "arena": "Toyota Arena Tokyo",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -91,15 +91,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Kobe Storks",
-      "home_games_counted": 10,
-      "average": 6880,
-      "total": 68798,
+      "home_games_counted": 11,
+      "average": 6649,
+      "total": 73140,
       "max": 8396,
-      "min": 5610,
+      "min": 4342,
       "arenas": [
         {
           "arena": "Glion Arena Kobe",
-          "games": 10
+          "games": 11
         }
       ]
     },
@@ -286,30 +286,6 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
-      "club": "Hiroshima Dragonflies",
-      "home_games_counted": 9,
-      "average": 4389,
-      "total": 39505,
-      "max": 5558,
-      "min": 3354,
-      "arenas": [
-        {
-          "arena": "Hiroshima Green Arena",
-          "games": 7
-        },
-        {
-          "arena": "Hiroshima Sun Plaza Hall",
-          "games": 1
-        },
-        {
-          "arena": "Fpco Arena Fukuyama",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
       "club": "Kawasaki Brave Thunders",
       "home_games_counted": 11,
       "average": 4378,
@@ -327,15 +303,39 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Yokohama B-Corsairs",
-      "home_games_counted": 11,
-      "average": 4352,
-      "total": 47867,
+      "home_games_counted": 12,
+      "average": 4328,
+      "total": 51933,
       "max": 4945,
       "min": 3871,
       "arenas": [
         {
           "arena": "Yokohama Buntai",
-          "games": 11
+          "games": 12
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Hiroshima Dragonflies",
+      "home_games_counted": 10,
+      "average": 4280,
+      "total": 42799,
+      "max": 5558,
+      "min": 3294,
+      "arenas": [
+        {
+          "arena": "Hiroshima Green Arena",
+          "games": 8
+        },
+        {
+          "arena": "Hiroshima Sun Plaza Hall",
+          "games": 1
+        },
+        {
+          "arena": "Fpco Arena Fukuyama",
+          "games": 1
         }
       ]
     },
@@ -411,15 +411,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Shinshu Brave Warriors",
-      "home_games_counted": 9,
-      "average": 3532,
-      "total": 31785,
-      "max": 4934,
+      "home_games_counted": 10,
+      "average": 3672,
+      "total": 36720,
+      "max": 4935,
       "min": 2031,
       "arenas": [
         {
           "arena": "White Ring",
-          "games": 9
+          "games": 10
         }
       ]
     },
