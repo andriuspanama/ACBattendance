@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-08T02:18:13+00:00",
+  "updated": "2026-12-08T18:47:14+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -38,22 +38,6 @@
     {
       "league": "Korisliiga",
       "season": "2026-27",
-      "club": "Lahti Basketball",
-      "home_games_counted": 6,
-      "average": 1121,
-      "total": 6728,
-      "max": 1850,
-      "min": 865,
-      "arenas": [
-        {
-          "arena": "Luhta Areena",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "Korisliiga",
-      "season": "2026-27",
       "club": "Kipinä Basket",
       "home_games_counted": 7,
       "average": 1115,
@@ -68,6 +52,22 @@
         {
           "arena": "Jyväskylän Monitoimitalo",
           "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Korisliiga",
+      "season": "2026-27",
+      "club": "Lahti Basketball",
+      "home_games_counted": 7,
+      "average": 1092,
+      "total": 7643,
+      "max": 1850,
+      "min": 865,
+      "arenas": [
+        {
+          "arena": "Luhta Areena",
+          "games": 7
         }
       ]
     },
@@ -91,15 +91,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Tapiolan Honka",
-      "home_games_counted": 6,
-      "average": 966,
-      "total": 5794,
+      "home_games_counted": 7,
+      "average": 959,
+      "total": 6715,
       "max": 1298,
       "min": 719,
       "arenas": [
         {
           "arena": "Tapiolan Liikuntahalli",
-          "games": 6
+          "games": 7
         }
       ]
     },
