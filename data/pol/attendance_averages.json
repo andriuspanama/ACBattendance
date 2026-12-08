@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-07T09:05:40+00:00",
+  "updated": "2026-12-08T02:40:02+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -23,15 +23,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Anwil Włocławek",
-      "home_games_counted": 5,
-      "average": 3386,
-      "total": 16929,
+      "home_games_counted": 6,
+      "average": 3325,
+      "total": 19952,
       "max": 3552,
-      "min": 3201,
+      "min": 3023,
       "arenas": [
         {
           "arena": "Hala Mistrzów",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -179,15 +179,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Energa Czarni Słupsk",
-      "home_games_counted": 4,
-      "average": 1918,
-      "total": 7671,
+      "home_games_counted": 5,
+      "average": 1890,
+      "total": 9452,
       "max": 1988,
-      "min": 1811,
+      "min": 1781,
       "arenas": [
         {
           "arena": "Hala Gryfia",
-          "games": 4
+          "games": 5
         }
       ]
     },

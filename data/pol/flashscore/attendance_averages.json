@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-07T09:05:31+00:00",
+  "updated": "2026-12-08T02:39:54+00:00",
   "games": {
-    "checked": 71,
-    "with_attendance": 71
+    "checked": 73,
+    "with_attendance": 73
   },
   "clubs": [
     {
@@ -21,11 +21,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Anwil Wloclawek",
-      "home_games_counted": 5,
-      "average": 3386,
-      "total": 16929,
+      "home_games_counted": 6,
+      "average": 3325,
+      "total": 19952,
       "max": 3552,
-      "min": 3201
+      "min": 3023
     },
     {
       "league": "PLK",
@@ -111,11 +111,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Czarni Slupsk",
-      "home_games_counted": 4,
-      "average": 1918,
-      "total": 7671,
+      "home_games_counted": 5,
+      "average": 1890,
+      "total": 9452,
       "max": 1988,
-      "min": 1811
+      "min": 1781
     },
     {
       "league": "PLK",
