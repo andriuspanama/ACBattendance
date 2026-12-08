@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-08T02:01:01+00:00",
+  "updated": "2026-12-08T18:28:42+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -47,9 +47,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Kosner Baskonia",
-      "home_games_counted": 5,
-      "average": 8278,
-      "total": 41388,
+      "home_games_counted": 6,
+      "average": 8238,
+      "total": 49425,
       "max": 9360,
       "min": 7194
     },
@@ -86,22 +86,22 @@
     {
       "league": "ACB",
       "season": "2026-27",
+      "club": "Leyma Coruna",
+      "home_games_counted": 6,
+      "average": 6469,
+      "total": 38815,
+      "max": 7958,
+      "min": 5514
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
       "club": "Ucam Murcia",
       "home_games_counted": 5,
       "average": 6402,
       "total": 32009,
       "max": 7211,
       "min": 5924
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Leyma Coruna",
-      "home_games_counted": 5,
-      "average": 6171,
-      "total": 30857,
-      "max": 6472,
-      "min": 5514
     },
     {
       "league": "ACB",
