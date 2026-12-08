@@ -3,8 +3,10 @@
  "source": "legabasket.it",
  "ok": true,
  "error": "",
- "notes": [],
- "last_ok": "2026-12-08T02:20:30+00:00",
+ "notes": [
+  "Patikrinta 8 sužaistų rungtynių, bet nė vienose nerasta lankomumo"
+ ],
+ "last_ok": "2026-12-08T19:01:31+00:00",
  "last_new_attendance": "2026-12-08T02:20:30+00:00",
- "run_at": "2026-12-08T02:20:30+00:00"
+ "run_at": "2026-12-08T19:01:31+00:00"
 }
