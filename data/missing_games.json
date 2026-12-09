@@ -2,8 +2,8 @@
  "league": "ACB",
  "season": "2026-27",
  "played": 93,
- "with_attendance": 92,
- "missing": 1,
+ "with_attendance": 93,
+ "missing": 0,
  "clubs": {
   "Asisa Joventut": {
    "played": 4,
@@ -11,7 +11,7 @@
   },
   "Barca": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Casademont Zaragoza": {
    "played": 5,
@@ -78,14 +78,6 @@
    "with_attendance": 5
   }
  },
- "games": [
-  {
-   "id": "105465",
-   "date": "",
-   "home": "Barca",
-   "away": "Ilerna Lleida",
-   "url": "https://live.acb.com/partidos/barca-vs-ilerna-lleida-105465/resumen"
-  }
- ],
- "updated": "2026-12-08T19:28:45+00:00"
+ "games": [],
+ "updated": "2026-12-09T12:40:46+00:00"
 }

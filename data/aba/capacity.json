@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-09T12:40:39+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -270,15 +270,15 @@
   },
   {
    "club": "Slovan Bratislava",
-   "home_games_counted": 1,
-   "games_with_capacity": 1,
+   "home_games_counted": 2,
+   "games_with_capacity": 2,
    "capacity": 3200,
    "weighted_capacity": 3200,
-   "filling_rate": 0.3981,
+   "filling_rate": 0.4017,
    "arenas": [
     {
      "arena": "GOPASS Arena",
-     "games": 1,
+     "games": 2,
      "capacity": 3200
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-07",
+ "last_attendance_game": "2026-12-08",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -692,6 +692,10 @@
   "98": {
    "arena": "Dvorana Krešimir Ćosić",
    "capacity": 8500
+  },
+  "94": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
   }
  }
 }

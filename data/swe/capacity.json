@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-07T01:02:22+00:00",
+ "updated": "2026-12-09T12:40:39+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -20,30 +20,30 @@
   },
   {
    "club": "Borås Basket",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.4207,
+   "filling_rate": 0.4091,
    "arenas": [
     {
      "arena": "Boråshallen",
-     "games": 7,
+     "games": 8,
      "capacity": 3000
     }
    ]
   },
   {
    "club": "Högsbo Lions",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1000,
-   "weighted_capacity": 1002,
-   "filling_rate": 0.5905,
+   "weighted_capacity": 1001,
+   "filling_rate": 0.5677,
    "arenas": [
     {
      "arena": "Gothia Arena",
-     "games": 8,
+     "games": 9,
      "capacity": 1000
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Köping Stars",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.5549,
+   "filling_rate": 0.5522,
    "arenas": [
     {
      "arena": "Köpings Bad & Sport",
-     "games": 6,
+     "games": 7,
      "capacity": 1400
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Sloga Uppsala Basket",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2200,
    "weighted_capacity": 2200,
-   "filling_rate": 0.2929,
+   "filling_rate": 0.2678,
    "arenas": [
     {
      "arena": "Fyrishov",
-     "games": 6,
+     "games": 7,
      "capacity": 2200
     }
    ]
@@ -140,15 +140,15 @@
   },
   {
    "club": "Umeå Basket",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4158,
+   "filling_rate": 0.4075,
    "arenas": [
     {
      "arena": "Umeå Energi Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 1700
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-08",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -471,6 +471,26 @@
   "urk3r0inb0": {
    "arena": "Fyrishov",
    "capacity": 2200
+  },
+  "inzwbmr1ea": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "kmlycye1jg": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "ri33j5ix59": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
+  },
+  "uju4i4ig22": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "yv5hkesec6": {
+   "arena": "Boråshallen",
+   "capacity": 3000
   }
  }
 }

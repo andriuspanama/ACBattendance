@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-07T12:34:17+00:00",
+ "updated": "2026-12-09T12:40:39+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -45,15 +45,15 @@
   },
   {
    "club": "Cairns Taipans",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 5300,
    "weighted_capacity": 5300,
-   "filling_rate": 0.7985,
+   "filling_rate": 0.7879,
    "arenas": [
     {
      "arena": "Cairns Convention Centre",
-     "games": 8,
+     "games": 9,
      "capacity": 5300
     }
    ]
@@ -180,7 +180,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-09",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -513,6 +513,10 @@
   "3752cf25-58ad-11f1-9654-2942781e7154": {
    "arena": "Afterpay Arena",
    "capacity": 18000
+  },
+  "3747bba2-58ad-11f1-b586-c9fe4bf38829": {
+   "arena": "Cairns Convention Centre",
+   "capacity": 5300
   }
  }
 }

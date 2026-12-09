@@ -1,8 +1,8 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "played": 75,
- "with_attendance": 75,
+ "played": 80,
+ "with_attendance": 80,
  "missing": 0,
  "clubs": {
   "BC Luleå": {
@@ -10,20 +10,20 @@
    "with_attendance": 7
   },
   "Borås Basket": {
-   "played": 7,
-   "with_attendance": 7
-  },
-  "Högsbo Lions": {
    "played": 8,
    "with_attendance": 8
+  },
+  "Högsbo Lions": {
+   "played": 9,
+   "with_attendance": 9
   },
   "Jämtland Basket": {
    "played": 7,
    "with_attendance": 7
   },
   "Köping Stars": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Norrköping Dolphins": {
    "played": 7,
@@ -34,16 +34,16 @@
    "with_attendance": 7
   },
   "Sloga Uppsala Basket": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Södertälje BBK": {
    "played": 8,
    "with_attendance": 8
   },
   "Umeå Basket": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Uppsala Basket": {
    "played": 7,
@@ -51,5 +51,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-07T00:40:54+00:00"
+ "updated": "2026-12-09T12:40:46+00:00"
 }

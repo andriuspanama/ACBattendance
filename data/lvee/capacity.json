@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-09T12:40:39+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -50,15 +50,15 @@
   },
   {
    "club": "BK Ventspils",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.3155,
+   "filling_rate": 0.2735,
    "arenas": [
     {
      "arena": "Olimpiskais centrs \"Ventspils\"",
-     "games": 4,
+     "games": 5,
      "capacity": 3000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-07",
+ "last_attendance_game": "2026-12-08",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -648,6 +648,10 @@
   "2027212172": {
    "arena": "O. Kalpaka RTDP",
    "capacity": 258
+  },
+  "2027212131": {
+   "arena": "Olimpiskais centrs \"Ventspils\"",
+   "capacity": 3000
   }
  }
 }
