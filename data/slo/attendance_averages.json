@@ -1,0 +1,171 @@
+{
+  "league": "Liga OTP banka",
+  "season": "2026-27",
+  "updated": "2026-12-09T23:20:39+00:00",
+  "clubs": [
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Gorica",
+      "home_games_counted": 5,
+      "average": 420,
+      "total": 2100,
+      "max": 500,
+      "min": 400,
+      "arenas": [
+        {
+          "arena": "ŠD OŠ Milojke Štrukelj",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Hopsi Polzela",
+      "home_games_counted": 5,
+      "average": 350,
+      "total": 1750,
+      "max": 400,
+      "min": 300,
+      "arenas": [
+        {
+          "arena": "ŠD Polzela",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Kansai Helios Domžale",
+      "home_games_counted": 4,
+      "average": 324,
+      "total": 1298,
+      "max": 400,
+      "min": 198,
+      "arenas": [
+        {
+          "arena": "ŠD Domžale",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Rogaška",
+      "home_games_counted": 5,
+      "average": 240,
+      "total": 1200,
+      "max": 350,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "ŠD Rogaška Slatina",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "ECE Triglav Kranj",
+      "home_games_counted": 6,
+      "average": 170,
+      "total": 1020,
+      "max": 200,
+      "min": 120,
+      "arenas": [
+        {
+          "arena": "ŠD Planina",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Thermana Laško",
+      "home_games_counted": 6,
+      "average": 167,
+      "total": 1000,
+      "max": 300,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "Tri lilije Laško",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Krka",
+      "home_games_counted": 5,
+      "average": 144,
+      "total": 720,
+      "max": 200,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "ŠD Leona Štuklja",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Šentjur",
+      "home_games_counted": 5,
+      "average": 139,
+      "total": 696,
+      "max": 200,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "ŠD Šentjur",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "GGD Šenčur",
+      "home_games_counted": 6,
+      "average": 116,
+      "total": 696,
+      "max": 150,
+      "min": 70,
+      "arenas": [
+        {
+          "arena": "ŠD Šenčur",
+          "games": 5
+        },
+        {
+          "arena": "ŠD Storžič",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Liga OTP banka",
+      "season": "2026-27",
+      "club": "Perspektiva Ilirija",
+      "home_games_counted": 4,
+      "average": 97,
+      "total": 388,
+      "max": 150,
+      "min": 50,
+      "arenas": [
+        {
+          "arena": "Hala Tivoli",
+          "games": 4
+        }
+      ]
+    }
+  ]
+}
