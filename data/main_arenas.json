@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-08T19:28:36+00:00",
+ "updated": "2026-12-09T07:07:40+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -270,6 +270,15 @@
    "lon": 18.83683,
    "capacity": 1500,
    "league": "NB I/A",
+   "source": "sheet"
+  },
+  "BBC Bayreuth": {
+   "arena": "Oberfrankenhalle",
+   "city": "Bayreuth",
+   "lat": 49.9446252,
+   "lon": 11.5850622,
+   "capacity": 4000,
+   "league": "Other",
    "source": "sheet"
   },
   "BC Andorra": {
@@ -3353,15 +3362,6 @@
    "league": "Other",
    "source": "sheet"
   },
-  "Medi Bayreuth": {
-   "arena": "Oberfrankenhalle",
-   "city": "Bayreuth",
-   "lat": 49.9446252,
-   "lon": 11.5850622,
-   "capacity": 4000,
-   "league": "Other",
-   "source": "sheet"
-  },
   "Melbourne United": {
    "arena": "John Cain Arena",
    "city": "Melbourne",
@@ -4448,7 +4448,7 @@
    "of_games": 5,
    "league_name": "SYNTAINICS MBC"
   },
-  "Szolnoki Olaj": {
+  "Szolnoki Olajbanyasz": {
    "arena": "Szolnok Városi Sportcsarnok",
    "city": "Szolnok",
    "lat": 47.16932,
