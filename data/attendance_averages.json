@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-08T18:28:42+00:00",
+  "updated": "2026-12-09T11:24:50+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -156,22 +156,22 @@
     {
       "league": "ACB",
       "season": "2026-27",
+      "club": "Barca",
+      "home_games_counted": 6,
+      "average": 4198,
+      "total": 25190,
+      "max": 5342,
+      "min": 3388
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
       "club": "La Laguna Tenerife",
       "home_games_counted": 5,
       "average": 4087,
       "total": 20433,
       "max": 5100,
       "min": 2250
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Barca",
-      "home_games_counted": 5,
-      "average": 4085,
-      "total": 20425,
-      "max": 5342,
-      "min": 3388
     },
     {
       "league": "ACB",
