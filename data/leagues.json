@@ -107,6 +107,13 @@
    "capacity": true
   },
   {
+   "dir": "data/isl",
+   "league": "Bonus deild",
+   "season": "2026-27",
+   "clubs": 12,
+   "capacity": true
+  },
+  {
    "dir": "data/jpn",
    "league": "B.Premier",
    "season": "2026-27",
@@ -118,6 +125,13 @@
    "league": "KLS",
    "season": "2026-27",
    "clubs": 16,
+   "capacity": true
+  },
+  {
+   "dir": "data/nor",
+   "league": "BLNO",
+   "season": "2026-27",
+   "clubs": 10,
    "capacity": true
   },
   {
@@ -135,6 +149,13 @@
    "capacity": true
   },
   {
+   "dir": "data/slo",
+   "league": "Liga OTP banka",
+   "season": "2026-27",
+   "clubs": 10,
+   "capacity": true
+  },
+  {
    "dir": "data/svk",
    "league": "SBL",
    "season": "2026-27",
@@ -144,6 +165,13 @@
   {
    "dir": "data/swe",
    "league": "Basketligan",
+   "season": "2026-27",
+   "clubs": 11,
+   "capacity": true
+  },
+  {
+   "dir": "data/vtb",
+   "league": "VTB",
    "season": "2026-27",
    "clubs": 11,
    "capacity": true

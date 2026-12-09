@@ -1,0 +1,370 @@
+{
+ "league": "Liga OTP banka",
+ "season": "2026-27",
+ "updated": "2026-12-09T23:23:19+00:00",
+ "clubs": [
+  {
+   "club": "ECE Triglav Kranj",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 800,
+   "weighted_capacity": 800,
+   "filling_rate": 0.2125,
+   "arenas": [
+    {
+     "arena": "Športna dvorana Planina",
+     "games": 6,
+     "capacity": 800
+    }
+   ]
+  },
+  {
+   "club": "GGD Šenčur",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 800,
+   "weighted_capacity": 733,
+   "filling_rate": 0.1583,
+   "arenas": [
+    {
+     "arena": "Športna dvorana Šenčur",
+     "games": 5,
+     "capacity": 800
+    },
+    {
+     "arena": "Športna dvorana Storžič",
+     "games": 1,
+     "capacity": 396
+    }
+   ]
+  },
+  {
+   "club": "Gorica",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 900,
+   "weighted_capacity": 900,
+   "filling_rate": 0.4667,
+   "arenas": [
+    {
+     "arena": "Športna dvorana OŠ Milojke Štrukelj",
+     "games": 5,
+     "capacity": 900
+    }
+   ]
+  },
+  {
+   "club": "Hopsi Polzela",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1800,
+   "weighted_capacity": 1800,
+   "filling_rate": 0.1944,
+   "arenas": [
+    {
+     "arena": "Športna dvorana Polzela",
+     "games": 5,
+     "capacity": 1800
+    }
+   ]
+  },
+  {
+   "club": "Kansai Helios Domžale",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2500,
+   "weighted_capacity": 2500,
+   "filling_rate": 0.1298,
+   "arenas": [
+    {
+     "arena": "Športna dvorana Domžale",
+     "games": 4,
+     "capacity": 2500
+    }
+   ]
+  },
+  {
+   "club": "Krka",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 2500,
+   "weighted_capacity": 2500,
+   "filling_rate": 0.0576,
+   "arenas": [
+    {
+     "arena": "ŠD Leona Štuklja Novo Mesto",
+     "games": 5,
+     "capacity": 2500
+    }
+   ]
+  },
+  {
+   "club": "Perspektiva Ilirija",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 4500,
+   "weighted_capacity": 4500,
+   "filling_rate": 0.0216,
+   "arenas": [
+    {
+     "arena": "Mala dvorana Tivoli",
+     "games": 4,
+     "capacity": 4500
+    }
+   ]
+  },
+  {
+   "club": "Rogaška",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 800,
+   "weighted_capacity": 800,
+   "filling_rate": 0.3,
+   "arenas": [
+    {
+     "arena": "Športna dvorana Rogaška Slatina",
+     "games": 5,
+     "capacity": 800
+    }
+   ]
+  },
+  {
+   "club": "Thermana Laško",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 2500,
+   "weighted_capacity": 2500,
+   "filling_rate": 0.0667,
+   "arenas": [
+    {
+     "arena": "Tri Lilije Hall",
+     "games": 6,
+     "capacity": 2500
+    }
+   ]
+  },
+  {
+   "club": "Šentjur",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 800,
+   "weighted_capacity": 800,
+   "filling_rate": 0.174,
+   "arenas": [
+    {
+     "arena": "Dvorana OŠ Hruševec",
+     "games": 5,
+     "capacity": 800
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-09",
+ "games": {
+  "109818": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "109820": {
+   "arena": "Mala dvorana Tivoli",
+   "capacity": 4500
+  },
+  "109819": {
+   "arena": "Tri Lilije Hall",
+   "capacity": 2500
+  },
+  "109821": {
+   "arena": "Športna dvorana Domžale",
+   "capacity": 2500
+  },
+  "109822": {
+   "arena": "Športna dvorana Rogaška Slatina",
+   "capacity": 800
+  },
+  "109827": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "109826": {
+   "arena": "Športna dvorana Planina",
+   "capacity": 800
+  },
+  "109823": {
+   "arena": "Dvorana OŠ Hruševec",
+   "capacity": 800
+  },
+  "109824": {
+   "arena": "Športna dvorana Polzela",
+   "capacity": 1800
+  },
+  "109825": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "capacity": 900
+  },
+  "109829": {
+   "arena": "Mala dvorana Tivoli",
+   "capacity": 4500
+  },
+  "109830": {
+   "arena": "Športna dvorana Planina",
+   "capacity": 800
+  },
+  "109832": {
+   "arena": "Športna dvorana Storžič",
+   "capacity": 396
+  },
+  "109831": {
+   "arena": "Športna dvorana Rogaška Slatina",
+   "capacity": 800
+  },
+  "109828": {
+   "arena": "Tri Lilije Hall",
+   "capacity": 2500
+  },
+  "109836": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "109837": {
+   "arena": "Tri Lilije Hall",
+   "capacity": 2500
+  },
+  "109835": {
+   "arena": "Športna dvorana Planina",
+   "capacity": 800
+  },
+  "109833": {
+   "arena": "Dvorana OŠ Hruševec",
+   "capacity": 800
+  },
+  "109834": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "capacity": 900
+  },
+  "109840": {
+   "arena": "Športna dvorana Rogaška Slatina",
+   "capacity": 800
+  },
+  "109838": {
+   "arena": "Mala dvorana Tivoli",
+   "capacity": 4500
+  },
+  "109839": {
+   "arena": "Športna dvorana Domžale",
+   "capacity": 2500
+  },
+  "109842": {
+   "arena": "Športna dvorana Polzela",
+   "capacity": 1800
+  },
+  "109845": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "109847": {
+   "arena": "Mala dvorana Tivoli",
+   "capacity": 4500
+  },
+  "109843": {
+   "arena": "Dvorana OŠ Hruševec",
+   "capacity": 800
+  },
+  "109844": {
+   "arena": "Športna dvorana Planina",
+   "capacity": 800
+  },
+  "109846": {
+   "arena": "Tri Lilije Hall",
+   "capacity": 2500
+  },
+  "109851": {
+   "arena": "Športna dvorana Polzela",
+   "capacity": 1800
+  },
+  "109849": {
+   "arena": "Športna dvorana Rogaška Slatina",
+   "capacity": 800
+  },
+  "109848": {
+   "arena": "Športna dvorana Domžale",
+   "capacity": 2500
+  },
+  "109850": {
+   "arena": "Športna dvorana Šenčur",
+   "capacity": 800
+  },
+  "109852": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "capacity": 900
+  },
+  "109854": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "109856": {
+   "arena": "Športna dvorana Šenčur",
+   "capacity": 800
+  },
+  "109855": {
+   "arena": "Tri Lilije Hall",
+   "capacity": 2500
+  },
+  "109853": {
+   "arena": "Dvorana OŠ Hruševec",
+   "capacity": 800
+  },
+  "109857": {
+   "arena": "Športna dvorana Domžale",
+   "capacity": 2500
+  },
+  "109862": {
+   "arena": "Športna dvorana Planina",
+   "capacity": 800
+  },
+  "109858": {
+   "arena": "Športna dvorana Rogaška Slatina",
+   "capacity": 800
+  },
+  "109859": {
+   "arena": "Športna dvorana Šenčur",
+   "capacity": 800
+  },
+  "109861": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "capacity": 900
+  },
+  "109863": {
+   "arena": "Dvorana OŠ Hruševec",
+   "capacity": 800
+  },
+  "109865": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "capacity": 900
+  },
+  "109866": {
+   "arena": "Športna dvorana Polzela",
+   "capacity": 1800
+  },
+  "109864": {
+   "arena": "Športna dvorana Planina",
+   "capacity": 800
+  },
+  "109867": {
+   "arena": "Športna dvorana Šenčur",
+   "capacity": 800
+  },
+  "109860": {
+   "arena": "Športna dvorana Polzela",
+   "capacity": 1800
+  },
+  "109872": {
+   "arena": "Tri Lilije Hall",
+   "capacity": 2500
+  },
+  "109868": {
+   "arena": "Športna dvorana Šenčur",
+   "capacity": 800
+  }
+ }
+}

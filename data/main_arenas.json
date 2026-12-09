@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-09T12:40:39+00:00",
+ "updated": "2026-12-09T23:23:19+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -145,9 +145,12 @@
    "city": "Álftanes (Garðabær)",
    "lat": 64.104309,
    "lon": -22.0183523,
-   "capacity": 637,
-   "league": "Iceland",
-   "source": "sheet"
+   "capacity": 1341,
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Álftanes"
   },
   "Alliance Sport Alsace ASA": {
    "arena": "Espace Sport La Forêt",
@@ -198,7 +201,10 @@
    "lon": 10.8651845,
    "capacity": 400,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Ammerud BLNO"
   },
   "Anadolu Efes S.K.": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
@@ -275,8 +281,11 @@
    "lat": 64.1405021,
    "lon": -21.8766456,
    "capacity": 2300,
-   "league": "Iceland",
-   "source": "sheet"
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Ármann"
   },
   "Astoria Bydgoszcz": {
    "arena": "Grupa Moderator Arena",
@@ -308,6 +317,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "BBC Nord Dragonz": {
+   "arena": "Sportzentrum Eisenstadt",
+   "city": "Eisenstadt",
+   "lat": 47.8465552,
+   "lon": 16.534371,
+   "capacity": 500,
+   "league": "Superliga",
+   "source": "sheet"
+  },
   "BC Andorra": {
    "arena": "Pavelló Toni Martí",
    "city": "Andorra la Vella",
@@ -336,7 +354,10 @@
    "lon": 45.9958958,
    "capacity": 5500,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Avtodor"
   },
   "BC Balkan Botevgrad": {
    "arena": "Arena Botevgrad",
@@ -393,7 +414,10 @@
    "lon": 132.0409156,
    "capacity": 5500,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Dynamo"
   },
   "BC Enisey": {
    "arena": "Arena Sever",
@@ -402,7 +426,10 @@
    "lon": 92.894651,
    "capacity": 2600,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 7,
+   "league_name": "Enisey"
   },
   "BC Jonava": {
    "arena": "Jonavos sporto arena",
@@ -495,7 +522,10 @@
    "lon": 56.2961111,
    "capacity": 7000,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "BETCITY PARMA"
   },
   "BC Parnu": {
    "arena": "Pärnu Spordihall",
@@ -546,7 +576,10 @@
    "lon": 50.1167968,
    "capacity": 5000,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 7,
+   "league_name": "Samara"
   },
   "BC Slovan Bratislava": {
    "arena": "GOPASS Arena",
@@ -588,7 +621,10 @@
    "lon": 49.1267418,
    "capacity": 7000,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 7,
+   "league_name": "UNICS"
   },
   "BC Uralmash Yekaterinburg": {
    "arena": "DIVS Uralochka",
@@ -597,7 +633,10 @@
    "lon": 60.597047,
    "capacity": 5000,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Uralmash"
   },
   "BC Vienna": {
    "arena": "BC Vienna Arena",
@@ -627,7 +666,10 @@
    "lon": 30.2266488,
    "capacity": 7120,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Zenit"
   },
   "BC Šiauliai": {
    "arena": "Šiaulių arena",
@@ -706,6 +748,15 @@
    "games": 6,
    "of_games": 6,
    "league_name": "Iskra Svit"
+  },
+  "BK Klosterneuburg": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "city": "Klosterneuburg",
+   "lat": 48.30962,
+   "lon": 16.3301335,
+   "capacity": 1000,
+   "league": "Superliga",
+   "source": "sheet"
   },
   "BK Liepaja": {
    "arena": "Liepajas Olimpiskais centrs",
@@ -876,7 +927,10 @@
    "lon": 10.5841066,
    "capacity": 870,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Bærum Basket"
   },
   "Bahcesehir Koleji": {
    "arena": "Sinan Erdem Spor Salonu",
@@ -1278,7 +1332,10 @@
    "lon": 37.5397098,
    "capacity": 13344,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 4,
+   "of_games": 7,
+   "league_name": "CSKA"
   },
   "CSM Constanta": {
    "arena": "Sala Sporturilor Constanța",
@@ -1429,9 +1486,12 @@
    "city": "Oslo",
    "lat": 59.9227828,
    "lon": 10.7521298,
-   "capacity": 400,
+   "capacity": 300,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 7,
+   "league_name": "Centrum Tigers"
   },
   "Champagne Basket": {
    "arena": "Palais des Sports Pierre-de-Coubertin",
@@ -1784,6 +1844,15 @@
    "of_games": 15,
    "league_name": "Fenerbahçe Tarfin"
   },
+  "Flyers Wels": {
+   "arena": "Raiffeisen Arena Wels",
+   "city": "Wels",
+   "lat": 48.155041,
+   "lon": 14.0071245,
+   "capacity": 1750,
+   "league": "Superliga",
+   "source": "sheet"
+  },
   "Forca Lleida CE": {
    "arena": "Espai Fruita Barris Nord",
    "city": "Lleida",
@@ -1842,7 +1911,10 @@
    "lon": 5.3018444,
    "capacity": 400,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Frøya"
   },
   "Fundacion CB Granada": {
    "arena": "Palacio Municipal de Deportes de Granada",
@@ -1860,7 +1932,10 @@
    "lon": 5.2853569,
    "capacity": 746,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 8,
+   "league_name": "Fyllingen"
   },
   "G.S. Lavrio B.C.": {
    "arena": "Lavrio Indoor Hall",
@@ -1932,7 +2007,10 @@
    "lon": 5.359833,
    "capacity": 500,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 8,
+   "of_games": 8,
+   "league_name": "Gimle"
   },
   "Gipuzkoa Basket": {
    "arena": "Polideportivo José Antonio Gasca",
@@ -1979,14 +2057,26 @@
    "of_games": 3,
    "league_name": "Górnik Zamek Książ Wałbrzych"
   },
+  "Graz Eagles": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "city": "Graz",
+   "lat": 47.0550663,
+   "lon": 15.4419078,
+   "capacity": 3000,
+   "league": "Superliga",
+   "source": "sheet"
+  },
   "Grindavik": {
    "arena": "HS Orku-höllin",
    "city": "Grindavík",
    "lat": 63.8438788,
    "lon": -22.4317026,
-   "capacity": 205,
-   "league": "Iceland",
-   "source": "sheet"
+   "capacity": 1507,
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Grindavík"
   },
   "Gunma Crane Thunders": {
    "arena": "Openhouse Arena Ota",
@@ -2209,9 +2299,12 @@
    "city": "Egilsstaðir",
    "lat": 65.2670292,
    "lon": -14.395396,
-   "capacity": 565,
-   "league": "Iceland",
-   "source": "sheet"
+   "capacity": 578,
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 3,
+   "of_games": 3,
+   "league_name": "Höttur"
   },
   "Hyeres - Toulon Var Basket HTV": {
    "arena": "Espace 3000",
@@ -2229,7 +2322,10 @@
    "lon": -21.8486507,
    "capacity": 900,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 3,
+   "of_games": 3,
+   "league_name": "ÍR"
   },
   "Ibaraki Robots": {
    "arena": "Adastria Mito Arena",
@@ -2364,7 +2460,22 @@
    "lon": 15.0785965872666,
    "capacity": 1800,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Hopsi Polzela"
+  },
+  "KD Nova Gorica mladi": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "city": "Nova Gorica",
+   "lat": 45.9576393,
+   "lon": 13.6445102,
+   "capacity": 900,
+   "league": "Liga OTP banka",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Gorica"
   },
   "KFUM Nassjo": {
    "arena": "Nässjö Sporthall",
@@ -2595,7 +2706,10 @@
    "lon": 14.59507,
    "capacity": 2500,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Kansai Helios Domžale"
   },
   "KK Kolubara LA 2003": {
    "arena": "SRC Kolubara",
@@ -2714,15 +2828,6 @@
    "league": "KLS",
    "source": "sheet"
   },
-  "KK Nova Gorica": {
-   "arena": "Športna dvorana OŠ Milojke Štrukelj",
-   "city": "Nova Gorica",
-   "lat": 45.9576393,
-   "lon": 13.6445102,
-   "capacity": 900,
-   "league": "Slovenia",
-   "source": "sheet"
-  },
   "KK Partizan": {
    "arena": "Hala sportova Ranko Žeravica",
    "city": "Beograd",
@@ -2778,7 +2883,10 @@
    "lon": 15.6244710298618,
    "capacity": 800,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Rogaška"
   },
   "KK SPD Radnički": {
    "arena": "Hala Jezero",
@@ -2880,7 +2988,10 @@
    "lon": 14.365298995622,
    "capacity": 800,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "ECE Triglav Kranj"
   },
   "KK Viimsi": {
    "arena": "Forus Spordikeskus Viimsi",
@@ -2964,7 +3075,10 @@
    "lon": 15.23042,
    "capacity": 2500,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Thermana Laško"
   },
   "KK Šentjur": {
    "arena": "Dvorana OŠ Hruševec",
@@ -2973,7 +3087,10 @@
    "lon": 15.3902967,
    "capacity": 800,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Šentjur"
   },
   "KK Šenčur": {
    "arena": "Športna dvorana Šenčur",
@@ -2982,7 +3099,10 @@
    "lon": 14.4193,
    "capacity": 800,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 6,
+   "league_name": "GGD Šenčur"
   },
   "KK Škofja Loka": {
    "arena": "Športna dvorana Poden",
@@ -3011,8 +3131,11 @@
    "lat": 64.1463829,
    "lon": -21.9667758,
    "capacity": 1500,
-   "league": "Iceland",
-   "source": "sheet"
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "KR"
   },
   "KTE Kecskemeti": {
    "arena": "Messzi István Sportcsarnok",
@@ -3034,6 +3157,15 @@
    "games": 7,
    "of_games": 7,
    "league_name": "KTP-Basket"
+  },
+  "Kapfenberg Bulls": {
+   "arena": "Sporthalle Walfersam",
+   "city": "Kapfenberg",
+   "lat": 47.4463777,
+   "lon": 15.3079402,
+   "capacity": 1000,
+   "league": "Superliga",
+   "source": "sheet"
   },
   "Kaposvari KK": {
    "arena": "Kaposvár Aréna",
@@ -3099,7 +3231,10 @@
    "lon": -22.56117,
    "capacity": 1200,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 3,
+   "of_games": 3,
+   "league_name": "Keflavík"
   },
   "Keila Basket": {
    "arena": "Keila Tervisekeskus",
@@ -3196,9 +3331,12 @@
    "city": "Kongsberg",
    "lat": 59.6807506,
    "lon": 9.6321533,
-   "capacity": 1232,
+   "capacity": 2000,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 7,
+   "league_name": "Kongsberg Miners"
   },
   "Koping Stars": {
    "arena": "Köpings Bad & Sport",
@@ -3259,6 +3397,15 @@
    "games": 5,
    "of_games": 5,
    "league_name": "Košice Wolves"
+  },
+  "Kufstein Towers": {
+   "arena": "Kufstein Arena",
+   "city": "Kufstein",
+   "lat": 47.5884399,
+   "lon": 12.1681547,
+   "capacity": 1500,
+   "league": "Superliga",
+   "source": "sheet"
   },
   "Kyoto Hannaryz": {
    "arena": "Nissin Electric Arena Kyoto",
@@ -3393,7 +3540,10 @@
    "lon": 38.9811273,
    "capacity": 7500,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Lokomotiv Kuban"
   },
   "London Lions": {
    "arena": "Copper Box Arena",
@@ -3423,7 +3573,10 @@
    "lon": 37.4434239,
    "capacity": 5000,
    "league": "VTB",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "MBA"
   },
   "MBK Banik Handlova": {
    "arena": "Športová hala Handlová",
@@ -3747,7 +3900,10 @@
    "lon": 10.3776082,
    "capacity": 1033,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 7,
+   "of_games": 7,
+   "league_name": "Nidaros Jets"
   },
   "Niners Chemnitz": {
    "arena": "Messe Chemnitz",
@@ -3778,9 +3934,12 @@
    "city": "Reykjanesbær (Njarðvík)",
    "lat": 63.9726112,
    "lon": -22.4926699,
-   "capacity": 542,
-   "league": "Iceland",
-   "source": "sheet"
+   "capacity": 1100,
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Njarðvík"
   },
   "Norrkoping Dolphins": {
    "arena": "Stadium Arena Norrköping",
@@ -3819,6 +3978,15 @@
    "lon": 18.31667,
    "capacity": 1400,
    "league": "NB I/A",
+   "source": "sheet"
+  },
+  "Oberwart Gunners": {
+   "arena": "Sporthalle Oberwart",
+   "city": "Oberwart",
+   "lat": 47.2819647,
+   "lon": 16.2097189,
+   "capacity": 2200,
+   "league": "Superliga",
    "source": "sheet"
   },
   "Obradoiro CAB": {
@@ -4283,6 +4451,15 @@
    "league": "Betclic Elite",
    "source": "sheet"
   },
+  "SKN St. Polten Basketball": {
+   "arena": "Sportzentrum NÖ",
+   "city": "St. Pölten",
+   "lat": 48.2175839,
+   "lon": 15.6479728,
+   "capacity": 900,
+   "league": "Superliga",
+   "source": "sheet"
+  },
   "SL Benfica": {
    "arena": "Pavilhão Fidelidade",
    "city": "Lisboa",
@@ -4478,8 +4655,11 @@
    "lat": 64.2538757,
    "lon": -15.2075655,
    "capacity": 300,
-   "league": "Iceland",
-   "source": "sheet"
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Sindri"
   },
   "Slask Wroclaw": {
    "arena": "Hala Orbita",
@@ -4651,9 +4831,12 @@
    "city": "Garðabær",
    "lat": 64.0886802,
    "lon": -21.929593,
-   "capacity": 1000,
-   "league": "Iceland",
-   "source": "sheet"
+   "capacity": 1391,
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 4,
+   "of_games": 4,
+   "league_name": "Stjarnan"
   },
   "Svendborg Rabbits": {
    "arena": "Arena Svendborg",
@@ -4666,6 +4849,15 @@
    "games": 5,
    "of_games": 5,
    "league_name": "Svendborg Rabbits"
+  },
+  "Swans Gmunden": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "city": "Gmunden",
+   "lat": 47.9106447,
+   "lon": 13.775908,
+   "capacity": 2500,
+   "league": "Superliga",
+   "source": "sheet"
   },
   "Sydney Kings": {
    "arena": "Afterpay Arena",
@@ -4800,7 +4992,10 @@
    "lon": -19.64382,
    "capacity": 1650,
    "league": "Other",
-   "source": "sheet"
+   "source": "games",
+   "games": 3,
+   "of_games": 3,
+   "league_name": "Tindastóll"
   },
   "Tofas Bursa": {
    "arena": "Tofaş Spor Salonu",
@@ -4833,7 +5028,10 @@
    "lon": 10.4237242,
    "capacity": 550,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 4,
+   "of_games": 5,
+   "league_name": "TNT Towers"
   },
   "Toyama Grouses": {
    "arena": "YKK AP Arena",
@@ -4859,6 +5057,15 @@
    "of_games": 15,
    "league_name": "Trabzonspor"
   },
+  "Traiskirchen Lions": {
+   "arena": "druck.at Lions Dome",
+   "city": "Traiskirchen",
+   "lat": 48.0158778,
+   "lon": 16.288654,
+   "capacity": 950,
+   "league": "Superliga",
+   "source": "sheet"
+  },
   "Trefl Sopot": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
    "city": "Sopot",
@@ -4878,7 +5085,10 @@
    "lon": 18.791687,
    "capacity": 497,
    "league": "BLNO",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Tromsø Storm"
   },
   "Turk Telekom B.K.": {
    "arena": "Ankara Spor Salonu",
@@ -5077,9 +5287,12 @@
    "city": "Reykjavík",
    "lat": 64.1330556,
    "lon": -21.9222222,
-   "capacity": 1300,
-   "league": "Iceland",
-   "source": "sheet"
+   "capacity": 1983,
+   "league": "Bonus deild",
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Valur"
   },
   "Vendee Challans Basket": {
    "arena": "Salle Michel Vrignaud",
@@ -5458,6 +5671,20 @@
    "KK Zabok": "KK Zabok",
    "KK Zadar": "KK Zadar"
   },
+  "Bonus deild": {
+   "Grindavík": "Grindavik",
+   "Höttur": "Hottur",
+   "KR": "KR Reykjavik",
+   "Keflavík": "Keflavik IF",
+   "Njarðvík": "Njardvik",
+   "Sindri": "Sindri",
+   "Stjarnan": "Stjarnan",
+   "Tindastóll": "Tindastoll",
+   "Valur": "Valur Reykjavik",
+   "Álftanes": "Alftanes",
+   "Ármann": "Armann Reykjavik",
+   "ÍR": "IR Reykjavik"
+  },
   "B.Premier": {
    "Akita Northern Happinets": "Akita Northern Happinets",
    "Altiri Chiba": "Altiri Chiba",
@@ -5504,6 +5731,18 @@
    "Vojvodina Mts": "KK Vojvodina",
    "Zlatibor Mozzart": "KK Zlatibor"
   },
+  "BLNO": {
+   "Ammerud BLNO": "Ammerud Basket",
+   "Bærum Basket": "Baerum Basket",
+   "Centrum Tigers": "Centrum Tigers",
+   "Frøya": "Froya Basket",
+   "Fyllingen": "Fyllingen BBK",
+   "Gimle": "Gimle BBK",
+   "Kongsberg Miners": "Kongsberg Miners",
+   "Nidaros Jets": "Nidaros Jets",
+   "TNT Towers": "Tonsberg Notteroy Tjome Basket Klubb",
+   "Tromsø Storm": "Tromso Storm"
+  },
   "LPB": {
    "CAB Madeira": "CAB Madeira",
    "CD Póvoa ESC Online": "CD Povoa",
@@ -5534,6 +5773,18 @@
    "SCM Universitatea Craiova": "SCM Universitatea Craiova",
    "Steaua Bucuresti": "CSA Steaua Bucuresti"
   },
+  "Liga OTP banka": {
+   "ECE Triglav Kranj": "KK Triglav Kranj",
+   "GGD Šenčur": "KK Šenčur",
+   "Gorica": "KD Nova Gorica mladi",
+   "Hopsi Polzela": "KD Hopsi Polzela",
+   "Kansai Helios Domžale": "KK Kansai Helios Domžale",
+   "Krka": "KK Krka",
+   "Perspektiva Ilirija": "KK Ilirija",
+   "Rogaška": "KK Rogaška",
+   "Thermana Laško": "KK Zlatorog Laško",
+   "Šentjur": "KK Šentjur"
+  },
   "SBL": {
    "BC Komárno": "BC Komarno",
    "BC Prievidza": "BC Prievidza",
@@ -5559,6 +5810,19 @@
    "Södertälje BBK": "Sodertalje BBK",
    "Umeå Basket": "Umea Basket",
    "Uppsala Basket": "Uppsala Basket"
+  },
+  "VTB": {
+   "Avtodor": "BC Avtodor Saratov",
+   "BETCITY PARMA": "BC Parma",
+   "CSKA": "CSKA Moscow",
+   "Dynamo": "BC Dynamo Vladivostok",
+   "Enisey": "BC Enisey",
+   "Lokomotiv Kuban": "Lokomotiv Kuban",
+   "MBA": "MBA-MAI Moscow",
+   "Samara": "BC Samara",
+   "UNICS": "BC UNICS Kazan",
+   "Uralmash": "BC Uralmash Yekaterinburg",
+   "Zenit": "BC Zenit Saint Petersburg"
   }
  }
 }

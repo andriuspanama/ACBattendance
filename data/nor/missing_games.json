@@ -1,0 +1,51 @@
+{
+ "league": "BLNO",
+ "season": "2026-27",
+ "played": 67,
+ "with_attendance": 67,
+ "missing": 0,
+ "clubs": {
+  "Ammerud BLNO": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Bærum Basket": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Centrum Tigers": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Frøya": {
+   "played": 9,
+   "with_attendance": 9
+  },
+  "Fyllingen": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Gimle": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Kongsberg Miners": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Nidaros Jets": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "TNT Towers": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Tromsø Storm": {
+   "played": 6,
+   "with_attendance": 6
+  }
+ },
+ "games": [],
+ "updated": "2026-12-09T23:23:27+00:00"
+}

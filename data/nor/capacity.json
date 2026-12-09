@@ -1,0 +1,439 @@
+{
+ "league": "BLNO",
+ "season": "2026-27",
+ "updated": "2026-12-09T23:23:19+00:00",
+ "clubs": [
+  {
+   "club": "Ammerud BLNO",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 400,
+   "weighted_capacity": 400,
+   "filling_rate": 0.3675,
+   "arenas": [
+    {
+     "arena": "Apalløkka flerbrukshall",
+     "games": 5,
+     "capacity": 400
+    }
+   ]
+  },
+  {
+   "club": "Bærum Basket",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 870,
+   "weighted_capacity": 870,
+   "filling_rate": 0.1448,
+   "arenas": [
+    {
+     "arena": "Nadderudhallen",
+     "games": 5,
+     "capacity": 870
+    }
+   ]
+  },
+  {
+   "club": "Centrum Tigers",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 300,
+   "weighted_capacity": 300,
+   "filling_rate": 0.3048,
+   "arenas": [
+    {
+     "arena": "Vulkan flerbrukshall",
+     "games": 7,
+     "capacity": 300
+    }
+   ]
+  },
+  {
+   "club": "Frøya",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 400,
+   "weighted_capacity": 400,
+   "filling_rate": 0.4453,
+   "arenas": [
+    {
+     "arena": "Frøya Arena",
+     "games": 9,
+     "capacity": 400
+    }
+   ]
+  },
+  {
+   "club": "Fyllingen",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 746,
+   "weighted_capacity": 903,
+   "filling_rate": 0.3423,
+   "arenas": [
+    {
+     "arena": "Fyllingsdalen idrettshall",
+     "games": 7,
+     "capacity": 746
+    },
+    {
+     "arena": "Kongsberghallen",
+     "games": 1,
+     "capacity": 2000
+    }
+   ]
+  },
+  {
+   "club": "Gimle",
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
+   "capacity": 500,
+   "weighted_capacity": 500,
+   "filling_rate": 0.4495,
+   "arenas": [
+    {
+     "arena": "Gimlehallen",
+     "games": 8,
+     "capacity": 500
+    }
+   ]
+  },
+  {
+   "club": "Kongsberg Miners",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 2000,
+   "weighted_capacity": 2000,
+   "filling_rate": 0.2389,
+   "arenas": [
+    {
+     "arena": "Kongsberghallen",
+     "games": 7,
+     "capacity": 2000
+    }
+   ]
+  },
+  {
+   "club": "Nidaros Jets",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 1033,
+   "weighted_capacity": 1033,
+   "filling_rate": 0.0898,
+   "arenas": [
+    {
+     "arena": "Trondheim Spektrum F",
+     "games": 7,
+     "capacity": 1033
+    }
+   ]
+  },
+  {
+   "club": "TNT Towers",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 550,
+   "weighted_capacity": 540,
+   "filling_rate": 0.1663,
+   "arenas": [
+    {
+     "arena": "Eik idrettshall",
+     "games": 4,
+     "capacity": 550
+    },
+    {
+     "arena": "Labakkenhallen",
+     "games": 1,
+     "capacity": 500
+    }
+   ]
+  },
+  {
+   "club": "Tromsø Storm",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 497,
+   "weighted_capacity": 497,
+   "filling_rate": 0.6412,
+   "arenas": [
+    {
+     "arena": "Rødtindhallen",
+     "games": 6,
+     "capacity": 497
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-09",
+ "games": {
+  "8426729": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426793": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426733": {
+   "arena": "Eik idrettshall",
+   "capacity": 550
+  },
+  "8426753": {
+   "arena": "Nadderudhallen",
+   "capacity": 870
+  },
+  "8426758": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426773": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426802": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426714": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426787": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426775": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426794": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426801": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426772": {
+   "arena": "Nadderudhallen",
+   "capacity": 870
+  },
+  "8426788": {
+   "arena": "Eik idrettshall",
+   "capacity": 550
+  },
+  "8426722": {
+   "arena": "Eik idrettshall",
+   "capacity": 550
+  },
+  "8426791": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426799": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426780": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
+  },
+  "8426723": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426759": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426760": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426744": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
+  },
+  "8426770": {
+   "arena": "Eik idrettshall",
+   "capacity": 550
+  },
+  "8426776": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426768": {
+   "arena": "Nadderudhallen",
+   "capacity": 870
+  },
+  "8426715": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426750": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426751": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426779": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426752": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426785": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426721": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
+  },
+  "8426814": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426724": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426777": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426717": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426790": {
+   "arena": "Nadderudhallen",
+   "capacity": 870
+  },
+  "8426771": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
+  },
+  "8426736": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426757": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426782": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426805": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426735": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426748": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426764": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426783": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426716": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426747": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426800": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426786": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426823": {
+   "arena": "Labakkenhallen",
+   "capacity": 500
+  },
+  "8426728": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426742": {
+   "arena": "Nadderudhallen",
+   "capacity": 870
+  },
+  "8426803": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426820": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426739": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426746": {
+   "arena": "Trondheim Spektrum F",
+   "capacity": 1033
+  },
+  "8426826": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
+  },
+  "8426743": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
+  },
+  "8426821": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426806": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426762": {
+   "arena": "Gimlehallen",
+   "capacity": 500
+  },
+  "8426769": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426813": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
+  },
+  "8426795": {
+   "arena": "Kongsberghallen",
+   "capacity": 2000
+  },
+  "8426846": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426792": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  }
+ }
+}

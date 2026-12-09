@@ -1,0 +1,51 @@
+{
+ "league": "Liga OTP banka",
+ "season": "2026-27",
+ "played": 51,
+ "with_attendance": 51,
+ "missing": 0,
+ "clubs": {
+  "ECE Triglav Kranj": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "GGD Šenčur": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Gorica": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Hopsi Polzela": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Kansai Helios Domžale": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Krka": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Perspektiva Ilirija": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Rogaška": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Thermana Laško": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Šentjur": {
+   "played": 5,
+   "with_attendance": 5
+  }
+ },
+ "games": [],
+ "updated": "2026-12-09T23:23:27+00:00"
+}

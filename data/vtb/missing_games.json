@@ -1,0 +1,55 @@
+{
+ "league": "VTB",
+ "season": "2026-27",
+ "played": 68,
+ "with_attendance": 68,
+ "missing": 0,
+ "clubs": {
+  "Avtodor": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "BETCITY PARMA": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "CSKA": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Dynamo": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Enisey": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Lokomotiv Kuban": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "MBA": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Samara": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "UNICS": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Uralmash": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Zenit": {
+   "played": 5,
+   "with_attendance": 5
+  }
+ },
+ "games": [],
+ "updated": "2026-12-09T23:23:27+00:00"
+}

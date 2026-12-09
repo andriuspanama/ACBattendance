@@ -1,0 +1,59 @@
+{
+ "league": "Bonus deild",
+ "season": "2026-27",
+ "played": 48,
+ "with_attendance": 48,
+ "missing": 0,
+ "clubs": {
+  "Grindavík": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Höttur": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "KR": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Keflavík": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "Njarðvík": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Sindri": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Stjarnan": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Tindastóll": {
+   "played": 3,
+   "with_attendance": 3
+  },
+  "Valur": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Álftanes": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "Ármann": {
+   "played": 4,
+   "with_attendance": 4
+  },
+  "ÍR": {
+   "played": 3,
+   "with_attendance": 3
+  }
+ },
+ "games": [],
+ "updated": "2026-12-09T23:23:27+00:00"
+}

@@ -1,0 +1,383 @@
+{
+ "league": "Bonus deild",
+ "season": "2026-27",
+ "updated": "2026-12-09T23:23:19+00:00",
+ "clubs": [
+  {
+   "club": "Grindavík",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1507,
+   "weighted_capacity": 1507,
+   "filling_rate": 0.1067,
+   "arenas": [
+    {
+     "arena": "HS Orku-höllin",
+     "games": 5,
+     "capacity": 1507
+    }
+   ]
+  },
+  {
+   "club": "Höttur",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 578,
+   "weighted_capacity": 578,
+   "filling_rate": 0.8968,
+   "arenas": [
+    {
+     "arena": "Varðarhöllin",
+     "games": 3,
+     "capacity": 578
+    }
+   ]
+  },
+  {
+   "club": "KR",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1500,
+   "weighted_capacity": 1500,
+   "filling_rate": 0.3071,
+   "arenas": [
+    {
+     "arena": "Meistaravellir",
+     "games": 5,
+     "capacity": 1500
+    }
+   ]
+  },
+  {
+   "club": "Keflavík",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 1200,
+   "weighted_capacity": 1200,
+   "filling_rate": 0.2975,
+   "arenas": [
+    {
+     "arena": "Blue-höllin",
+     "games": 3,
+     "capacity": 1200
+    }
+   ]
+  },
+  {
+   "club": "Njarðvík",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1100,
+   "weighted_capacity": 1100,
+   "filling_rate": 0.3895,
+   "arenas": [
+    {
+     "arena": "IceMar-höllin",
+     "games": 5,
+     "capacity": 1100
+    }
+   ]
+  },
+  {
+   "club": "Sindri",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 300,
+   "weighted_capacity": 300,
+   "filling_rate": 0.865,
+   "arenas": [
+    {
+     "arena": "Ice Lagoon höllin",
+     "games": 4,
+     "capacity": 300
+    }
+   ]
+  },
+  {
+   "club": "Stjarnan",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1391,
+   "weighted_capacity": 1391,
+   "filling_rate": 0.33,
+   "arenas": [
+    {
+     "arena": "ÞG Verk höllin",
+     "games": 4,
+     "capacity": 1391
+    }
+   ]
+  },
+  {
+   "club": "Tindastóll",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 1650,
+   "weighted_capacity": 1650,
+   "filling_rate": 0.3238,
+   "arenas": [
+    {
+     "arena": "Síkið",
+     "games": 3,
+     "capacity": 1650
+    }
+   ]
+  },
+  {
+   "club": "Valur",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1983,
+   "weighted_capacity": 1983,
+   "filling_rate": 0.1286,
+   "arenas": [
+    {
+     "arena": "N1-höllin á Hlíðarenda",
+     "games": 5,
+     "capacity": 1983
+    }
+   ]
+  },
+  {
+   "club": "Álftanes",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 1341,
+   "weighted_capacity": 1341,
+   "filling_rate": 0.3704,
+   "arenas": [
+    {
+     "arena": "Kaldalónshöllin",
+     "games": 4,
+     "capacity": 1341
+    }
+   ]
+  },
+  {
+   "club": "Ármann",
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
+   "capacity": 2300,
+   "weighted_capacity": 2300,
+   "filling_rate": 0.0611,
+   "arenas": [
+    {
+     "arena": "Laugardalshöll",
+     "games": 4,
+     "capacity": 2300
+    }
+   ]
+  },
+  {
+   "club": "ÍR",
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
+   "capacity": 900,
+   "weighted_capacity": 900,
+   "filling_rate": 0.2322,
+   "arenas": [
+    {
+     "arena": "Hertz-Hellirinn",
+     "games": 3,
+     "capacity": 900
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-04",
+ "games": {
+  "6153460": {
+   "arena": "Laugardalshöll",
+   "capacity": 2300
+  },
+  "6153461": {
+   "arena": "Ice Lagoon höllin",
+   "capacity": 300
+  },
+  "6153462": {
+   "arena": "Kaldalónshöllin",
+   "capacity": 1341
+  },
+  "6153463": {
+   "arena": "N1-höllin á Hlíðarenda",
+   "capacity": 1983
+  },
+  "6153458": {
+   "arena": "HS Orku-höllin",
+   "capacity": 1507
+  },
+  "6153459": {
+   "arena": "IceMar-höllin",
+   "capacity": 1100
+  },
+  "6153464": {
+   "arena": "Hertz-Hellirinn",
+   "capacity": 900
+  },
+  "6153465": {
+   "arena": "Blue-höllin",
+   "capacity": 1200
+  },
+  "6153466": {
+   "arena": "Síkið",
+   "capacity": 1650
+  },
+  "6153467": {
+   "arena": "Meistaravellir",
+   "capacity": 1500
+  },
+  "6153468": {
+   "arena": "N1-höllin á Hlíðarenda",
+   "capacity": 1983
+  },
+  "6153469": {
+   "arena": "ÞG Verk höllin",
+   "capacity": 1391
+  },
+  "6153470": {
+   "arena": "IceMar-höllin",
+   "capacity": 1100
+  },
+  "6153471": {
+   "arena": "Meistaravellir",
+   "capacity": 1500
+  },
+  "6153474": {
+   "arena": "Varðarhöllin",
+   "capacity": 578
+  },
+  "6153475": {
+   "arena": "HS Orku-höllin",
+   "capacity": 1507
+  },
+  "6153472": {
+   "arena": "Ice Lagoon höllin",
+   "capacity": 300
+  },
+  "6153473": {
+   "arena": "Kaldalónshöllin",
+   "capacity": 1341
+  },
+  "6153476": {
+   "arena": "Blue-höllin",
+   "capacity": 1200
+  },
+  "6153477": {
+   "arena": "Síkið",
+   "capacity": 1650
+  },
+  "6153478": {
+   "arena": "Meistaravellir",
+   "capacity": 1500
+  },
+  "6153481": {
+   "arena": "ÞG Verk höllin",
+   "capacity": 1391
+  },
+  "6153479": {
+   "arena": "N1-höllin á Hlíðarenda",
+   "capacity": 1983
+  },
+  "6153480": {
+   "arena": "HS Orku-höllin",
+   "capacity": 1507
+  },
+  "6153482": {
+   "arena": "Laugardalshöll",
+   "capacity": 2300
+  },
+  "6153484": {
+   "arena": "Kaldalónshöllin",
+   "capacity": 1341
+  },
+  "6153485": {
+   "arena": "Varðarhöllin",
+   "capacity": 578
+  },
+  "6153486": {
+   "arena": "Hertz-Hellirinn",
+   "capacity": 900
+  },
+  "6153483": {
+   "arena": "Ice Lagoon höllin",
+   "capacity": 300
+  },
+  "6153487": {
+   "arena": "IceMar-höllin",
+   "capacity": 1100
+  },
+  "6153488": {
+   "arena": "Síkið",
+   "capacity": 1650
+  },
+  "6153489": {
+   "arena": "Meistaravellir",
+   "capacity": 1500
+  },
+  "6153490": {
+   "arena": "N1-höllin á Hlíðarenda",
+   "capacity": 1983
+  },
+  "6153492": {
+   "arena": "IceMar-höllin",
+   "capacity": 1100
+  },
+  "6153493": {
+   "arena": "ÞG Verk höllin",
+   "capacity": 1391
+  },
+  "6153491": {
+   "arena": "HS Orku-höllin",
+   "capacity": 1507
+  },
+  "6153495": {
+   "arena": "Kaldalónshöllin",
+   "capacity": 1341
+  },
+  "6153496": {
+   "arena": "Varðarhöllin",
+   "capacity": 578
+  },
+  "6153497": {
+   "arena": "Hertz-Hellirinn",
+   "capacity": 900
+  },
+  "6153499": {
+   "arena": "Laugardalshöll",
+   "capacity": 2300
+  },
+  "6153494": {
+   "arena": "Ice Lagoon höllin",
+   "capacity": 300
+  },
+  "6153498": {
+   "arena": "Blue-höllin",
+   "capacity": 1200
+  },
+  "6153502": {
+   "arena": "HS Orku-höllin",
+   "capacity": 1507
+  },
+  "6153503": {
+   "arena": "IceMar-höllin",
+   "capacity": 1100
+  },
+  "6153504": {
+   "arena": "Laugardalshöll",
+   "capacity": 2300
+  },
+  "6153505": {
+   "arena": "ÞG Verk höllin",
+   "capacity": 1391
+  },
+  "6153500": {
+   "arena": "Meistaravellir",
+   "capacity": 1500
+  },
+  "6153501": {
+   "arena": "N1-höllin á Hlíðarenda",
+   "capacity": 1983
+  }
+ }
+}

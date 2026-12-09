@@ -1,0 +1,453 @@
+{
+ "league": "VTB",
+ "season": "2026-27",
+ "updated": "2026-12-09T23:23:19+00:00",
+ "clubs": [
+  {
+   "club": "Avtodor",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 5500,
+   "weighted_capacity": 5500,
+   "filling_rate": 0.2708,
+   "arenas": [
+    {
+     "arena": "Kristall Ice Palace",
+     "games": 6,
+     "capacity": 5500
+    }
+   ]
+  },
+  {
+   "club": "BETCITY PARMA",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 7000,
+   "weighted_capacity": 7000,
+   "filling_rate": 0.7921,
+   "arenas": [
+    {
+     "arena": "Molot Sports Palace",
+     "games": 5,
+     "capacity": 7000
+    }
+   ]
+  },
+  {
+   "club": "CSKA",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 13344,
+   "weighted_capacity": 9768,
+   "filling_rate": 0.3859,
+   "arenas": [
+    {
+     "arena": "Megasport Arena",
+     "games": 4,
+     "capacity": 13344
+    },
+    {
+     "arena": "Basket Hall Moscow",
+     "games": 3,
+     "capacity": 5000
+    }
+   ]
+  },
+  {
+   "club": "Dynamo",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 5500,
+   "weighted_capacity": 5500,
+   "filling_rate": 0.4564,
+   "arenas": [
+    {
+     "arena": "Fetisov Arena",
+     "games": 6,
+     "capacity": 5500
+    }
+   ]
+  },
+  {
+   "club": "Enisey",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 2600,
+   "weighted_capacity": 2600,
+   "filling_rate": 0.7169,
+   "arenas": [
+    {
+     "arena": "Arena Sever",
+     "games": 7,
+     "capacity": 2600
+    }
+   ]
+  },
+  {
+   "club": "Lokomotiv Kuban",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 7500,
+   "weighted_capacity": 7500,
+   "filling_rate": 0.4699,
+   "arenas": [
+    {
+     "arena": "Basket-Hall Krasnodar",
+     "games": 6,
+     "capacity": 7500
+    }
+   ]
+  },
+  {
+   "club": "MBA",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 5000,
+   "weighted_capacity": 5000,
+   "filling_rate": 0.3156,
+   "arenas": [
+    {
+     "arena": "Basket Hall Moscow",
+     "games": 6,
+     "capacity": 5000
+    }
+   ]
+  },
+  {
+   "club": "Samara",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 5000,
+   "weighted_capacity": 5000,
+   "filling_rate": 0.2064,
+   "arenas": [
+    {
+     "arena": "Vladimir Vysotsky Sports Palace",
+     "games": 7,
+     "capacity": 5000
+    }
+   ]
+  },
+  {
+   "club": "UNICS",
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 7000,
+   "weighted_capacity": 7000,
+   "filling_rate": 0.3941,
+   "arenas": [
+    {
+     "arena": "Basket-Hall Kazan",
+     "games": 7,
+     "capacity": 7000
+    }
+   ]
+  },
+  {
+   "club": "Uralmash",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 5000,
+   "weighted_capacity": 5000,
+   "filling_rate": 0.6401,
+   "arenas": [
+    {
+     "arena": "DIVS Uralochka",
+     "games": 6,
+     "capacity": 5000
+    }
+   ]
+  },
+  {
+   "club": "Zenit",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 7120,
+   "weighted_capacity": 7120,
+   "filling_rate": 0.6547,
+   "arenas": [
+    {
+     "arena": "KSK Arena",
+     "games": 5,
+     "capacity": 7120
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-09",
+ "games": {
+  "1081832": {
+   "arena": "KSK Arena",
+   "capacity": 7120
+  },
+  "1081833": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081834": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081835": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081836": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081837": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081838": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081839": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081841": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081842": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081840": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  },
+  "1081843": {
+   "arena": "Megasport Arena",
+   "capacity": 13344
+  },
+  "1081844": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081845": {
+   "arena": "KSK Arena",
+   "capacity": 7120
+  },
+  "1081847": {
+   "arena": "DIVS Uralochka",
+   "capacity": 5000
+  },
+  "1081848": {
+   "arena": "Megasport Arena",
+   "capacity": 13344
+  },
+  "1081849": {
+   "arena": "KSK Arena",
+   "capacity": 7120
+  },
+  "1081850": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081851": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081852": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
+  },
+  "1081853": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081854": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  },
+  "1081855": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  },
+  "1081856": {
+   "arena": "Molot Sports Palace",
+   "capacity": 7000
+  },
+  "1081857": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081858": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081859": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081860": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081861": {
+   "arena": "DIVS Uralochka",
+   "capacity": 5000
+  },
+  "1081862": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081863": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081864": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081865": {
+   "arena": "KSK Arena",
+   "capacity": 7120
+  },
+  "1081866": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
+  },
+  "1081867": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081868": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
+  },
+  "1081869": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081870": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  },
+  "1081871": {
+   "arena": "Molot Sports Palace",
+   "capacity": 7000
+  },
+  "1081872": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081873": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081874": {
+   "arena": "DIVS Uralochka",
+   "capacity": 5000
+  },
+  "1081875": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  },
+  "1081876": {
+   "arena": "Megasport Arena",
+   "capacity": 13344
+  },
+  "1081877": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081878": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081879": {
+   "arena": "KSK Arena",
+   "capacity": 7120
+  },
+  "1081880": {
+   "arena": "Molot Sports Palace",
+   "capacity": 7000
+  },
+  "1081881": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  },
+  "1081882": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081883": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081884": {
+   "arena": "Molot Sports Palace",
+   "capacity": 7000
+  },
+  "1081885": {
+   "arena": "DIVS Uralochka",
+   "capacity": 5000
+  },
+  "1081886": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081887": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081888": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
+  },
+  "1081889": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
+  "1081890": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081891": {
+   "arena": "Megasport Arena",
+   "capacity": 13344
+  },
+  "1081892": {
+   "arena": "DIVS Uralochka",
+   "capacity": 5000
+  },
+  "1081893": {
+   "arena": "Molot Sports Palace",
+   "capacity": 7000
+  },
+  "1081894": {
+   "arena": "DIVS Uralochka",
+   "capacity": 5000
+  },
+  "1081895": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
+  },
+  "1081896": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081897": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081898": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
+  },
+  "1081899": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081900": {
+   "arena": "Arena Sever",
+   "capacity": 2600
+  }
+ }
+}
