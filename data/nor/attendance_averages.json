@@ -1,0 +1,183 @@
+{
+  "league": "BLNO",
+  "season": "2026-27",
+  "updated": "2026-12-09T23:22:45+00:00",
+  "clubs": [
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Kongsberg Miners",
+      "home_games_counted": 7,
+      "average": 478,
+      "total": 3345,
+      "max": 1120,
+      "min": 217,
+      "arenas": [
+        {
+          "arena": "Kongsberghallen",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Tromsø Storm",
+      "home_games_counted": 6,
+      "average": 319,
+      "total": 1912,
+      "max": 497,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Rødtindhallen",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Fyllingen",
+      "home_games_counted": 8,
+      "average": 309,
+      "total": 2472,
+      "max": 720,
+      "min": 170,
+      "arenas": [
+        {
+          "arena": "Fyllingsdalen Idrettshall BLNO",
+          "games": 4
+        },
+        {
+          "arena": "Fyllingsdalen idrettshall",
+          "games": 3
+        },
+        {
+          "arena": "Kongsberghallen",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Gimle",
+      "home_games_counted": 8,
+      "average": 225,
+      "total": 1798,
+      "max": 363,
+      "min": 112,
+      "arenas": [
+        {
+          "arena": "Gimlehallen BLNO",
+          "games": 5
+        },
+        {
+          "arena": "Gimlehallen",
+          "games": 3
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Frøya",
+      "home_games_counted": 9,
+      "average": 178,
+      "total": 1603,
+      "max": 375,
+      "min": 101,
+      "arenas": [
+        {
+          "arena": "Frøya Arena",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Ammerud BLNO",
+      "home_games_counted": 5,
+      "average": 147,
+      "total": 735,
+      "max": 245,
+      "min": 95,
+      "arenas": [
+        {
+          "arena": "Apalløkka 1",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Bærum Basket",
+      "home_games_counted": 5,
+      "average": 126,
+      "total": 630,
+      "max": 175,
+      "min": 75,
+      "arenas": [
+        {
+          "arena": "Nadderudhallen",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Nidaros Jets",
+      "home_games_counted": 7,
+      "average": 93,
+      "total": 649,
+      "max": 125,
+      "min": 59,
+      "arenas": [
+        {
+          "arena": "Trondheim Spektrum F",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Centrum Tigers",
+      "home_games_counted": 7,
+      "average": 91,
+      "total": 640,
+      "max": 150,
+      "min": 50,
+      "arenas": [
+        {
+          "arena": "Vulkanhallen",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "TNT Towers",
+      "home_games_counted": 5,
+      "average": 90,
+      "total": 449,
+      "max": 120,
+      "min": 65,
+      "arenas": [
+        {
+          "arena": "Eik idrettshall hovedbane",
+          "games": 4
+        },
+        {
+          "arena": "Labakkenhallen",
+          "games": 1
+        }
+      ]
+    }
+  ]
+}
