@@ -1,9 +1,9 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-08T19:09:59+00:00",
+  "updated": "2026-12-09T12:05:49+00:00",
   "games": {
-    "checked": 73,
+    "checked": 88,
     "with_attendance": 73
   },
   "clubs": [
@@ -166,6 +166,126 @@
       "total": 5576,
       "max": 1056,
       "min": 713
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Dubai",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Fenerbahce",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Golden State Warriors",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Hapoel Tel Aviv",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Los Angeles Lakers",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Olimpia Milano",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Panathinaikos",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Paris",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Partizan Mozzart Bet",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Valencia",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Virtus Bologna",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Zalgiris Kaunas",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
     }
   ]
 }
