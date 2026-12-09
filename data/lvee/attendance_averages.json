@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-08T18:59:35+00:00",
+  "updated": "2026-12-09T11:43:05+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -79,15 +79,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BK Ventspils",
-      "home_games_counted": 4,
-      "average": 946,
-      "total": 3786,
+      "home_games_counted": 5,
+      "average": 821,
+      "total": 4103,
       "max": 1476,
-      "min": 684,
+      "min": 317,
       "arenas": [
         {
           "arena": "Olimpiskais centrs Ventspils",
-          "games": 4
+          "games": 5
         }
       ]
     },
