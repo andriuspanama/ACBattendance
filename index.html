@@ -306,6 +306,30 @@
         <span>B.Premier</span>
         <small>Japonija</small>
       </button>
+      <button class="tab" data-league="vtb" type="button">
+        <img class="league-logo" src="https://vtb-league.com/app/uploads/2018/08/vtb_league_logo2018-2.png" alt="VTB"
+             onerror="this.style.visibility='hidden'" />
+        <span>VTB</span>
+        <small>Rusija</small>
+      </button>
+      <button class="tab" data-league="slo" type="button">
+        <img class="league-logo" src="https://upload.wikimedia.org/wikipedia/en/c/c3/Premier_A_Slovenian_Basketball_League.png" alt="Liga OTP banka"
+             onerror="this.style.visibility='hidden'" />
+        <span>Liga OTP banka</span>
+        <small>Slovėnija</small>
+      </button>
+      <button class="tab" data-league="nor" type="button">
+        <img class="league-logo" src="https://upload.wikimedia.org/wikipedia/en/7/77/BLNO_logo.png" alt="BLNO"
+             onerror="this.style.visibility='hidden'" />
+        <span>BLNO</span>
+        <small>Norvegija</small>
+      </button>
+      <button class="tab" data-league="isl" type="button">
+        <img class="league-logo" src="https://upload.wikimedia.org/wikipedia/en/7/7d/Icelandic_Basketball_Federation.png" alt="Bonus deild"
+             onerror="this.style.visibility='hidden'" />
+        <span>Bonus deild</span>
+        <small>Islandija</small>
+      </button>
     </div>
 
     <div class="meta" id="meta"></div>
@@ -479,6 +503,26 @@
         league: "B.Premier",
         averages: ["./data/jpn/attendance_averages.json"],
         matches: ["./data/jpn/matches.csv"]
+      },
+      vtb: {
+        league: "VTB",
+        averages: ["./data/vtb/attendance_averages.json"],
+        matches: ["./data/vtb/matches.csv"]
+      },
+      slo: {
+        league: "Liga OTP banka",
+        averages: ["./data/slo/attendance_averages.json"],
+        matches: ["./data/slo/matches.csv"]
+      },
+      nor: {
+        league: "BLNO",
+        averages: ["./data/nor/attendance_averages.json"],
+        matches: ["./data/nor/matches.csv"]
+      },
+      isl: {
+        league: "Bonus deild",
+        averages: ["./data/isl/attendance_averages.json"],
+        matches: ["./data/isl/matches.csv"]
       }
     };
 

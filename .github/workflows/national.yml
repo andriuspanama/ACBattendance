@@ -2,7 +2,9 @@ name: Atnaujinti lankomumą (naujos lygos – oficialios svetainės + Flashscore
 
 # Čekija (cz.basketball), Portugalija (fpb.pt), Švedija ir Danija (Sportality + FIBA LiveStats), Rumunija (frbaschet.ro),
 # Kroatija (hks-cbf.hr + FIBA LiveStats), Slovakija (sbl.slovakbasket.sk + FIBA LiveStats), Serbija KLS (kss-live.com;
-# arenos nėra – talpa pagal pagrindinę klubo areną iš lapo „Arenas“), Japonija B.League Premier (bleague.jp).
+# arenos nėra – talpa pagal pagrindinę klubo areną iš lapo „Arenas“), Japonija B.League Premier (bleague.jp),
+# VTB (api.vtb-league.com), Slovėnija (api.kzs.si), Norvegija BLNO (NIF / basket.no), Islandija (kki.is).
+# Lygoms su „fs: false“ Flashscore atsarginis šaltinis nenaudojamas (Flashscore jų lankomumo beveik neturi).
 # Jei oficiali svetainė rungtynių lankomumo nepublikuoja – trūkstamas rungtynes užpildo Flashscore (flashscore_fill.py).
 # Kiekviena lyga renkama atskirai, rezultatai – data/<aplankas>/ (tas pats formatas kaip LKL/BBL).
 
@@ -12,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       league:
-        description: "Tik viena lyga (cze, por, swe, den, rou, hrv, svk, kls, jpn) – tuščia = visos"
+        description: "Tik viena lyga (cze, por, swe, den, rou, hrv, svk, kls, jpn, vtb, slo, nor, isl) – tuščia = visos"
         type: string
         default: ""
       recheck_days:
@@ -48,6 +50,10 @@ jobs:
           - { league: svk, dir: data/svk }
           - { league: kls, dir: data/kls }
           - { league: jpn, dir: data/jpn }
+          - { league: vtb, dir: data/vtb, fs: false }
+          - { league: slo, dir: data/slo, fs: false }
+          - { league: nor, dir: data/nor, fs: false }
+          - { league: isl, dir: data/isl, fs: false }
     steps:
       - name: Praleisti, jei pasirinkta kita lyga
         id: pick
@@ -90,7 +96,7 @@ jobs:
       # bandome paimti iš Flashscore (tik trūkstamoms rungtynėms; oficialus skaičius niekada nekeičiamas)
       - name: Ar reikia Flashscore atsarginio varianto
         id: fsneed
-        if: steps.pick.outputs.skip != 'true'
+        if: steps.pick.outputs.skip != 'true' && matrix.fs != false
         run: |
           if python flashscore_attendance.py --missing-check "${{ matrix.dir }}" $([ "${{ matrix.league }}" = kls ] || echo --need-arena); then
             echo "need=true" >> "$GITHUB_OUTPUT"

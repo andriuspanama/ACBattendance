@@ -12,6 +12,10 @@ Lygos:
   pol   PLK (Lenkija)               plk.pl (arena) + Flashscore (lankomumas)
   gre   GBL (Graikija)              esake.gr (arena) + Flashscore (lankomumas)
   isr   Winner League (Izraelis)    basket.co.il (tvarkaraštis, arena, „Viewers“ rungtynių puslapyje)
+  vtb   VTB United League           api.vtb-league.com (lankomumas ir arena)
+  slo   Liga OTP banka (Slovėnija)  api.kzs.si (lankomumas ir arena)
+  nor   BLNO (Norvegija)            NIF terminlister (basket.no) – spectators, salė
+  isl   Bónus deild (Islandija)     kki.is rungtynių puslapiai (Playwright) – Áhorfendur, Leikvöllur
 
 Kiekvienai lygai rašomi tie patys failai ir tas pats formatas kaip LKL/BBL:
   data/<aplankas>/matches.csv               (+ papildomas stulpelis „arena“ gale)
@@ -1628,35 +1632,219 @@ def run_den(args) -> int:
     return run_sportality("den", args)
 
 
+
+# --------------------------------------------------------------------------- VTB (api.vtb-league.com – tas pats duomenų srautas, kurį rodo vtb-league.com)
+
+VTB_API = "https://api.vtb-league.com/v2/leagues/vtb/seasons/{yr}/matches?limit=500"
+
+
+def run_vtb(args) -> int:
+    ctx = Ctx(NAMES["vtb"], args.data_dir or DIRS["vtb"], args.season)
+    sess = make_session("https://vtb-league.com/")
+    yr = season_year(args.season) + 1          # VTB sezonas pavadintas pabaigos metais (2026-27 -> 2027)
+    data = get(sess, VTB_API.format(yr=yr), expect_json=True).json().get("data") or []
+    played = [m for m in data if str(m.get("matchStatus") or "").upper() == "COMPLETE"
+              and str(m.get("matchType") or "").upper() == "REGULAR"]       # tik reguliarusis sezonas
+    print(f"VTB: rungtynių sąraše {len(data)}, sužaistų reguliariojo sezono {len(played)}")
+    ctx.listed = len(played)
+    for m in played:
+        mid = str(m.get("matchId"))
+        if not ctx.wants(mid):
+            continue
+        comp = m.get("competitors") or []
+        home = next((c for c in comp if c.get("isHomeCompetitor")), {})
+        away = next((c for c in comp if not c.get("isHomeCompetitor")), {})
+        name = lambda c: ((c.get("teamName") or {}).get("en") or (c.get("teamName") or {}).get("ru") or "")  # noqa: E731
+        venue = (m.get("venue") or {}).get("venueName") or {}
+        arena = venue.get("en") or venue.get("ru") or ""
+        d = date_from_iso(m.get("matchTime") or m.get("matchTimeMSK") or "")
+        url = VTB_API.format(yr=yr)
+        ctx.put(mid, d, name(home), name(away), m.get("attendance"), url, arena)
+        print(f"  {d} {name(home)} – {name(away)}: {m.get('attendance')} ({arena})")
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Slovėnija (Liga OTP banka, api.kzs.si – KZS svetainės duomenys)
+
+KZS_API = "https://api.kzs.si/api/v1/public/matches/?competitionId={cid}&from={a}T00:00:00Z&to={b}T23:59:59Z"
+KZS_COMPETITION = {"2026-27": 608, "2025-26": 579, "2024-25": 524, "2023-24": 478}
+# etapai, kurie nėra reguliarusis sezonas (atkrintamosios, finalai)
+KZS_NOT_REGULAR = re.compile(r"kon[čc]nic|play|final|polfin|[čc]etrtfin|kvalif", re.I)
+
+
+def run_slo(args) -> int:
+    ctx = Ctx(NAMES["slo"], args.data_dir or DIRS["slo"], args.season)
+    cid = int(args.season_id or KZS_COMPETITION.get(args.season) or 0)
+    if not cid:
+        ctx.problems.append(f"nežinomas KZS varžybų ID sezonui {args.season} (pridėkite į KZS_COMPETITION)")
+        return ctx.finish()
+    sess = make_session("https://www.kzs.si/")
+    a, b = ctx.start, min(today(), f"{season_year(args.season) + 1}-07-31")
+    items = (get(sess, KZS_API.format(cid=cid, a=a, b=b), expect_json=True).json().get("data") or {}).get("items") or []
+    played = []
+    for m in items:
+        phases = " ".join(c.get("competitionPhaseName") or "" for c in (m.get("competitions") or [])
+                          if c.get("competitionId") == cid)
+        if str(m.get("status") or "").upper() == "FINISHED" and not KZS_NOT_REGULAR.search(phases):
+            played.append(m)
+    print(f"Liga OTP banka: rungtynių {len(items)}, sužaistų reguliariojo sezono {len(played)}")
+    ctx.listed = len(played)
+    for m in played:
+        mid = str(m.get("id"))
+        if not ctx.wants(mid):
+            continue
+        d = date_from_iso(m.get("dateTime") or "")
+        home, away = m.get("firstTeamName") or "", m.get("secondTeamName") or ""
+        arena = m.get("sportHallName") or ""
+        url = KZS_API.format(cid=cid, a=a, b=b)
+        ctx.put(mid, d, home, away, m.get("attendance"), url, arena)
+        print(f"  {d} {home} – {away}: {m.get('attendance')} ({arena})")
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Norvegija (BLNO, NIF terminlister – tie patys duomenys kaip basket.no)
+
+NIF_API = "https://sf14-terminlister-prod-app.azurewebsites.net/ta/TournamentMatches/?tournamentId={tid}"
+NIF_TOURNAMENT = {"2026-27": 449378}       # BLNO menn, seriespill (reguliarusis sezonas)
+
+
+def run_nor(args) -> int:
+    ctx = Ctx(NAMES["nor"], args.data_dir or DIRS["nor"], args.season)
+    tid = int(args.season_id or NIF_TOURNAMENT.get(args.season) or 0)
+    if not tid:
+        ctx.problems.append(f"nežinomas NIF turnyro ID sezonui {args.season} (pridėkite į NIF_TOURNAMENT)")
+        return ctx.finish()
+    sess = make_session("https://www.basket.no/")
+    j = get(sess, NIF_API.format(tid=tid), expect_json=True).json()
+    rows = j if isinstance(j, list) else (j.get("matches") or j.get("tournamentMatches") or
+                                         next((v for v in j.values() if isinstance(v, list)), []))
+    played = [m for m in rows if (m.get("matchResult") or {}) and (m.get("matchDate") or "")[:10] <= today()
+              and not m.get("nonPlayReason")]
+    print(f"BLNO: rungtynių {len(rows)}, sužaistų {len(played)}")
+    ctx.listed = len(played)
+    for m in played:
+        mid = str(m.get("matchId"))
+        if not ctx.wants(mid):
+            continue
+        d = (m.get("actualMatchDate") or "")[:10]
+        if not d or d.startswith("0001"):                  # „0001-01-01“ = faktinė data neįrašyta
+            d = (m.get("matchDate") or "")[:10]
+        home = m.get("hometeamOverriddenName") or m.get("hometeamOrgName") or m.get("hometeam") or ""
+        away = m.get("awayteamOverriddenName") or m.get("awayteamOrgName") or m.get("awayteam") or ""
+        arena = m.get("activityAreaName") or ""
+        url = NIF_API.format(tid=tid)
+        ctx.put(mid, d, home, away, m.get("spectators"), url, arena)
+        print(f"  {d} {home} – {away}: {m.get('spectators')} ({arena})")
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Islandija (Bónus deild karla, kki.is – puslapiai piešiami naršyklėje)
+
+KKI = "https://kki.is/motamal/leikir-og-urslit/motayfirlit"
+KKI_SEASON = {"2026-27": ("190", "132568")}     # (league_id, season_id)
+KKI_ROUNDS = 22                                  # 12 komandų, du ratai
+
+
+def kki_game(text: str) -> dict | None:
+    """Rungtynių puslapio tekstas: „Leikur: Njarðvík 79 - 103 Stjarnan … 07-11-2026 19:15 … Leikvöllur: … Áhorfendur: 500“."""
+    hm = re.search(r"Leikur:\s*(.+?)\s+(\d{1,3})\s*-\s*(\d{1,3})\s+(.+?)\s*\n", text)
+    if not hm:
+        return None
+    dm = re.search(r"\b(\d{2})-(\d{2})-(\d{4})\b", text)
+    vm = re.search(r"Leikv[öo]llur:\s*([^\n]+)", text)
+    am = re.search(r"[ÁA]horfendur:\s*([\d.\s]+)", text)
+    return {"home": clean(hm.group(1)), "away": clean(hm.group(4)),
+            "date": f"{dm.group(3)}-{dm.group(2)}-{dm.group(1)}" if dm else "",
+            "venue": clean(vm.group(1)) if vm else "", "att": re.sub(r"\D", "", am.group(1)) if am else None}
+
+
+def run_isl(args) -> int:
+    from playwright.sync_api import sync_playwright
+    ctx = Ctx(NAMES["isl"], args.data_dir or DIRS["isl"], args.season)
+    lid, sid = KKI_SEASON.get(args.season, (None, None))
+    if not lid:
+        ctx.problems.append(f"nežinomas kki.is sezono ID sezonui {args.season} (pridėkite į KKI_SEASON)")
+        return ctx.finish()
+    gids: list[str] = []
+    with sync_playwright() as p:
+        br = p.chromium.launch()
+        pg = br.new_page(user_agent=UA)
+        # „networkidle“ kki.is puslapyje nesulaukiama (reklamos / valdikliai) – laukiama, kol atsiras rungtynių sąrašas
+        pg.goto(f"{KKI}/Leikir?league_id={lid}&season_id={sid}", wait_until="domcontentloaded", timeout=90000)
+        pg.wait_for_selector('[id$="-303-filter-game-day"]', timeout=60000)
+        pg.wait_for_timeout(1500)
+        # „Úrslit“ (sužaistos rungtynės) – valdiklio skirtukas, ne meniu nuoroda tuo pačiu pavadinimu
+        pg.locator("xpath=//*[not(self::a)][normalize-space(text())='Úrslit']").first.click(timeout=45000)
+        pg.wait_for_timeout(2500)
+        sel = '[id$="-303-filter-game-day"]'
+        for day in range(1, KKI_ROUNDS + 1):
+            try:
+                pg.select_option(sel, str(day), timeout=30000)
+                pg.wait_for_timeout(2000)
+            except Exception as e:  # noqa: BLE001
+                print(f"  turas {day}: klaida {e}", file=sys.stderr)
+                continue
+            for g in re.findall(r"schedule-line-container-(\d+)", pg.content()):
+                if g not in gids:
+                    gids.append(g)
+        print(f"Bónus deild: sužaistų rungtynių sąraše {len(gids)}")
+        ctx.listed = len(gids)
+        for gid in [g for g in gids if ctx.wants(g)][: args.max_fetch]:
+            url = f"{KKI}/Leikur?league_id={lid}&season_id={sid}&game_id={gid}"
+            g, body = None, ""
+            try:
+                pg.goto(url, wait_until="domcontentloaded", timeout=90000)
+                for _ in range(10):                 # valdiklis rungtynių kortelę piešia po puslapio įkėlimo
+                    pg.wait_for_timeout(1500)
+                    body = pg.evaluate("() => document.body.innerText || ''")
+                    g = kki_game(body)
+                    if g and re.search(r"[ÁA]horfendur|Leikv", body):
+                        break
+            except Exception as e:  # noqa: BLE001
+                print(f"  {gid}: klaida {e}", file=sys.stderr)
+                continue
+            if not g:
+                print(f"  {gid}: rungtynių kortelė nerasta ({re.sub(chr(10), ' ', body)[:200]!r})", file=sys.stderr)
+                continue
+            ctx.put(gid, g["date"], g["home"], g["away"], g["att"], url, g["venue"])
+            print(f"  {g['date']} {g['home']} – {g['away']}: {g['att']} ({g['venue']})")
+            time.sleep(args.delay)
+        br.close()
+    return ctx.finish()
+
 # --------------------------------------------------------------------------- paleidimas
 
 DIRS = {"aus": "data/nbl", "fin": "data/fin", "lvee": "data/lvee", "bbl": "data/bbl",
         "aba": "data/aba", "ita": "data/ita", "pol": "data/pol", "gre": "data/gre", "isr": "data/isr",
         "cze": "data/cze", "por": "data/por", "swe": "data/swe", "den": "data/den", "rou": "data/rou",
-        "hrv": "data/hrv", "svk": "data/svk", "kls": "data/kls", "jpn": "data/jpn"}
+        "hrv": "data/hrv", "svk": "data/svk", "kls": "data/kls", "jpn": "data/jpn",
+        "vtb": "data/vtb", "slo": "data/slo", "nor": "data/nor", "isl": "data/isl"}
 NAMES = {"aus": "NBL", "fin": "Korisliiga", "lvee": "LEBL", "bbl": "BBL",
          "aba": "ABA", "ita": "LBA", "pol": "PLK", "gre": "GBL", "isr": "Winner League",
          "cze": "Czech NBL", "por": "LPB", "swe": "Basketligan", "den": "Basketligaen", "rou": "LNBM",
-         "hrv": "Premijer liga", "svk": "SBL", "kls": "KLS", "jpn": "B.Premier"}
+         "hrv": "Premijer liga", "svk": "SBL", "kls": "KLS", "jpn": "B.Premier",
+         "vtb": "VTB", "slo": "Liga OTP banka", "nor": "BLNO", "isl": "Bonus deild"}
 SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": "estlatbl.com + FIBA LiveStats",
            "BBL": "easycredit-bbl.de", "ABA": "aba-liga.com", "LBA": "legabasket.it",
            "PLK": "plk.pl + Flashscore", "GBL": "esake.gr + Flashscore", "Winner League": "basket.co.il",
            "Czech NBL": "cz.basketball", "LPB": "fpb.pt", "Basketligan": "sblherr.se + FIBA LiveStats",
            "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "frbaschet.ro",
            "Premijer liga": "hks-cbf.hr + FIBA LiveStats", "SBL": "sbl.slovakbasket.sk + FIBA LiveStats",
-           "KLS": "kls.rs (kss-live.com) + Flashscore", "B.Premier": "bleague.jp"}
+           "KLS": "kls.rs (kss-live.com) + Flashscore", "B.Premier": "bleague.jp",
+           "VTB": "vtb-league.com", "Liga OTP banka": "kzs.si", "BLNO": "basket.no (NIF)", "Bonus deild": "kki.is"}
 
 LEAGUES = {
     "aus": run_aus, "fin": run_fin, "lvee": run_lvee, "bbl": run_bbl,
     "aba": run_aba, "ita": run_ita, "pol": run_pol, "gre": run_gre, "isr": run_isr,
     "cze": run_cze, "por": run_por, "swe": run_swe, "den": run_den, "rou": run_rou,
     "hrv": run_hrv, "svk": run_svk, "kls": run_kls, "jpn": run_jpn,
+    "vtb": run_vtb, "slo": run_slo, "nor": run_nor, "isl": run_isl,
 }
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn arba all")
+    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn, vtb, slo, nor, isl arba all")
     ap.add_argument("--season", default="2026-27")
     ap.add_argument("--data-dir", default=None, help="pakeisti numatytąjį aplanką")
     ap.add_argument("--season-id", default=None, help="lygos sezono ID (jei automatiškai nerandamas)")
