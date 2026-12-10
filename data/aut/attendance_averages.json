@@ -1,0 +1,187 @@
+{
+  "league": "Superliga",
+  "season": "2026-27",
+  "updated": "2026-12-10T16:16:27+00:00",
+  "clubs": [
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "Raiffeisen Swans Gmunden",
+      "home_games_counted": 6,
+      "average": 1355,
+      "total": 8130,
+      "max": 1439,
+      "min": 1259,
+      "arenas": [
+        {
+          "arena": "Raiffeisen Sportpark Gmunden",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "UNGER STEEL Gunners Oberwart",
+      "home_games_counted": 6,
+      "average": 842,
+      "total": 5050,
+      "max": 1200,
+      "min": 500,
+      "arenas": [
+        {
+          "arena": "SPH Oberwart",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "druck.at Traiskirchen Lions",
+      "home_games_counted": 6,
+      "average": 646,
+      "total": 3873,
+      "max": 886,
+      "min": 450,
+      "arenas": [
+        {
+          "arena": "druck.at Lions Dome Traiskirchen",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "Raiffeisen Flyers Wels",
+      "home_games_counted": 6,
+      "average": 630,
+      "total": 3779,
+      "max": 730,
+      "min": 550,
+      "arenas": [
+        {
+          "arena": "Raiffeisen Arena Wels",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "Pirlo Kufstein Towers",
+      "home_games_counted": 5,
+      "average": 597,
+      "total": 2985,
+      "max": 670,
+      "min": 430,
+      "arenas": [
+        {
+          "arena": "Stangelmayer Arena",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "Eagles Raiffeisen UBSC Graz",
+      "home_games_counted": 6,
+      "average": 532,
+      "total": 3195,
+      "max": 945,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Raiffeisen Sportpark Graz",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "BK Karbon-X Dukes",
+      "home_games_counted": 6,
+      "average": 530,
+      "total": 3180,
+      "max": 650,
+      "min": 350,
+      "arenas": [
+        {
+          "arena": "FZZ - Happyland Klosterneuburg",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "Hefte Helfen Bulls Kapfenberg",
+      "home_games_counted": 6,
+      "average": 508,
+      "total": 3046,
+      "max": 600,
+      "min": 420,
+      "arenas": [
+        {
+          "arena": "SPH Walfersam Kapfenberg",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "SKN St. Pölten Basketball",
+      "home_games_counted": 5,
+      "average": 391,
+      "total": 1955,
+      "max": 850,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Sportzentrum NÖ",
+          "games": 4
+        },
+        {
+          "arena": "VAZ St. Pölten",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "COLDAMARIS Eisenstadt Dragonz",
+      "home_games_counted": 5,
+      "average": 380,
+      "total": 1900,
+      "max": 550,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Sportzentrum Eisenstadt",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "BC Vienna",
+      "home_games_counted": 5,
+      "average": 114,
+      "total": 570,
+      "max": 150,
+      "min": 50,
+      "arenas": [
+        {
+          "arena": "SPH Steigenteschgasse",
+          "games": 5
+        }
+      ]
+    }
+  ]
+}
