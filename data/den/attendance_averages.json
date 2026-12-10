@@ -1,21 +1,21 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-09T12:08:57+00:00",
+  "updated": "2026-12-10T03:50:22+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "Svendborg Rabbits",
-      "home_games_counted": 2,
-      "average": 1400,
-      "total": 2800,
+      "home_games_counted": 3,
+      "average": 1158,
+      "total": 3475,
       "max": 1800,
-      "min": 1000,
+      "min": 675,
       "arenas": [
         {
           "arena": "Rise Sparekasse Arena",
-          "games": 2
+          "games": 3
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "Gladsaxe Basketball Klub",
-      "home_games_counted": 4,
-      "average": 299,
-      "total": 1197,
+      "home_games_counted": 5,
+      "average": 281,
+      "total": 1404,
       "max": 395,
       "min": 150,
       "arenas": [
         {
           "arena": "Gladsaxe Sportscenter",
-          "games": 4
+          "games": 5
         }
       ]
     },
