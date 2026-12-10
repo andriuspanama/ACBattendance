@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-10T04:04:26+00:00",
+ "updated": "2026-12-10T16:17:11+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -322,9 +322,12 @@
    "city": "Eisenstadt",
    "lat": 47.8465552,
    "lon": 16.534371,
-   "capacity": 500,
+   "capacity": 550,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "COLDAMARIS Eisenstadt Dragonz"
   },
   "BC Andorra": {
    "arena": "Pavelló Toni Martí",
@@ -756,7 +759,10 @@
    "lon": 16.3301335,
    "capacity": 1000,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "BK Karbon-X Dukes"
   },
   "BK Liepaja": {
    "arena": "Liepajas Olimpiskais centrs",
@@ -1851,7 +1857,10 @@
    "lon": 14.0071245,
    "capacity": 1750,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Raiffeisen Flyers Wels"
   },
   "Forca Lleida CE": {
    "arena": "Espai Fruita Barris Nord",
@@ -2064,7 +2073,10 @@
    "lon": 15.4419078,
    "capacity": 3000,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Eagles Raiffeisen UBSC Graz"
   },
   "Grindavik": {
    "arena": "HS Orku-höllin",
@@ -3165,7 +3177,10 @@
    "lon": 15.3079402,
    "capacity": 1000,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Hefte Helfen Bulls Kapfenberg"
   },
   "Kaposvari KK": {
    "arena": "Kaposvár Aréna",
@@ -3405,7 +3420,10 @@
    "lon": 12.1681547,
    "capacity": 1500,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 5,
+   "of_games": 5,
+   "league_name": "Pirlo Kufstein Towers"
   },
   "Kyoto Hannaryz": {
    "arena": "Nissin Electric Arena Kyoto",
@@ -3987,7 +4005,10 @@
    "lon": 16.2097189,
    "capacity": 2200,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "UNGER STEEL Gunners Oberwart"
   },
   "Obradoiro CAB": {
    "arena": "Multiusos Fontes do Sar",
@@ -4458,7 +4479,10 @@
    "lon": 15.6479728,
    "capacity": 900,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 7,
+   "league_name": "SKN St. Pölten Basketball"
   },
   "SL Benfica": {
    "arena": "Pavilhão Fidelidade",
@@ -4857,7 +4881,10 @@
    "lon": 13.775908,
    "capacity": 2500,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "Raiffeisen Swans Gmunden"
   },
   "Sydney Kings": {
    "arena": "Afterpay Arena",
@@ -5064,7 +5091,10 @@
    "lon": 16.288654,
    "capacity": 950,
    "league": "Superliga",
-   "source": "sheet"
+   "source": "games",
+   "games": 6,
+   "of_games": 6,
+   "league_name": "druck.at Traiskirchen Lions"
   },
   "Trefl Sopot": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -5625,6 +5655,19 @@
    "Maccabi Rapyd Tel Aviv": "Maccabi Tel Aviv",
    "Maccabi Rotshtein Ashdod": "Maccabi Ashdod B.C.",
    "Maccabi Tapuzina Rishon LeZion": "Maccabi Rishon Lezion"
+  },
+  "Superliga": {
+   "BC Vienna": "BC Vienna",
+   "BK Karbon-X Dukes": "BK Klosterneuburg",
+   "COLDAMARIS Eisenstadt Dragonz": "BBC Nord Dragonz",
+   "Eagles Raiffeisen UBSC Graz": "Graz Eagles",
+   "Hefte Helfen Bulls Kapfenberg": "Kapfenberg Bulls",
+   "Pirlo Kufstein Towers": "Kufstein Towers",
+   "Raiffeisen Flyers Wels": "Flyers Wels",
+   "Raiffeisen Swans Gmunden": "Swans Gmunden",
+   "SKN St. Pölten Basketball": "SKN St. Polten Basketball",
+   "UNGER STEEL Gunners Oberwart": "Oberwart Gunners",
+   "druck.at Traiskirchen Lions": "Traiskirchen Lions"
   },
   "Czech NBL": {
    "BK ARMEX ENERGY Děčín": "BK Dečin",

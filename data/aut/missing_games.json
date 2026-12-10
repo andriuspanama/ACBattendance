@@ -1,0 +1,70 @@
+{
+ "league": "Superliga",
+ "season": "2026-27",
+ "played": 64,
+ "with_attendance": 62,
+ "missing": 2,
+ "clubs": {
+  "BC Vienna": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "BK Karbon-X Dukes": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "COLDAMARIS Eisenstadt Dragonz": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Eagles Raiffeisen UBSC Graz": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Hefte Helfen Bulls Kapfenberg": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Pirlo Kufstein Towers": {
+   "played": 5,
+   "with_attendance": 5
+  },
+  "Raiffeisen Flyers Wels": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "Raiffeisen Swans Gmunden": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "SKN St. Pölten Basketball": {
+   "played": 7,
+   "with_attendance": 5
+  },
+  "UNGER STEEL Gunners Oberwart": {
+   "played": 6,
+   "with_attendance": 6
+  },
+  "druck.at Traiskirchen Lions": {
+   "played": 6,
+   "with_attendance": 6
+  }
+ },
+ "games": [
+  {
+   "id": "1adeb6b9-78c4-11f1-893e-c9371db8b7bd",
+   "date": "2026-11-21",
+   "home": "SKN St. Pölten Basketball",
+   "away": "BC Vienna",
+   "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwljDEKwzAMAL8SNFdg1U1tdU4fYlkSBLLZU0r_3oiOB3f3gQGvBXxlV0mGpUpBIidszHdMqt5bXk1qgtsCR8hquL2DPIiamjyFr7Q__mnlbNg5F1K5fqIhnyGP2eY-5t4HfH-slCDU"
+  },
+  {
+   "id": "86c83cbd-78c4-11f1-bc60-b96078c17d6c",
+   "date": "2026-12-08",
+   "home": "SKN St. Pölten Basketball",
+   "away": "Eagles Raiffeisen UBSC Graz",
+   "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwli7sOgzAMAH8Fea4lp0AencuHxHYsIbElE4h_L1bHO91d0OEzga3FlKlhypwwBAtYS3kjqZrUeW2cCV4THB5rw-_mZE45Sp6F9Vll-a8skZBLpEeFpFE8Pj3uo469j1063D-e-CBx"
+  }
+ ],
+ "updated": "2026-12-10T16:17:24+00:00"
+}

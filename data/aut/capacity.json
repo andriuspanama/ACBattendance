@@ -1,0 +1,437 @@
+{
+ "league": "Superliga",
+ "season": "2026-27",
+ "updated": "2026-12-10T16:17:11+00:00",
+ "clubs": [
+  {
+   "club": "BC Vienna",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 500,
+   "weighted_capacity": 500,
+   "filling_rate": 0.228,
+   "arenas": [
+    {
+     "arena": "Sporthalle Kagran",
+     "games": 5,
+     "capacity": 500
+    }
+   ]
+  },
+  {
+   "club": "BK Karbon-X Dukes",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.53,
+   "arenas": [
+    {
+     "arena": "Freizeitzentrum Happyland Klosterneuburg",
+     "games": 6,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "COLDAMARIS Eisenstadt Dragonz",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 550,
+   "weighted_capacity": 550,
+   "filling_rate": 0.6909,
+   "arenas": [
+    {
+     "arena": "Sportzentrum Eisenstadt",
+     "games": 5,
+     "capacity": 550
+    }
+   ]
+  },
+  {
+   "club": "Eagles Raiffeisen UBSC Graz",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 3000,
+   "weighted_capacity": 3000,
+   "filling_rate": 0.1775,
+   "arenas": [
+    {
+     "arena": "Raiffeisen Sportpark Graz",
+     "games": 6,
+     "capacity": 3000
+    }
+   ]
+  },
+  {
+   "club": "Hefte Helfen Bulls Kapfenberg",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.5077,
+   "arenas": [
+    {
+     "arena": "Sporthalle Walfersam",
+     "games": 6,
+     "capacity": 1000
+    }
+   ]
+  },
+  {
+   "club": "Pirlo Kufstein Towers",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 1500,
+   "weighted_capacity": 1500,
+   "filling_rate": 0.398,
+   "arenas": [
+    {
+     "arena": "Kufstein Arena",
+     "games": 5,
+     "capacity": 1500
+    }
+   ]
+  },
+  {
+   "club": "Raiffeisen Flyers Wels",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 1750,
+   "weighted_capacity": 1750,
+   "filling_rate": 0.3599,
+   "arenas": [
+    {
+     "arena": "Raiffeisen Arena Wels",
+     "games": 6,
+     "capacity": 1750
+    }
+   ]
+  },
+  {
+   "club": "Raiffeisen Swans Gmunden",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 2500,
+   "weighted_capacity": 2500,
+   "filling_rate": 0.542,
+   "arenas": [
+    {
+     "arena": "Raiffeisen Sportpark Gmunden",
+     "games": 6,
+     "capacity": 2500
+    }
+   ]
+  },
+  {
+   "club": "SKN St. Pölten Basketball",
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
+   "capacity": 900,
+   "weighted_capacity": 1040,
+   "filling_rate": 0.376,
+   "arenas": [
+    {
+     "arena": "Sportzentrum NÖ",
+     "games": 4,
+     "capacity": 900
+    },
+    {
+     "arena": "VAZ St. Pölten",
+     "games": 1,
+     "capacity": 1600
+    }
+   ]
+  },
+  {
+   "club": "UNGER STEEL Gunners Oberwart",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 2200,
+   "weighted_capacity": 2200,
+   "filling_rate": 0.3826,
+   "arenas": [
+    {
+     "arena": "Sporthalle Oberwart",
+     "games": 6,
+     "capacity": 2200
+    }
+   ]
+  },
+  {
+   "club": "druck.at Traiskirchen Lions",
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
+   "capacity": 950,
+   "weighted_capacity": 950,
+   "filling_rate": 0.6795,
+   "arenas": [
+    {
+     "arena": "druck.at Lions Dome",
+     "games": 6,
+     "capacity": 950
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-08",
+ "games": {
+  "0203ecd4-78b9-11f1-be34-451111ab17d8": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "1727ec7e-78b9-11f1-8659-b389e5af1608": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "2d28d900-78b9-11f1-8902-9bd2501838ff": {
+   "arena": "Kufstein Arena",
+   "capacity": 1500
+  },
+  "3ec9c278-78b9-11f1-af56-4f60126c2ad8": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "527bdabe-78b9-11f1-85de-a7e0a0ce6dc1": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "a90e5f9e-78b9-11f1-a48f-0d8355b9457f": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
+  },
+  "76fe28f7-78b9-11f1-9d0b-413af46baed2": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
+  },
+  "8e4791fe-78b9-11f1-a3b7-27573ab8e5c8": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "c47ecc23-78b9-11f1-8d1c-09eb0e1c39d9": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "de97af94-78b9-11f1-a85a-afa7a5a6c7d7": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
+  },
+  "044f0802-78bb-11f1-94d9-ed78e4323e64": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "188c2ff0-78bb-11f1-8efe-010031b0c829": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "3530dd82-78bb-11f1-aa74-b7140452aaff": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "cfaa47a0-78ba-11f1-a181-ff7d66a50544": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "e4f0b07a-78ba-11f1-a1f8-d12e3ef6662e": {
+   "arena": "Sporthalle Kagran",
+   "capacity": 500
+  },
+  "4cfb32df-78bb-11f1-9c32-0bf28a9f60ba": {
+   "arena": "VAZ St. Pölten",
+   "capacity": 1600
+  },
+  "62ab068a-78bb-11f1-ba33-fd6df3305373": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
+  },
+  "7b6faeea-78bb-11f1-97ab-6f2cf3d7d6a4": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "90df8972-78bb-11f1-a5e8-b396d0dc8330": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
+  },
+  "a476cc1b-78bb-11f1-b783-b3d0d7ec48aa": {
+   "arena": "Kufstein Arena",
+   "capacity": 1500
+  },
+  "31318ca4-78bc-11f1-a380-49866cc6d703": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
+  },
+  "1622a804-78bc-11f1-a472-653613fe4818": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "e9ab6cf1-78bb-11f1-97c5-d7517f89d51d": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "005b5bc3-78bc-11f1-bb98-9bd2501838ff": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
+  },
+  "46374a8e-78bc-11f1-8486-a738fb6fe94d": {
+   "arena": "Sporthalle Kagran",
+   "capacity": 500
+  },
+  "652dfccd-78bc-11f1-95f3-bd1c263622d7": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "816e389a-78bc-11f1-abcb-f3a76b7f78dd": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "98203f4f-78bc-11f1-adb7-f138ea68660a": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "b093a65c-78bc-11f1-a5e6-41c004972c66": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "c9afb216-78bc-11f1-8203-295fe0106fc0": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
+  },
+  "0a235ec9-78bd-11f1-99f2-c535c4d7ed50": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "225f9b7a-78bd-11f1-b6e1-cd2b542cf39c": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
+  },
+  "3f906801-78bd-11f1-9afe-413af46baed2": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "db42bbec-78bc-11f1-8a6e-7738ea1aa320": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "ee854c71-78bc-11f1-9bcf-df00643a7eda": {
+   "arena": "Kufstein Arena",
+   "capacity": 1500
+  },
+  "5904e25c-78bd-11f1-a9ee-e56333ea6b98": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
+  },
+  "92879adc-78bd-11f1-b1ce-cb7f1d64e309": {
+   "arena": "Kufstein Arena",
+   "capacity": 1500
+  },
+  "76a77515-78bd-11f1-a56c-d798f0eaa7e2": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "ad80f0bc-78bd-11f1-9ced-c51b549a255b": {
+   "arena": "Sporthalle Kagran",
+   "capacity": 500
+  },
+  "c5cd5081-78bd-11f1-b135-e7a365fb416c": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
+  },
+  "0f97d5fa-78be-11f1-96dc-6ba6bf86b561": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "27912b1f-78be-11f1-adb5-f3a76b7f78dd": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "e23a32f8-78bd-11f1-8120-49866cc6d703": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "fa04b203-78bd-11f1-8553-53b296e22537": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
+  },
+  "40398982-78be-11f1-bf86-d5de26348d58": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "5d56bc15-78be-11f1-abcc-df1098591517": {
+   "arena": "Sporthalle Kagran",
+   "capacity": 500
+  },
+  "75eac04f-78be-11f1-a08a-010031b0c829": {
+   "arena": "Kufstein Arena",
+   "capacity": 1500
+  },
+  "8fcf91a6-78be-11f1-9ac5-c71ae23ea1c6": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
+  },
+  "a7220c83-78be-11f1-a7e8-f1c76f1359ca": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
+  },
+  "be083a54-78be-11f1-9cf1-f138ea68660a": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "006a179b-78bf-11f1-aea7-9d931cb147d0": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "1333c03a-78bf-11f1-a783-0d8355b9457f": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "2a3412ad-78bf-11f1-9754-7994a1daafc5": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "d618227c-78be-11f1-88e9-9fb2f54f3561": {
+   "arena": "Sporthalle Kagran",
+   "capacity": 500
+  },
+  "eb97f155-78be-11f1-a0b7-0f9284233b22": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "07aa6e32-78c4-11f1-8eec-fdb147c716f4": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
+  },
+  "1adeb6b9-78c4-11f1-893e-c9371db8b7bd": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
+  },
+  "343dffad-78c4-11f1-946f-413af46baed2": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "dcfaa1d8-78c3-11f1-b3bb-6ff23be25376": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "f34aee00-78c3-11f1-a05f-e7a365fb416c": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
+  },
+  "5d582bcf-78c4-11f1-8943-010031b0c829": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "70c1c7dd-78c4-11f1-aec7-638837f1fe91": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "86c83cbd-78c4-11f1-bc60-b96078c17d6c": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
+  },
+  "9e0d095e-78c4-11f1-ab5c-0d8355b9457f": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  }
+ }
+}

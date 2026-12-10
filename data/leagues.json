@@ -86,6 +86,13 @@
    "capacity": true
   },
   {
+   "dir": "data/aut",
+   "league": "Superliga",
+   "season": "2026-27",
+   "clubs": 11,
+   "capacity": true
+  },
+  {
    "dir": "data/cze",
    "league": "Czech NBL",
    "season": "2026-27",
