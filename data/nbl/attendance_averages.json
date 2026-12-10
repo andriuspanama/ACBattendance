@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-10T03:20:39+00:00",
+  "updated": "2026-12-10T23:06:41+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -171,15 +171,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Illawarra Hawks",
-      "home_games_counted": 7,
-      "average": 3936,
-      "total": 27550,
+      "home_games_counted": 8,
+      "average": 3855,
+      "total": 30839,
       "max": 4198,
-      "min": 3742,
+      "min": 3289,
       "arenas": [
         {
           "arena": "WIN Entertainment Centre",
-          "games": 7
+          "games": 8
         }
       ]
     }
