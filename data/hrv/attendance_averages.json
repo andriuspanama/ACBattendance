@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-10T03:51:39+00:00",
+  "updated": "2026-12-10T23:41:35+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -32,6 +32,22 @@
         {
           "arena": "Dvorana Krešimir Ćosić",
           "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Cibona",
+      "home_games_counted": 5,
+      "average": 590,
+      "total": 2950,
+      "max": 1500,
+      "min": 250,
+      "arenas": [
+        {
+          "arena": "Košarkaški centar Dražen Petrović",
+          "games": 5
         }
       ]
     },
@@ -80,22 +96,6 @@
         {
           "arena": "Gradska sportska dvorana Zabok",
           "games": 5
-        }
-      ]
-    },
-    {
-      "league": "Premijer liga",
-      "season": "2026-27",
-      "club": "KK Cibona",
-      "home_games_counted": 4,
-      "average": 362,
-      "total": 1450,
-      "max": 500,
-      "min": 250,
-      "arenas": [
-        {
-          "arena": "Košarkaški centar Dražen Petrović",
-          "games": 4
         }
       ]
     },
