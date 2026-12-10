@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-09T23:23:28+00:00",
+ "updated": "2026-12-10T01:01:31+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -26,15 +26,12 @@
    "typical_population": 556408
   },
   "LKL": {
-   "clubs": 35,
+   "clubs": 10,
    "eligible": 10,
-   "coverage": 0.286,
-   "aba_clubs_in_baseline": 0,
-   "method": "2025/26 baseline × change of clubs reporting in both seasons",
-   "change_factor": 1.0289,
-   "clubs_in_change": 9,
-   "typical_attendance": 1932,
-   "typical_population": 119100
+   "coverage": 1.0,
+   "method": "this season",
+   "typical_attendance": 1922,
+   "typical_population": 106047
   },
   "BBL": {
    "clubs": 18,
@@ -549,126 +546,6 @@
   },
   {
    "league": "LKL",
-   "league_name": "ASVEL Lyon-Villeurbanne LIVE",
-   "club": "ASVEL Lyon-Villeurbanne LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Anadolu Efes LIVE",
-   "club": "Anadolu Efes LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Barcelona LIVE",
-   "club": "Barcelona LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Baskonia LIVE",
-   "club": "Baskonia LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Bayern LIVE",
-   "club": "Bayern LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Besiktas LIVE",
-   "club": "Besiktas LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Denver Nuggets LIVE",
-   "club": "Denver Nuggets LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Dubai",
-   "club": "Dubai",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Dubai LIVE",
-   "club": "Dubai LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Fenerbahce",
-   "club": "Fenerbahce",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
    "league_name": "Gargzdai",
    "club": "Gargždai Basketball",
    "population": 54960.0,
@@ -681,45 +558,9 @@
    "arena_full": true,
    "expected_europe": 1924,
    "index_europe": 0.718,
-   "expected_league": 1804,
-   "index_league": 0.766,
+   "expected_league": 1813,
+   "index_league": 0.762,
    "profile": "Below own league and other European leagues"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Golden State Warriors",
-   "club": "Golden State Warriors",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Hapoel Tel Aviv",
-   "club": "Hapoel Tel Aviv",
-   "population": 4339000.0,
-   "area": "Tel Aviv metropolitan area",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no published attendance yet"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Hapoel Tel Aviv LIVE",
-   "club": "Hapoel Tel Aviv LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
   },
   {
    "league": "LKL",
@@ -735,8 +576,8 @@
    "arena_full": false,
    "expected_europe": 1713,
    "index_europe": 0.464,
-   "expected_league": 1759,
-   "index_league": 0.452,
+   "expected_league": 1768,
+   "index_league": 0.45,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -753,8 +594,8 @@
    "arena_full": false,
    "expected_europe": 1632,
    "index_europe": 1.127,
-   "expected_league": 1742,
-   "index_league": 1.056,
+   "expected_league": 1750,
+   "index_league": 1.051,
    "profile": "In line with own league, above other European leagues"
   },
   {
@@ -771,33 +612,9 @@
    "arena_full": false,
    "expected_europe": 2501,
    "index_europe": 0.747,
-   "expected_league": 1933,
-   "index_league": 0.967,
+   "expected_league": 1943,
+   "index_league": 0.962,
    "profile": "In line with own league, below other European leagues"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Los Angeles Lakers",
-   "club": "Los Angeles Lakers",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Maccabi Tel Aviv LIVE",
-   "club": "Maccabi Tel Aviv LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
   },
   {
    "league": "LKL",
@@ -813,8 +630,8 @@
    "arena_full": false,
    "expected_europe": 2991,
    "index_europe": 0.745,
-   "expected_league": 2050,
-   "index_league": 1.088,
+   "expected_league": 2060,
+   "index_league": 1.083,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -831,94 +648,9 @@
    "arena_full": false,
    "expected_europe": 1775,
    "index_europe": 0.567,
-   "expected_league": 1772,
-   "index_league": 0.568,
+   "expected_league": 1781,
+   "index_league": 0.565,
    "profile": "Below own league and other European leagues"
-  },
-  {
-   "league": "LKL",
-   "league_name": "New Orleans Pelicans Livescore",
-   "club": "New Orleans Pelicans Livescore",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Olimpia Milano",
-   "club": "Olimpia Milano",
-   "population": 5078244.0,
-   "area": "Milano",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no published attendance yet"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Olympiacos LIVE",
-   "club": "Olympiacos LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Panathinaikos",
-   "club": "Panathinaikos B.C.",
-   "population": 3612459.0,
-   "area": "Athina",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no published attendance yet"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Paris",
-   "club": "Paris",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Partizan Mozzart Bet",
-   "club": "KK Partizan",
-   "population": 1685563.0,
-   "area": "Belgrade (City of Belgrade)",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "aba": true,
-   "note": "ABA club – its indexes use ABA attendance"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Real Madrid LIVE",
-   "club": "Real Madrid LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
   },
   {
    "league": "LKL",
@@ -934,8 +666,8 @@
    "arena_full": false,
    "expected_europe": 3843,
    "index_europe": 1.048,
-   "expected_league": 2270,
-   "index_league": 1.774,
+   "expected_league": 2281,
+   "index_league": 1.765,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -952,8 +684,8 @@
    "arena_full": false,
    "expected_europe": 2674,
    "index_europe": 0.733,
-   "expected_league": 1973,
-   "index_league": 0.993,
+   "expected_league": 1983,
+   "index_league": 0.988,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -970,45 +702,9 @@
    "arena_full": true,
    "expected_europe": 1636,
    "index_europe": 1.12,
-   "expected_league": 1743,
-   "index_league": 1.051,
+   "expected_league": 1751,
+   "index_league": 1.046,
    "profile": "In line with own league, above other European leagues"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Utah Jazz LIVE",
-   "club": "Utah Jazz LIVE",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Valencia",
-   "club": "Valencia",
-   "population": null,
-   "area": "",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no population in Populations tab"
-  },
-  {
-   "league": "LKL",
-   "league_name": "Virtus Bologna",
-   "club": "Virtus Bologna",
-   "population": 869669.0,
-   "area": "Bologna",
-   "home_games": 0,
-   "reported_games": 0,
-   "average": null,
-   "eligible": false,
-   "note": "no published attendance yet"
   },
   {
    "league": "LKL",
@@ -1024,8 +720,8 @@
    "arena_full": false,
    "expected_europe": 3425,
    "index_europe": 1.637,
-   "expected_league": 2159,
-   "index_league": 2.598,
+   "expected_league": 2170,
+   "index_league": 2.585,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -6632,106 +6328,5 @@
    "profile": "Strong in own league, below other European leagues"
   }
  ],
- "unmatched": [
-  {
-   "league": "LKL",
-   "club": "ASVEL Lyon-Villeurbanne LIVE",
-   "sheet_name": "ASVEL Lyon-Villeurbanne LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Anadolu Efes LIVE",
-   "sheet_name": "Anadolu Efes LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Barcelona LIVE",
-   "sheet_name": "Barcelona LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Baskonia LIVE",
-   "sheet_name": "Baskonia LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Bayern LIVE",
-   "sheet_name": "Bayern LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Besiktas LIVE",
-   "sheet_name": "Besiktas LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Denver Nuggets LIVE",
-   "sheet_name": "Denver Nuggets LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Dubai",
-   "sheet_name": "Dubai"
-  },
-  {
-   "league": "LKL",
-   "club": "Dubai LIVE",
-   "sheet_name": "Dubai LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Fenerbahce",
-   "sheet_name": "Fenerbahce"
-  },
-  {
-   "league": "LKL",
-   "club": "Golden State Warriors",
-   "sheet_name": "Golden State Warriors"
-  },
-  {
-   "league": "LKL",
-   "club": "Hapoel Tel Aviv LIVE",
-   "sheet_name": "Hapoel Tel Aviv LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Los Angeles Lakers",
-   "sheet_name": "Los Angeles Lakers"
-  },
-  {
-   "league": "LKL",
-   "club": "Maccabi Tel Aviv LIVE",
-   "sheet_name": "Maccabi Tel Aviv LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "New Orleans Pelicans Livescore",
-   "sheet_name": "New Orleans Pelicans Livescore"
-  },
-  {
-   "league": "LKL",
-   "club": "Olympiacos LIVE",
-   "sheet_name": "Olympiacos LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Paris",
-   "sheet_name": "Paris"
-  },
-  {
-   "league": "LKL",
-   "club": "Real Madrid LIVE",
-   "sheet_name": "Real Madrid LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Utah Jazz LIVE",
-   "sheet_name": "Utah Jazz LIVE"
-  },
-  {
-   "league": "LKL",
-   "club": "Valencia",
-   "sheet_name": "Valencia"
-  }
- ]
+ "unmatched": []
 }

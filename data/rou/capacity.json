@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-10T01:01:23+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -227,247 +227,247 @@
  "unknown_arenas": [],
  "last_attendance_game": "2026-12-07",
  "games": {
-  "6189487": {
-   "arena": "Sala Polivalentă Rapid",
-   "capacity": 1500
-  },
-  "6189489": {
+  "2910760": {
    "arena": "Sala Sporturilor Trivale",
    "capacity": 2000
   },
-  "6189490": {
+  "2910761": {
    "arena": "Sala Gabriela Szabo",
    "capacity": 1176
   },
-  "6189491": {
+  "2910762": {
    "arena": "Sala Sporturilor Dunărea",
    "capacity": 1500
   },
-  "6189493": {
+  "2910764": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "2910766": {
    "arena": "Sala Sporturilor Dumitru Popescu Colibași",
    "capacity": 1700
   },
-  "6189492": {
+  "2910763": {
    "arena": "Sala Constantin Jude",
    "capacity": 1400
   },
-  "6189488": {
+  "2910765": {
    "arena": "Sala Sporturilor Traian",
    "capacity": 2239
   },
-  "6189495": {
+  "2910768": {
    "arena": "Sala Transilvania",
    "capacity": 1850
   },
-  "6189496": {
+  "2910769": {
    "arena": "Arena de Baschet Bucuresti",
    "capacity": 128
   },
-  "6189497": {
+  "2910770": {
    "arena": "Oradea Arena",
    "capacity": 5200
   },
-  "6189498": {
+  "2910771": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
   },
-  "6189500": {
+  "2910776": {
    "arena": "Sala Constantin Jude",
    "capacity": 1400
   },
-  "6189499": {
+  "2910773": {
    "arena": "Sala Polivalentă Craiova",
    "capacity": 4215
   },
-  "6189494": {
+  "2910767": {
    "arena": "Sala Mihai Viteazu",
    "capacity": 500
   },
-  "6189502": {
+  "2910780": {
    "arena": "Sala Mihai Viteazu",
    "capacity": 500
   },
-  "6189503": {
+  "2910781": {
    "arena": "Sala Polivalentă Dinamo",
    "capacity": 2538
   },
-  "6189504": {
+  "2910783": {
    "arena": "Sala Sporturilor Traian",
    "capacity": 2239
   },
-  "6189505": {
+  "2910785": {
    "arena": "Sala Sporturilor Trivale",
    "capacity": 2000
   },
-  "6189506": {
+  "2910787": {
    "arena": "Sala Gabriela Szabo",
    "capacity": 1176
   },
-  "6189507": {
+  "2910789": {
    "arena": "Sala Sporturilor Dunărea",
    "capacity": 1500
   },
-  "6189501": {
+  "2910778": {
    "arena": "Sala Polivalentă Rapid",
    "capacity": 1500
   },
-  "6189510": {
+  "2910775": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
   },
-  "6189512": {
+  "2910779": {
    "arena": "Sala Sporturilor Dumitru Popescu Colibași",
    "capacity": 1700
   },
-  "6189508": {
-   "arena": "Sala Sporturilor Olimpia",
-   "capacity": 3500
-  },
-  "6189509": {
+  "2910774": {
    "arena": "Oradea Arena",
    "capacity": 5200
   },
-  "6189514": {
+  "2910784": {
    "arena": "Sala Gabriela Szabo",
    "capacity": 1176
   },
-  "6189513": {
-   "arena": "Sala Constantin Jude",
-   "capacity": 1400
-  },
-  "6189515": {
-   "arena": "Sala Polivalentă Rapid",
-   "capacity": 1500
-  },
-  "6189516": {
+  "2910791": {
    "arena": "Sala Sporturilor Olimpia",
    "capacity": 3500
   },
-  "6189518": {
-   "arena": "Sala Mihai Viteazu",
-   "capacity": 500
-  },
-  "6189520": {
-   "arena": "Sala Sporturilor Traian",
-   "capacity": 2239
-  },
-  "6189521": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
-  },
-  "6189517": {
-   "arena": "Sala Transilvania",
-   "capacity": 1850
-  },
-  "6189519": {
-   "arena": "Sala Polivalentă Dinamo",
-   "capacity": 2538
-  },
-  "6189526": {
-   "arena": "Sala Sporturilor Dunărea",
-   "capacity": 1500
-  },
-  "6189528": {
-   "arena": "Sala Sporturilor Traian",
-   "capacity": 2239
-  },
-  "6189524": {
-   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
-   "capacity": 1700
-  },
-  "6189525": {
+  "2910782": {
    "arena": "Sala Constantin Jude",
    "capacity": 1400
   },
-  "6189527": {
-   "arena": "Sala Gabriela Szabo",
-   "capacity": 1176
+  "2910786": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
   },
-  "6189522": {
-   "arena": "Sala Sporturilor Târgu Mureș",
+  "2910788": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "2910792": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
+  },
+  "2910794": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "2910795": {
+   "arena": "Sala Sporturilor Trivale",
    "capacity": 2000
   },
-  "6189533": {
+  "2910790": {
    "arena": "Sala Transilvania",
    "capacity": 1850
   },
-  "6189530": {
+  "2910793": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
+  },
+  "2910800": {
+   "arena": "Sala Sporturilor Dunărea",
+   "capacity": 1500
+  },
+  "2910802": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "2910798": {
+   "arena": "Sala Sporturilor Dumitru Popescu Colibași",
+   "capacity": 1700
+  },
+  "2910799": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "2910801": {
+   "arena": "Sala Gabriela Szabo",
+   "capacity": 1176
+  },
+  "2910796": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
   },
-  "6189531": {
+  "2910815": {
+   "arena": "Sala Transilvania",
+   "capacity": 1850
+  },
+  "2910805": {
+   "arena": "Sala Sporturilor Târgu Mureș",
+   "capacity": 2000
+  },
+  "2910809": {
    "arena": "Oradea Arena",
    "capacity": 5200
   },
-  "6189532": {
+  "2910812": {
    "arena": "Sala Sporturilor Olimpia",
    "capacity": 3500
   },
-  "6189529": {
+  "2910803": {
    "arena": "Sala Polivalentă Rapid",
    "capacity": 1500
   },
-  "6189534": {
+  "2910818": {
    "arena": "Sala Mihai Viteazu",
    "capacity": 500
   },
-  "6189535": {
+  "2910821": {
    "arena": "Sala Polivalentă Dinamo",
    "capacity": 2538
   },
-  "6189536": {
+  "2910824": {
    "arena": "Sala Sporturilor Dumitru Popescu Colibași",
    "capacity": 1700
   },
-  "6189538": {
-   "arena": "Sala Sporturilor Dunărea",
-   "capacity": 1500
-  },
-  "6189540": {
+  "2910806": {
    "arena": "Sala Sporturilor Trivale",
    "capacity": 2000
   },
-  "6189541": {
+  "2910810": {
    "arena": "Sala Sporturilor Traian",
    "capacity": 2239
   },
-  "6189542": {
+  "2910813": {
    "arena": "Sala Polivalentă Dinamo",
    "capacity": 2538
   },
-  "6189537": {
-   "arena": "Sala Constantin Jude",
-   "capacity": 1400
+  "2910830": {
+   "arena": "Sala Sporturilor Dunărea",
+   "capacity": 1500
   },
-  "6189539": {
+  "2910804": {
    "arena": "Sala Gabriela Szabo",
    "capacity": 1176
   },
-  "6189547": {
+  "2910828": {
+   "arena": "Sala Constantin Jude",
+   "capacity": 1400
+  },
+  "2910829": {
    "arena": "Arena Antonio Alexe",
    "capacity": 2500
   },
-  "6189543": {
-   "arena": "Sala Polivalentă Rapid",
-   "capacity": 1500
-  },
-  "6189545": {
-   "arena": "Sala Polivalentă Craiova",
-   "capacity": 4215
-  },
-  "6189549": {
-   "arena": "Sala Sporturilor Olimpia",
-   "capacity": 3500
-  },
-  "6189550": {
+  "2910807": {
    "arena": "Sala Transilvania",
    "capacity": 1850
   },
-  "6189544": {
+  "2910816": {
+   "arena": "Sala Polivalentă Rapid",
+   "capacity": 1500
+  },
+  "2910823": {
+   "arena": "Sala Polivalentă Craiova",
+   "capacity": 4215
+  },
+  "2910832": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "2910820": {
    "arena": "Sala Sporturilor Dumitru Popescu Colibași",
    "capacity": 1700
   },
-  "6189546": {
+  "2910826": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
   }
