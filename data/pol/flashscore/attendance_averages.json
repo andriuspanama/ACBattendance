@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-10T03:46:27+00:00",
+  "updated": "2026-12-10T23:37:32+00:00",
   "games": {
-    "checked": 73,
-    "with_attendance": 73
+    "checked": 74,
+    "with_attendance": 74
   },
   "clubs": [
     {
@@ -60,22 +60,22 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Legia",
-      "home_games_counted": 5,
-      "average": 2345,
-      "total": 11724,
-      "max": 4112,
-      "min": 1730
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Dabrowa Gornicza",
       "home_games_counted": 5,
       "average": 2218,
       "total": 11092,
       "max": 2653,
       "min": 1895
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Legia",
+      "home_games_counted": 6,
+      "average": 2175,
+      "total": 13052,
+      "max": 4112,
+      "min": 1328
     },
     {
       "league": "PLK",
