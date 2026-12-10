@@ -1,10 +1,10 @@
 {
  "league": "SBL",
  "source": "sbl.slovakbasket.sk + FIBA LiveStats",
- "ok": true,
- "error": "",
+ "ok": false,
+ "error": "klaida skaitant svetainę: svetainė nepasiekiama arba neatsako",
  "notes": [],
  "last_ok": "2026-12-10T03:52:21+00:00",
  "last_new_attendance": "2026-12-07T00:45:11+00:00",
- "run_at": "2026-12-10T03:52:21+00:00"
+ "run_at": "2026-12-10T23:42:13+00:00"
 }
