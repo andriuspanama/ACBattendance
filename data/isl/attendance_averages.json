@@ -1,7 +1,7 @@
 {
   "league": "Bonus deild",
   "season": "2026-27",
-  "updated": "2026-12-10T03:57:09+00:00",
+  "updated": "2026-12-10T23:48:14+00:00",
   "clubs": [
     {
       "league": "Bonus deild",
@@ -23,15 +23,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "Höttur",
-      "home_games_counted": 3,
-      "average": 518,
-      "total": 1555,
+      "home_games_counted": 4,
+      "average": 530,
+      "total": 2120,
       "max": 565,
       "min": 445,
       "arenas": [
         {
           "arena": "Varðarhöllin",
-          "games": 3
+          "games": 4
         }
       ]
     },
@@ -39,15 +39,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "Álftanes",
-      "home_games_counted": 4,
-      "average": 497,
-      "total": 1987,
+      "home_games_counted": 5,
+      "average": 476,
+      "total": 2379,
       "max": 637,
       "min": 338,
       "arenas": [
         {
           "arena": "Kaldalónshöllin",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -103,15 +103,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "Keflavík",
-      "home_games_counted": 3,
-      "average": 357,
-      "total": 1071,
+      "home_games_counted": 4,
+      "average": 343,
+      "total": 1371,
       "max": 500,
       "min": 250,
       "arenas": [
         {
           "arena": "Blue-höllin",
-          "games": 3
+          "games": 4
         }
       ]
     },
@@ -151,15 +151,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "ÍR",
-      "home_games_counted": 3,
-      "average": 209,
-      "total": 627,
+      "home_games_counted": 4,
+      "average": 181,
+      "total": 724,
       "max": 317,
       "min": 79,
       "arenas": [
         {
           "arena": "Skógarsel",
-          "games": 3
+          "games": 4
         }
       ]
     },
