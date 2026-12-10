@@ -1,21 +1,21 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-09T11:41:08+00:00",
+  "updated": "2026-12-10T03:20:53+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kauhajoki",
-      "home_games_counted": 6,
-      "average": 1494,
-      "total": 8967,
+      "home_games_counted": 7,
+      "average": 1525,
+      "total": 10678,
       "max": 1711,
       "min": 1307,
       "arenas": [
         {
           "arena": "IKH Areena",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Helsinki Seagulls",
-      "home_games_counted": 6,
-      "average": 891,
-      "total": 5345,
+      "home_games_counted": 7,
+      "average": 889,
+      "total": 6220,
       "max": 1235,
       "min": 725,
       "arenas": [
         {
           "arena": "Töölön Kisahalli",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Tampereen Pyrintö",
-      "home_games_counted": 6,
-      "average": 705,
-      "total": 4232,
+      "home_games_counted": 7,
+      "average": 693,
+      "total": 4852,
       "max": 1030,
       "min": 502,
       "arenas": [
         {
           "arena": "Pyynikin palloiluhalli",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -187,15 +187,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Bisons Loimaa",
-      "home_games_counted": 6,
-      "average": 626,
-      "total": 3754,
+      "home_games_counted": 7,
+      "average": 625,
+      "total": 4377,
       "max": 723,
       "min": 503,
       "arenas": [
         {
           "arena": "Loimaan Liikuntahalli",
-          "games": 6
+          "games": 7
         }
       ]
     }
