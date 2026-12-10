@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-09T11:43:05+00:00",
+  "updated": "2026-12-10T03:21:57+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -127,15 +127,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BK Ogre",
-      "home_games_counted": 7,
-      "average": 630,
-      "total": 4413,
+      "home_games_counted": 8,
+      "average": 583,
+      "total": 4667,
       "max": 1008,
-      "min": 324,
+      "min": 254,
       "arenas": [
         {
           "arena": "Sporta arena Ogre",
-          "games": 7
+          "games": 8
         }
       ]
     },
