@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-09T11:24:50+00:00",
+  "updated": "2026-12-10T03:03:06+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -77,9 +77,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Asisa Joventut",
-      "home_games_counted": 4,
-      "average": 7031,
-      "total": 28124,
+      "home_games_counted": 5,
+      "average": 6863,
+      "total": 34315,
       "max": 10248,
       "min": 4636
     },
@@ -177,11 +177,11 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Morabanc Andorra",
-      "home_games_counted": 4,
-      "average": 3448,
-      "total": 13790,
+      "home_games_counted": 5,
+      "average": 3166,
+      "total": 15829,
       "max": 3848,
-      "min": 2898
+      "min": 2039
     }
   ]
 }
