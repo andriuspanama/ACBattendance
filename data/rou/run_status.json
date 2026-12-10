@@ -1,10 +1,10 @@
 {
  "league": "LNBM",
- "source": "frbaschet.ro",
- "ok": false,
- "error": "lygos svetainėje nerasta nė vienų sužaistų rungtynių, nors anksčiau buvo 61 – svetainė pasikeitė arba blokuoja skaitymą",
+ "source": "romania.basketball",
+ "ok": true,
+ "error": "",
  "notes": [],
- "last_ok": "2026-12-08T19:20:33+00:00",
- "last_new_attendance": "2026-12-08T02:49:35+00:00",
- "run_at": "2026-12-09T12:11:10+00:00"
+ "last_ok": "2026-12-10T01:00:15+00:00",
+ "last_new_attendance": "2026-12-10T01:00:15+00:00",
+ "run_at": "2026-12-10T01:00:15+00:00"
 }
