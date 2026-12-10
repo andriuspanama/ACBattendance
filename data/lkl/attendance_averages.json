@@ -1,7 +1,7 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-09T12:01:38+00:00",
+  "updated": "2026-12-10T00:58:26+00:00",
   "clubs": [
     {
       "league": "LKL",
@@ -102,116 +102,6 @@
       "total": 5568,
       "max": 941,
       "min": 712
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Dubai",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Fenerbahce",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Golden State Warriors",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Hapoel Tel Aviv",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Los Angeles Lakers",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Olimpia Milano",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Panathinaikos",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Paris",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Partizan Mozzart Bet",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Valencia",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "LKL",
-      "season": "2026-27",
-      "club": "Virtus Bologna",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
     }
   ]
 }

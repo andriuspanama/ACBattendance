@@ -1291,97 +1291,66 @@ def run_por(args) -> int:
     return ctx.finish()
 
 
-# --------------------------------------------------------------------------- Rumunija (LNBM, frbaschet.ro – puslapiai piešiami naršyklėje)
+# --------------------------------------------------------------------------- Rumunija (LNBM, romania.basketball)
+# Nuo 2026-12 federacijos svetainė frbaschet.ro peradresuojama į naują romania.basketball. Lygos puslapio HTML
+# (Next.js) jau turi visų sezono rungtynių sąrašą (id, būsena, data, salė, etapas, komandos), o kiekvienos
+# rungtynių puslapis /meciuri/<id> – žiūrovų skaičių („1.812 spectatori“). Naršyklės nereikia.
 
-FRB = "https://www.frbaschet.ro"
-FRB_SEASON = "133412"
+FRB = "https://www.romania.basketball"
 FRB_LEAGUE_PAGE = FRB + "/campionat-masculin/liga-nationala-de-baschet-masculin"
 
 
-FRB_WIDGET = ("https://widgets.baskethotel.com/widget-service/show?&api=9c3622c013ca2f69e8c373ecbf5af38e180f6d7d&lang=en"
-              "&nnav=1&nav_object=0&request[0][container]=game-widget&request[0][widget]=400"
-              "&request[0][param][league_id]=8334&request[0][param][season_id]=" + FRB_SEASON +
-              "&request[0][param][game_id]={gid}&request[0][param][template]=v2")
+def frb_games(html: str) -> list[dict]:
+    """Rungtynių objektai iš lygos puslapio Next.js duomenų („{"id":2910802,"state":"final",…}“)."""
+    txt = html.replace('\\\\"', '"').replace('\\"', '"')
+    out, seen = [], set()
+    for m in re.finditer(r'\{"id":(\d{6,}),"state":"(\w+)"', txt):
+        gid = m.group(1)
+        if gid in seen:
+            continue
+        chunk = txt[m.start(): m.start() + 1500]
+        nxt = chunk.find('{"id":', 10)
+        if nxt > 0 and '"away"' in chunk[:nxt]:
+            chunk = chunk[:nxt]
+        f = lambda k: (re.search(rf'"{k}":"([^"]*)"', chunk) or [None, ""])[1]  # noqa: E731
+        names = re.findall(r'"(?:home|away)":\{"teamId":\d+,"name":"([^"]+)"', chunk)
+        if len(names) < 2:
+            continue
+        seen.add(gid)
+        out.append({"id": gid, "state": m.group(2), "date": f("startsAt")[:10], "venue": f("venue"),
+                    "phase": f("phase"), "playoff": '"isPlayoff":true' in chunk, "home": names[0], "away": names[1]})
+    return out
 
 
-def frb_game(sess, gid: str) -> dict | None:
-    """Rungtynių kortelė iš to paties valdiklio, kurį rodo frbaschet.ro (baskethotel / Genius Sports)."""
-    r = get(sess, FRB_WIDGET.format(gid=gid), headers={"Referer": FRB + "/"})
-    m = re.search(r"MBT\.API\.update\('game-widget',\s*'(.*)'\);", r.text, re.S)
-    if not m:
-        return None
-    html = m.group(1).replace('\\"', '"').replace("\\/", "/").replace("\\n", "\n").replace("\\t", " ").replace("\\'", "'")
-    html = re.sub(r"\\u([0-9a-fA-F]{4})", lambda u: chr(int(u.group(1), 16)), html)
-    soup = BeautifulSoup(html, "html.parser")
-    head = soup.select_one(".mbt-v2-header")
-    hm = re.match(r"\s*(.+?)\s+(\d{1,3})\s+-\s+(\d{1,3})\s+(.+?)\s*(?:Legend|$)",
-                  re.sub(r"\s+", " ", head.get_text(" ")) if head else "")
-    if not hm:
-        return None
-    info = {}
-    for sp in soup.select(".mbt-v2-game-main-information span"):
-        ic = sp.find("i")
-        if ic:
-            info[" ".join(ic.get("class") or [])] = clean(sp.get_text(" "))
-    pick = lambda k: next((v for c, v in info.items() if k in c), "")  # noqa: E731
-    return {"home": clean(hm.group(1)), "away": clean(hm.group(4)), "date": date_from_iso(pick("calendar")),
-            "venue": pick("globe"), "att": re.sub(r"\D", "", pick("users")) or None}
+def frb_attendance(html: str) -> str | None:
+    """„… 1.812 spectatori …“ rungtynių puslapyje (tuščia, kol neįrašyta)."""
+    text = re.sub(r"<[^>]+>", " ", html)
+    m = re.search(r"(\d[\d.\s]{0,7})\s*spectatori", text)
+    return re.sub(r"\D", "", m.group(1)) if m else None
 
 
 def run_rou(args) -> int:
-    from playwright.sync_api import sync_playwright
     ctx = Ctx(NAMES["rou"], args.data_dir or DIRS["rou"], args.season)
-    with sync_playwright() as p:
-        br = p.chromium.launch()
-        pg = br.new_page(user_agent=UA)
-        pg.goto(FRB_LEAGUE_PAGE, wait_until="networkidle", timeout=90000)
-        html = pg.content()
-        teams = sorted(set(re.findall(rf"teamId=(\d+)&(?:amp;)?seasonId={FRB_SEASON}", html)))
-        gids = set()
-        months = []          # sezono mėnesiai iki šio mėnesio (valdiklis „All months“ rodo tik 20 rungtynių)
-        y, m = int(ctx.start[:4]), int(ctx.start[5:7])
-        while f"{y:04d}-{m:02d}" <= today()[:7]:
-            months.append(datetime(y, m, 1).strftime("%B"))
-            y, m = (y + 1, 1) if m == 12 else (y, m + 1)
-        for tid in teams:
-            found = set()
-            for attempt in (1, 2):
-                try:
-                    pg.goto(f"{FRB}/baschet/team/?teamId={tid}&seasonId={FRB_SEASON}", wait_until="networkidle", timeout=90000)
-                    pg.wait_for_timeout(1000)
-                    pg.click('[data-name="schedule_and_results"]', timeout=45000)
-                    pg.wait_for_timeout(3000)
-                    for s in pg.query_selector_all("select"):
-                        if "Sezon Regulat" in [o.inner_text().strip() for o in s.query_selector_all("option")]:
-                            s.select_option(label="Sezon Regulat")
-                            pg.wait_for_timeout(2500)
-                    for mon in months:
-                        for s in pg.query_selector_all("select"):
-                            if mon in [o.inner_text().strip() for o in s.query_selector_all("option")]:
-                                s.select_option(label=mon)
-                                pg.wait_for_timeout(2500)
-                                found |= set(re.findall(r"gameId=(\d+)", pg.content()))
-                    break
-                except Exception as e:  # noqa: BLE001
-                    print(f"  komanda {tid}: klaida ({attempt}) {e}", file=sys.stderr)
-            gids |= found
-            print(f"  komanda {tid}: rungtynių {len(found)}")
-        print(f"LNBM: komandų {len(teams)}, reguliariojo sezono rungtynių {len(gids)}")
-        br.close()
     sess = make_session(FRB + "/")
-    played = 0
-    for gid in sorted(gids, key=int):
-        if not ctx.wants(gid) or ctx.tried >= args.max_fetch:
+    games = frb_games(get(sess, FRB_LEAGUE_PAGE).text)
+    regular = [g for g in games if not g["playoff"] and not re.search(r"play|final|semi|sfert", g["phase"], re.I)
+               and (not g["date"] or g["date"] >= ctx.start)]
+    played = [g for g in regular if g["state"] == "final"]
+    print(f"LNBM: rungtynių sąraše {len(games)}, reguliariojo sezono {len(regular)}, sužaistų {len(played)}")
+    # senos frbaschet.ro rungtynės turėjo kitus ID – kai naujas sąrašas pilnas, jos pakeičiamos naujomis
+    if len(regular) >= 100:
+        ids = {g["id"] for g in regular}
+        for k in [k for k in ctx.matches if k not in ids]:
+            del ctx.matches[k]
+    ctx.listed = len(played)
+    for g in played:
+        if not ctx.wants(g["id"]) or ctx.tried >= args.max_fetch:
             continue
-        g = frb_game(sess, gid)
-        if not g:
-            continue                # dar nežaista
-        played += 1
-        url = f"{FRB}/baschet/game/?gameId={gid}&seasonId={FRB_SEASON}"
-        ctx.put(gid, g["date"], g["home"], g["away"], g["att"], url, g["venue"])
-        print(f"  {g['date']} {g['home']} – {g['away']}: {g['att']} ({g['venue']})")
+        url = f"{FRB}/meciuri/{g['id']}"
+        att = frb_attendance(get(sess, url).text)
+        ctx.put(g["id"], g["date"], g["home"], g["away"], att, url, g["venue"])
+        print(f"  {g['date']} {g['home']} – {g['away']}: {att} ({g['venue']})")
         time.sleep(args.delay)
-    ctx.listed = len(gids)
     return ctx.finish()
 
 
@@ -1828,7 +1797,7 @@ SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": 
            "BBL": "easycredit-bbl.de", "ABA": "aba-liga.com", "LBA": "legabasket.it",
            "PLK": "plk.pl + Flashscore", "GBL": "esake.gr + Flashscore", "Winner League": "basket.co.il",
            "Czech NBL": "cz.basketball", "LPB": "fpb.pt", "Basketligan": "sblherr.se + FIBA LiveStats",
-           "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "frbaschet.ro",
+           "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "romania.basketball",
            "Premijer liga": "hks-cbf.hr + FIBA LiveStats", "SBL": "sbl.slovakbasket.sk + FIBA LiveStats",
            "KLS": "kls.rs (kss-live.com) + Flashscore", "B.Premier": "bleague.jp",
            "VTB": "vtb-league.com", "Liga OTP banka": "kzs.si", "BLNO": "basket.no (NIF)", "Bonus deild": "kki.is"}

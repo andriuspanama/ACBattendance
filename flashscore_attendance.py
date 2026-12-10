@@ -305,8 +305,10 @@ def collect_match_urls(page, max_pages: int) -> list[str]:
             "a[href*='/match/basketball/']",
             "els => els.map(e => e.href).filter(h => h && h.includes('/match/basketball/'))",
         )
+        # Tik lygos rezultatų sąrašo nuorodos turi „?mid=“. Be jo – Flashscore juostos su kitų lygų
+        # artėjančiomis rungtynėmis (Eurolyga, NBA…), kurios nuo 2026-12-09 rodomos ir lygų puslapiuose.
         for href in links:
-            if re.search(r"/match/basketball/[^/]+/[^/]+", href):
+            if re.search(r"/match/basketball/[^/]+/[^/]+", href) and re.search(r"[?&]mid=[A-Za-z0-9]{8}", href):
                 urls.add(href.split("#")[0])
         try:
             btn = page.locator("text=Show more matches").first
