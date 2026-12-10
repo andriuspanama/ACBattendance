@@ -1,13 +1,13 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 93,
- "with_attendance": 93,
+ "played": 95,
+ "with_attendance": 95,
  "missing": 0,
  "clubs": {
   "Asisa Joventut": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Barca": {
    "played": 6,
@@ -46,8 +46,8 @@
    "with_attendance": 5
   },
   "Morabanc Andorra": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Real Madrid": {
    "played": 7,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-09T12:40:46+00:00"
+ "updated": "2026-12-10T04:04:38+00:00"
 }

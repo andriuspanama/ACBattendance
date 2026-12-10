@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-10T01:01:23+00:00",
+ "updated": "2026-12-10T04:04:26+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -334,8 +334,8 @@
    "capacity": 5001,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Morabanc Andorra"
   },
   "BC Astana": {
@@ -790,8 +790,8 @@
    "capacity": 1700,
    "league": "LEBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "BK Ogre"
   },
   "BK Olomoucko": {
@@ -1120,8 +1120,8 @@
    "capacity": 1500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Bisons Loimaa"
   },
   "Bnei Herzliya": {
@@ -1570,8 +1570,8 @@
    "capacity": 12760,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Asisa Joventut"
   },
   "Club Ourense Baloncesto": {
@@ -2041,8 +2041,8 @@
    "capacity": 1200,
    "league": "Basketligaen",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Gladsaxe Basketball Klub"
   },
   "Gornik Walbrzych": {
@@ -2224,8 +2224,8 @@
    "capacity": 1600,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Helsinki Seagulls"
   },
   "Hermine Nantes Basket": {
@@ -3184,8 +3184,8 @@
    "capacity": 3500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Kauhajoki"
   },
   "Karsiyaka Basket": {
@@ -4846,8 +4846,8 @@
    "capacity": 3600,
    "league": "Basketligaen",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Svendborg Rabbits"
   },
   "Swans Gmunden": {
@@ -4912,8 +4912,8 @@
    "capacity": 1400,
    "league": "Korisliiga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Tampereen Pyrintö"
   },
   "Tapiolan Honka": {

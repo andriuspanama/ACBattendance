@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-10T04:04:26+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -90,15 +90,15 @@
   },
   {
    "club": "Gladsaxe Basketball Klub",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.2494,
+   "filling_rate": 0.234,
    "arenas": [
     {
      "arena": "Gladsaxe Sportscenter",
-     "games": 4,
+     "games": 5,
      "capacity": 1200
     }
    ]
@@ -150,15 +150,15 @@
   },
   {
    "club": "Svendborg Rabbits",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 3600,
    "weighted_capacity": 3600,
-   "filling_rate": 0.3889,
+   "filling_rate": 0.3218,
    "arenas": [
     {
      "arena": "Arena Svendborg",
-     "games": 2,
+     "games": 3,
      "capacity": 3600
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-03",
+ "last_attendance_game": "2026-12-09",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -462,6 +462,14 @@
   "fxfvaszseh": {
    "arena": "Vejlby-Risskov Hallen",
    "capacity": 1800
+  },
+  "oda8fg47ul": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
+  },
+  "su2xep0cj5": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
   }
  }
 }

@@ -1,34 +1,34 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-08T19:28:36+00:00",
+ "updated": "2026-12-10T04:04:26+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.4171,
+   "filling_rate": 0.4169,
    "arenas": [
     {
      "arena": "Loimaan Liikuntahalli",
-     "games": 6,
+     "games": 7,
      "capacity": 1500
     }
    ]
   },
   {
    "club": "Helsinki Seagulls",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1600,
    "weighted_capacity": 1600,
-   "filling_rate": 0.5568,
+   "filling_rate": 0.5554,
    "arenas": [
     {
      "arena": "Töölön Kisahalli",
-     "games": 6,
+     "games": 7,
      "capacity": 1600
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Kauhajoki",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.427,
+   "filling_rate": 0.4358,
    "arenas": [
     {
      "arena": "IKH Areena",
-     "games": 6,
+     "games": 7,
      "capacity": 3500
     }
    ]
@@ -160,15 +160,15 @@
   },
   {
    "club": "Tampereen Pyrintö",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.5038,
+   "filling_rate": 0.4951,
    "arenas": [
     {
      "arena": "Pyynikin palloiluhalli",
-     "games": 6,
+     "games": 7,
      "capacity": 1400
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-08",
+ "last_attendance_game": "2026-12-09",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -511,6 +511,22 @@
   "bbeb3a57-a1e7-11f1-9068-e57e426eb1e8": {
    "arena": "Tapiolan Liikuntahalli",
    "capacity": 1570
+  },
+  "be2b35d5-a1e7-11f1-9679-33b246c67a28": {
+   "arena": "IKH Areena",
+   "capacity": 3500
+  },
+  "bf4bd52d-a1e7-11f1-a96e-314460c0df50": {
+   "arena": "Loimaan Liikuntahalli",
+   "capacity": 1500
+  },
+  "c04ace3c-a1e7-11f1-9aff-e3242d1705fa": {
+   "arena": "Pyynikin palloiluhalli",
+   "capacity": 1400
+  },
+  "c15e34c3-a1e7-11f1-a614-3bcb5498c0ff": {
+   "arena": "Töölön Kisahalli",
+   "capacity": 1600
   }
  }
 }

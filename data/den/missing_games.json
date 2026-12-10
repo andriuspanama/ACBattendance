@@ -1,8 +1,8 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "played": 69,
- "with_attendance": 48,
+ "played": 71,
+ "with_attendance": 50,
  "missing": 21,
  "clubs": {
   "BC Copenhagen": {
@@ -26,8 +26,8 @@
    "with_attendance": 5
   },
   "Gladsaxe Basketball Klub": {
-   "played": 7,
-   "with_attendance": 4
+   "played": 8,
+   "with_attendance": 5
   },
   "Holbæk-Stenhus": {
    "played": 5,
@@ -42,8 +42,8 @@
    "with_attendance": 1
   },
   "Svendborg Rabbits": {
-   "played": 5,
-   "with_attendance": 2
+   "played": 6,
+   "with_attendance": 3
   },
   "Team FOG Næstved": {
    "played": 6,
@@ -203,5 +203,5 @@
    "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868239/data.json"
   }
  ],
- "updated": "2026-12-07T00:40:54+00:00"
+ "updated": "2026-12-10T04:04:38+00:00"
 }
