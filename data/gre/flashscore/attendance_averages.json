@@ -1,9 +1,9 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-09T11:59:21+00:00",
+  "updated": "2026-12-10T03:37:41+00:00",
   "games": {
-    "checked": 78,
+    "checked": 63,
     "with_attendance": 19
   },
   "clubs": [
@@ -110,46 +110,6 @@
     {
       "league": "GBL",
       "season": "2026-27",
-      "club": "Dubai",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Fenerbahce",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Golden State Warriors",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Hapoel Tel Aviv",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
       "club": "Kolossos Rhodes",
       "home_games_counted": 0,
       "average": null,
@@ -160,27 +120,7 @@
     {
       "league": "GBL",
       "season": "2026-27",
-      "club": "Los Angeles Lakers",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
       "club": "Maroussi",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Olimpia Milano",
       "home_games_counted": 0,
       "average": null,
       "total": 0,
@@ -210,57 +150,7 @@
     {
       "league": "GBL",
       "season": "2026-27",
-      "club": "Paris",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Partizan Mozzart Bet",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
       "club": "Peristeri",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Valencia",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Virtus Bologna",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Zalgiris Kaunas",
       "home_games_counted": 0,
       "average": null,
       "total": 0,
