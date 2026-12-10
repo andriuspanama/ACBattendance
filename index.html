@@ -330,6 +330,12 @@
         <span>Bonus deild</span>
         <small>Islandija</small>
       </button>
+      <button class="tab" data-league="aut" type="button">
+        <img class="league-logo" src="https://upload.wikimedia.org/wikipedia/en/6/6e/Austrian_Basketball_Superliga_logo.png" alt="Superliga"
+             onerror="this.style.visibility='hidden'" />
+        <span>Superliga</span>
+        <small>Austrija</small>
+      </button>
     </div>
 
     <div class="meta" id="meta"></div>
@@ -523,6 +529,11 @@
         league: "Bonus deild",
         averages: ["./data/isl/attendance_averages.json"],
         matches: ["./data/isl/matches.csv"]
+      },
+      aut: {
+        league: "Superliga",
+        averages: ["./data/aut/attendance_averages.json"],
+        matches: ["./data/aut/matches.csv"]
       }
     };
 

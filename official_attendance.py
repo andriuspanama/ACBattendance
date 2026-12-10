@@ -16,6 +16,7 @@ Lygos:
   slo   Liga OTP banka (Slovėnija)  api.kzs.si (lankomumas ir arena)
   nor   BLNO (Norvegija)            NIF terminlister (basket.no) – spectators, salė
   isl   Bónus deild (Islandija)     kki.is rungtynių puslapiai (Playwright) – Áhorfendur, Leikvöllur
+  aut   Superliga (Austrija)        basketballaustria.at (Sportradar, embed 260) – attendance, venue
 
 Kiekvienai lygai rašomi tie patys failai ir tas pats formatas kaip LKL/BBL:
   data/<aplankas>/matches.csv               (+ papildomas stulpelis „arena“ gale)
@@ -447,6 +448,45 @@ def run_fin(args) -> int:
         if not ctx.wants(mid):
             continue
         link = "https://basket.fi/live/?~w=f~" + sr_state({"s": sid, "l": "en-EN", "f": mid, "z": "statistics"})
+        ctx.put(mid, d, home["name"], away["name"], f.get("attendance"), link, f.get("venue") or "")
+    return ctx.finish()
+
+
+# --------------------------------------------------------------------------- Austrija (win2day Superliga, Sportradar)
+# Tas pats Sportradar srautas kaip Suomijoje (basketballaustria.at puslapio „Spielplan → Ergebnisse“ valdiklis, embed 260).
+# Imamas tik reguliarusis sezonas (fixtureType REGULAR, „Spieltag“); atkrintamosios (Playoff, Viertel-/Halbfinale, Finale) praleidžiamos.
+AUT_API = "https://embed-api.eui.connect.sportradar.com/v1/embed/260"
+AUT_NOT_REGULAR = re.compile(r"play.?off|viertel|halb|finale|final|qualifikation|platzierung|relegation", re.I)
+
+
+def run_aut(args) -> int:
+    ctx = Ctx("Superliga", args.data_dir or "data/aut", args.season)
+    sess = make_session("https://www.basketballaustria.at/")
+    sess.headers["Origin"] = "https://www.basketballaustria.at"
+    sid = args.season_id or get(sess, f"{AUT_API}/fixtures", expect_json=True).json()["data"]["seasonId"]
+    st = sr_state({"s": sid, "l": "de-DE", "z": "RESULTS"})
+    fx = get(sess, f"{AUT_API}/fixtures?state={st}", expect_json=True).json()["data"]["fixtures"] or []
+    pools = sorted({f.get("pool") or "" for f in fx})
+    print(f"Superliga: sezonas {sid}, rezultatų {len(fx)}, etapai: {pools}")
+    ctx.listed = len(fx)
+    for f in fx:
+        # fixtureType: REGULAR = reguliarusis sezonas (pool lauke etapas dažnai tuščias)
+        if (f.get("fixtureType") or "REGULAR").upper() != "REGULAR" or AUT_NOT_REGULAR.search(
+                f"{f.get('pool') or ''} {f.get('round') or ''}"):
+            continue
+        comp = f.get("competitors") or []
+        if len(comp) < 2 or any(c.get("score") is None for c in comp):
+            continue
+        home = next((c for c in comp if c.get("isHome")), comp[0])
+        away = next((c for c in comp if c is not home), comp[1])
+        d = date_from_iso(f.get("startTimeLocal") or f.get("startTimeUTC") or "")
+        if d and d < ctx.start:
+            continue
+        mid = f["fixtureId"]
+        if not ctx.wants(mid):
+            continue
+        link = "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~" + sr_state(
+            {"s": sid, "l": "de-DE", "f": mid, "z": "statistics"})
         ctx.put(mid, d, home["name"], away["name"], f.get("attendance"), link, f.get("venue") or "")
     return ctx.finish()
 
@@ -1787,12 +1827,12 @@ DIRS = {"aus": "data/nbl", "fin": "data/fin", "lvee": "data/lvee", "bbl": "data/
         "aba": "data/aba", "ita": "data/ita", "pol": "data/pol", "gre": "data/gre", "isr": "data/isr",
         "cze": "data/cze", "por": "data/por", "swe": "data/swe", "den": "data/den", "rou": "data/rou",
         "hrv": "data/hrv", "svk": "data/svk", "kls": "data/kls", "jpn": "data/jpn",
-        "vtb": "data/vtb", "slo": "data/slo", "nor": "data/nor", "isl": "data/isl"}
+        "vtb": "data/vtb", "slo": "data/slo", "nor": "data/nor", "isl": "data/isl", "aut": "data/aut"}
 NAMES = {"aus": "NBL", "fin": "Korisliiga", "lvee": "LEBL", "bbl": "BBL",
          "aba": "ABA", "ita": "LBA", "pol": "PLK", "gre": "GBL", "isr": "Winner League",
          "cze": "Czech NBL", "por": "LPB", "swe": "Basketligan", "den": "Basketligaen", "rou": "LNBM",
          "hrv": "Premijer liga", "svk": "SBL", "kls": "KLS", "jpn": "B.Premier",
-         "vtb": "VTB", "slo": "Liga OTP banka", "nor": "BLNO", "isl": "Bonus deild"}
+         "vtb": "VTB", "slo": "Liga OTP banka", "nor": "BLNO", "isl": "Bonus deild", "aut": "Superliga"}
 SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": "estlatbl.com + FIBA LiveStats",
            "BBL": "easycredit-bbl.de", "ABA": "aba-liga.com", "LBA": "legabasket.it",
            "PLK": "plk.pl + Flashscore", "GBL": "esake.gr + Flashscore", "Winner League": "basket.co.il",
@@ -1800,20 +1840,20 @@ SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": 
            "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "romania.basketball",
            "Premijer liga": "hks-cbf.hr + FIBA LiveStats", "SBL": "sbl.slovakbasket.sk + FIBA LiveStats",
            "KLS": "kls.rs (kss-live.com) + Flashscore", "B.Premier": "bleague.jp",
-           "VTB": "vtb-league.com", "Liga OTP banka": "kzs.si", "BLNO": "basket.no (NIF)", "Bonus deild": "kki.is"}
+           "VTB": "vtb-league.com", "Liga OTP banka": "kzs.si", "BLNO": "basket.no (NIF)", "Bonus deild": "kki.is", "Superliga": "basketballaustria.at (Sportradar)"}
 
 LEAGUES = {
     "aus": run_aus, "fin": run_fin, "lvee": run_lvee, "bbl": run_bbl,
     "aba": run_aba, "ita": run_ita, "pol": run_pol, "gre": run_gre, "isr": run_isr,
     "cze": run_cze, "por": run_por, "swe": run_swe, "den": run_den, "rou": run_rou,
     "hrv": run_hrv, "svk": run_svk, "kls": run_kls, "jpn": run_jpn,
-    "vtb": run_vtb, "slo": run_slo, "nor": run_nor, "isl": run_isl,
+    "vtb": run_vtb, "slo": run_slo, "nor": run_nor, "isl": run_isl, "aut": run_aut,
 }
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn, vtb, slo, nor, isl arba all")
+    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn, vtb, slo, nor, isl, aut arba all")
     ap.add_argument("--season", default="2026-27")
     ap.add_argument("--data-dir", default=None, help="pakeisti numatytąjį aplanką")
     ap.add_argument("--season-id", default=None, help="lygos sezono ID (jei automatiškai nerandamas)")
