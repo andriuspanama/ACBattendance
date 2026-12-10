@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-10T03:47:42+00:00",
+  "updated": "2026-12-10T23:38:29+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -122,26 +122,6 @@
     {
       "league": "Czech NBL",
       "season": "2026-27",
-      "club": "SK Slavia Praha ERA NBK",
-      "home_games_counted": 7,
-      "average": 591,
-      "total": 4139,
-      "max": 734,
-      "min": 187,
-      "arenas": [
-        {
-          "arena": "SH Královka",
-          "games": 6
-        },
-        {
-          "arena": "Sportovní centrum ČUS Nymburk",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "Czech NBL",
-      "season": "2026-27",
       "club": "PUMPA Basket Brno",
       "home_games_counted": 8,
       "average": 581,
@@ -152,6 +132,26 @@
         {
           "arena": "STAREZ ARÉNA VODOVA hala 1",
           "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Czech NBL",
+      "season": "2026-27",
+      "club": "SK Slavia Praha ERA NBK",
+      "home_games_counted": 8,
+      "average": 546,
+      "total": 4369,
+      "max": 734,
+      "min": 187,
+      "arenas": [
+        {
+          "arena": "SH Královka",
+          "games": 7
+        },
+        {
+          "arena": "Sportovní centrum ČUS Nymburk",
+          "games": 1
         }
       ]
     },
