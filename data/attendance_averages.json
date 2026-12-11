@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-10T22:45:48+00:00",
+  "updated": "2026-12-11T15:08:50+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -97,11 +97,11 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Ucam Murcia",
-      "home_games_counted": 5,
-      "average": 6402,
-      "total": 32009,
+      "home_games_counted": 6,
+      "average": 6305,
+      "total": 37828,
       "max": 7211,
-      "min": 5924
+      "min": 5819
     },
     {
       "league": "ACB",
@@ -127,9 +127,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Rio Breogan",
-      "home_games_counted": 4,
+      "home_games_counted": 5,
       "average": 5288,
-      "total": 21153,
+      "total": 26438,
       "max": 5305,
       "min": 5265
     },
