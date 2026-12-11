@@ -3,8 +3,10 @@
  "source": "Google Sheets + FIBA LiveStats",
  "ok": true,
  "error": "",
- "notes": [],
- "last_ok": "2026-12-10T14:24:46+00:00",
+ "notes": [
+  "1 rungtynės be lankomumo FIBA LiveStats – įrašykite ranka lape"
+ ],
+ "last_ok": "2026-12-11T09:12:16+00:00",
  "last_new_attendance": "2026-12-08T01:55:51+00:00",
- "run_at": "2026-12-10T14:24:46+00:00"
+ "run_at": "2026-12-11T09:12:16+00:00"
 }
