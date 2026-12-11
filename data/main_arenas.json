@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-11T16:19:37+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -178,8 +178,8 @@
    "capacity": 7548,
    "league": "B.Premier",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Altiri Chiba"
   },
   "Alvark Tokyo": {
@@ -1546,8 +1546,8 @@
    "capacity": 5310,
    "league": "ACB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Rio Breogan"
   },
   "Club Baloncesto Estudiantes": {
@@ -3433,8 +3433,8 @@
    "capacity": 4300,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Kyoto Hannaryz"
   },
   "LANDAU Lions": {
@@ -3496,8 +3496,8 @@
    "capacity": 1991,
    "league": "PLK",
    "source": "games",
-   "games": 3,
-   "of_games": 4,
+   "games": 4,
+   "of_games": 5,
    "league_name": "Legia Warszawa"
   },
   "Levanga Hokkaido": {
@@ -3907,8 +3907,8 @@
    "capacity": 9740,
    "league": "NBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "NZ Breakers"
   },
   "Nidaros Jets": {
@@ -4573,8 +4573,8 @@
    "capacity": 4830,
    "league": "B.Premier",
    "source": "games",
-   "games": 1,
-   "of_games": 1,
+   "games": 2,
+   "of_games": 2,
    "league_name": "San-En Neophoenix"
   },
   "Saski Baskonia": {
@@ -4657,8 +4657,8 @@
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Shimane Susanoo Magic"
   },
   "Shinshu Brave Warriors": {
@@ -4669,8 +4669,8 @@
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Shinshu Brave Warriors"
   },
   "Sindri": {
@@ -5164,8 +5164,8 @@
    "capacity": 7454,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Ucam Murcia"
   },
   "UD Oliveirense": {

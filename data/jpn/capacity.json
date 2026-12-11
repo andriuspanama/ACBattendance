@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-11T16:19:37+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Altiri Chiba",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 7548,
    "weighted_capacity": 7548,
-   "filling_rate": 0.5866,
+   "filling_rate": 0.5806,
    "arenas": [
     {
      "arena": "Chibagin Arena",
-     "games": 8,
+     "games": 9,
      "capacity": 7548
     }
    ]
@@ -155,15 +155,15 @@
   },
   {
    "club": "Kyoto Hannaryz",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 4300,
    "weighted_capacity": 4300,
-   "filling_rate": 0.9422,
+   "filling_rate": 0.9377,
    "arenas": [
     {
      "arena": "Nissin Electric Arena Kyoto",
-     "games": 12,
+     "games": 13,
      "capacity": 4300
     }
    ]
@@ -265,15 +265,15 @@
   },
   {
    "club": "San-En Neophoenix",
-   "home_games_counted": 1,
-   "games_with_capacity": 1,
+   "home_games_counted": 2,
+   "games_with_capacity": 2,
    "capacity": 4830,
    "weighted_capacity": 4830,
-   "filling_rate": 1.0,
+   "filling_rate": 0.9379,
    "arenas": [
     {
      "arena": "Toyohashi City Gymnasium",
-     "games": 1,
+     "games": 2,
      "capacity": 4830
     }
    ]
@@ -330,30 +330,30 @@
   },
   {
    "club": "Shimane Susanoo Magic",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 5000,
    "weighted_capacity": 5001,
-   "filling_rate": 0.9159,
+   "filling_rate": 0.9066,
    "arenas": [
     {
      "arena": "Bandai Namco Arena Matsue",
-     "games": 10,
+     "games": 11,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Shinshu Brave Warriors",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.7344,
+   "filling_rate": 0.7247,
    "arenas": [
     {
      "arena": "White Ring",
-     "games": 10,
+     "games": 11,
      "capacity": 5000
     }
    ]
@@ -425,7 +425,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-07",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1438,6 +1438,26 @@
   "506632": {
    "arena": "Hiroshima Green Arena",
    "capacity": 10000
+  },
+  "506633": {
+   "arena": "Chibagin Arena",
+   "capacity": 7548
+  },
+  "506634": {
+   "arena": "White Ring",
+   "capacity": 5000
+  },
+  "506635": {
+   "arena": "Toyohashi City Gymnasium",
+   "capacity": 4830
+  },
+  "506636": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": 4300
+  },
+  "506637": {
+   "arena": "Bandai Namco Arena Matsue",
+   "capacity": 5000
   }
  }
 }

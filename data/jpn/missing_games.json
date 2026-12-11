@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 253,
- "with_attendance": 253,
+ "played": 258,
+ "with_attendance": 258,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -10,8 +10,8 @@
    "with_attendance": 9
   },
   "Altiri Chiba": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "Alvark Tokyo": {
    "played": 13,
@@ -42,8 +42,8 @@
    "with_attendance": 11
   },
   "Kyoto Hannaryz": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Levanga Hokkaido": {
    "played": 10,
@@ -70,8 +70,8 @@
    "with_attendance": 11
   },
   "San-En Neophoenix": {
-   "played": 1,
-   "with_attendance": 1
+   "played": 2,
+   "with_attendance": 2
   },
   "Seahorses Mikawa": {
    "played": 7,
@@ -86,12 +86,12 @@
    "with_attendance": 9
   },
   "Shimane Susanoo Magic": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Shinshu Brave Warriors": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Tokyo Sunrockers": {
    "played": 11,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-08T02:56:18+00:00"
+ "updated": "2026-12-11T16:19:45+00:00"
 }

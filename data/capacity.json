@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-10T04:04:26+00:00",
+ "updated": "2026-12-11T16:19:37+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -200,15 +200,15 @@
   },
   {
    "club": "Rio Breogan",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5310,
    "weighted_capacity": 5310,
-   "filling_rate": 0.9959,
+   "filling_rate": 0.9958,
    "arenas": [
     {
      "arena": "Pazo Provincial dos Deportes de Lugo",
-     "games": 4,
+     "games": 5,
      "capacity": 5310
     }
    ]
@@ -230,15 +230,15 @@
   },
   {
    "club": "Ucam Murcia",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 7454,
    "weighted_capacity": 7454,
-   "filling_rate": 0.8588,
+   "filling_rate": 0.8458,
    "arenas": [
     {
      "arena": "Palacio de Deportes de Murcia",
-     "games": 5,
+     "games": 6,
      "capacity": 7454
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-10",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",
@@ -736,6 +736,14 @@
   "105489": {
    "arena": "Bilbao Arena",
    "capacity": 10014
+  },
+  "105490": {
+   "arena": "Fernando Buesa Arena",
+   "capacity": 15504
+  },
+  "105491": {
+   "arena": "Pabellón Príncipe Felipe",
+   "capacity": 10744
   }
  }
 }
