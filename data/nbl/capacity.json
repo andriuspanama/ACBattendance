@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-09T12:40:39+00:00",
+ "updated": "2026-12-11T00:00:01+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -60,15 +60,15 @@
   },
   {
    "club": "Illawarra Hawks",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.656,
+   "filling_rate": 0.6425,
    "arenas": [
     {
      "arena": "WIN Entertainment Centre",
-     "games": 7,
+     "games": 8,
      "capacity": 6000
     }
    ]
@@ -180,7 +180,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-09",
+ "last_attendance_game": "2026-12-10",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -517,6 +517,10 @@
   "3747bba2-58ad-11f1-b586-c9fe4bf38829": {
    "arena": "Cairns Convention Centre",
    "capacity": 5300
+  },
+  "37754382-58ad-11f1-a2bf-754528413e51": {
+   "arena": "WIN Entertainment Centre",
+   "capacity": 6000
   }
  }
 }

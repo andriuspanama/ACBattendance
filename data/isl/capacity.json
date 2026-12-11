@@ -1,7 +1,7 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-09T23:23:19+00:00",
+ "updated": "2026-12-11T00:00:01+00:00",
  "clubs": [
   {
    "club": "Grindavík",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Höttur",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 578,
    "weighted_capacity": 578,
-   "filling_rate": 0.8968,
+   "filling_rate": 0.917,
    "arenas": [
     {
      "arena": "Varðarhöllin",
-     "games": 3,
+     "games": 4,
      "capacity": 578
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "Keflavík",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.2975,
+   "filling_rate": 0.2856,
    "arenas": [
     {
      "arena": "Blue-höllin",
-     "games": 3,
+     "games": 4,
      "capacity": 1200
     }
    ]
@@ -140,15 +140,15 @@
   },
   {
    "club": "Álftanes",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1341,
    "weighted_capacity": 1341,
-   "filling_rate": 0.3704,
+   "filling_rate": 0.3548,
    "arenas": [
     {
      "arena": "Kaldalónshöllin",
-     "games": 4,
+     "games": 5,
      "capacity": 1341
     }
    ]
@@ -170,22 +170,22 @@
   },
   {
    "club": "ÍR",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 900,
    "weighted_capacity": 900,
-   "filling_rate": 0.2322,
+   "filling_rate": 0.2011,
    "arenas": [
     {
      "arena": "Hertz-Hellirinn",
-     "games": 3,
+     "games": 4,
      "capacity": 900
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-04",
+ "last_attendance_game": "2026-12-10",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -378,6 +378,22 @@
   "6153501": {
    "arena": "N1-höllin á Hlíðarenda",
    "capacity": 1983
+  },
+  "6153506": {
+   "arena": "Kaldalónshöllin",
+   "capacity": 1341
+  },
+  "6153507": {
+   "arena": "Varðarhöllin",
+   "capacity": 578
+  },
+  "6153508": {
+   "arena": "Hertz-Hellirinn",
+   "capacity": 900
+  },
+  "6153509": {
+   "arena": "Blue-höllin",
+   "capacity": 1200
   }
  }
 }

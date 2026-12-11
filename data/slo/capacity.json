@@ -1,7 +1,7 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "updated": "2026-12-09T23:23:19+00:00",
+ "updated": "2026-12-11T00:00:01+00:00",
  "clubs": [
   {
    "club": "ECE Triglav Kranj",
@@ -100,15 +100,15 @@
   },
   {
    "club": "Perspektiva Ilirija",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 4500,
    "weighted_capacity": 4500,
-   "filling_rate": 0.0216,
+   "filling_rate": 0.0195,
    "arenas": [
     {
      "arena": "Mala dvorana Tivoli",
-     "games": 4,
+     "games": 5,
      "capacity": 4500
     }
    ]
@@ -160,7 +160,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-09",
+ "last_attendance_game": "2026-12-10",
  "games": {
   "109818": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -365,6 +365,10 @@
   "109868": {
    "arena": "Športna dvorana Šenčur",
    "capacity": 800
+  },
+  "109871": {
+   "arena": "Mala dvorana Tivoli",
+   "capacity": 4500
   }
  }
 }

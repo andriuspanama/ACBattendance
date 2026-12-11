@@ -1,8 +1,8 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "played": 51,
- "with_attendance": 51,
+ "played": 52,
+ "with_attendance": 52,
  "missing": 0,
  "clubs": {
   "ECE Triglav Kranj": {
@@ -30,8 +30,8 @@
    "with_attendance": 5
   },
   "Perspektiva Ilirija": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Rogaška": {
    "played": 5,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-09T23:23:27+00:00"
+ "updated": "2026-12-11T00:00:09+00:00"
 }

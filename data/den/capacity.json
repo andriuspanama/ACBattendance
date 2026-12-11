@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-10T04:04:26+00:00",
+ "updated": "2026-12-11T00:00:01+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -470,6 +470,10 @@
   "su2xep0cj5": {
    "arena": "Gladsaxe Sportscenter",
    "capacity": 1200
+  },
+  "vdbiwbduje": {
+   "arena": "Arena Næstved",
+   "capacity": 2576
   }
  }
 }

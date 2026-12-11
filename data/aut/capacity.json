@@ -1,7 +1,7 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "updated": "2026-12-10T16:17:11+00:00",
+ "updated": "2026-12-11T00:00:01+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -432,6 +432,10 @@
   "9e0d095e-78c4-11f1-ab5c-0d8355b9457f": {
    "arena": "Freizeitzentrum Happyland Klosterneuburg",
    "capacity": 1000
+  },
+  "4990bff8-78c4-11f1-a88e-4b381c317ccc": {
+   "arena": "BC Vienna Arena",
+   "capacity": 1530
   }
  }
 }

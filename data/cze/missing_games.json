@@ -1,8 +1,8 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "played": 91,
- "with_attendance": 91,
+ "played": 92,
+ "with_attendance": 92,
  "missing": 0,
  "clubs": {
   "BK ARMEX ENERGY Děčín": {
@@ -38,8 +38,8 @@
    "with_attendance": 8
   },
   "SK Slavia Praha ERA NBK": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "SLUNETA Ústí nad Labem": {
    "played": 8,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-08T02:56:18+00:00"
+ "updated": "2026-12-11T00:00:09+00:00"
 }

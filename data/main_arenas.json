@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-10T16:17:11+00:00",
+ "updated": "2026-12-11T00:00:01+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -148,8 +148,8 @@
    "capacity": 1341,
    "league": "Bonus deild",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Álftanes"
   },
   "Alliance Sport Alsace ASA": {
@@ -2314,8 +2314,8 @@
    "capacity": 578,
    "league": "Bonus deild",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "Höttur"
   },
   "Hyeres - Toulon Var Basket HTV": {
@@ -2335,8 +2335,8 @@
    "capacity": 900,
    "league": "Other",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "ÍR"
   },
   "Ibaraki Robots": {
@@ -2359,8 +2359,8 @@
    "capacity": 6000,
    "league": "NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Illawarra Hawks"
   },
   "Iraklis B.C.": {
@@ -3247,8 +3247,8 @@
    "capacity": 1200,
    "league": "Other",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "Keflavík"
   },
   "Keila Basket": {
@@ -4705,8 +4705,8 @@
    "capacity": 2500,
    "league": "Czech NBL",
    "source": "games",
-   "games": 6,
-   "of_games": 7,
+   "games": 7,
+   "of_games": 8,
    "league_name": "SK Slavia Praha ERA NBK"
   },
   "Sloga Uppsala": {
@@ -4987,8 +4987,8 @@
    "capacity": 2576,
    "league": "Basketligaen",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Team FOG Næstved"
   },
   "Telekom Baskets Bonn": {

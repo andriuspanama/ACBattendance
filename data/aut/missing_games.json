@@ -1,12 +1,12 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "played": 64,
+ "played": 65,
  "with_attendance": 62,
- "missing": 2,
+ "missing": 3,
  "clubs": {
   "BC Vienna": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "BK Karbon-X Dukes": {
@@ -64,7 +64,14 @@
    "home": "SKN St. Pölten Basketball",
    "away": "Eagles Raiffeisen UBSC Graz",
    "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwli7sOgzAMAH8Fea4lp0AencuHxHYsIbElE4h_L1bHO91d0OEzga3FlKlhypwwBAtYS3kjqZrUeW2cCV4THB5rw-_mZE45Sp6F9Vll-a8skZBLpEeFpFE8Pj3uo469j1063D-e-CBx"
+  },
+  {
+   "id": "4990bff8-78c4-11f1-a88e-4b381c317ccc",
+   "date": "2026-12-10",
+   "home": "BC Vienna",
+   "away": "Pirlo Kufstein Towers",
+   "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwtyzEKwzAMQNGrBM0VWLWDpc7tQSzZgkA2e0rp3VtBxw_vv2HCYwPfxbumgZW1IpETNpE7pt7dWt6HcoLbBmfgPvD5ivKoIpLUnX-rlf_KPLBoZrJM1cwCX4HnauuY67AJny-aaSB0"
   }
  ],
- "updated": "2026-12-10T16:17:24+00:00"
+ "updated": "2026-12-11T00:00:09+00:00"
 }

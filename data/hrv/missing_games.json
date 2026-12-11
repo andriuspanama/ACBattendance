@@ -1,8 +1,8 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "played": 60,
- "with_attendance": 60,
+ "played": 61,
+ "with_attendance": 61,
  "missing": 0,
  "clubs": {
   "KK Alkar": {
@@ -10,8 +10,8 @@
    "with_attendance": 5
   },
   "KK Cibona": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "KK DepoLink Škrljevo": {
    "played": 4,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-07T01:02:37+00:00"
+ "updated": "2026-12-11T00:00:09+00:00"
 }
