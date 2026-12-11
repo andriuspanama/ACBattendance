@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-10T23:06:41+00:00",
+  "updated": "2026-12-11T15:23:35+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -95,15 +95,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "NZ Breakers",
-      "home_games_counted": 6,
-      "average": 4313,
-      "total": 25879,
+      "home_games_counted": 7,
+      "average": 4293,
+      "total": 30050,
       "max": 5187,
       "min": 3723,
       "arenas": [
         {
           "arena": "Spark Arena",
-          "games": 6
+          "games": 7
         }
       ]
     },
