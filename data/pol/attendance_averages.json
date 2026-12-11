@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-10T23:37:39+00:00",
+  "updated": "2026-12-11T15:54:31+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -86,26 +86,6 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Legia Warszawa",
-      "home_games_counted": 4,
-      "average": 2433,
-      "total": 9733,
-      "max": 4112,
-      "min": 1730,
-      "arenas": [
-        {
-          "arena": "OSiR Warszawa Bemowo",
-          "games": 3
-        },
-        {
-          "arena": "Torwar",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "MKS Dąbrowa Górnicza",
       "home_games_counted": 5,
       "average": 2218,
@@ -116,6 +96,26 @@
         {
           "arena": "HWS Centrum im.Z.Cybulskiego",
           "games": 5
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Legia Warszawa",
+      "home_games_counted": 5,
+      "average": 2212,
+      "total": 11061,
+      "max": 4112,
+      "min": 1328,
+      "arenas": [
+        {
+          "arena": "OSiR Warszawa Bemowo",
+          "games": 4
+        },
+        {
+          "arena": "Torwar",
+          "games": 1
         }
       ]
     },
