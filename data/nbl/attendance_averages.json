@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-11T15:23:35+00:00",
+  "updated": "2026-12-12T09:45:09+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -135,15 +135,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Cairns Taipans",
-      "home_games_counted": 9,
-      "average": 4176,
-      "total": 37583,
+      "home_games_counted": 10,
+      "average": 4187,
+      "total": 41872,
       "max": 4636,
       "min": 3727,
       "arenas": [
         {
           "arena": "Cairns Convention Centre",
-          "games": 9
+          "games": 10
         }
       ]
     },
