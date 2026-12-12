@@ -1,24 +1,8 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-11T15:58:02+00:00",
+  "updated": "2026-12-12T10:01:40+00:00",
   "clubs": [
-    {
-      "league": "Premijer liga",
-      "season": "2026-27",
-      "club": "KK Split",
-      "home_games_counted": 4,
-      "average": 850,
-      "total": 3400,
-      "max": 1500,
-      "min": 400,
-      "arenas": [
-        {
-          "arena": "Mala dvorana KK Split",
-          "games": 4
-        }
-      ]
-    },
     {
       "league": "Premijer liga",
       "season": "2026-27",
@@ -32,6 +16,22 @@
         {
           "arena": "Dvorana Krešimir Ćosić",
           "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Split",
+      "home_games_counted": 5,
+      "average": 780,
+      "total": 3900,
+      "max": 1500,
+      "min": 400,
+      "arenas": [
+        {
+          "arena": "Mala dvorana KK Split",
+          "games": 5
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK Samobor",
-      "home_games_counted": 5,
-      "average": 210,
-      "total": 1050,
+      "home_games_counted": 6,
+      "average": 208,
+      "total": 1250,
       "max": 250,
       "min": 150,
       "arenas": [
         {
           "arena": "Sportska dvorana Samobor",
-          "games": 5
+          "games": 6
         }
       ]
     },
