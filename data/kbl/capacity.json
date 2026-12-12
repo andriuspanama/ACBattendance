@@ -1,0 +1,541 @@
+{
+ "league": "KBL",
+ "season": "2026-27",
+ "updated": "2026-12-12T12:16:00+00:00",
+ "clubs": [
+  {
+   "club": "Anyang Jung Kwan Jang Red Boosters",
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
+   "capacity": 6690,
+   "weighted_capacity": 6690,
+   "filling_rate": 0.495,
+   "arenas": [
+    {
+     "arena": "Anyang Jung Kwan Jang Arena",
+     "games": 11,
+     "capacity": 6690
+    }
+   ]
+  },
+  {
+   "club": "Busan KCC Egis",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 14099,
+   "weighted_capacity": 14099,
+   "filling_rate": 0.2652,
+   "arenas": [
+    {
+     "arena": "Sajik Arena",
+     "games": 9,
+     "capacity": 14099
+    }
+   ]
+  },
+  {
+   "club": "Changwon LG Sakers",
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
+   "capacity": 6000,
+   "weighted_capacity": 6000,
+   "filling_rate": 0.581,
+   "arenas": [
+    {
+     "arena": "Changwon Gymnasium",
+     "games": 10,
+     "capacity": 6000
+    }
+   ]
+  },
+  {
+   "club": "Daegu KOGAS Pegasus",
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
+   "capacity": 3867,
+   "weighted_capacity": 3867,
+   "filling_rate": 0.6687,
+   "arenas": [
+    {
+     "arena": "Daegu Gymnasium",
+     "games": 10,
+     "capacity": 3867
+    }
+   ]
+  },
+  {
+   "club": "Goyang Sono Skygunners",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 6216,
+   "weighted_capacity": 6225,
+   "filling_rate": 0.6932,
+   "arenas": [
+    {
+     "arena": "Goyang Sono Arena",
+     "games": 9,
+     "capacity": 6216
+    }
+   ]
+  },
+  {
+   "club": "Seoul SK Knights",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 5400,
+   "weighted_capacity": 5400,
+   "filling_rate": 0.6744,
+   "arenas": [
+    {
+     "arena": "Jamsil Students' Gymnasium",
+     "games": 9,
+     "capacity": 5400
+    }
+   ]
+  },
+  {
+   "club": "Seoul Samsung Thunders",
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
+   "capacity": 5400,
+   "weighted_capacity": 5400,
+   "filling_rate": 0.6166,
+   "arenas": [
+    {
+     "arena": "Jamsil Students' Gymnasium",
+     "games": 10,
+     "capacity": 5400
+    }
+   ]
+  },
+  {
+   "club": "Suwon KT Sonicboom",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 3660,
+   "weighted_capacity": 3660,
+   "filling_rate": 0.644,
+   "arenas": [
+    {
+     "arena": "Suwon KT Sonicboom Arena",
+     "games": 9,
+     "capacity": 3660
+    }
+   ]
+  },
+  {
+   "club": "Ulsan Hyundai Mobis Phoebus",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 5831,
+   "weighted_capacity": 5831,
+   "filling_rate": 0.3661,
+   "arenas": [
+    {
+     "arena": "Dongchun Gymnasium",
+     "games": 9,
+     "capacity": 5831
+    }
+   ]
+  },
+  {
+   "club": "Wonju DB Promy",
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
+   "capacity": 4600,
+   "weighted_capacity": 4600,
+   "filling_rate": 0.7038,
+   "arenas": [
+    {
+     "arena": "Wonju DB Promy Arena",
+     "games": 9,
+     "capacity": 4600
+    }
+   ]
+  }
+ ],
+ "unknown_arenas": [],
+ "last_attendance_game": "2026-12-12",
+ "games": {
+  "S49G01N1": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N2": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N3": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N4": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N5": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N6": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N7": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N8": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N9": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N10": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N11": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N12": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N13": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N14": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N15": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N16": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N17": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N18": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N19": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N20": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N21": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N22": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N23": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N24": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N25": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N26": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N27": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N28": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N29": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N30": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N31": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N32": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N33": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N34": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N35": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N36": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N37": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N38": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N39": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N40": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N41": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N42": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N43": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N44": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N45": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N46": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N47": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N48": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N49": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N50": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N51": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N52": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N53": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N54": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N55": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N56": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N57": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N58": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N59": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N60": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N61": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N62": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N63": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N64": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N65": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N66": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N67": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N68": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N69": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N70": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N71": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N72": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N73": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N74": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N75": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N76": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N77": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N78": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N79": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N80": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N81": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N82": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N83": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N84": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N85": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N86": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N87": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
+  },
+  "S49G01N88": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N89": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N90": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N91": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
+  },
+  "S49G01N92": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N93": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
+  },
+  "S49G01N94": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N95": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  }
+ }
+}

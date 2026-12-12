@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-12T12:16:00+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -238,6 +238,18 @@
    "games": 6,
    "of_games": 6,
    "league_name": "Anwil Włocławek"
+  },
+  "Anyang Jung Kwan Jang Red Boosters": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "city": "Anyang",
+   "lat": 37.4050125,
+   "lon": 126.9484219,
+   "capacity": 6690,
+   "league": "KBL",
+   "source": "games",
+   "games": 11,
+   "of_games": 11,
+   "league_name": "Anyang Jung Kwan Jang Red Boosters"
   },
   "Aquila Trento": {
    "arena": "BTS Arena",
@@ -1196,6 +1208,18 @@
    "of_games": 15,
    "league_name": "Bursaspor Basketbol"
   },
+  "Busan KCC Egis": {
+   "arena": "Sajik Arena",
+   "city": "Busan",
+   "lat": 35.1922375,
+   "lon": 129.0609531,
+   "capacity": 14099,
+   "league": "KBL",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Busan KCC Egis"
+  },
   "Buyukcekmece Basketbol": {
    "arena": "Gazanfer Bilge Spor Salonu",
    "city": "İstanbul (Büyükçekmece)",
@@ -1508,6 +1532,18 @@
    "league": "Other",
    "source": "sheet"
   },
+  "Changwon LG Sakers": {
+   "arena": "Changwon Gymnasium",
+   "city": "Changwon",
+   "lat": 35.2324375,
+   "lon": 128.6664375,
+   "capacity": 6000,
+   "league": "KBL",
+   "source": "games",
+   "games": 10,
+   "of_games": 10,
+   "league_name": "Changwon LG Sakers"
+  },
   "Chiba Jets Funabashi": {
    "arena": "LaLa Arena Tokyo-Bay",
    "city": "Funabashi",
@@ -1618,6 +1654,18 @@
    "capacity": 1500,
    "league": "NB I/A",
    "source": "sheet"
+  },
+  "Daegu KOGAS Pegasus": {
+   "arena": "Daegu Gymnasium",
+   "city": "Daegu",
+   "lat": 35.8937875,
+   "lon": 128.6033906,
+   "capacity": 3867,
+   "league": "KBL",
+   "source": "games",
+   "games": 10,
+   "of_games": 10,
+   "league_name": "Daegu KOGAS Pegasus"
   },
   "Darussafaka Basketbol": {
    "arena": "Darussafaka Ayhan Sahenk Spor Salonu",
@@ -2065,6 +2113,18 @@
    "games": 3,
    "of_games": 3,
    "league_name": "Górnik Zamek Książ Wałbrzych"
+  },
+  "Goyang Sono Skygunners": {
+   "arena": "Goyang Sono Arena",
+   "city": "Goyang",
+   "lat": 37.6745375,
+   "lon": 126.7418281,
+   "capacity": 6216,
+   "league": "KBL",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Goyang Sono Skygunners"
   },
   "Graz Eagles": {
    "arena": "Raiffeisen Sportpark Graz",
@@ -4637,6 +4697,30 @@
    "of_games": 7,
    "league_name": "Seahorses Mikawa"
   },
+  "Seoul SK Knights": {
+   "arena": "Jamsil Students' Gymnasium",
+   "city": "Seoul",
+   "lat": 37.5121625,
+   "lon": 127.0752969,
+   "capacity": 5400,
+   "league": "KBL",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Seoul SK Knights"
+  },
+  "Seoul Samsung Thunders": {
+   "arena": "Jamsil Students' Gymnasium",
+   "city": "Seoul",
+   "lat": 37.5121625,
+   "lon": 127.0752969,
+   "capacity": 5400,
+   "league": "KBL",
+   "source": "games",
+   "games": 10,
+   "of_games": 10,
+   "league_name": "Seoul Samsung Thunders"
+  },
   "Shiga Lakes": {
    "arena": "Shiga Daihatsu Arena",
    "city": "Otsu",
@@ -4681,8 +4765,8 @@
    "capacity": 300,
    "league": "Bonus deild",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Sindri"
   },
   "Slask Wroclaw": {
@@ -4862,6 +4946,18 @@
    "of_games": 4,
    "league_name": "Stjarnan"
   },
+  "Suwon KT Sonicboom": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "city": "Suwon",
+   "lat": 37.2763125,
+   "lon": 126.9482969,
+   "capacity": 3660,
+   "league": "KBL",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Suwon KT Sonicboom"
+  },
   "Svendborg Rabbits": {
    "arena": "Arena Svendborg",
    "city": "Svendborg",
@@ -5020,8 +5116,8 @@
    "capacity": 1650,
    "league": "Other",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "Tindastóll"
   },
   "Tofas Bursa": {
@@ -5191,6 +5287,18 @@
    "games": 8,
    "of_games": 8,
    "league_name": "USK Praha"
+  },
+  "Ulsan Hyundai Mobis Phoebus": {
+   "arena": "Dongchun Gymnasium",
+   "city": "Ulsan",
+   "lat": 35.5623125,
+   "lon": 129.3503125,
+   "capacity": 5831,
+   "league": "KBL",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Ulsan Hyundai Mobis Phoebus"
   },
   "Umana Reyer Venezia": {
    "arena": "Palasport Taliercio",
@@ -5374,6 +5482,18 @@
    "capacity": 2500,
    "league": "LPB",
    "source": "sheet"
+  },
+  "Wonju DB Promy": {
+   "arena": "Wonju DB Promy Arena",
+   "city": "Wonju",
+   "lat": 37.3390125,
+   "lon": 127.9420156,
+   "capacity": 4600,
+   "league": "KBL",
+   "source": "games",
+   "games": 9,
+   "of_games": 9,
+   "league_name": "Wonju DB Promy"
   },
   "Wurzburg Baskets": {
    "arena": "tectake ARENA Würzburg",
@@ -5752,6 +5872,18 @@
    "Toyama Grouses": "Toyama Grouses",
    "Utsunomiya Brex": "Utsunomiya Brex",
    "Yokohama B-Corsairs": "Yokohama B-Corsairs"
+  },
+  "KBL": {
+   "Anyang Jung Kwan Jang Red Boosters": "Anyang Jung Kwan Jang Red Boosters",
+   "Busan KCC Egis": "Busan KCC Egis",
+   "Changwon LG Sakers": "Changwon LG Sakers",
+   "Daegu KOGAS Pegasus": "Daegu KOGAS Pegasus",
+   "Goyang Sono Skygunners": "Goyang Sono Skygunners",
+   "Seoul SK Knights": "Seoul SK Knights",
+   "Seoul Samsung Thunders": "Seoul Samsung Thunders",
+   "Suwon KT Sonicboom": "Suwon KT Sonicboom",
+   "Ulsan Hyundai Mobis Phoebus": "Ulsan Hyundai Mobis Phoebus",
+   "Wonju DB Promy": "Wonju DB Promy"
   },
   "KLS": {
    "Bkk Radnicki": "BKK Radnički",

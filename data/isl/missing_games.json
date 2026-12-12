@@ -1,8 +1,8 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "played": 52,
- "with_attendance": 52,
+ "played": 54,
+ "with_attendance": 54,
  "missing": 0,
  "clubs": {
   "Grindavík": {
@@ -26,16 +26,16 @@
    "with_attendance": 5
   },
   "Sindri": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Stjarnan": {
    "played": 4,
    "with_attendance": 4
   },
   "Tindastóll": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Valur": {
    "played": 5,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-11T00:00:09+00:00"
+ "updated": "2026-12-12T12:16:09+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-12T12:16:00+00:00",
  "clubs": [
   {
    "club": "Grindavík",
@@ -80,15 +80,15 @@
   },
   {
    "club": "Sindri",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 300,
    "weighted_capacity": 300,
-   "filling_rate": 0.865,
+   "filling_rate": 0.8533,
    "arenas": [
     {
      "arena": "Ice Lagoon höllin",
-     "games": 4,
+     "games": 5,
      "capacity": 300
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Tindastóll",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1650,
    "weighted_capacity": 1650,
-   "filling_rate": 0.3238,
+   "filling_rate": 0.3115,
    "arenas": [
     {
      "arena": "Síkið",
-     "games": 3,
+     "games": 4,
      "capacity": 1650
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-10",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -394,6 +394,14 @@
   "6153509": {
    "arena": "Blue-höllin",
    "capacity": 1200
+  },
+  "6153510": {
+   "arena": "Síkið",
+   "capacity": 1650
+  },
+  "6153511": {
+   "arena": "Ice Lagoon höllin",
+   "capacity": 300
   }
  }
 }
