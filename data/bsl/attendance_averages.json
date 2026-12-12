@@ -1,7 +1,7 @@
 {
   "league": "BSL",
   "season": "2026-27",
-  "updated": "2026-12-12T05:50:21+00:00",
+  "updated": "2026-12-12T22:03:40+00:00",
   "clubs": [
     {
       "league": "BSL",
@@ -16,22 +16,6 @@
         {
           "arena": "Ankara Spor Salonu",
           "games": 5
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
-      "club": "Karşıyaka",
-      "home_games_counted": 3,
-      "average": 4167,
-      "total": 12500,
-      "max": 5500,
-      "min": 2500,
-      "arenas": [
-        {
-          "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
-          "games": 3
         }
       ]
     },
@@ -70,6 +54,22 @@
     {
       "league": "BSL",
       "season": "2026-27",
+      "club": "Karşıyaka",
+      "home_games_counted": 4,
+      "average": 3750,
+      "total": 15000,
+      "max": 5500,
+      "min": 2500,
+      "arenas": [
+        {
+          "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
       "club": "Bursaspor Basketbol",
       "home_games_counted": 5,
       "average": 3365,
@@ -80,6 +80,22 @@
         {
           "arena": "Tofaş Spor Salonu",
           "games": 5
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
+      "club": "Pizzabulls Bordo Bandırma",
+      "home_games_counted": 6,
+      "average": 2862,
+      "total": 17173,
+      "max": 3650,
+      "min": 1900,
+      "arenas": [
+        {
+          "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
+          "games": 6
         }
       ]
     },
@@ -102,38 +118,6 @@
     {
       "league": "BSL",
       "season": "2026-27",
-      "club": "Pizzabulls Bordo Bandırma",
-      "home_games_counted": 5,
-      "average": 2705,
-      "total": 13523,
-      "max": 3450,
-      "min": 1900,
-      "arenas": [
-        {
-          "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
-      "club": "Bahçeşehir Koleji",
-      "home_games_counted": 5,
-      "average": 2615,
-      "total": 13077,
-      "max": 6785,
-      "min": 599,
-      "arenas": [
-        {
-          "arena": "Sinan Erdem Spor Salonu",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
       "club": "Trabzonspor",
       "home_games_counted": 5,
       "average": 2419,
@@ -144,6 +128,38 @@
         {
           "arena": "Hayri Gür Spor Salonu",
           "games": 5
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
+      "club": "Galatasaray Mct Technıc",
+      "home_games_counted": 6,
+      "average": 2352,
+      "total": 14114,
+      "max": 5050,
+      "min": 1224,
+      "arenas": [
+        {
+          "arena": "Sinan Erdem Spor Salonu",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
+      "club": "Bahçeşehir Koleji",
+      "home_games_counted": 6,
+      "average": 2298,
+      "total": 13789,
+      "max": 6785,
+      "min": 599,
+      "arenas": [
+        {
+          "arena": "Sinan Erdem Spor Salonu",
+          "games": 6
         }
       ]
     },
@@ -191,22 +207,6 @@
       "arenas": [
         {
           "arena": "Tofaş Spor Salonu",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
-      "club": "Galatasaray Mct Technıc",
-      "home_games_counted": 5,
-      "average": 1813,
-      "total": 9064,
-      "max": 2452,
-      "min": 1224,
-      "arenas": [
-        {
-          "arena": "Sinan Erdem Spor Salonu",
           "games": 5
         }
       ]
