@@ -17,6 +17,7 @@ Lygos:
   nor   BLNO (Norvegija)            NIF terminlister (basket.no) – spectators, salė
   isl   Bónus deild (Islandija)     kki.is rungtynių puslapiai (Playwright) – Áhorfendur, Leikvöllur
   aut   Superliga (Austrija)        basketballaustria.at (Sportradar, embed 260) – attendance, venue
+  kbl   KBL (Pietų Korėja)          kbl.or.kr – 팀 관중현황 (kbl-api.sports2i.com) + tvarkaraštis (Playwright)
 
 Kiekvienai lygai rašomi tie patys failai ir tas pats formatas kaip LKL/BBL:
   data/<aplankas>/matches.csv               (+ papildomas stulpelis „arena“ gale)
@@ -1823,16 +1824,137 @@ def run_isl(args) -> int:
 
 # --------------------------------------------------------------------------- paleidimas
 
+# --------------------------------------------------------------------------- Pietų Korėja (KBL, kbl.or.kr)
+# Lankomumas: kbl.or.kr „관중현황 → 팀 관중현황“ duomenys (kbl-api.sports2i.com) – kiekvienos komandos namų
+# rungtynės: gameNo, data (MM.DD), arena, enterCrowd. Varžovų ten nėra – jie imami iš kbl.or.kr tvarkaraščio
+# (Playwright, mėnuo po mėnesio; rungtynių raktas S{sezonas}G01N{gameNo}, pirmoji komanda – šeimininkai).
+# Klubų ir arenų pavadinimai – kaip lapuose „Clubs“ / „Arenas“ (korėjietiški pavadinimai norm() virsta tuščiais).
+KBL_API = "https://kbl-api.sports2i.com/api/v1"
+KBL_SCHEDULE = "https://www.kbl.or.kr/match/schedule"
+KBL_TEAMS = {"55": "Seoul SK Knights", "16": "Wonju DB Promy", "10": "Ulsan Hyundai Mobis Phoebus",
+             "35": "Seoul Samsung Thunders", "66": "Goyang Sono Skygunners", "50": "Changwon LG Sakers",
+             "70": "Anyang Jung Kwan Jang Red Boosters", "60": "Busan KCC Egis", "06": "Suwon KT Sonicboom",
+             "64": "Daegu KOGAS Pegasus"}
+KBL_ARENAS = {"잠실학생": "Jamsil Students' Gymnasium", "잠실학생체육관": "Jamsil Students' Gymnasium",
+              "원주DB프로미아레나": "Wonju DB Promy Arena", "원주종합": "Wonju DB Promy Arena",
+              "울산동천": "Dongchun Gymnasium", "동천체육관": "Dongchun Gymnasium",
+              "고양소노아레나": "Goyang Sono Arena", "고양 소노 아레나": "Goyang Sono Arena",
+              "창원체육관": "Changwon Gymnasium", "안양 정관장 아레나": "Anyang Jung Kwan Jang Arena",
+              "부산사직": "Sajik Arena", "사직실내체육관": "Sajik Arena",
+              "수원 KT 소닉붐 아레나": "Suwon KT Sonicboom Arena", "수원 KT 아레나": "Suwon KT Sonicboom Arena",
+              "대구": "Daegu Gymnasium", "대구체육관": "Daegu Gymnasium", "잠실실내": "Jamsil Arena"}
+
+
+def kbl_season_code(season: str) -> int:
+    return 49 + 2 * (season_year(season) - 2026)        # 2026-27 = 49, 2025-26 = 47, …
+
+
+def kbl_schedule(season: str, months: list[tuple[int, int]]) -> dict[str, tuple[str, str]]:
+    """{gameNo: (šeimininkų trumpas pavadinimas, svečių)} iš kbl.or.kr tvarkaraščio (tik 정규시즌)."""
+    from playwright.sync_api import sync_playwright
+    code, out = kbl_season_code(season), {}
+    with sync_playwright() as p:
+        br = p.chromium.launch()
+        pg = br.new_page(user_agent=UA)
+        pg.goto(KBL_SCHEDULE, wait_until="domcontentloaded", timeout=90000)
+        pg.wait_for_selector(".game-schedule-list", timeout=60000)
+        pg.wait_for_timeout(1500)
+        shown = pg.inner_text("ul.date")
+        for y, m in sorted(months, reverse=True):          # nuo dabartinio mėnesio atgal
+            for _ in range(24):
+                cur = re.search(r"(\d{4})\.\s*(\d{1,2})", shown)
+                if not cur or (int(cur.group(1)), int(cur.group(2))) <= (y, m):
+                    break
+                pg.click('button[title="이전으로"]')
+                pg.wait_for_timeout(2500)
+                shown = pg.inner_text("ul.date")
+            cur = re.search(r"(\d{4})\.\s*(\d{1,2})", shown)
+            if not cur or (int(cur.group(1)), int(cur.group(2))) != (y, m):
+                continue
+            rows = pg.eval_on_selector_all(".game-schedule-list > ul > li", """els => els.map(li => [
+                (li.querySelector('.label')||{}).textContent || '',
+                (li.querySelector('[data-key]')||{dataset:{}}).dataset.key || '',
+                [...li.querySelectorAll('.versus > li')].map(x => ((x.querySelector('div p')||{}).textContent||'').trim())])""")
+            for label, key, teams in rows:
+                mm = re.fullmatch(rf"S{code}G01N(\d+)", key or "")
+                if mm and "정규" in label and len(teams) == 2:
+                    out[mm.group(1)] = (teams[0], teams[1])
+        br.close()
+    return out
+
+
+def run_kbl(args) -> int:
+    ctx = Ctx(NAMES["kbl"], args.data_dir or DIRS["kbl"], args.season)
+    code = int(args.season_id or kbl_season_code(args.season))
+    sname = f"{season_year(args.season)}-{season_year(args.season) + 1}"     # „2026-2027“
+    sess = make_session("https://www.kbl.or.kr/")
+    sess.headers["Origin"] = "https://www.kbl.or.kr"
+    teams = get(sess, f"{KBL_API}/Common/team?seasonCodeList={code}&gameCodeList=01,03,04&startsDs=&endDs=",
+                expect_json=True).json().get("teamList") or []
+    short = {}                                            # „SK“, „현대모비스“ … -> lapo pavadinimas
+    for t in teams:
+        tc = str(t.get("teamCode") or "")
+        if tc == "00":
+            continue
+        name = KBL_TEAMS.get(tc) or str(t.get("teamName3") or "").title()
+        if tc not in KBL_TEAMS:
+            ctx.notes.append(f"naujas KBL klubas {t.get('teamName3')} (kodas {tc}) – pridėkite į KBL_TEAMS")
+        short[str(t.get("teamName1") or "").split(" ", 1)[-1]] = name
+        short[str(t.get("teamName4") or "")] = name
+    games = []
+    for t in teams:
+        tc = str(t.get("teamCode") or "")
+        if tc == "00":
+            continue
+        r = get(sess, f"{KBL_API}/Attendance/crowd-team/{code}?teamCode={tc}&gameCode=01&roundNo=&pageNo=1&listCn=200",
+                expect_json=True).json()
+        for x in r.get("crowdTeam") or []:
+            if str(x.get("seasonName")) == sname:
+                games.append((tc, x))
+        time.sleep(0.5)
+    ctx.listed = len(games)
+    y0 = season_year(args.season)
+    def gdate(md: str) -> str:
+        mth, day = (int(v) for v in md.split("."))
+        return f"{y0 if mth >= 7 else y0 + 1:04d}-{mth:02d}-{day:02d}"
+    todo = [(tc, x) for tc, x in games
+            if ctx.wants(f"S{code}G01N{x['gameNo']}") or not ctx.matches.get(f"S{code}G01N{x['gameNo']}", {}).get("away")]
+    print(f"KBL: sezonas {code} ({sname}), namų rungtynių su lankomumu sąraše {len(games)}, naujų/tikrinamų {len(todo)}")
+    opp: dict[str, tuple[str, str]] = {}
+    if todo:
+        months = sorted({tuple(int(v) for v in gdate(x["gameDate"])[:7].split("-")) for _, x in todo})
+        try:
+            opp = kbl_schedule(args.season, months)
+            print(f"  tvarkaraštis: {len(opp)} reguliariojo sezono rungtynių ({len(months)} mėn.)")
+        except Exception as e:  # noqa: BLE001
+            ctx.notes.append(f"kbl.or.kr tvarkaraštis nenuskaitytas ({type(e).__name__}) – varžovai bus įrašyti vėliau")
+    for tc, x in todo:
+        no = str(x["gameNo"])
+        mid = f"S{code}G01N{no}"
+        home = KBL_TEAMS.get(tc) or str(x.get("teamName3") or "").title()
+        h, a = opp.get(no, ("", ""))
+        away = short.get(a, "")
+        if h and short.get(h) and short.get(h) != home:
+            ctx.notes.append(f"KBL {mid}: tvarkaraštyje šeimininkai {h}, lankomumo sąraše {home}")
+        hall = str(x.get("stadiumCode") or "").strip()
+        arena = KBL_ARENAS.get(hall) or str(x.get("stadiumName3") or "").strip().title()
+        d = gdate(str(x["gameDate"]))
+        url = f"https://www.kbl.or.kr/match/record/{mid}/{d.replace('-', '')}"
+        ctx.put(mid, d, home, away, x.get("enterCrowd"), url, arena)
+        print(f"  {d} G{no} {home} – {away or '?'}: {x.get('enterCrowd')} ({arena})")
+    return ctx.finish()
+
+
 DIRS = {"aus": "data/nbl", "fin": "data/fin", "lvee": "data/lvee", "bbl": "data/bbl",
         "aba": "data/aba", "ita": "data/ita", "pol": "data/pol", "gre": "data/gre", "isr": "data/isr",
         "cze": "data/cze", "por": "data/por", "swe": "data/swe", "den": "data/den", "rou": "data/rou",
         "hrv": "data/hrv", "svk": "data/svk", "kls": "data/kls", "jpn": "data/jpn",
-        "vtb": "data/vtb", "slo": "data/slo", "nor": "data/nor", "isl": "data/isl", "aut": "data/aut"}
+        "vtb": "data/vtb", "slo": "data/slo", "nor": "data/nor", "isl": "data/isl", "aut": "data/aut", "kbl": "data/kbl"}
 NAMES = {"aus": "NBL", "fin": "Korisliiga", "lvee": "LEBL", "bbl": "BBL",
          "aba": "ABA", "ita": "LBA", "pol": "PLK", "gre": "GBL", "isr": "Winner League",
          "cze": "Czech NBL", "por": "LPB", "swe": "Basketligan", "den": "Basketligaen", "rou": "LNBM",
          "hrv": "Premijer liga", "svk": "SBL", "kls": "KLS", "jpn": "B.Premier",
-         "vtb": "VTB", "slo": "Liga OTP banka", "nor": "BLNO", "isl": "Bonus deild", "aut": "Superliga"}
+         "vtb": "VTB", "slo": "Liga OTP banka", "nor": "BLNO", "isl": "Bonus deild", "aut": "Superliga", "kbl": "KBL"}
 SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": "estlatbl.com + FIBA LiveStats",
            "BBL": "easycredit-bbl.de", "ABA": "aba-liga.com", "LBA": "legabasket.it",
            "PLK": "plk.pl + Flashscore", "GBL": "esake.gr + Flashscore", "Winner League": "basket.co.il",
@@ -1840,20 +1962,20 @@ SOURCES = {"NBL": "nbl.com.au", "Korisliiga": "basket.fi (Sportradar)", "LEBL": 
            "Basketligaen": "basketligaen.dk + FIBA LiveStats", "LNBM": "romania.basketball",
            "Premijer liga": "hks-cbf.hr + FIBA LiveStats", "SBL": "sbl.slovakbasket.sk + FIBA LiveStats",
            "KLS": "kls.rs (kss-live.com) + Flashscore", "B.Premier": "bleague.jp",
-           "VTB": "vtb-league.com", "Liga OTP banka": "kzs.si", "BLNO": "basket.no (NIF)", "Bonus deild": "kki.is", "Superliga": "basketballaustria.at (Sportradar)"}
+           "VTB": "vtb-league.com", "Liga OTP banka": "kzs.si", "BLNO": "basket.no (NIF)", "Bonus deild": "kki.is", "Superliga": "basketballaustria.at (Sportradar)", "KBL": "kbl.or.kr"}
 
 LEAGUES = {
     "aus": run_aus, "fin": run_fin, "lvee": run_lvee, "bbl": run_bbl,
     "aba": run_aba, "ita": run_ita, "pol": run_pol, "gre": run_gre, "isr": run_isr,
     "cze": run_cze, "por": run_por, "swe": run_swe, "den": run_den, "rou": run_rou,
     "hrv": run_hrv, "svk": run_svk, "kls": run_kls, "jpn": run_jpn,
-    "vtb": run_vtb, "slo": run_slo, "nor": run_nor, "isl": run_isl, "aut": run_aut,
+    "vtb": run_vtb, "slo": run_slo, "nor": run_nor, "isl": run_isl, "aut": run_aut, "kbl": run_kbl,
 }
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn, vtb, slo, nor, isl, aut arba all")
+    ap.add_argument("--league", required=True, help="aus, fin, lvee, bbl, aba, ita, pol, gre, isr, cze, por, swe, den, rou, hrv, svk, kls, jpn, vtb, slo, nor, isl, aut, kbl arba all")
     ap.add_argument("--season", default="2026-27")
     ap.add_argument("--data-dir", default=None, help="pakeisti numatytąjį aplanką")
     ap.add_argument("--season-id", default=None, help="lygos sezono ID (jei automatiškai nerandamas)")

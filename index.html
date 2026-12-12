@@ -336,6 +336,12 @@
         <span>Superliga</span>
         <small>Austrija</small>
       </button>
+      <button class="tab" data-league="kbl" type="button">
+        <img class="league-logo" src="https://upload.wikimedia.org/wikipedia/en/8/87/Korean_Basketball_League_logo.png" alt="KBL"
+             onerror="this.style.visibility='hidden'" />
+        <span>KBL</span>
+        <small>Pietų Korėja</small>
+      </button>
     </div>
 
     <div class="meta" id="meta"></div>
@@ -534,6 +540,11 @@
         league: "Superliga",
         averages: ["./data/aut/attendance_averages.json"],
         matches: ["./data/aut/matches.csv"]
+      },
+      kbl: {
+        league: "KBL",
+        averages: ["./data/kbl/attendance_averages.json"],
+        matches: ["./data/kbl/matches.csv"]
       }
     };
 
