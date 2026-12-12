@@ -1,7 +1,7 @@
 {
   "league": "LPB",
   "season": "2026-27",
-  "updated": "2026-12-11T15:55:47+00:00",
+  "updated": "2026-12-12T09:59:17+00:00",
   "clubs": [
     {
       "league": "LPB",
@@ -198,6 +198,16 @@
           "games": 3
         }
       ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "Queluz O Nosso Prego",
+      "home_games_counted": 0,
+      "average": null,
+      "total": 0,
+      "max": null,
+      "min": null
     }
   ]
 }

@@ -3,8 +3,10 @@
  "source": "fpb.pt",
  "ok": true,
  "error": "",
- "notes": [],
- "last_ok": "2026-12-11T15:55:47+00:00",
+ "notes": [
+  "Patikrinta 6 sužaistų rungtynių, bet nė vienose nerasta lankomumo"
+ ],
+ "last_ok": "2026-12-12T09:59:17+00:00",
  "last_new_attendance": "2026-12-07T00:32:59+00:00",
- "run_at": "2026-12-11T15:55:47+00:00"
+ "run_at": "2026-12-12T09:59:17+00:00"
 }
