@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-11T15:59:13+00:00",
+  "updated": "2026-12-12T10:02:40+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -77,9 +77,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Dynamic Balkan Bet",
-      "home_games_counted": 5,
-      "average": 441,
-      "total": 2203,
+      "home_games_counted": 6,
+      "average": 434,
+      "total": 2603,
       "max": 500,
       "min": 350
     },
@@ -87,9 +87,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Vojvodina Mts",
-      "home_games_counted": 5,
-      "average": 390,
-      "total": 1950,
+      "home_games_counted": 6,
+      "average": 367,
+      "total": 2200,
       "max": 500,
       "min": 250
     },
@@ -97,9 +97,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Metalac",
-      "home_games_counted": 5,
+      "home_games_counted": 6,
       "average": 300,
-      "total": 1500,
+      "total": 1800,
       "max": 300,
       "min": 300
     },
