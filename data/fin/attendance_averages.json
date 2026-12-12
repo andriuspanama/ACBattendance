@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-11T15:24:00+00:00",
+  "updated": "2026-12-12T09:45:20+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -139,15 +139,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kouvot",
-      "home_games_counted": 7,
-      "average": 760,
-      "total": 5317,
+      "home_games_counted": 8,
+      "average": 752,
+      "total": 6020,
       "max": 909,
       "min": 612,
       "arenas": [
         {
           "arena": "MLL Areena",
-          "games": 7
+          "games": 8
         }
       ]
     },
