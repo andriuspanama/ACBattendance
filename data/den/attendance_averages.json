@@ -1,7 +1,7 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-11T15:56:53+00:00",
+  "updated": "2026-12-12T10:00:25+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
@@ -39,15 +39,15 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "Bakken Bears",
-      "home_games_counted": 5,
-      "average": 499,
-      "total": 2495,
+      "home_games_counted": 6,
+      "average": 532,
+      "total": 3195,
       "max": 952,
       "min": 211,
       "arenas": [
         {
           "arena": "Sparekassen Danmark Basketball Center",
-          "games": 5
+          "games": 6
         }
       ]
     },
