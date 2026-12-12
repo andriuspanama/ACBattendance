@@ -1,0 +1,167 @@
+{
+  "league": "KBL",
+  "season": "2026-27",
+  "updated": "2026-12-12T12:14:39+00:00",
+  "clubs": [
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Goyang Sono Skygunners",
+      "home_games_counted": 9,
+      "average": 4316,
+      "total": 38840,
+      "max": 6300,
+      "min": 2674,
+      "arenas": [
+        {
+          "arena": "Goyang Sono Arena",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Busan KCC Egis",
+      "home_games_counted": 9,
+      "average": 3740,
+      "total": 33656,
+      "max": 7330,
+      "min": 2009,
+      "arenas": [
+        {
+          "arena": "Sajik Arena",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Seoul SK Knights",
+      "home_games_counted": 9,
+      "average": 3642,
+      "total": 32774,
+      "max": 5203,
+      "min": 2518,
+      "arenas": [
+        {
+          "arena": "Jamsil Students' Gymnasium",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Changwon LG Sakers",
+      "home_games_counted": 10,
+      "average": 3486,
+      "total": 34858,
+      "max": 4540,
+      "min": 2202,
+      "arenas": [
+        {
+          "arena": "Changwon Gymnasium",
+          "games": 10
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Seoul Samsung Thunders",
+      "home_games_counted": 10,
+      "average": 3330,
+      "total": 33299,
+      "max": 5084,
+      "min": 1675,
+      "arenas": [
+        {
+          "arena": "Jamsil Students' Gymnasium",
+          "games": 10
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Anyang Jung Kwan Jang Red Boosters",
+      "home_games_counted": 11,
+      "average": 3311,
+      "total": 36425,
+      "max": 4714,
+      "min": 1987,
+      "arenas": [
+        {
+          "arena": "Anyang Jung Kwan Jang Arena",
+          "games": 11
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Wonju DB Promy",
+      "home_games_counted": 9,
+      "average": 3238,
+      "total": 29138,
+      "max": 4352,
+      "min": 2364,
+      "arenas": [
+        {
+          "arena": "Wonju DB Promy Arena",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Daegu KOGAS Pegasus",
+      "home_games_counted": 10,
+      "average": 2586,
+      "total": 25859,
+      "max": 3418,
+      "min": 1532,
+      "arenas": [
+        {
+          "arena": "Daegu Gymnasium",
+          "games": 10
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Suwon KT Sonicboom",
+      "home_games_counted": 9,
+      "average": 2357,
+      "total": 21212,
+      "max": 3424,
+      "min": 1011,
+      "arenas": [
+        {
+          "arena": "Suwon KT Sonicboom Arena",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Ulsan Hyundai Mobis Phoebus",
+      "home_games_counted": 9,
+      "average": 2135,
+      "total": 19214,
+      "max": 4151,
+      "min": 1018,
+      "arenas": [
+        {
+          "arena": "Dongchun Gymnasium",
+          "games": 9
+        }
+      ]
+    }
+  ]
+}
