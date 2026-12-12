@@ -1,7 +1,7 @@
 {
   "league": "Basketligan",
   "season": "2026-27",
-  "updated": "2026-12-11T15:56:16+00:00",
+  "updated": "2026-12-12T09:59:53+00:00",
   "clubs": [
     {
       "league": "Basketligan",
@@ -23,15 +23,15 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Norrköping Dolphins",
-      "home_games_counted": 7,
-      "average": 1838,
-      "total": 12866,
+      "home_games_counted": 8,
+      "average": 1796,
+      "total": 14371,
       "max": 2354,
       "min": 1230,
       "arenas": [
         {
           "arena": "Stadium Arena",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -71,15 +71,31 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Nässjö Basket",
-      "home_games_counted": 7,
-      "average": 791,
-      "total": 5536,
+      "home_games_counted": 8,
+      "average": 807,
+      "total": 6453,
       "max": 983,
       "min": 423,
       "arenas": [
         {
           "arena": "Sporthallen",
-          "games": 7
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "Köping Stars",
+      "home_games_counted": 8,
+      "average": 775,
+      "total": 6200,
+      "max": 1113,
+      "min": 599,
+      "arenas": [
+        {
+          "arena": "Köpings Bad & Sport",
+          "games": 8
         }
       ]
     },
@@ -96,22 +112,6 @@
         {
           "arena": "Täljehallen",
           "games": 8
-        }
-      ]
-    },
-    {
-      "league": "Basketligan",
-      "season": "2026-27",
-      "club": "Köping Stars",
-      "home_games_counted": 7,
-      "average": 773,
-      "total": 5412,
-      "max": 1113,
-      "min": 599,
-      "arenas": [
-        {
-          "arena": "Köpings Bad & Sport",
-          "games": 7
         }
       ]
     },
