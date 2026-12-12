@@ -1,24 +1,8 @@
 {
   "league": "Bonus deild",
   "season": "2026-27",
-  "updated": "2026-12-11T16:03:40+00:00",
+  "updated": "2026-12-12T10:07:23+00:00",
   "clubs": [
-    {
-      "league": "Bonus deild",
-      "season": "2026-27",
-      "club": "Tindastóll",
-      "home_games_counted": 3,
-      "average": 534,
-      "total": 1603,
-      "max": 668,
-      "min": 378,
-      "arenas": [
-        {
-          "arena": "Sauðárkrókur",
-          "games": 3
-        }
-      ]
-    },
     {
       "league": "Bonus deild",
       "season": "2026-27",
@@ -31,6 +15,22 @@
       "arenas": [
         {
           "arena": "Varðarhöllin",
+          "games": 4
+        }
+      ]
+    },
+    {
+      "league": "Bonus deild",
+      "season": "2026-27",
+      "club": "Tindastóll",
+      "home_games_counted": 4,
+      "average": 514,
+      "total": 2056,
+      "max": 668,
+      "min": 378,
+      "arenas": [
+        {
+          "arena": "Sauðárkrókur",
           "games": 4
         }
       ]
@@ -119,15 +119,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "Sindri",
-      "home_games_counted": 4,
-      "average": 260,
-      "total": 1038,
+      "home_games_counted": 5,
+      "average": 256,
+      "total": 1280,
       "max": 300,
       "min": 232,
       "arenas": [
         {
           "arena": "Ice Lagoon höllin",
-          "games": 4
+          "games": 5
         }
       ]
     },
