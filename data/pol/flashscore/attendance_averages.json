@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-11T15:54:24+00:00",
+  "updated": "2026-12-12T09:57:30+00:00",
   "games": {
-    "checked": 74,
-    "with_attendance": 74
+    "checked": 75,
+    "with_attendance": 75
   },
   "clubs": [
     {
@@ -141,9 +141,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Torun",
-      "home_games_counted": 4,
-      "average": 1342,
-      "total": 5368,
+      "home_games_counted": 5,
+      "average": 1244,
+      "total": 6222,
       "max": 1784,
       "min": 783
     },

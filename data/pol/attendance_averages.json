@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-11T15:54:31+00:00",
+  "updated": "2026-12-12T09:57:39+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -231,15 +231,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Arriva Lotto Twarde Pierniki Toruń",
-      "home_games_counted": 4,
-      "average": 1342,
-      "total": 5368,
+      "home_games_counted": 5,
+      "average": 1244,
+      "total": 6222,
       "max": 1784,
       "min": 783,
       "arenas": [
         {
           "arena": "Kujawsko-Pomorska Arena Toruń",
-          "games": 4
+          "games": 5
         }
       ]
     },
