@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 72,
- "with_attendance": 72,
+ "played": 75,
+ "with_attendance": 75,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -18,8 +18,8 @@
    "with_attendance": 4
   },
   "Dynamic Balkan Bet": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Hercegovac Aling-Conel": {
    "played": 4,
@@ -30,8 +30,8 @@
    "with_attendance": 4
   },
   "Metalac": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Mladost Maxbet": {
    "played": 4,
@@ -62,8 +62,8 @@
    "with_attendance": 5
   },
   "Vojvodina Mts": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Zlatibor Mozzart": {
    "played": 4,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-07T01:02:37+00:00"
+ "updated": "2026-12-12T10:06:03+00:00"
 }

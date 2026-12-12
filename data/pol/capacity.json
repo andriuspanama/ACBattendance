@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-11T16:19:37+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Arriva Lotto Twarde Pierniki Toruń",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6248,
    "weighted_capacity": 6248,
-   "filling_rate": 0.2148,
+   "filling_rate": 0.1992,
    "arenas": [
     {
      "arena": "Kujawsko-Pomorska Arena Toruń",
-     "games": 4,
+     "games": 5,
      "capacity": 6248
     }
    ]
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-10",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -535,6 +535,10 @@
   "223537": {
    "arena": "OSiR Warszawa Bemowo",
    "capacity": 1991
+  },
+  "223538": {
+   "arena": "Kujawsko-Pomorska Arena Toruń",
+   "capacity": 6248
   }
  }
 }

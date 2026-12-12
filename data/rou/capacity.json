@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-10T01:01:23+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -470,6 +470,10 @@
   "2910826": {
    "arena": "Sala Sporturilor Târgu Mureș",
    "capacity": 2000
+  },
+  "2910819": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
   }
  }
 }

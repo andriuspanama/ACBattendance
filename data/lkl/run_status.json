@@ -2,9 +2,9 @@
  "league": "LKL",
  "source": "lkl.lt (arenos)",
  "ok": false,
- "error": "lkl.lt buvo užblokavęs skaitymą – pauzė iki 2026-12-11; arenos imamos iš lapo „Arenas“ (klubo arena)",
+ "error": "lkl.lt atsisakė duoti puslapį (HTTP 403) – greičiausiai laiko robotu; kitas bandymas po 3 d.",
  "notes": [],
  "last_ok": "2026-12-07T21:26:35+00:00",
  "last_new_attendance": null,
- "run_at": "2026-12-09T07:07:39+00:00"
+ "run_at": "2026-12-12T10:05:48+00:00"
 }

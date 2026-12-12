@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -403,6 +403,30 @@
   "414138": {
    "arena": "Pavilhão Desportivo da Boavista",
    "capacity": 450
+  },
+  "414139": {
+   "arena": "Pavilhão Desportivo da Boavista",
+   "capacity": 450
+  },
+  "414140": {
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
+  },
+  "414141": {
+   "arena": "Pavilhão Henrique Miranda",
+   "capacity": 1060
+  },
+  "414142": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414143": {
+   "arena": "Pavilhão Clube do Povo de Esgueira",
+   "capacity": 500
+  },
+  "414144": {
+   "arena": "Pavilhão do CAB",
+   "capacity": 680
   }
  }
 }

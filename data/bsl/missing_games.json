@@ -1,8 +1,8 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 78,
- "with_attendance": 78,
+ "played": 79,
+ "with_attendance": 79,
  "missing": 0,
  "clubs": {
   "Aliağa Petkim Spor": {
@@ -42,8 +42,8 @@
    "with_attendance": 5
   },
   "Glint Çayırova Belediyesi": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Karşıyaka": {
    "played": 3,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-08T02:56:18+00:00"
+ "updated": "2026-12-12T10:06:03+00:00"
 }

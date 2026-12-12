@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-11T16:19:37+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -115,8 +115,8 @@
    "capacity": 6000,
    "league": "B.Premier",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Akita Northern Happinets"
   },
   "Alba - Fehervar": {
@@ -958,8 +958,8 @@
    "capacity": 1800,
    "league": "Basketligaen",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Bakken Bears"
   },
   "Baloncesto Fuenlabrada": {
@@ -1213,9 +1213,9 @@
    "capacity": 1060,
    "league": "LPB",
    "source": "games",
-   "games": 3,
-   "of_games": 4,
-   "league_name": "Queluz | O Nosso Prego"
+   "games": 1,
+   "of_games": 1,
+   "league_name": "Queluz O Nosso Prego"
   },
   "CAB Madeira": {
    "arena": "Pavilhão do CAB",
@@ -1225,8 +1225,8 @@
    "capacity": 680,
    "league": "LPB",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "CAB Madeira"
   },
   "CB Canarias Tenerife": {
@@ -1291,8 +1291,8 @@
    "capacity": 2538,
    "league": "LNBM",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "CS Dinamo Bucuresti"
   },
   "CS Rapid Bucuresti": {
@@ -1462,8 +1462,8 @@
    "capacity": 5300,
    "league": "NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Cairns Taipans"
   },
   "Caledonia Gladiators": {
@@ -1792,8 +1792,8 @@
    "capacity": 500,
    "league": "LPB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Esgueira Aveiro OLI"
   },
   "FC Arges Pitesti": {
@@ -2347,8 +2347,8 @@
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Ibaraki Robots"
   },
   "Illawarra Hawks": {
@@ -2497,8 +2497,8 @@
    "capacity": 1200,
    "league": "Basketligan",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Nässjö Basket"
   },
   "KK Alkar": {
@@ -2917,8 +2917,8 @@
    "capacity": 700,
    "league": "Premijer liga",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "KK Samobor"
   },
   "KK Sloboda Užice": {
@@ -2959,8 +2959,8 @@
    "capacity": 3500,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "KK Split"
   },
   "KK Studentski centar Derby": {
@@ -3361,8 +3361,8 @@
    "capacity": 1400,
    "league": "Basketligan",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Köping Stars"
   },
   "Korfez Basket": {
@@ -3397,8 +3397,8 @@
    "capacity": 1076,
    "league": "Korisliiga",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Kouvot"
   },
   "Košice Wolves": {
@@ -3832,8 +3832,8 @@
    "capacity": 15000,
    "league": "B.Premier",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Nagoya Diamond Dolphins"
   },
   "Nanterre 92": {
@@ -3920,7 +3920,7 @@
    "league": "BLNO",
    "source": "games",
    "games": 7,
-   "of_games": 7,
+   "of_games": 8,
    "league_name": "Nidaros Jets"
   },
   "Niners Chemnitz": {
@@ -3967,8 +3967,8 @@
    "capacity": 3500,
    "league": "Europe",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Norrköping Dolphins"
   },
   "OKK Beograd": {
@@ -4276,8 +4276,8 @@
    "capacity": 450,
    "league": "LPB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Portimonense SC"
   },
   "Promitheas Patras B.C.": {
@@ -4492,8 +4492,8 @@
    "capacity": 2456,
    "league": "LPB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "SL Benfica"
   },
   "SLUC Nancy Basket": {
@@ -5068,8 +5068,8 @@
    "capacity": 5035,
    "league": "B.Premier",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Toyama Grouses"
   },
   "Trabzonspor B.K.": {
@@ -5140,8 +5140,8 @@
    "capacity": 6248,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Arriva Lotto Twarde Pierniki Toruń"
   },
   "U-BT Cluj - Napoca": {
@@ -5176,8 +5176,8 @@
    "capacity": 4000,
    "league": "LPB",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "UD Oliveirense"
   },
   "USK Praha": {
@@ -5248,8 +5248,8 @@
    "capacity": 2200,
    "league": "Basketligan",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Uppsala Basket"
   },
   "Utena Juventus": {
@@ -5273,7 +5273,7 @@
    "league": "B.Premier",
    "source": "games",
    "games": 9,
-   "of_games": 11,
+   "of_games": 12,
    "league_name": "Utsunomiya Brex"
   },
   "Vaerlose BBK": {
@@ -5790,6 +5790,7 @@
    "FC Porto": "FC Porto",
    "Ovarense GAVEX": "Ovarense Basquetebol",
    "Portimonense SC": "Portimonense SC",
+   "Queluz O Nosso Prego": "CA Queluz",
    "Queluz | O Nosso Prego": "CA Queluz",
    "SC Braga": "SC Braga",
    "SL Benfica": "SL Benfica",

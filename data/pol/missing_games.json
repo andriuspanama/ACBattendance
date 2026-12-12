@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 66,
- "with_attendance": 66,
+ "played": 67,
+ "with_attendance": 67,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -14,8 +14,8 @@
    "with_attendance": 6
   },
   "Arriva Lotto Twarde Pierniki Toruń": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Dziki Warszawa": {
    "played": 2,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-11T16:19:45+00:00"
+ "updated": "2026-12-12T10:06:03+00:00"
 }

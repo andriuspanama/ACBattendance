@@ -1,13 +1,13 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 258,
- "with_attendance": 258,
+ "played": 263,
+ "with_attendance": 263,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Altiri Chiba": {
    "played": 9,
@@ -30,8 +30,8 @@
    "with_attendance": 10
   },
   "Ibaraki Robots": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Kawasaki Brave Thunders": {
    "played": 11,
@@ -54,8 +54,8 @@
    "with_attendance": 10
   },
   "Nagoya Diamond Dolphins": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Osaka Evessa": {
    "played": 9,
@@ -98,12 +98,12 @@
    "with_attendance": 11
   },
   "Toyama Grouses": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Utsunomiya Brex": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Yokohama B-Corsairs": {
    "played": 12,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-11T16:19:45+00:00"
+ "updated": "2026-12-12T10:06:03+00:00"
 }

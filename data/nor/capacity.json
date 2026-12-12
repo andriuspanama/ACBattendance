@@ -1,7 +1,7 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "updated": "2026-12-09T23:23:19+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "Ammerud BLNO",
@@ -115,7 +115,7 @@
   },
   {
    "club": "Nidaros Jets",
-   "home_games_counted": 7,
+   "home_games_counted": 8,
    "games_with_capacity": 7,
    "capacity": 1033,
    "weighted_capacity": 1033,
@@ -125,6 +125,11 @@
      "arena": "Trondheim Spektrum F",
      "games": 7,
      "capacity": 1033
+    },
+    {
+     "arena": "Husebyhallen",
+     "games": 1,
+     "capacity": null
     }
    ]
   },
@@ -164,8 +169,16 @@
    ]
   }
  ],
- "unknown_arenas": [],
- "last_attendance_game": "2026-12-09",
+ "unknown_arenas": [
+  {
+   "arena": "Husebyhallen",
+   "games": 1,
+   "clubs": [
+    "Nidaros Jets"
+   ]
+  }
+ ],
+ "last_attendance_game": "2026-12-11",
  "games": {
   "8426729": {
    "arena": "Rødtindhallen",
@@ -434,6 +447,10 @@
   "8426792": {
    "arena": "Frøya Arena",
    "capacity": 400
+  },
+  "8426765": {
+   "arena": "Husebyhallen",
+   "capacity": null
   }
  }
 }

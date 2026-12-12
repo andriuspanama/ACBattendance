@@ -1,9 +1,9 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "played": 80,
- "with_attendance": 80,
- "missing": 0,
+ "played": 84,
+ "with_attendance": 83,
+ "missing": 1,
  "clubs": {
   "BC Luleå": {
    "played": 7,
@@ -22,16 +22,16 @@
    "with_attendance": 7
   },
   "Köping Stars": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Norrköping Dolphins": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Nässjö Basket": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Sloga Uppsala Basket": {
    "played": 7,
@@ -46,10 +46,18 @@
    "with_attendance": 6
   },
   "Uppsala Basket": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 7
   }
  },
- "games": [],
- "updated": "2026-12-09T12:40:46+00:00"
+ "games": [
+  {
+   "id": "c74yd31ekt",
+   "date": "2026-12-11",
+   "home": "Uppsala Basket",
+   "away": "BC Luleå",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2851714/data.json"
+  }
+ ],
+ "updated": "2026-12-12T10:06:03+00:00"
 }

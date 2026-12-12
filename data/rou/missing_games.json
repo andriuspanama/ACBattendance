@@ -1,12 +1,12 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "played": 61,
+ "played": 62,
  "with_attendance": 61,
- "missing": 0,
+ "missing": 1,
  "clubs": {
   "CS Dinamo Bucuresti": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "CS Rapid Bucuresti": {
@@ -62,6 +62,14 @@
    "with_attendance": 4
   }
  },
- "games": [],
- "updated": "2026-12-08T02:56:18+00:00"
+ "games": [
+  {
+   "id": "2910819",
+   "date": "2026-12-11",
+   "home": "CS Dinamo Bucuresti",
+   "away": "CSM Targu Mures",
+   "url": "https://www.romania.basketball/meciuri/2910819"
+  }
+ ],
+ "updated": "2026-12-12T10:06:03+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -60,15 +60,15 @@
   },
   {
    "club": "Bakken Bears",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1800,
    "weighted_capacity": 1800,
-   "filling_rate": 0.2772,
+   "filling_rate": 0.2958,
    "arenas": [
     {
      "arena": "Vejlby-Risskov Hallen",
-     "games": 5,
+     "games": 6,
      "capacity": 1800
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-09",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -474,6 +474,10 @@
   "vdbiwbduje": {
    "arena": "Arena Næstved",
    "capacity": 2576
+  },
+  "rtcynhhkmv": {
+   "arena": "Vejlby-Risskov Hallen",
+   "capacity": 1800
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "played": 84,
- "with_attendance": 83,
+ "played": 85,
+ "with_attendance": 84,
  "missing": 1,
  "clubs": {
   "Bisons Loimaa": {
@@ -34,8 +34,8 @@
    "with_attendance": 7
   },
   "Kouvot": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Lahti Basketball": {
    "played": 7,
@@ -63,5 +63,5 @@
    "url": "https://basket.fi/live/?~w=f~eJwtyzEKwzAMQNGrBM0VRHZsS92z9g5SYkGgdLGnhty9OHT88P4JDZ4TUNAlliAoZhmJnFC8OkrRzJKS8ezwmOA9cP3g-hrlo2zhIIkZlWr5r1sOmKjsFl2U4r1-B25d-9H6sTW4fjSdH0g"
   }
  ],
- "updated": "2026-12-10T04:04:38+00:00"
+ "updated": "2026-12-12T10:06:03+00:00"
 }

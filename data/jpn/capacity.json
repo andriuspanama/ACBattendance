@@ -1,19 +1,19 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-11T16:19:37+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.6364,
+   "filling_rate": 0.6543,
    "arenas": [
     {
      "arena": "CNA Arena Akita",
-     "games": 9,
+     "games": 10,
      "capacity": 6000
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Ibaraki Robots",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8488,
+   "filling_rate": 0.8452,
    "arenas": [
     {
      "arena": "Adastria Mito Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 5000
     }
    ]
@@ -200,15 +200,15 @@
   },
   {
    "club": "Nagoya Diamond Dolphins",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 15000,
    "weighted_capacity": 15000,
-   "filling_rate": 0.7671,
+   "filling_rate": 0.7308,
    "arenas": [
     {
      "arena": "IG Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 15000
     }
    ]
@@ -375,26 +375,26 @@
   },
   {
    "club": "Toyama Grouses",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 5035,
    "weighted_capacity": 5035,
-   "filling_rate": 0.9061,
+   "filling_rate": 0.898,
    "arenas": [
     {
      "arena": "YKK AP Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 5035
     }
    ]
   },
   {
    "club": "Utsunomiya Brex",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 4500,
-   "weighted_capacity": 4811,
-   "filling_rate": 0.9532,
+   "weighted_capacity": 4928,
+   "filling_rate": 0.9527,
    "arenas": [
     {
      "arena": "Tochigin Brex Arena Utsunomiya",
@@ -403,7 +403,7 @@
     },
     {
      "arena": "Nikkan Arena Tochigi",
-     "games": 2,
+     "games": 3,
      "capacity": 6210
     }
    ]
@@ -425,7 +425,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1458,6 +1458,26 @@
   "506637": {
    "arena": "Bandai Namco Arena Matsue",
    "capacity": 5000
+  },
+  "506638": {
+   "arena": "CNA Arena Akita",
+   "capacity": 6000
+  },
+  "506639": {
+   "arena": "Adastria Mito Arena",
+   "capacity": 5000
+  },
+  "506640": {
+   "arena": "Nikkan Arena Tochigi",
+   "capacity": 6210
+  },
+  "506642": {
+   "arena": "YKK AP Arena",
+   "capacity": 5035
+  },
+  "506643": {
+   "arena": "IG Arena",
+   "capacity": 15000
   }
  }
 }

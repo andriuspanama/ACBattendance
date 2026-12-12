@@ -1,7 +1,7 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
@@ -120,30 +120,30 @@
   },
   {
    "club": "KK Samobor",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 700,
    "weighted_capacity": 700,
-   "filling_rate": 0.3,
+   "filling_rate": 0.2976,
    "arenas": [
     {
      "arena": "Sportska dvorana Samobor",
-     "games": 5,
+     "games": 6,
      "capacity": 700
     }
    ]
   },
   {
    "club": "KK Split",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.2429,
+   "filling_rate": 0.2229,
    "arenas": [
     {
      "arena": "Mala dvorana KK Split",
-     "games": 4,
+     "games": 5,
      "capacity": 3500
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-10",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "2893765": {
    "arena": "Sportska dvorana Dubrava",
@@ -445,6 +445,14 @@
   "2893822": {
    "arena": "Košarkaški centar Dražen Petrović",
    "capacity": 5400
+  },
+  "2893824": {
+   "arena": "Sportska dvorana Samobor",
+   "capacity": 700
+  },
+  "2893830": {
+   "arena": "Mala dvorana KK Split",
+   "capacity": 3500
   }
  }
 }

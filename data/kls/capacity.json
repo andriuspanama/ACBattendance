@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-07T06:22:50+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Dynamic Balkan Bet",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.1469,
+   "filling_rate": 0.1446,
    "arenas": [
     {
      "arena": "Arena KK FMP",
-     "games": 5,
+     "games": 6,
      "capacity": 3000
     }
    ]
@@ -95,15 +95,15 @@
   },
   {
    "club": "Metalac",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2000,
    "weighted_capacity": 2000,
    "filling_rate": 0.15,
    "arenas": [
     {
      "arena": "Sportski centar Mionica",
-     "games": 5,
+     "games": 6,
      "capacity": 2000
     }
    ]
@@ -215,15 +215,15 @@
   },
   {
    "club": "Vojvodina Mts",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.78,
+   "filling_rate": 0.7333,
    "arenas": [
     {
      "arena": "SPC Vojvodina",
-     "games": 5,
+     "games": 6,
      "capacity": 500
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -534,6 +534,18 @@
   "72": {
    "arena": "Sportska hala Čajetina",
    "capacity": 712
+  },
+  "76": {
+   "arena": "Sportski centar Mionica",
+   "capacity": 2000
+  },
+  "77": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "79": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
   }
  }
 }

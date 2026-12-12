@@ -1,8 +1,8 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "played": 67,
- "with_attendance": 67,
+ "played": 68,
+ "with_attendance": 68,
  "missing": 0,
  "clubs": {
   "Ammerud BLNO": {
@@ -34,8 +34,8 @@
    "with_attendance": 7
   },
   "Nidaros Jets": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "TNT Towers": {
    "played": 5,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-09T23:23:27+00:00"
+ "updated": "2026-12-12T10:06:03+00:00"
 }

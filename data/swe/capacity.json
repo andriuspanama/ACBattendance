@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-09T12:40:39+00:00",
+ "updated": "2026-12-12T10:05:50+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -65,45 +65,45 @@
   },
   {
    "club": "Köping Stars",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.5522,
+   "filling_rate": 0.5536,
    "arenas": [
     {
      "arena": "Köpings Bad & Sport",
-     "games": 7,
+     "games": 8,
      "capacity": 1400
     }
    ]
   },
   {
    "club": "Norrköping Dolphins",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.5251,
+   "filling_rate": 0.5132,
    "arenas": [
     {
      "arena": "Stadium Arena Norrköping",
-     "games": 7,
+     "games": 8,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "Nässjö Basket",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.659,
+   "filling_rate": 0.6722,
    "arenas": [
     {
      "arena": "Nässjö Sporthall",
-     "games": 7,
+     "games": 8,
      "capacity": 1200
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-08",
+ "last_attendance_game": "2026-12-11",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -491,6 +491,22 @@
   "yv5hkesec6": {
    "arena": "Boråshallen",
    "capacity": 3000
+  },
+  "c74yd31ekt": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "o0ghwx1qgf": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "xwztwkksv1": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "y60dn4tbew": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
   }
  }
 }
