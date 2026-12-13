@@ -1,7 +1,7 @@
 {
   "league": "Superliga",
   "season": "2026-27",
-  "updated": "2026-12-12T10:07:58+00:00",
+  "updated": "2026-12-13T05:08:18+00:00",
   "clubs": [
     {
       "league": "Superliga",
@@ -71,15 +71,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "Pirlo Kufstein Towers",
-      "home_games_counted": 5,
-      "average": 597,
-      "total": 2985,
+      "home_games_counted": 6,
+      "average": 560,
+      "total": 3360,
       "max": 670,
-      "min": 430,
+      "min": 375,
       "arenas": [
         {
           "arena": "Stangelmayer Arena",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -103,15 +103,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "BK Karbon-X Dukes",
-      "home_games_counted": 6,
-      "average": 530,
-      "total": 3180,
+      "home_games_counted": 7,
+      "average": 526,
+      "total": 3680,
       "max": 650,
       "min": 350,
       "arenas": [
         {
           "arena": "FZZ - Happyland Klosterneuburg",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "COLDAMARIS Eisenstadt Dragonz",
-      "home_games_counted": 5,
-      "average": 380,
-      "total": 1900,
+      "home_games_counted": 6,
+      "average": 367,
+      "total": 2200,
       "max": 550,
       "min": 200,
       "arenas": [
         {
           "arena": "Sportzentrum Eisenstadt",
-          "games": 5
+          "games": 6
         }
       ]
     },
