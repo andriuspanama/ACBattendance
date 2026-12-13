@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-13T05:09:12+00:00",
+  "updated": "2026-12-13T22:33:25+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -23,15 +23,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Busan KCC Egis",
-      "home_games_counted": 9,
-      "average": 3740,
-      "total": 33656,
+      "home_games_counted": 10,
+      "average": 3829,
+      "total": 38288,
       "max": 7330,
       "min": 2009,
       "arenas": [
         {
           "arena": "Sajik Arena",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -39,15 +39,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Seoul SK Knights",
-      "home_games_counted": 9,
-      "average": 3642,
-      "total": 32774,
+      "home_games_counted": 10,
+      "average": 3738,
+      "total": 37384,
       "max": 5203,
       "min": 2518,
       "arenas": [
         {
           "arena": "Jamsil Students' Gymnasium",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -151,15 +151,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Ulsan Hyundai Mobis Phoebus",
-      "home_games_counted": 9,
-      "average": 2135,
-      "total": 19214,
+      "home_games_counted": 10,
+      "average": 2307,
+      "total": 23071,
       "max": 4151,
       "min": 1018,
       "arenas": [
         {
           "arena": "Dongchun Gymnasium",
-          "games": 9
+          "games": 10
         }
       ]
     }
