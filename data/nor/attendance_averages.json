@@ -1,7 +1,7 @@
 {
   "league": "BLNO",
   "season": "2026-27",
-  "updated": "2026-12-12T10:05:26+00:00",
+  "updated": "2026-12-13T05:06:03+00:00",
   "clubs": [
     {
       "league": "BLNO",
@@ -83,15 +83,15 @@
       "league": "BLNO",
       "season": "2026-27",
       "club": "Frøya",
-      "home_games_counted": 9,
-      "average": 178,
-      "total": 1603,
+      "home_games_counted": 10,
+      "average": 166,
+      "total": 1662,
       "max": 375,
-      "min": 101,
+      "min": 59,
       "arenas": [
         {
           "arena": "Frøya Arena",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -130,42 +130,6 @@
     {
       "league": "BLNO",
       "season": "2026-27",
-      "club": "Centrum Tigers",
-      "home_games_counted": 7,
-      "average": 91,
-      "total": 640,
-      "max": 150,
-      "min": 50,
-      "arenas": [
-        {
-          "arena": "Vulkanhallen",
-          "games": 7
-        }
-      ]
-    },
-    {
-      "league": "BLNO",
-      "season": "2026-27",
-      "club": "Nidaros Jets",
-      "home_games_counted": 8,
-      "average": 90,
-      "total": 721,
-      "max": 125,
-      "min": 59,
-      "arenas": [
-        {
-          "arena": "Trondheim Spektrum F",
-          "games": 7
-        },
-        {
-          "arena": "Husebyhallen",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "BLNO",
-      "season": "2026-27",
       "club": "TNT Towers",
       "home_games_counted": 5,
       "average": 90,
@@ -180,6 +144,42 @@
         {
           "arena": "Labakkenhallen",
           "games": 1
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Nidaros Jets",
+      "home_games_counted": 9,
+      "average": 89,
+      "total": 797,
+      "max": 125,
+      "min": 59,
+      "arenas": [
+        {
+          "arena": "Trondheim Spektrum F",
+          "games": 7
+        },
+        {
+          "arena": "Husebyhallen",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Centrum Tigers",
+      "home_games_counted": 8,
+      "average": 86,
+      "total": 690,
+      "max": 150,
+      "min": 50,
+      "arenas": [
+        {
+          "arena": "Vulkanhallen",
+          "games": 8
         }
       ]
     }
