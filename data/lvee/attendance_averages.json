@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-13T04:41:54+00:00",
+  "updated": "2026-12-13T21:57:17+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -111,15 +111,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BC Pärnu",
-      "home_games_counted": 6,
-      "average": 662,
-      "total": 3974,
+      "home_games_counted": 7,
+      "average": 654,
+      "total": 4576,
       "max": 920,
       "min": 512,
       "arenas": [
         {
           "arena": "Pärnu Spordihall",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -194,6 +194,22 @@
     {
       "league": "LEBL",
       "season": "2026-27",
+      "club": "Viimsi",
+      "home_games_counted": 8,
+      "average": 407,
+      "total": 3256,
+      "max": 814,
+      "min": 247,
+      "arenas": [
+        {
+          "arena": "Forus Spordikeskus Viimsi",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "LEBL",
+      "season": "2026-27",
       "club": "Keila KK",
       "home_games_counted": 8,
       "average": 406,
@@ -204,38 +220,6 @@
         {
           "arena": "Keila Tervisekeskus",
           "games": 8
-        }
-      ]
-    },
-    {
-      "league": "LEBL",
-      "season": "2026-27",
-      "club": "Viimsi",
-      "home_games_counted": 7,
-      "average": 406,
-      "total": 2840,
-      "max": 814,
-      "min": 247,
-      "arenas": [
-        {
-          "arena": "Forus Spordikeskus Viimsi",
-          "games": 7
-        }
-      ]
-    },
-    {
-      "league": "LEBL",
-      "season": "2026-27",
-      "club": "Keila Basket",
-      "home_games_counted": 5,
-      "average": 167,
-      "total": 833,
-      "max": 209,
-      "min": 128,
-      "arenas": [
-        {
-          "arena": "Keila Tervisekeskus",
-          "games": 5
         }
       ]
     },
@@ -256,6 +240,22 @@
         {
           "arena": "Marupe SC",
           "games": 1
+        }
+      ]
+    },
+    {
+      "league": "LEBL",
+      "season": "2026-27",
+      "club": "Keila Basket",
+      "home_games_counted": 6,
+      "average": 145,
+      "total": 868,
+      "max": 209,
+      "min": 35,
+      "arenas": [
+        {
+          "arena": "Keila Tervisekeskus",
+          "games": 6
         }
       ]
     },
