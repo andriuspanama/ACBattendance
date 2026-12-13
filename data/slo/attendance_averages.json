@@ -1,7 +1,7 @@
 {
   "league": "Liga OTP banka",
   "season": "2026-27",
-  "updated": "2026-12-13T05:05:29+00:00",
+  "updated": "2026-12-13T22:30:02+00:00",
   "clubs": [
     {
       "league": "Liga OTP banka",
@@ -55,15 +55,15 @@
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "Rogaška",
-      "home_games_counted": 5,
-      "average": 240,
-      "total": 1200,
+      "home_games_counted": 6,
+      "average": 225,
+      "total": 1350,
       "max": 350,
       "min": 100,
       "arenas": [
         {
           "arena": "ŠD Rogaška Slatina",
-          "games": 5
+          "games": 6
         }
       ]
     },
