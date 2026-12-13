@@ -1,4 +1,5 @@
 league,season,match_id,date,home,away,attendance,source_url,checked_at,attempts
+LKL,2026-27,0SH0jQv0,2026-12-12,Rytas,Siauliai,3011,https://www.flashscore.com/match/basketball/bc-rytas-d2OmwT1J/siauliai-xG6QEcED/?mid=0SH0jQv0,2026-12-13T04:56:01+00:00,1
 LKL,2026-27,0YhgbKyo,2026-11-07,Lietkabelis,Rytas,2136,https://www.flashscore.com/match/basketball/bc-rytas-d2OmwT1J/lietkabelis-vVYAjqNq/?mid=0YhgbKyo,2026-11-07T22:19:14+00:00,1
 LKL,2026-27,46sBO1Xa,2026-09-19,Taurage,Jonava,1780,https://www.flashscore.com/match/basketball/bc-jonava-pCTrYeo8/taurage-jZEoISJO/?mid=46sBO1Xa,2026-10-12T20:47:50+00:00,1
 LKL,2026-27,6gMrw1ng,2026-09-23,Siauliai,Lietkabelis,2116,https://www.flashscore.com/match/basketball/lietkabelis-vVYAjqNq/siauliai-xG6QEcED/?mid=6gMrw1ng,2026-10-12T20:48:31+00:00,1
@@ -41,11 +42,13 @@ LKL,2026-27,f9aZniY7,2026-12-06,Gargzdai,Nevezis,1190,https://www.flashscore.com
 LKL,2026-27,fH3rnHnL,2026-10-11,Siauliai,Juventus,1827,https://www.flashscore.com/match/basketball/juventus-UylfCwh5/siauliai-xG6QEcED/?mid=fH3rnHnL,2026-10-12T20:48:23+00:00,1
 LKL,2026-27,fcDlQZP1,2026-10-11,Taurage,Gargzdai,1780,https://www.flashscore.com/match/basketball/gargzdai-425jx2pg/taurage-jZEoISJO/?mid=fcDlQZP1,2026-10-12T20:48:07+00:00,1
 LKL,2026-27,fcR6XdGU,2026-09-26,Gargzdai,Neptunas,1486,https://www.flashscore.com/match/basketball/gargzdai-425jx2pg/neptunas-pUCKb7F3/?mid=fcR6XdGU,2026-10-12T20:48:00+00:00,1
+LKL,2026-27,h2EhhnAm,2026-12-12,Taurage,Zalgiris Kaunas,2200,https://www.flashscore.com/match/basketball/taurage-jZEoISJO/zalgiris-kaunas-6JbDYvUs/?mid=h2EhhnAm,2026-12-13T04:56:07+00:00,1
 LKL,2026-27,hOTzQWUP,2026-10-31,Jonava,Juventus,802,https://www.flashscore.com/match/basketball/bc-jonava-pCTrYeo8/juventus-UylfCwh5/?mid=hOTzQWUP,2026-11-01T01:46:32+00:00,2
 LKL,2026-27,j1IVmI0B,2026-10-03,Rytas,Gargzdai,3012,https://www.flashscore.com/match/basketball/bc-rytas-d2OmwT1J/gargzdai-425jx2pg/?mid=j1IVmI0B,2026-10-12T20:47:53+00:00,1
 LKL,2026-27,jLATxD97,2026-10-17,Nevezis,Lietkabelis,870,https://www.flashscore.com/match/basketball/lietkabelis-vVYAjqNq/nevezis-zgNixmHP/?mid=jLATxD97,2026-10-17T19:07:11+00:00,1
 LKL,2026-27,lCdRlD3e,2026-12-06,Zalgiris Kaunas,Rytas,11711,https://www.flashscore.com/match/basketball/bc-rytas-d2OmwT1J/zalgiris-kaunas-6JbDYvUs/?mid=lCdRlD3e,2026-12-06T20:57:16+00:00,1
 LKL,2026-27,lfF6KAhm,2026-11-02,Rytas,Zalgiris Kaunas,8223,https://www.flashscore.com/match/basketball/bc-rytas-d2OmwT1J/zalgiris-kaunas-6JbDYvUs/?mid=lfF6KAhm,2026-11-02T21:57:04+00:00,1
+LKL,2026-27,n3nLAfQE,2026-12-12,Juventus,Neptunas,1073,https://www.flashscore.com/match/basketball/juventus-UylfCwh5/neptunas-pUCKb7F3/?mid=n3nLAfQE,2026-12-13T04:56:04+00:00,1
 LKL,2026-27,n7hXVquQ,2026-09-17,Gargzdai,Zalgiris Kaunas,1500,https://www.flashscore.com/match/basketball/gargzdai-425jx2pg/zalgiris-kaunas-6JbDYvUs/?mid=n7hXVquQ,2026-10-12T20:48:10+00:00,1
 LKL,2026-27,nJQaovc3,2026-11-21,Gargzdai,Taurage,1500,https://www.flashscore.com/match/basketball/gargzdai-425jx2pg/taurage-jZEoISJO/?mid=nJQaovc3,2026-11-22T07:29:26+00:00,2
 LKL,2026-27,pG7mdeBL,2026-12-05,Jonava,Taurage,801,https://www.flashscore.com/match/basketball/bc-jonava-pCTrYeo8/taurage-jZEoISJO/?mid=pG7mdeBL,2026-12-05T20:56:01+00:00,1
