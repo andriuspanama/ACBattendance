@@ -1,7 +1,7 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-13T04:56:07+00:00",
+  "updated": "2026-12-13T22:19:32+00:00",
   "clubs": [
     {
       "league": "LKL",
@@ -57,9 +57,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Lietkabelis",
-      "home_games_counted": 6,
-      "average": 1869,
-      "total": 11214,
+      "home_games_counted": 7,
+      "average": 1768,
+      "total": 12376,
       "max": 4357,
       "min": 1009
     },
@@ -77,11 +77,11 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Gargzdai",
-      "home_games_counted": 6,
-      "average": 1381,
-      "total": 8288,
+      "home_games_counted": 7,
+      "average": 1349,
+      "total": 9444,
       "max": 1500,
-      "min": 1169
+      "min": 1156
     },
     {
       "league": "LKL",
