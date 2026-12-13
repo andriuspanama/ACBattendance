@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-13T05:04:42+00:00",
+  "updated": "2026-12-13T22:29:11+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -59,15 +59,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "Lokomotiv Kuban",
-      "home_games_counted": 6,
-      "average": 3524,
-      "total": 21145,
+      "home_games_counted": 7,
+      "average": 3529,
+      "total": 24702,
       "max": 5078,
       "min": 2008,
       "arenas": [
         {
           "arena": "SK Basket-Hall",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -91,15 +91,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "UNICS",
-      "home_games_counted": 7,
-      "average": 2759,
-      "total": 19313,
+      "home_games_counted": 8,
+      "average": 2618,
+      "total": 20942,
       "max": 3721,
-      "min": 2224,
+      "min": 1629,
       "arenas": [
         {
           "arena": "Basket-Hall",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "Samara",
-      "home_games_counted": 7,
-      "average": 1032,
-      "total": 7225,
+      "home_games_counted": 8,
+      "average": 1098,
+      "total": 8785,
       "max": 1671,
       "min": 659,
       "arenas": [
         {
           "arena": "SKK Dvorets Sporta",
-          "games": 7
+          "games": 8
         }
       ]
     }
