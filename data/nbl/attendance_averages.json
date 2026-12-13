@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-12T09:45:09+00:00",
+  "updated": "2026-12-13T04:40:53+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -59,15 +59,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Melbourne United",
-      "home_games_counted": 9,
-      "average": 7951,
-      "total": 71561,
+      "home_games_counted": 10,
+      "average": 7972,
+      "total": 79725,
       "max": 10175,
       "min": 1017,
       "arenas": [
         {
           "arena": "John Cain Arena",
-          "games": 9
+          "games": 10
         }
       ]
     },
