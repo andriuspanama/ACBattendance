@@ -1,10 +1,10 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-12T09:55:35+00:00",
+  "updated": "2026-12-13T04:54:07+00:00",
   "games": {
-    "checked": 63,
-    "with_attendance": 19
+    "checked": 67,
+    "with_attendance": 20
   },
   "clubs": [
     {
@@ -31,9 +31,9 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Karditsas",
-      "home_games_counted": 3,
-      "average": 3167,
-      "total": 9500,
+      "home_games_counted": 4,
+      "average": 3000,
+      "total": 12000,
       "max": 3500,
       "min": 2500
     },
