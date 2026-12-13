@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-12T09:36:08+00:00",
+  "updated": "2026-12-13T04:28:18+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -127,21 +127,21 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Rio Breogan",
-      "home_games_counted": 5,
-      "average": 5288,
-      "total": 26438,
-      "max": 5305,
+      "home_games_counted": 6,
+      "average": 5291,
+      "total": 31748,
+      "max": 5310,
       "min": 5265
     },
     {
       "league": "ACB",
       "season": "2026-27",
       "club": "Fiatc Girona",
-      "home_games_counted": 5,
-      "average": 4816,
-      "total": 24081,
+      "home_games_counted": 6,
+      "average": 4684,
+      "total": 28102,
       "max": 5546,
-      "min": 4367
+      "min": 4021
     },
     {
       "league": "ACB",
@@ -167,9 +167,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "La Laguna Tenerife",
-      "home_games_counted": 5,
-      "average": 4087,
-      "total": 20433,
+      "home_games_counted": 6,
+      "average": 4065,
+      "total": 24390,
       "max": 5100,
       "min": 2250
     },
