@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-12T10:01:40+00:00",
+  "updated": "2026-12-13T05:01:32+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -170,26 +170,6 @@
     {
       "league": "Premijer liga",
       "season": "2026-27",
-      "club": "KK Virtus Zagreb",
-      "home_games_counted": 5,
-      "average": 190,
-      "total": 950,
-      "max": 300,
-      "min": 100,
-      "arenas": [
-        {
-          "arena": "Košarkaški centar Dražen Petrović",
-          "games": 4
-        },
-        {
-          "arena": "SD Sutinska vrela",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "Premijer liga",
-      "season": "2026-27",
       "club": "KK Kvarner",
       "home_games_counted": 6,
       "average": 183,
@@ -203,6 +183,26 @@
         },
         {
           "arena": "Dvorana Dinko Lukarić",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Virtus Zagreb",
+      "home_games_counted": 6,
+      "average": 175,
+      "total": 1050,
+      "max": 300,
+      "min": 100,
+      "arenas": [
+        {
+          "arena": "Košarkaški centar Dražen Petrović",
+          "games": 4
+        },
+        {
+          "arena": "SD Sutinska vrela",
           "games": 2
         }
       ]
