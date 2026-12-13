@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-13T04:42:16+00:00",
+  "updated": "2026-12-13T21:57:31+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -27,30 +27,14 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Dubai Basketball",
-      "home_games_counted": 3,
-      "average": 3581,
-      "total": 10742,
+      "home_games_counted": 4,
+      "average": 3541,
+      "total": 14163,
       "max": 3941,
       "min": 3400,
       "arenas": [
         {
           "arena": "Coca Cola Arena",
-          "games": 3
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
-      "club": "Zadar",
-      "home_games_counted": 4,
-      "average": 2800,
-      "total": 11200,
-      "max": 5500,
-      "min": 1200,
-      "arenas": [
-        {
-          "arena": "Dvorana Krešimir Ćosić",
           "games": 4
         }
       ]
@@ -67,6 +51,22 @@
       "arenas": [
         {
           "arena": "Košarkaška dvorana Aleksandar Nikolić",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
+      "club": "Zadar",
+      "home_games_counted": 5,
+      "average": 2640,
+      "total": 13200,
+      "max": 5500,
+      "min": 1200,
+      "arenas": [
+        {
+          "arena": "Dvorana Krešimir Ćosić",
           "games": 5
         }
       ]
@@ -171,15 +171,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Slovan Bratislava",
-      "home_games_counted": 2,
-      "average": 1286,
-      "total": 2571,
-      "max": 1297,
+      "home_games_counted": 3,
+      "average": 1309,
+      "total": 3928,
+      "max": 1357,
       "min": 1274,
       "arenas": [
         {
           "arena": "GOPASS Arena",
-          "games": 2
+          "games": 3
         }
       ]
     },
