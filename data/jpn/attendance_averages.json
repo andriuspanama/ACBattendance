@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-12T10:03:47+00:00",
+  "updated": "2026-12-13T05:04:01+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -43,15 +43,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Alvark Tokyo",
-      "home_games_counted": 13,
-      "average": 8576,
-      "total": 111491,
+      "home_games_counted": 14,
+      "average": 8612,
+      "total": 120570,
       "max": 9591,
       "min": 7445,
       "arenas": [
         {
           "arena": "Toyota Arena Tokyo",
-          "games": 13
+          "games": 14
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Nagasaki Velca",
-      "home_games_counted": 10,
-      "average": 5679,
-      "total": 56788,
+      "home_games_counted": 11,
+      "average": 5686,
+      "total": 62547,
       "max": 5857,
       "min": 5377,
       "arenas": [
         {
           "arena": "Happiness Arena",
-          "games": 10
+          "games": 11
         }
       ]
     },
@@ -318,30 +318,6 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
-      "club": "Hiroshima Dragonflies",
-      "home_games_counted": 10,
-      "average": 4280,
-      "total": 42799,
-      "max": 5558,
-      "min": 3294,
-      "arenas": [
-        {
-          "arena": "Hiroshima Green Arena",
-          "games": 8
-        },
-        {
-          "arena": "Hiroshima Sun Plaza Hall",
-          "games": 1
-        },
-        {
-          "arena": "Fpco Arena Fukuyama",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
       "club": "Ibaraki Robots",
       "home_games_counted": 11,
       "average": 4226,
@@ -352,6 +328,30 @@
         {
           "arena": "Adastria Mito Arena",
           "games": 11
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Hiroshima Dragonflies",
+      "home_games_counted": 11,
+      "average": 4201,
+      "total": 46209,
+      "max": 5558,
+      "min": 3294,
+      "arenas": [
+        {
+          "arena": "Hiroshima Green Arena",
+          "games": 8
+        },
+        {
+          "arena": "Fpco Arena Fukuyama",
+          "games": 2
+        },
+        {
+          "arena": "Hiroshima Sun Plaza Hall",
+          "games": 1
         }
       ]
     },
