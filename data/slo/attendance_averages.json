@@ -1,7 +1,7 @@
 {
   "league": "Liga OTP banka",
   "season": "2026-27",
-  "updated": "2026-12-12T10:04:53+00:00",
+  "updated": "2026-12-13T05:05:29+00:00",
   "clubs": [
     {
       "league": "Liga OTP banka",
@@ -39,15 +39,15 @@
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "Kansai Helios Domžale",
-      "home_games_counted": 4,
-      "average": 324,
-      "total": 1298,
+      "home_games_counted": 5,
+      "average": 310,
+      "total": 1548,
       "max": 400,
       "min": 198,
       "arenas": [
         {
           "arena": "ŠD Domžale",
-          "games": 4
+          "games": 5
         }
       ]
     },
