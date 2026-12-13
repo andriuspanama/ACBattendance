@@ -1,8 +1,8 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "played": 60,
- "with_attendance": 60,
+ "played": 63,
+ "with_attendance": 63,
  "missing": 0,
  "clubs": {
   "Gargzdai": {
@@ -14,8 +14,8 @@
    "with_attendance": 7
   },
   "Juventus": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Lietkabelis": {
    "played": 6,
@@ -30,16 +30,16 @@
    "with_attendance": 6
   },
   "Rytas": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Siauliai": {
    "played": 7,
    "with_attendance": 7
   },
   "Taurage": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Zalgiris Kaunas": {
    "played": 6,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-13T05:11:09+00:00"
 }

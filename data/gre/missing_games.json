@@ -1,9 +1,9 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "played": 63,
- "with_attendance": 19,
- "missing": 44,
+ "played": 67,
+ "with_attendance": 20,
+ "missing": 47,
  "clubs": {
   "Aek": {
    "played": 5,
@@ -18,11 +18,11 @@
    "with_attendance": 2
   },
   "Karditsas": {
-   "played": 5,
-   "with_attendance": 3
+   "played": 6,
+   "with_attendance": 4
   },
   "Kolossos Rhodes": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   },
   "Lefkadas": {
@@ -50,11 +50,11 @@
    "with_attendance": 0
   },
   "Peristeri": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 0
   },
   "Promitheas": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 1
   },
   "Vikos": {
@@ -370,7 +370,28 @@
    "home": "Aek",
    "away": "Kolossos Rhodes",
    "url": "https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/kolossos-rhodes-GYAcmr6n/?mid=nTXpyFqd"
+  },
+  {
+   "id": "0105F623",
+   "date": "2026-12-12",
+   "home": "Kolossos Rhodes",
+   "away": "Aris",
+   "url": "https://www.flashscore.com/match/basketball/aris-fND8BWOm/kolossos-rhodes-GYAcmr6n/?mid=4nDIkEbk"
+  },
+  {
+   "id": "4917877E",
+   "date": "2026-12-12",
+   "home": "Peristeri",
+   "away": "Aek",
+   "url": "https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/peristeri-Q96Izpwc/?mid=CW6K9ZkL"
+  },
+  {
+   "id": "E22E9A05",
+   "date": "2026-12-12",
+   "home": "Promitheas",
+   "away": "Mykonos",
+   "url": "https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/promitheas-S4Sz9Nr5/?mid=CCGQmhT1"
   }
  ],
- "updated": "2026-12-06T21:15:08+00:00"
+ "updated": "2026-12-13T05:11:09+00:00"
 }

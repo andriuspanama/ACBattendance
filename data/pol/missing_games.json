@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 67,
- "with_attendance": 67,
+ "played": 71,
+ "with_attendance": 71,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -22,28 +22,28 @@
    "with_attendance": 2
   },
   "Enea Łaciate Astoria Bydgoszcz": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Energa Czarni Słupsk": {
    "played": 5,
    "with_attendance": 5
   },
   "Energa Trefl Sopot": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Euvic GTK Gliwice": {
    "played": 5,
    "with_attendance": 5
   },
   "Górnik Zamek Książ Wałbrzych": {
-   "played": 3,
-   "with_attendance": 3
-  },
-  "King Szczecin": {
    "played": 4,
    "with_attendance": 4
+  },
+  "King Szczecin": {
+   "played": 5,
+   "with_attendance": 5
   },
   "Legia Warszawa": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-12T10:06:03+00:00"
+ "updated": "2026-12-13T05:11:09+00:00"
 }

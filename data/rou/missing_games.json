@@ -1,9 +1,9 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "played": 62,
+ "played": 67,
  "with_attendance": 61,
- "missing": 1,
+ "missing": 6,
  "clubs": {
   "CS Dinamo Bucuresti": {
    "played": 5,
@@ -30,7 +30,7 @@
    "with_attendance": 5
   },
   "CSM Galati": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "CSM Petrolul BBA Ploiesti": {
@@ -42,15 +42,15 @@
    "with_attendance": 5
   },
   "CSO Voluntari": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "CSU Sibiu": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "FC Arges Pitesti": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "SCM Universitatea Craiova": {
@@ -58,7 +58,7 @@
    "with_attendance": 2
   },
   "Steaua Bucuresti": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   }
  },
@@ -69,7 +69,42 @@
    "home": "CS Dinamo Bucuresti",
    "away": "CSM Targu Mures",
    "url": "https://www.romania.basketball/meciuri/2910819"
+  },
+  {
+   "id": "2910808",
+   "date": "2026-12-12",
+   "home": "CSM Galati",
+   "away": "CS Rapid Bucuresti",
+   "url": "https://www.romania.basketball/meciuri/2910808"
+  },
+  {
+   "id": "2910811",
+   "date": "2026-12-12",
+   "home": "CSO Voluntari",
+   "away": "CS SCM Politehnica Timisoara",
+   "url": "https://www.romania.basketball/meciuri/2910811"
+  },
+  {
+   "id": "2910814",
+   "date": "2026-12-12",
+   "home": "FC Arges Pitesti",
+   "away": "CSM Corona Brasov",
+   "url": "https://www.romania.basketball/meciuri/2910814"
+  },
+  {
+   "id": "2910822",
+   "date": "2026-12-12",
+   "home": "Steaua Bucuresti",
+   "away": "CSM CSU Raiffeisen Oradea",
+   "url": "https://www.romania.basketball/meciuri/2910822"
+  },
+  {
+   "id": "2910825",
+   "date": "2026-12-12",
+   "home": "CSU Sibiu",
+   "away": "CSM Petrolul BBA Ploiesti",
+   "url": "https://www.romania.basketball/meciuri/2910825"
   }
  ],
- "updated": "2026-12-12T10:06:03+00:00"
+ "updated": "2026-12-13T05:11:09+00:00"
 }

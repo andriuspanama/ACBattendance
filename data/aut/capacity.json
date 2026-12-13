@@ -1,7 +1,7 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -20,30 +20,30 @@
   },
   {
    "club": "BK Karbon-X Dukes",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.53,
+   "filling_rate": 0.5257,
    "arenas": [
     {
      "arena": "Freizeitzentrum Happyland Klosterneuburg",
-     "games": 6,
+     "games": 7,
      "capacity": 1000
     }
    ]
   },
   {
    "club": "COLDAMARIS Eisenstadt Dragonz",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 550,
    "weighted_capacity": 550,
-   "filling_rate": 0.6909,
+   "filling_rate": 0.6667,
    "arenas": [
     {
      "arena": "Sportzentrum Eisenstadt",
-     "games": 5,
+     "games": 6,
      "capacity": 550
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Pirlo Kufstein Towers",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.398,
+   "filling_rate": 0.3733,
    "arenas": [
     {
      "arena": "Kufstein Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 1500
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-08",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "0203ecd4-78b9-11f1-be34-451111ab17d8": {
    "arena": "Sporthalle Walfersam",
@@ -436,6 +436,22 @@
   "4990bff8-78c4-11f1-a88e-4b381c317ccc": {
    "arena": "BC Vienna Arena",
    "capacity": 1530
+  },
+  "0fd3095c-78c5-11f1-9a1f-8790a72a3d46": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "21738d83-78c5-11f1-802b-8fab17763572": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "35b688d2-78c5-11f1-9cf8-a9a2cd8c0bc7": {
+   "arena": "Kufstein Arena",
+   "capacity": 1500
+  },
+  "fe717328-78c4-11f1-b650-638837f1fe91": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
   }
  }
 }

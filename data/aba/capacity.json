@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-09T12:40:39+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -90,15 +90,15 @@
   },
   {
    "club": "Cibona",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5400,
    "weighted_capacity": 5400,
-   "filling_rate": 0.0778,
+   "filling_rate": 0.088,
    "arenas": [
     {
      "arena": "Košarkaški centar Dražen Petrović",
-     "games": 5,
+     "games": 6,
      "capacity": 5400
     }
    ]
@@ -165,15 +165,15 @@
   },
   {
    "club": "Igokea m:tel",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3050,
    "weighted_capacity": 3050,
-   "filling_rate": 0.2923,
+   "filling_rate": 0.2646,
    "arenas": [
     {
      "arena": "J.U. Sportska dvorana Laktaši",
-     "games": 6,
+     "games": 7,
      "capacity": 3050
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-08",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -696,6 +696,14 @@
   "94": {
    "arena": "GOPASS Arena",
    "capacity": 3200
+  },
+  "102": {
+   "arena": "Košarkaški centar Dražen Petrović",
+   "capacity": 5400
+  },
+  "104": {
+   "arena": "J.U. Sportska dvorana Laktaši",
+   "capacity": 3050
   }
  }
 }

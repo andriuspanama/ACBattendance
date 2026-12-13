@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -65,11 +65,11 @@
   },
   {
    "club": "Enea Łaciate Astoria Bydgoszcz",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1479,
-   "weighted_capacity": 2559,
-   "filling_rate": 0.803,
+   "weighted_capacity": 3279,
+   "filling_rate": 0.8235,
    "arenas": [
     {
      "arena": "Grupa Moderator Arena",
@@ -78,7 +78,7 @@
     },
     {
      "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
-     "games": 1,
+     "games": 2,
      "capacity": 6878
     }
    ]
@@ -100,15 +100,15 @@
   },
   {
    "club": "Energa Trefl Sopot",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1942,
-   "weighted_capacity": 5098,
-   "filling_rate": 0.4101,
+   "weighted_capacity": 4309,
+   "filling_rate": 0.4292,
    "arenas": [
     {
      "arena": "Hala Sportowa 100-lecia Sopotu",
-     "games": 2,
+     "games": 3,
      "capacity": 1942
     },
     {
@@ -140,30 +140,30 @@
   },
   {
    "club": "Górnik Zamek Książ Wałbrzych",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.7181,
+   "filling_rate": 0.7178,
    "arenas": [
     {
      "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
-     "games": 3,
+     "games": 4,
      "capacity": 3000
     }
    ]
   },
   {
    "club": "King Szczecin",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1588,
-   "weighted_capacity": 2455,
-   "filling_rate": 0.6842,
+   "weighted_capacity": 2281,
+   "filling_rate": 0.7216,
    "arenas": [
     {
      "arena": "Hala SDS 2.0",
-     "games": 3,
+     "games": 4,
      "capacity": 1588
     },
     {
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -539,6 +539,22 @@
   "223538": {
    "arena": "Kujawsko-Pomorska Arena Toruń",
    "capacity": 6248
+  },
+  "223534": {
+   "arena": "Hala SDS 2.0",
+   "capacity": 1588
+  },
+  "223536": {
+   "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
+   "capacity": 6878
+  },
+  "223539": {
+   "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
+   "capacity": 3000
+  },
+  "223540": {
+   "arena": "Hala Sportowa 100-lecia Sopotu",
+   "capacity": 1942
   }
  }
 }

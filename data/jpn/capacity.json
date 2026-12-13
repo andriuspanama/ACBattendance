@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Alvark Tokyo",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8576,
+   "filling_rate": 0.8612,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 13,
+     "games": 14,
      "capacity": 10000
     }
    ]
@@ -85,11 +85,11 @@
   },
   {
    "club": "Hiroshima Dragonflies",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 10000,
-   "weighted_capacity": 8972,
-   "filling_rate": 0.477,
+   "weighted_capacity": 8489,
+   "filling_rate": 0.4948,
    "arenas": [
     {
      "arena": "Hiroshima Green Arena",
@@ -97,14 +97,14 @@
      "capacity": 10000
     },
     {
+     "arena": "FPCO Arena Fukuyama",
+     "games": 2,
+     "capacity": 3665
+    },
+    {
      "arena": "Hiroshima Sun Plaza Hall",
      "games": 1,
      "capacity": 6052
-    },
-    {
-     "arena": "FPCO Arena Fukuyama",
-     "games": 1,
-     "capacity": 3665
     }
    ]
   },
@@ -185,15 +185,15 @@
   },
   {
    "club": "Nagasaki Velca",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.9465,
+   "filling_rate": 0.9477,
    "arenas": [
     {
      "arena": "Happiness Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 6000
     }
    ]
@@ -1471,6 +1471,10 @@
    "arena": "Nikkan Arena Tochigi",
    "capacity": 6210
   },
+  "506641": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
   "506642": {
    "arena": "YKK AP Arena",
    "capacity": 5035
@@ -1478,6 +1482,14 @@
   "506643": {
    "arena": "IG Arena",
    "capacity": 15000
+  },
+  "506644": {
+   "arena": "FPCO Arena Fukuyama",
+   "capacity": 3665
+  },
+  "506645": {
+   "arena": "Happiness Arena",
+   "capacity": 6000
   }
  }
 }

@@ -1,19 +1,19 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.8774,
+   "filling_rate": 0.8528,
    "arenas": [
     {
      "arena": "ARMEX ENERGY Sportcentrum",
-     "games": 7,
+     "games": 8,
      "capacity": 1200
     }
    ]
@@ -105,30 +105,30 @@
   },
   {
    "club": "NH Ostrava",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4538,
+   "filling_rate": 0.4595,
    "arenas": [
     {
      "arena": "Hala Tatran",
-     "games": 8,
+     "games": 9,
      "capacity": 1700
     }
    ]
   },
   {
    "club": "PUMPA Basket Brno",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2900,
    "weighted_capacity": 2900,
-   "filling_rate": 0.2004,
+   "filling_rate": 0.1981,
    "arenas": [
     {
      "arena": "STAREZ ARÉNA Vodova",
-     "games": 8,
+     "games": 9,
      "capacity": 2900
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-10",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -569,6 +569,18 @@
   "544640": {
    "arena": "Královka Arena",
    "capacity": 2500
+  },
+  "544638": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "544639": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "544641": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "updated": "2026-12-10T01:01:23+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "Gargzdai",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Juventus",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2500,
-   "weighted_capacity": 2578,
-   "filling_rate": 0.7133,
+   "weighted_capacity": 2567,
+   "filling_rate": 0.6738,
    "arenas": [
     {
      "arena": "Utenos daugiafunkcis sporto centras",
-     "games": 6,
+     "games": 7,
      "capacity": 2500
     }
    ]
@@ -95,15 +95,15 @@
   },
   {
    "club": "Rytas",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 9000,
    "weighted_capacity": 9000,
-   "filling_rate": 0.4473,
+   "filling_rate": 0.4285,
    "arenas": [
     {
      "arena": "Arena Vilnius",
-     "games": 5,
+     "games": 6,
      "capacity": 9000
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Taurage",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2020,
-   "weighted_capacity": 2020,
-   "filling_rate": 0.9069,
+   "weighted_capacity": 2050,
+   "filling_rate": 0.9236,
    "arenas": [
     {
      "arena": "Tauragės Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 2020
     }
    ]
@@ -155,8 +155,12 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-12",
  "games": {
+  "0SH0jQv0": {
+   "arena": "Arena Vilnius",
+   "capacity": 9000
+  },
   "0YhgbKyo": {
    "arena": "Kalnapilio arena",
    "capacity": 5600
@@ -325,6 +329,10 @@
    "arena": "Gargždų SC arena",
    "capacity": 1500
   },
+  "h2EhhnAm": {
+   "arena": "Tauragės Arena",
+   "capacity": 2020
+  },
   "hOTzQWUP": {
    "arena": "Jonavos sporto arena",
    "capacity": 2246
@@ -344,6 +352,10 @@
   "lfF6KAhm": {
    "arena": "Arena Vilnius",
    "capacity": 9000
+  },
+  "n3nLAfQE": {
+   "arena": "Utenos daugiafunkcis sporto centras",
+   "capacity": 2500
   },
   "n7hXVquQ": {
    "arena": "Gargždų SC arena",

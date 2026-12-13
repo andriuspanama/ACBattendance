@@ -1,7 +1,7 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "Ammerud BLNO",
@@ -35,30 +35,30 @@
   },
   {
    "club": "Centrum Tigers",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 300,
    "weighted_capacity": 300,
-   "filling_rate": 0.3048,
+   "filling_rate": 0.2875,
    "arenas": [
     {
      "arena": "Vulkan flerbrukshall",
-     "games": 7,
+     "games": 8,
      "capacity": 300
     }
    ]
   },
   {
    "club": "Frøya",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 400,
    "weighted_capacity": 400,
-   "filling_rate": 0.4453,
+   "filling_rate": 0.4155,
    "arenas": [
     {
      "arena": "Frøya Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 400
     }
    ]
@@ -115,7 +115,7 @@
   },
   {
    "club": "Nidaros Jets",
-   "home_games_counted": 8,
+   "home_games_counted": 9,
    "games_with_capacity": 7,
    "capacity": 1033,
    "weighted_capacity": 1033,
@@ -128,7 +128,7 @@
     },
     {
      "arena": "Husebyhallen",
-     "games": 1,
+     "games": 2,
      "capacity": null
     }
    ]
@@ -172,13 +172,13 @@
  "unknown_arenas": [
   {
    "arena": "Husebyhallen",
-   "games": 1,
+   "games": 2,
    "clubs": [
     "Nidaros Jets"
    ]
   }
  ],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "8426729": {
    "arena": "Rødtindhallen",
@@ -451,6 +451,18 @@
   "8426765": {
    "arena": "Husebyhallen",
    "capacity": null
+  },
+  "8426774": {
+   "arena": "Frøya Arena",
+   "capacity": 400
+  },
+  "8426810": {
+   "arena": "Husebyhallen",
+   "capacity": null
+  },
+  "8426842": {
+   "arena": "Vulkan flerbrukshall",
+   "capacity": 300
   }
  }
 }

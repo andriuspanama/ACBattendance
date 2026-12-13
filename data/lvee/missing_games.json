@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 95,
- "with_attendance": 95,
+ "played": 99,
+ "with_attendance": 99,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -22,8 +22,8 @@
    "with_attendance": 5
   },
   "Bigbank/Kalev": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Keila Basket": {
    "played": 5,
@@ -42,16 +42,16 @@
    "with_attendance": 8
   },
   "Rīgas Zeļļi": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "TalTech/ALEXELA": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Tartu Ülikool Maks & Moorits": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "VEF Rīga": {
    "played": 7,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-10T04:04:38+00:00"
+ "updated": "2026-12-13T05:11:09+00:00"
 }

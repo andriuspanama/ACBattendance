@@ -1,7 +1,7 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
@@ -150,11 +150,11 @@
   },
   {
    "club": "KK Virtus Zagreb",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5400,
-   "weighted_capacity": 4580,
-   "filling_rate": 0.0415,
+   "weighted_capacity": 4033,
+   "filling_rate": 0.0434,
    "arenas": [
     {
      "arena": "Košarkaški centar Dražen Petrović",
@@ -163,7 +163,7 @@
     },
     {
      "arena": "Sportska dvorana Sutinska vrela",
-     "games": 1,
+     "games": 2,
      "capacity": 1300
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "2893765": {
    "arena": "Sportska dvorana Dubrava",
@@ -453,6 +453,10 @@
   "2893830": {
    "arena": "Mala dvorana KK Split",
    "capacity": 3500
+  },
+  "2893828": {
+   "arena": "Sportska dvorana Sutinska vrela",
+   "capacity": 1300
   }
  }
 }

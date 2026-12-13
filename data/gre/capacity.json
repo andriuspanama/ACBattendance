@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-06T21:15:06+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Karditsas",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.9048,
+   "filling_rate": 0.8571,
    "arenas": [
     {
      "arena": "Ν.Κ.Γ. \"ΓΙΑΝΝΗΣ ΜΠΟΥΡΟΥΣΗΣ\"",
-     "games": 3,
+     "games": 4,
      "capacity": 3500
     }
    ]
@@ -125,7 +125,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -378,6 +378,22 @@
   "65757E7F": {
    "arena": "Κ.Γ. «ΠΑΝ. ΧΑΝΙΩΤΗΣ» ΑΝΩ ΜΕΡΑ ΜΥΚΟΝΟΥ",
    "capacity": 1014
+  },
+  "0105F623": {
+   "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
+   "capacity": 3400
+  },
+  "4917877E": {
+   "arena": "Κ.Γ. ΠΕΡΙΣΤΕΡΙΟΥ \"ΑΝΔΡΕΑΣ ΠΑΠΑΝΔΡΕΟΥ\"",
+   "capacity": 4000
+  },
+  "BBF9D651": {
+   "arena": "Ν.Κ.Γ. \"ΓΙΑΝΝΗΣ ΜΠΟΥΡΟΥΣΗΣ\"",
+   "capacity": 3500
+  },
+  "E22E9A05": {
+   "arena": "ΠΕΑΚ ΠΑΤΡΑΣ \"ΔΗΜ. ΤΟΦΑΛΟΣ\"",
+   "capacity": 4200
   }
  }
 }

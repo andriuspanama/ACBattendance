@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -35,15 +35,15 @@
   },
   {
    "club": "BC Roma",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.6856,
+   "filling_rate": 0.717,
    "arenas": [
     {
      "arena": "Palazzetto dello Sport",
-     "games": 4,
+     "games": 5,
      "capacity": 3500
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Dolomiti Energia Trentino",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4360,
    "weighted_capacity": 4360,
-   "filling_rate": 0.8702,
+   "filling_rate": 0.8544,
    "arenas": [
     {
      "arena": "BTS Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 4360
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-07",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "25602": {
    "arena": "Palaverde",
@@ -496,6 +496,22 @@
   "25434": {
    "arena": "Palaverde",
    "capacity": 5344
+  },
+  "25441": {
+   "arena": "Palazzetto dello Sport",
+   "capacity": 3500
+  },
+  "25442": {
+   "arena": "Pala MAGIS",
+   "capacity": 5350
+  },
+  "25444": {
+   "arena": "BTS Arena",
+   "capacity": 4360
+  },
+  "25446": {
+   "arena": "Beta Ricambi Arena PalaMangano",
+   "capacity": 3500
   }
  }
 }

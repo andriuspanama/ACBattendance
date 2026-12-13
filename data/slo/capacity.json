@@ -1,7 +1,7 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "updated": "2026-12-11T00:00:01+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "ECE Triglav Kranj",
@@ -70,15 +70,15 @@
   },
   {
    "club": "Kansai Helios Domžale",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.1298,
+   "filling_rate": 0.1238,
    "arenas": [
     {
      "arena": "Športna dvorana Domžale",
-     "games": 4,
+     "games": 5,
      "capacity": 2500
     }
    ]
@@ -160,7 +160,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-10",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "109818": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -369,6 +369,10 @@
   "109871": {
    "arena": "Mala dvorana Tivoli",
    "capacity": 4500
+  },
+  "109870": {
+   "arena": "Športna dvorana Domžale",
+   "capacity": 2500
   }
  }
 }

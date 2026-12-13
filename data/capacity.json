@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-11T16:19:37+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Fiatc Girona",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5750,
    "weighted_capacity": 5750,
-   "filling_rate": 0.8376,
+   "filling_rate": 0.8146,
    "arenas": [
     {
      "arena": "Palau Girona-Fontajau",
-     "games": 5,
+     "games": 6,
      "capacity": 5750
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "La Laguna Tenerife",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5100,
    "weighted_capacity": 5100,
-   "filling_rate": 0.8013,
+   "filling_rate": 0.7971,
    "arenas": [
     {
      "arena": "Pab. Dep. Tenerife Santiago Martín",
-     "games": 5,
+     "games": 6,
      "capacity": 5100
     }
    ]
@@ -200,15 +200,15 @@
   },
   {
    "club": "Rio Breogan",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5310,
    "weighted_capacity": 5310,
-   "filling_rate": 0.9958,
+   "filling_rate": 0.9965,
    "arenas": [
     {
      "arena": "Pazo Provincial dos Deportes de Lugo",
-     "games": 5,
+     "games": 6,
      "capacity": 5310
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",
@@ -744,6 +744,22 @@
   "105491": {
    "arena": "Pabellón Príncipe Felipe",
    "capacity": 10744
+  },
+  "105492": {
+   "arena": "Palau Municipal D'Esports de Badalona",
+   "capacity": 12760
+  },
+  "105493": {
+   "arena": "Fernando Buesa Arena",
+   "capacity": 15504
+  },
+  "105494": {
+   "arena": "Pab. Dep. Tenerife Santiago Martín",
+   "capacity": 5100
+  },
+  "105495": {
+   "arena": "Coliseum Burgos",
+   "capacity": 9604
   }
  }
 }

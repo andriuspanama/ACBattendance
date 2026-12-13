@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-10T04:04:26+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Bigbank/Kalev",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 980,
    "weighted_capacity": 980,
-   "filling_rate": 0.501,
+   "filling_rate": 0.4992,
    "arenas": [
     {
      "arena": "Nord Spordihoone",
-     "games": 7,
+     "games": 8,
      "capacity": 980
     }
    ]
@@ -150,15 +150,15 @@
   },
   {
    "club": "Rīgas Zeļļi",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2400,
-   "weighted_capacity": 2974,
-   "filling_rate": 0.3676,
+   "weighted_capacity": 2910,
+   "filling_rate": 0.3616,
    "arenas": [
     {
      "arena": "Komandas Sporta Spelu Halle",
-     "games": 3,
+     "games": 4,
      "capacity": 2400
     },
     {
@@ -190,30 +190,30 @@
   },
   {
    "club": "TalTech/ALEXELA",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.7222,
+   "filling_rate": 0.6863,
    "arenas": [
     {
      "arena": "Tallinn, TalTech Spordihoone",
-     "games": 6,
+     "games": 7,
      "capacity": 1000
     }
    ]
   },
   {
    "club": "Tartu Ülikool Maks & Moorits",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2600,
    "weighted_capacity": 2600,
-   "filling_rate": 0.4874,
+   "filling_rate": 0.4619,
    "arenas": [
     {
      "arena": "Tartu, TÜ sph (Kullami peaväljak)",
-     "games": 6,
+     "games": 7,
      "capacity": 2600
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-09",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -656,6 +656,22 @@
   "2027212092": {
    "arena": "Sporta arena Ogre",
    "capacity": 1700
+  },
+  "2027212007": {
+   "arena": "Tallinn, TalTech Spordihoone",
+   "capacity": 1000
+  },
+  "2027212021": {
+   "arena": "Tartu, TÜ sph (Kullami peaväljak)",
+   "capacity": 2600
+  },
+  "2027212119": {
+   "arena": "Nord Spordihoone",
+   "capacity": 980
+  },
+  "2027212706": {
+   "arena": "Komandas Sporta Spelu Halle",
+   "capacity": 2400
   }
  }
 }

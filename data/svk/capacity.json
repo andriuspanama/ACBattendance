@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-07T05:43:20+00:00",
+ "updated": "2026-12-13T05:10:59+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -50,15 +50,15 @@
   },
   {
    "club": "BKM Lučenec",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 900,
    "weighted_capacity": 902,
-   "filling_rate": 0.9335,
+   "filling_rate": 0.9261,
    "arenas": [
     {
      "arena": "Športová hala ARÉNA",
-     "games": 5,
+     "games": 6,
      "capacity": 900
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Iskra Svit",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 700,
    "weighted_capacity": 700,
-   "filling_rate": 0.731,
+   "filling_rate": 0.7286,
    "arenas": [
     {
      "arena": "Iskra Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 700
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "MBK Baník Handlová",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.3994,
+   "filling_rate": 0.4195,
    "arenas": [
     {
      "arena": "Športová hala Handlová",
-     "games": 4,
+     "games": 5,
      "capacity": 1200
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -403,6 +403,22 @@
   "134512": {
    "arena": "Športová hala ARÉNA",
    "capacity": 900
+  },
+  "134514": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
+  },
+  "134515": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134517": {
+   "arena": "Iskra Arena",
+   "capacity": 700
+  },
+  "134518": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
   }
  }
 }
