@@ -1,21 +1,21 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-13T04:45:56+00:00",
+  "updated": "2026-12-13T22:01:54+00:00",
   "clubs": [
     {
       "league": "LBA",
       "season": "2026-27",
       "club": "Armani Olimpia Milano",
-      "home_games_counted": 5,
-      "average": 6662,
-      "total": 33310,
+      "home_games_counted": 6,
+      "average": 6530,
+      "total": 39179,
       "max": 8068,
       "min": 5600,
       "arenas": [
         {
           "arena": "Unipol Forum",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -43,9 +43,9 @@
       "league": "LBA",
       "season": "2026-27",
       "club": "Pallacanestro Trieste",
-      "home_games_counted": 3,
-      "average": 4858,
-      "total": 14575,
+      "home_games_counted": 4,
+      "average": 4894,
+      "total": 19578,
       "max": 5042,
       "min": 4609,
       "arenas": [
@@ -55,7 +55,7 @@
         },
         {
           "arena": "Generali Arena",
-          "games": 1
+          "games": 2
         }
       ]
     },
@@ -63,15 +63,15 @@
       "league": "LBA",
       "season": "2026-27",
       "club": "Openjobmetis Varese",
-      "home_games_counted": 4,
-      "average": 4836,
-      "total": 19342,
+      "home_games_counted": 5,
+      "average": 4825,
+      "total": 24125,
       "max": 5067,
       "min": 4474,
       "arenas": [
         {
           "arena": "Itelyum Arena",
-          "games": 4
+          "games": 5
         }
       ]
     },
