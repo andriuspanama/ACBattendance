@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-12T09:57:39+00:00",
+  "updated": "2026-12-13T04:57:42+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -70,6 +70,26 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "Enea Łaciate Astoria Bydgoszcz",
+      "home_games_counted": 6,
+      "average": 2700,
+      "total": 16200,
+      "max": 5926,
+      "min": 1479,
+      "arenas": [
+        {
+          "arena": "Grupa Moderator Arena",
+          "games": 4
+        },
+        {
+          "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "home_games_counted": 3,
       "average": 2667,
@@ -123,55 +143,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Górnik Zamek Książ Wałbrzych",
-      "home_games_counted": 3,
+      "home_games_counted": 4,
       "average": 2154,
-      "total": 6463,
+      "total": 8614,
       "max": 2176,
       "min": 2112,
       "arenas": [
         {
           "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
-          "games": 3
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
-      "club": "Energa Trefl Sopot",
-      "home_games_counted": 3,
-      "average": 2090,
-      "total": 6271,
-      "max": 3017,
-      "min": 1618,
-      "arenas": [
-        {
-          "arena": "Hala Sportowa 100-lecia Sopotu",
-          "games": 2
-        },
-        {
-          "arena": "Ergo Arena",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
-      "club": "Enea Łaciate Astoria Bydgoszcz",
-      "home_games_counted": 5,
-      "average": 2055,
-      "total": 10274,
-      "max": 4358,
-      "min": 1479,
-      "arenas": [
-        {
-          "arena": "Grupa Moderator Arena",
           "games": 4
-        },
-        {
-          "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
-          "games": 1
         }
       ]
     },
@@ -194,16 +174,36 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "King Szczecin",
+      "club": "Energa Trefl Sopot",
       "home_games_counted": 4,
-      "average": 1680,
-      "total": 6718,
+      "average": 1850,
+      "total": 7398,
+      "max": 3017,
+      "min": 1127,
+      "arenas": [
+        {
+          "arena": "Hala Sportowa 100-lecia Sopotu",
+          "games": 3
+        },
+        {
+          "arena": "Ergo Arena",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "King Szczecin",
+      "home_games_counted": 5,
+      "average": 1646,
+      "total": 8231,
       "max": 1999,
-      "min": 1543,
+      "min": 1513,
       "arenas": [
         {
           "arena": "Hala SDS 2.0",
-          "games": 3
+          "games": 4
         },
         {
           "arena": "Hala Enea Arena",

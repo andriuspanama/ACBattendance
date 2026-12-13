@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-12T09:57:30+00:00",
+  "updated": "2026-12-13T04:57:29+00:00",
   "games": {
-    "checked": 75,
-    "with_attendance": 75
+    "checked": 79,
+    "with_attendance": 79
   },
   "clubs": [
     {
@@ -50,6 +50,16 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "Bydgoszcz",
+      "home_games_counted": 6,
+      "average": 2700,
+      "total": 16200,
+      "max": 5926,
+      "min": 1479
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "Ostrow Wielkopolski",
       "home_games_counted": 4,
       "average": 2662,
@@ -81,31 +91,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Gornik Walbrzych",
-      "home_games_counted": 4,
-      "average": 2163,
-      "total": 8653,
+      "home_games_counted": 5,
+      "average": 2161,
+      "total": 10804,
       "max": 2190,
       "min": 2112
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
-      "club": "Bydgoszcz",
-      "home_games_counted": 5,
-      "average": 2055,
-      "total": 10274,
-      "max": 4358,
-      "min": 1479
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
-      "club": "Trefl Sopot",
-      "home_games_counted": 4,
-      "average": 1969,
-      "total": 7876,
-      "max": 3017,
-      "min": 1605
     },
     {
       "league": "PLK",
@@ -120,12 +110,22 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Szczecin",
+      "club": "Trefl Sopot",
       "home_games_counted": 5,
-      "average": 1707,
-      "total": 8534,
+      "average": 1801,
+      "total": 9003,
+      "max": 3017,
+      "min": 1127
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Szczecin",
+      "home_games_counted": 6,
+      "average": 1674,
+      "total": 10047,
       "max": 1999,
-      "min": 1543
+      "min": 1513
     },
     {
       "league": "PLK",
