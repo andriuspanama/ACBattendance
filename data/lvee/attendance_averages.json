@@ -1,21 +1,21 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-12T09:46:03+00:00",
+  "updated": "2026-12-13T04:41:54+00:00",
   "clubs": [
     {
       "league": "LEBL",
       "season": "2026-27",
       "club": "Tartu Ülikool Maks & Moorits",
-      "home_games_counted": 6,
-      "average": 1267,
-      "total": 7604,
+      "home_games_counted": 7,
+      "average": 1201,
+      "total": 8406,
       "max": 1915,
       "min": 635,
       "arenas": [
         {
           "arena": "Tartu TÜ sph (Kullami peaväljak)",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -23,15 +23,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Rīgas Zeļļi",
-      "home_games_counted": 8,
-      "average": 1093,
-      "total": 8745,
+      "home_games_counted": 9,
+      "average": 1052,
+      "total": 9471,
       "max": 3867,
       "min": 351,
       "arenas": [
         {
           "arena": "Komandas Sporta Spelu Halle",
-          "games": 3
+          "games": 4
         },
         {
           "arena": "Daugavas sporta nams",
@@ -95,15 +95,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "TalTech/ALEXELA",
-      "home_games_counted": 6,
-      "average": 722,
-      "total": 4333,
+      "home_games_counted": 7,
+      "average": 686,
+      "total": 4804,
       "max": 794,
-      "min": 642,
+      "min": 471,
       "arenas": [
         {
           "arena": "Tallinn TalTech Spordihoone",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -163,15 +163,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Bigbank/Kalev",
-      "home_games_counted": 7,
-      "average": 491,
-      "total": 3437,
+      "home_games_counted": 8,
+      "average": 489,
+      "total": 3914,
       "max": 659,
       "min": 372,
       "arenas": [
         {
           "arena": "Nord Spordihoone",
-          "games": 7
+          "games": 8
         }
       ]
     },
