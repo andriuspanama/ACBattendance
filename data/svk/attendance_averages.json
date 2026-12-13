@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-12T10:02:14+00:00",
+  "updated": "2026-12-13T05:02:09+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -59,15 +59,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "BKM Lučenec",
-      "home_games_counted": 5,
-      "average": 842,
-      "total": 4211,
+      "home_games_counted": 6,
+      "average": 835,
+      "total": 5011,
       "max": 910,
       "min": 800,
       "arenas": [
         {
           "arena": "Športová hala ARENA Lučenec",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -91,15 +91,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Iskra Svit",
-      "home_games_counted": 6,
-      "average": 512,
-      "total": 3070,
+      "home_games_counted": 7,
+      "average": 510,
+      "total": 3570,
       "max": 620,
       "min": 400,
       "arenas": [
         {
           "arena": "Iskra Aréna Svit",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "MBK Baník Handlová",
-      "home_games_counted": 4,
-      "average": 479,
-      "total": 1917,
+      "home_games_counted": 5,
+      "average": 503,
+      "total": 2517,
       "max": 830,
       "min": 321,
       "arenas": [
         {
           "arena": "Športová hala Handlová",
-          "games": 4
+          "games": 5
         }
       ]
     },
