@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-13T04:58:35+00:00",
+  "updated": "2026-12-13T22:22:51+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -107,15 +107,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "Sršni Photomate Písek",
-      "home_games_counted": 7,
-      "average": 769,
-      "total": 5386,
+      "home_games_counted": 8,
+      "average": 773,
+      "total": 6186,
       "max": 800,
       "min": 698,
       "arenas": [
         {
           "arena": "Sportovní hala Sokol",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -159,15 +159,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK Loko BaliMania Plzeň",
-      "home_games_counted": 6,
-      "average": 422,
-      "total": 2531,
+      "home_games_counted": 7,
+      "average": 412,
+      "total": 2883,
       "max": 556,
       "min": 271,
       "arenas": [
         {
           "arena": "Městská sportovní hala",
-          "games": 6
+          "games": 7
         }
       ]
     },
