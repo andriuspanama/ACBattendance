@@ -1,7 +1,7 @@
 {
   "league": "Superliga",
   "season": "2026-27",
-  "updated": "2026-12-13T05:08:18+00:00",
+  "updated": "2026-12-13T22:32:33+00:00",
   "clubs": [
     {
       "league": "Superliga",
@@ -70,6 +70,22 @@
     {
       "league": "Superliga",
       "season": "2026-27",
+      "club": "Eagles Raiffeisen UBSC Graz",
+      "home_games_counted": 7,
+      "average": 585,
+      "total": 4095,
+      "max": 945,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Raiffeisen Sportpark Graz",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
       "club": "Pirlo Kufstein Towers",
       "home_games_counted": 6,
       "average": 560,
@@ -79,22 +95,6 @@
       "arenas": [
         {
           "arena": "Stangelmayer Arena",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "Superliga",
-      "season": "2026-27",
-      "club": "Eagles Raiffeisen UBSC Graz",
-      "home_games_counted": 6,
-      "average": 532,
-      "total": 3195,
-      "max": 945,
-      "min": 150,
-      "arenas": [
-        {
-          "arena": "Raiffeisen Sportpark Graz",
           "games": 6
         }
       ]
