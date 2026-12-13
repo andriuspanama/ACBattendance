@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-13T05:01:32+00:00",
+  "updated": "2026-12-13T22:25:49+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -55,30 +55,14 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK DepoLink Škrljevo",
-      "home_games_counted": 4,
-      "average": 475,
-      "total": 1900,
-      "max": 600,
+      "home_games_counted": 5,
+      "average": 520,
+      "total": 2600,
+      "max": 700,
       "min": 400,
       "arenas": [
         {
           "arena": "Sportska dvorana Kostrena",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "Premijer liga",
-      "season": "2026-27",
-      "club": "KK Alkar",
-      "home_games_counted": 5,
-      "average": 400,
-      "total": 2000,
-      "max": 500,
-      "min": 300,
-      "arenas": [
-        {
-          "arena": "GŠD Ivica Glavan-Ićo",
           "games": 5
         }
       ]
@@ -96,6 +80,22 @@
         {
           "arena": "Gradska sportska dvorana Zabok",
           "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Premijer liga",
+      "season": "2026-27",
+      "club": "KK Alkar",
+      "home_games_counted": 6,
+      "average": 383,
+      "total": 2300,
+      "max": 500,
+      "min": 300,
+      "arenas": [
+        {
+          "arena": "GŠD Ivica Glavan-Ićo",
+          "games": 6
         }
       ]
     },
