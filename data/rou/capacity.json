@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -494,6 +494,10 @@
   "2910825": {
    "arena": "Sala Transilvania",
    "capacity": 1850
+  },
+  "2910817": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
   }
  }
 }

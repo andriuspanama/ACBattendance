@@ -1,19 +1,19 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 680,
    "weighted_capacity": 680,
-   "filling_rate": 0.2858,
+   "filling_rate": 0.2695,
    "arenas": [
     {
      "arena": "Pavilhão do CAB",
-     "games": 3,
+     "games": 4,
      "capacity": 680
     }
    ]
@@ -35,15 +35,15 @@
   },
   {
    "club": "Esgueira Aveiro OLI",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 500,
-   "weighted_capacity": 622,
-   "filling_rate": 0.9047,
+   "weighted_capacity": 597,
+   "filling_rate": 0.9096,
    "arenas": [
     {
      "arena": "Pavilhão Clube do Povo de Esgueira",
-     "games": 4,
+     "games": 5,
      "capacity": 500
     }
    ]
@@ -80,16 +80,31 @@
   },
   {
    "club": "Portimonense SC",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 450,
    "weighted_capacity": 450,
-   "filling_rate": 0.5636,
+   "filling_rate": 0.6333,
    "arenas": [
     {
      "arena": "Pavilhão Desportivo da Boavista",
-     "games": 5,
+     "games": 6,
      "capacity": 450
+    }
+   ]
+  },
+  {
+   "club": "Queluz O Nosso Prego",
+   "home_games_counted": 1,
+   "games_with_capacity": 1,
+   "capacity": 1060,
+   "weighted_capacity": 1060,
+   "filling_rate": 0.5255,
+   "arenas": [
+    {
+     "arena": "Pavilhão Henrique Miranda",
+     "games": 1,
+     "capacity": 1060
     }
    ]
   },
@@ -130,15 +145,15 @@
   },
   {
    "club": "SL Benfica",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2456,
    "weighted_capacity": 2456,
-   "filling_rate": 0.2682,
+   "filling_rate": 0.2545,
    "arenas": [
     {
      "arena": "Pavilhão Fidelidade",
-     "games": 5,
+     "games": 6,
      "capacity": 2456
     }
    ]
@@ -160,15 +175,15 @@
   },
   {
    "club": "UD Oliveirense",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 4000,
    "weighted_capacity": 4000,
-   "filling_rate": 0.1546,
+   "filling_rate": 0.146,
    "arenas": [
     {
      "arena": "Pavilhão Dr. Salvador Machado",
-     "games": 3,
+     "games": 4,
      "capacity": 4000
     }
    ]
@@ -190,7 +205,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-05",
+ "last_attendance_game": "2026-12-12",
  "games": {
   "414089": {
    "arena": "Pavilhão Henrique Miranda",

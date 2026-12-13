@@ -1,8 +1,8 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "played": 68,
- "with_attendance": 68,
+ "played": 71,
+ "with_attendance": 71,
  "missing": 0,
  "clubs": {
   "Avtodor": {
@@ -26,20 +26,20 @@
    "with_attendance": 7
   },
   "Lokomotiv Kuban": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "MBA": {
    "played": 6,
    "with_attendance": 6
   },
   "Samara": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "UNICS": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Uralmash": {
    "played": 6,
@@ -51,5 +51,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-09T23:23:27+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

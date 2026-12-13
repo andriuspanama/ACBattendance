@@ -1,19 +1,19 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1820,
    "weighted_capacity": 1820,
-   "filling_rate": 0.3639,
+   "filling_rate": 0.3592,
    "arenas": [
     {
      "arena": "Pärnu Spordihall",
-     "games": 6,
+     "games": 7,
      "capacity": 1820
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Keila Basket",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.2082,
+   "filling_rate": 0.1808,
    "arenas": [
     {
      "arena": "Keila Tervisekeskus",
-     "games": 5,
+     "games": 6,
      "capacity": 800
     }
    ]
@@ -260,22 +260,22 @@
   },
   {
    "club": "Viimsi",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 800,
    "weighted_capacity": 802,
-   "filling_rate": 0.5059,
+   "filling_rate": 0.5076,
    "arenas": [
     {
      "arena": "Forus Spordikeskus Viimsi",
-     "games": 7,
+     "games": 8,
      "capacity": 800
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -672,6 +672,18 @@
   "2027212706": {
    "arena": "Komandas Sporta Spelu Halle",
    "capacity": 2400
+  },
+  "2027212035": {
+   "arena": "Keila Tervisekeskus",
+   "capacity": 800
+  },
+  "2027212049": {
+   "arena": "Pärnu Spordihall",
+   "capacity": 1820
+  },
+  "2027212064": {
+   "arena": "Forus Spordikeskus Viimsi",
+   "capacity": 800
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "played": 53,
- "with_attendance": 53,
+ "played": 54,
+ "with_attendance": 54,
  "missing": 0,
  "clubs": {
   "ECE Triglav Kranj": {
@@ -34,8 +34,8 @@
    "with_attendance": 5
   },
   "Rogaška": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Thermana Laško": {
    "played": 6,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

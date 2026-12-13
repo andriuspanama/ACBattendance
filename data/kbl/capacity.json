@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-12T12:16:00+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Busan KCC Egis",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 14099,
    "weighted_capacity": 14099,
-   "filling_rate": 0.2652,
+   "filling_rate": 0.2716,
    "arenas": [
     {
      "arena": "Sajik Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 14099
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Seoul SK Knights",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 5400,
    "weighted_capacity": 5400,
-   "filling_rate": 0.6744,
+   "filling_rate": 0.6923,
    "arenas": [
     {
      "arena": "Jamsil Students' Gymnasium",
-     "games": 9,
+     "games": 10,
      "capacity": 5400
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Ulsan Hyundai Mobis Phoebus",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 5831,
    "weighted_capacity": 5831,
-   "filling_rate": 0.3661,
+   "filling_rate": 0.3957,
    "arenas": [
     {
      "arena": "Dongchun Gymnasium",
-     "games": 9,
+     "games": 10,
      "capacity": 5831
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -536,6 +536,18 @@
   "S49G01N95": {
    "arena": "Jamsil Students' Gymnasium",
    "capacity": 5400
+  },
+  "S49G01N96": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N97": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
+  },
+  "S49G01N98": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
   }
  }
 }

@@ -1,19 +1,19 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.8,
+   "filling_rate": 0.7667,
    "arenas": [
     {
      "arena": "Ivica Glavan Ico Sports Hall",
-     "games": 5,
+     "games": 6,
      "capacity": 500
     }
    ]
@@ -35,15 +35,15 @@
   },
   {
    "club": "KK DepoLink Škrljevo",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2000,
    "weighted_capacity": 2000,
-   "filling_rate": 0.2375,
+   "filling_rate": 0.26,
    "arenas": [
     {
      "arena": "Sportska dvorana Kostrena",
-     "games": 4,
+     "games": 5,
      "capacity": 2000
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "2893765": {
    "arena": "Sportska dvorana Dubrava",
@@ -457,6 +457,14 @@
   "2893828": {
    "arena": "Sportska dvorana Sutinska vrela",
    "capacity": 1300
+  },
+  "2893818": {
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
+  },
+  "2893826": {
+   "arena": "Sportska dvorana Kostrena",
+   "capacity": 2000
   }
  }
 }

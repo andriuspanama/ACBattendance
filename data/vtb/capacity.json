@@ -1,7 +1,7 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-09T23:23:19+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Avtodor",
@@ -85,15 +85,15 @@
   },
   {
    "club": "Lokomotiv Kuban",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 7500,
    "weighted_capacity": 7500,
-   "filling_rate": 0.4699,
+   "filling_rate": 0.4705,
    "arenas": [
     {
      "arena": "Basket-Hall Krasnodar",
-     "games": 6,
+     "games": 7,
      "capacity": 7500
     }
    ]
@@ -115,30 +115,30 @@
   },
   {
    "club": "Samara",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.2064,
+   "filling_rate": 0.2196,
    "arenas": [
     {
      "arena": "Vladimir Vysotsky Sports Palace",
-     "games": 7,
+     "games": 8,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "UNICS",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 7000,
    "weighted_capacity": 7000,
-   "filling_rate": 0.3941,
+   "filling_rate": 0.374,
    "arenas": [
     {
      "arena": "Basket-Hall Kazan",
-     "games": 7,
+     "games": 8,
      "capacity": 7000
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-09",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "1081832": {
    "arena": "KSK Arena",
@@ -448,6 +448,18 @@
   "1081900": {
    "arena": "Arena Sever",
    "capacity": 2600
+  },
+  "1081901": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081902": {
+   "arena": "Basket-Hall Krasnodar",
+   "capacity": 7500
+  },
+  "1081903": {
+   "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
   }
  }
 }

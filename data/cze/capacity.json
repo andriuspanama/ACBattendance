@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -55,15 +55,15 @@
   },
   {
    "club": "BK Loko BaliMania Plzeň",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1350,
    "weighted_capacity": 1350,
-   "filling_rate": 0.3125,
+   "filling_rate": 0.3051,
    "arenas": [
     {
      "arena": "Městská sportovní hala Plzeň",
-     "games": 6,
+     "games": 7,
      "capacity": 1350
     }
    ]
@@ -170,15 +170,15 @@
   },
   {
    "club": "Sršni Photomate Písek",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.9618,
+   "filling_rate": 0.9666,
    "arenas": [
     {
      "arena": "Sportovní hala Sokol Písek",
-     "games": 7,
+     "games": 8,
      "capacity": 800
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -581,6 +581,14 @@
   "544641": {
    "arena": "Hala Tatran",
    "capacity": 1700
+  },
+  "544636": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 800
+  },
+  "544637": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
   }
  }
 }

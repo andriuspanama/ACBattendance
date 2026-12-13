@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 95,
- "with_attendance": 95,
+ "played": 98,
+ "with_attendance": 98,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -10,8 +10,8 @@
    "with_attendance": 11
   },
   "Busan KCC Egis": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Changwon LG Sakers": {
    "played": 10,
@@ -26,8 +26,8 @@
    "with_attendance": 9
   },
   "Seoul SK Knights": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Seoul Samsung Thunders": {
    "played": 10,
@@ -38,8 +38,8 @@
    "with_attendance": 9
   },
   "Ulsan Hyundai Mobis Phoebus": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Wonju DB Promy": {
    "played": 9,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-12T12:16:09+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

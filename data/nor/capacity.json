@@ -1,34 +1,34 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Ammerud BLNO",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 400,
    "weighted_capacity": 400,
-   "filling_rate": 0.3675,
+   "filling_rate": 0.3479,
    "arenas": [
     {
      "arena": "Apalløkka flerbrukshall",
-     "games": 5,
+     "games": 6,
      "capacity": 400
     }
    ]
   },
   {
    "club": "Bærum Basket",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 870,
    "weighted_capacity": 870,
-   "filling_rate": 0.1448,
+   "filling_rate": 0.1331,
    "arenas": [
     {
      "arena": "Nadderudhallen",
-     "games": 5,
+     "games": 6,
      "capacity": 870
     }
    ]
@@ -178,7 +178,7 @@
    ]
   }
  ],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "8426729": {
    "arena": "Rødtindhallen",
@@ -463,6 +463,14 @@
   "8426842": {
    "arena": "Vulkan flerbrukshall",
    "capacity": 300
+  },
+  "8426732": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
+  },
+  "8426754": {
+   "arena": "Nadderudhallen",
+   "capacity": 870
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "played": 95,
- "with_attendance": 95,
+ "played": 97,
+ "with_attendance": 97,
  "missing": 0,
  "clubs": {
   "BK ARMEX ENERGY Děčín": {
@@ -18,8 +18,8 @@
    "with_attendance": 8
   },
   "BK Loko BaliMania Plzeň": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "BK Olomoucko": {
    "played": 8,
@@ -46,8 +46,8 @@
    "with_attendance": 8
   },
   "Sršni Photomate Písek": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "USK Praha": {
    "played": 8,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

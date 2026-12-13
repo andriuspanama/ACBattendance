@@ -1,7 +1,7 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Aliağa Petkim Spor",
@@ -220,15 +220,15 @@
   },
   {
    "club": "Türk Telekom",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10400,
    "weighted_capacity": 10400,
-   "filling_rate": 0.5355,
+   "filling_rate": 0.5391,
    "arenas": [
     {
      "arena": "Ankara Spor Salonu",
-     "games": 5,
+     "games": 6,
      "capacity": 10400
     }
    ]
@@ -250,7 +250,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "2026-09-25-tofas-pizzabulls-bordo-bandirma": {
    "arena": "Tofaş Spor Salonu",

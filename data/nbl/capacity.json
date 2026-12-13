@@ -1,19 +1,19 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 10050,
    "weighted_capacity": 10050,
-   "filling_rate": 0.9973,
+   "filling_rate": 0.9975,
    "arenas": [
     {
      "arena": "Adelaide Entertainment Centre",
-     "games": 8,
+     "games": 9,
      "capacity": 10050
     }
    ]
@@ -120,11 +120,11 @@
   },
   {
    "club": "South East Melbourne Phoenix",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 10500,
-   "weighted_capacity": 9588,
-   "filling_rate": 0.7202,
+   "weighted_capacity": 8857,
+   "filling_rate": 0.7308,
    "arenas": [
     {
      "arena": "John Cain Arena",
@@ -135,6 +135,11 @@
      "arena": "State Basketball Centre",
      "games": 1,
      "capacity": 3200
+    },
+    {
+     "arena": "Gippsland Regional Indoor Sports Stadium",
+     "games": 1,
+     "capacity": 3000
     }
    ]
   },
@@ -180,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -533,6 +538,14 @@
   "3754cc1a-58ad-11f1-bc46-67e3bf80bedf": {
    "arena": "John Cain Arena",
    "capacity": 10500
+  },
+  "37529d1c-58ad-11f1-8656-3fa3ca05d3dc": {
+   "arena": "Gippsland Regional Indoor Sports Stadium",
+   "capacity": 3000
+  },
+  "375da128-58ad-11f1-86da-f1316c48f9c2": {
+   "arena": "Adelaide Entertainment Centre",
+   "capacity": 10050
   }
  }
 }

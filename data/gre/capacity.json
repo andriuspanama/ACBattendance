@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -110,22 +110,22 @@
   },
   {
    "club": "Vikos",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 1060,
-   "weighted_capacity": 1280,
-   "filling_rate": 0.9766,
+   "weighted_capacity": 1207,
+   "filling_rate": 0.9669,
    "arenas": [
     {
      "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
-     "games": 2,
+     "games": 3,
      "capacity": 1060
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -394,6 +394,18 @@
   "E22E9A05": {
    "arena": "ΠΕΑΚ ΠΑΤΡΑΣ \"ΔΗΜ. ΤΟΦΑΛΟΣ\"",
    "capacity": 4200
+  },
+  "70C1151C": {
+   "arena": "TELEKOM CENTER ATHENS",
+   "capacity": 19000
+  },
+  "92DA3A6C": {
+   "arena": "SUNEL ARENA",
+   "capacity": 9025
+  },
+  "B524306F": {
+   "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
+   "capacity": 1060
   }
  }
 }

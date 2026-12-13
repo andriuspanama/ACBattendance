@@ -1,19 +1,19 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Gargzdai",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.9209,
+   "filling_rate": 0.8994,
    "arenas": [
     {
      "arena": "Gargždų SC arena",
-     "games": 6,
+     "games": 7,
      "capacity": 1500
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "Lietkabelis",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5600,
    "weighted_capacity": 5600,
-   "filling_rate": 0.3337,
+   "filling_rate": 0.3157,
    "arenas": [
     {
      "arena": "Kalnapilio arena",
-     "games": 6,
+     "games": 7,
      "capacity": 5600
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "0SH0jQv0": {
    "arena": "Arena Vilnius",
@@ -168,6 +168,10 @@
   "46sBO1Xa": {
    "arena": "Tauragės Arena",
    "capacity": 2020
+  },
+  "67TFnrvP": {
+   "arena": "Kalnapilio arena",
+   "capacity": 5600
   },
   "6gMrw1ng": {
    "arena": "Šiaulių arena",
@@ -292,6 +296,10 @@
   "WhHgzEl2": {
    "arena": "Arena Vilnius",
    "capacity": 9000
+  },
+  "YuG8l49C": {
+   "arena": "Gargždų SC arena",
+   "capacity": 1500
   },
   "YuOzuNHt": {
    "arena": "Jonavos sporto arena",

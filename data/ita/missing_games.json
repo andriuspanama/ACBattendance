@@ -1,8 +1,8 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 84,
- "with_attendance": 47,
+ "played": 87,
+ "with_attendance": 50,
  "missing": 37,
  "clubs": {
   "APU Old Wild West Udine": {
@@ -14,8 +14,8 @@
    "with_attendance": 2
   },
   "Armani Olimpia Milano": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "BC Roma": {
    "played": 6,
@@ -46,12 +46,12 @@
    "with_attendance": 5
   },
   "Openjobmetis Varese": {
-   "played": 5,
-   "with_attendance": 4
+   "played": 6,
+   "with_attendance": 5
   },
   "Pallacanestro Trieste": {
-   "played": 5,
-   "with_attendance": 3
+   "played": 6,
+   "with_attendance": 4
   },
   "Tezenis Verona": {
    "played": 5,
@@ -331,5 +331,5 @@
    "url": "https://www.legabasket.it/game/25446"
   }
  ],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

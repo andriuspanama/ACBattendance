@@ -1,7 +1,7 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Eagles Raiffeisen UBSC Graz",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.1775,
+   "filling_rate": 0.195,
    "arenas": [
     {
      "arena": "Raiffeisen Sportpark Graz",
-     "games": 6,
+     "games": 7,
      "capacity": 3000
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "0203ecd4-78b9-11f1-be34-451111ab17d8": {
    "arena": "Sporthalle Walfersam",
@@ -452,6 +452,10 @@
   "fe717328-78c4-11f1-b650-638837f1fe91": {
    "arena": "Sporthalle Oberwart",
    "capacity": 2200
+  },
+  "e8a3d10d-78c4-11f1-90b1-c5dd026a443e": {
+   "arena": "Raiffeisen Sportpark Graz",
+   "capacity": 3000
   }
  }
 }

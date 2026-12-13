@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -195,15 +195,15 @@
   },
   {
    "club": "MKS Dąbrowa Górnicza",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2944,
    "weighted_capacity": 2944,
-   "filling_rate": 0.7535,
+   "filling_rate": 0.724,
    "arenas": [
     {
      "arena": "HWS Centrum im.Z.Cybulskiego",
-     "games": 5,
+     "games": 6,
      "capacity": 2944
     }
    ]
@@ -255,22 +255,22 @@
   },
   {
    "club": "Zastal Zielona Góra",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 5080,
    "weighted_capacity": 5080,
-   "filling_rate": 0.9358,
+   "filling_rate": 0.9038,
    "arenas": [
     {
      "arena": "Centrum Rekreacyjno-Sportowe",
-     "games": 3,
+     "games": 4,
      "capacity": 5080
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -555,6 +555,14 @@
   "223540": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
    "capacity": 1942
+  },
+  "223533": {
+   "arena": "Centrum Rekreacyjno-Sportowe",
+   "capacity": 5080
+  },
+  "223535": {
+   "arena": "HWS Centrum im.Z.Cybulskiego",
+   "capacity": 2944
   }
  }
 }

@@ -1,13 +1,13 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 101,
- "with_attendance": 100,
+ "played": 108,
+ "with_attendance": 107,
  "missing": 1,
  "clubs": {
   "Asisa Joventut": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Barca": {
    "played": 6,
@@ -22,8 +22,8 @@
    "with_attendance": 6
   },
   "Ilerna Lleida": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Kidsandus Manresa": {
    "played": 7,
@@ -34,36 +34,36 @@
    "with_attendance": 6
   },
   "La Laguna Tenerife": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Leyma Coruna": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Monbus Obradoiro": {
    "played": 5,
    "with_attendance": 5
   },
   "Morabanc Andorra": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Real Madrid": {
    "played": 7,
    "with_attendance": 7
   },
   "Recoletas Salud San Pablo Burgos": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Rio Breogan": {
    "played": 6,
    "with_attendance": 6
   },
   "Surne Bilbao": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Ucam Murcia": {
    "played": 6,
@@ -87,5 +87,5 @@
    "url": "https://live.acb.com/partidos/kidsandus-manresa-vs-valencia-basket-105474/resumen"
   }
  ],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

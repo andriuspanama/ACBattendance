@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 92,
- "with_attendance": 90,
+ "played": 95,
+ "with_attendance": 93,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -34,8 +34,8 @@
    "with_attendance": 5
   },
   "Dubai Basketball": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "FMP": {
    "played": 4,
@@ -70,8 +70,8 @@
    "with_attendance": 3
   },
   "Slovan Bratislava": {
-   "played": 2,
-   "with_attendance": 2
+   "played": 3,
+   "with_attendance": 3
   },
   "Spartak Office Shoes": {
    "played": 6,
@@ -82,8 +82,8 @@
    "with_attendance": 5
   },
   "Zadar": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   }
  },
  "games": [
@@ -102,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-13T22:47:31+00:00"
 }

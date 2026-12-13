@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -120,15 +120,15 @@
   },
   {
    "club": "Dubai Basketball",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 15000,
    "weighted_capacity": 15000,
-   "filling_rate": 0.2387,
+   "filling_rate": 0.2361,
    "arenas": [
     {
      "arena": "Coca Cola Arena",
-     "games": 3,
+     "games": 4,
      "capacity": 15000
     }
    ]
@@ -270,15 +270,15 @@
   },
   {
    "club": "Slovan Bratislava",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 3200,
    "weighted_capacity": 3200,
-   "filling_rate": 0.4017,
+   "filling_rate": 0.4092,
    "arenas": [
     {
      "arena": "GOPASS Arena",
-     "games": 2,
+     "games": 3,
      "capacity": 3200
     }
    ]
@@ -320,22 +320,22 @@
   },
   {
    "club": "Zadar",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 8500,
    "weighted_capacity": 8500,
-   "filling_rate": 0.3294,
+   "filling_rate": 0.3106,
    "arenas": [
     {
      "arena": "Dvorana Krešimir Ćosić",
-     "games": 4,
+     "games": 5,
      "capacity": 8500
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-13",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -704,6 +704,18 @@
   "104": {
    "arena": "J.U. Sportska dvorana Laktaši",
    "capacity": 3050
+  },
+  "105": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "107": {
+   "arena": "Coca Cola Arena",
+   "capacity": 15000
+  },
+  "110": {
+   "arena": "Dvorana Krešimir Ćosić",
+   "capacity": 8500
   }
  }
 }

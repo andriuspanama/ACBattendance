@@ -1,19 +1,19 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-13T22:47:19+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 12760,
    "weighted_capacity": 12760,
-   "filling_rate": 0.5379,
+   "filling_rate": 0.5192,
    "arenas": [
     {
      "arena": "Palau Municipal D'Esports de Badalona",
-     "games": 5,
+     "games": 6,
      "capacity": 12760
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Ilerna Lleida",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 6100,
    "weighted_capacity": 6100,
-   "filling_rate": 0.9339,
+   "filling_rate": 0.9248,
    "arenas": [
     {
      "arena": "Espai Fruita Barris Nord",
-     "games": 5,
+     "games": 6,
      "capacity": 6100
     }
    ]
@@ -110,30 +110,30 @@
   },
   {
    "club": "La Laguna Tenerife",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5100,
    "weighted_capacity": 5100,
-   "filling_rate": 0.7971,
+   "filling_rate": 0.8144,
    "arenas": [
     {
      "arena": "Pab. Dep. Tenerife Santiago Martín",
-     "games": 6,
+     "games": 7,
      "capacity": 5100
     }
    ]
   },
   {
    "club": "Leyma Coruna",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 9300,
    "weighted_capacity": 9300,
-   "filling_rate": 0.6956,
+   "filling_rate": 0.6823,
    "arenas": [
     {
      "arena": "Coliseum",
-     "games": 6,
+     "games": 7,
      "capacity": 9300
     }
    ]
@@ -155,15 +155,15 @@
   },
   {
    "club": "Morabanc Andorra",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5001,
    "weighted_capacity": 5001,
-   "filling_rate": 0.633,
+   "filling_rate": 0.6195,
    "arenas": [
     {
      "arena": "Pavelló Toni Martí",
-     "games": 5,
+     "games": 6,
      "capacity": 5001
     }
    ]
@@ -185,15 +185,15 @@
   },
   {
    "club": "Recoletas Salud San Pablo Burgos",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 9604,
    "weighted_capacity": 9604,
-   "filling_rate": 0.9364,
+   "filling_rate": 0.9321,
    "arenas": [
     {
      "arena": "Coliseum Burgos",
-     "games": 5,
+     "games": 6,
      "capacity": 9604
     }
    ]
@@ -215,15 +215,15 @@
   },
   {
    "club": "Surne Bilbao",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10014,
    "weighted_capacity": 10014,
-   "filling_rate": 0.852,
+   "filling_rate": 0.8449,
    "arenas": [
     {
      "arena": "Bilbao Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 10014
     }
    ]
@@ -760,6 +760,10 @@
   "105495": {
    "arena": "Coliseum Burgos",
    "capacity": 9604
+  },
+  "105496": {
+   "arena": "Coliseum",
+   "capacity": 9300
   }
  }
 }
