@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-13T04:28:18+00:00",
+  "updated": "2026-12-13T21:39:27+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -27,19 +27,19 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Recoletas Salud San Pablo Burgos",
-      "home_games_counted": 5,
-      "average": 8993,
-      "total": 44966,
+      "home_games_counted": 6,
+      "average": 8952,
+      "total": 53711,
       "max": 9079,
-      "min": 8948
+      "min": 8745
     },
     {
       "league": "ACB",
       "season": "2026-27",
       "club": "Surne Bilbao",
-      "home_games_counted": 5,
-      "average": 8532,
-      "total": 42660,
+      "home_games_counted": 6,
+      "average": 8461,
+      "total": 50764,
       "max": 9321,
       "min": 7823
     },
@@ -77,9 +77,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Asisa Joventut",
-      "home_games_counted": 5,
-      "average": 6863,
-      "total": 34315,
+      "home_games_counted": 6,
+      "average": 6625,
+      "total": 39752,
       "max": 10248,
       "min": 4636
     },
@@ -87,9 +87,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Leyma Coruna",
-      "home_games_counted": 6,
-      "average": 6469,
-      "total": 38815,
+      "home_games_counted": 7,
+      "average": 6345,
+      "total": 44417,
       "max": 7958,
       "min": 5514
     },
@@ -107,11 +107,11 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Ilerna Lleida",
-      "home_games_counted": 5,
-      "average": 5697,
-      "total": 28485,
+      "home_games_counted": 6,
+      "average": 5641,
+      "total": 33846,
       "max": 5804,
-      "min": 5565
+      "min": 5361
     },
     {
       "league": "ACB",
@@ -167,9 +167,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "La Laguna Tenerife",
-      "home_games_counted": 6,
-      "average": 4065,
-      "total": 24390,
+      "home_games_counted": 7,
+      "average": 4154,
+      "total": 29075,
       "max": 5100,
       "min": 2250
     },
@@ -177,9 +177,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Morabanc Andorra",
-      "home_games_counted": 5,
-      "average": 3166,
-      "total": 15829,
+      "home_games_counted": 6,
+      "average": 3098,
+      "total": 18590,
       "max": 3848,
       "min": 2039
     }
