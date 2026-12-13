@@ -1,7 +1,7 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-13T04:56:30+00:00",
+  "updated": "2026-12-13T22:16:02+00:00",
   "clubs": [
     {
       "league": "GBL",
@@ -103,18 +103,18 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Vikos",
-      "home_games_counted": 2,
-      "average": 1250,
-      "total": 2500,
+      "home_games_counted": 3,
+      "average": 1167,
+      "total": 3500,
       "max": 1500,
       "min": 1000,
       "arenas": [
         {
-          "arena": "Κ. Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
-          "games": 1
+          "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
+          "games": 2
         },
         {
-          "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
+          "arena": "Κ. Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
           "games": 1
         }
       ]

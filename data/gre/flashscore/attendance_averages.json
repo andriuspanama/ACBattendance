@@ -1,10 +1,10 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-13T04:54:07+00:00",
+  "updated": "2026-12-13T22:14:28+00:00",
   "games": {
-    "checked": 67,
-    "with_attendance": 20
+    "checked": 70,
+    "with_attendance": 21
   },
   "clubs": [
     {
@@ -81,9 +81,9 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Vikos",
-      "home_games_counted": 2,
-      "average": 1250,
-      "total": 2500,
+      "home_games_counted": 3,
+      "average": 1167,
+      "total": 3500,
       "max": 1500,
       "min": 1000
     },
