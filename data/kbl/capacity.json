@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-14T15:33:34+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Changwon LG Sakers",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.581,
+   "filling_rate": 0.5702,
    "arenas": [
     {
      "arena": "Changwon Gymnasium",
-     "games": 10,
+     "games": 11,
      "capacity": 6000
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-14",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -548,6 +548,10 @@
   "S49G01N98": {
    "arena": "Sajik Arena",
    "capacity": 14099
+  },
+  "S49G01N99": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
   }
  }
 }

@@ -2,8 +2,8 @@
  "league": "ACB",
  "season": "2026-27",
  "played": 108,
- "with_attendance": 107,
- "missing": 1,
+ "with_attendance": 108,
+ "missing": 0,
  "clubs": {
   "Asisa Joventut": {
    "played": 6,
@@ -27,7 +27,7 @@
   },
   "Kidsandus Manresa": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Kosner Baskonia": {
    "played": 6,
@@ -78,14 +78,6 @@
    "with_attendance": 5
   }
  },
- "games": [
-  {
-   "id": "105474",
-   "date": "",
-   "home": "Kidsandus Manresa",
-   "away": "Valencia Basket",
-   "url": "https://live.acb.com/partidos/kidsandus-manresa-vs-valencia-basket-105474/resumen"
-  }
- ],
- "updated": "2026-12-13T22:47:31+00:00"
+ "games": [],
+ "updated": "2026-12-14T15:33:46+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-14T15:33:34+00:00",
  "clubs": [
   {
    "club": "Aliağa Petkim Spor",
@@ -55,16 +55,21 @@
   },
   {
    "club": "Beşiktaş Fuzul",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10000,
-   "weighted_capacity": 10000,
-   "filling_rate": 0.4084,
+   "weighted_capacity": 8867,
+   "filling_rate": 0.4026,
    "arenas": [
     {
      "arena": "Turkcell Basketbol Gelişim Merkezi",
      "games": 5,
      "capacity": 10000
+    },
+    {
+     "arena": "Beşiktaş Akatlar Spor Kompleksi",
+     "games": 1,
+     "capacity": 3200
     }
    ]
   },
@@ -85,15 +90,15 @@
   },
   {
    "club": "Bursaspor Basketbol",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 7500,
    "weighted_capacity": 7500,
-   "filling_rate": 0.4486,
+   "filling_rate": 0.4072,
    "arenas": [
     {
      "arena": "Tofaş Spor Salonu",
-     "games": 5,
+     "games": 6,
      "capacity": 7500
     }
    ]

@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-14T15:33:34+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -37,14 +37,14 @@
    "club": "Esgueira Aveiro OLI",
    "home_games_counted": 5,
    "games_with_capacity": 5,
-   "capacity": 500,
-   "weighted_capacity": 597,
-   "filling_rate": 0.9096,
+   "capacity": 1000,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.5434,
    "arenas": [
     {
      "arena": "Pavilhão Clube do Povo de Esgueira",
      "games": 5,
-     "capacity": 500
+     "capacity": 1000
     }
    ]
   },
@@ -94,31 +94,16 @@
    ]
   },
   {
-   "club": "Queluz O Nosso Prego",
-   "home_games_counted": 1,
-   "games_with_capacity": 1,
-   "capacity": 1060,
-   "weighted_capacity": 1060,
-   "filling_rate": 0.5255,
-   "arenas": [
-    {
-     "arena": "Pavilhão Henrique Miranda",
-     "games": 1,
-     "capacity": 1060
-    }
-   ]
-  },
-  {
    "club": "Queluz | O Nosso Prego",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1060,
-   "weighted_capacity": 858,
-   "filling_rate": 0.6113,
+   "weighted_capacity": 898,
+   "filling_rate": 0.5911,
    "arenas": [
     {
      "arena": "Pavilhão Henrique Miranda",
-     "games": 3,
+     "games": 4,
      "capacity": 1060
     },
     {
@@ -221,7 +206,7 @@
   },
   "414087": {
    "arena": "Pavilhão Clube do Povo de Esgueira",
-   "capacity": 500
+   "capacity": 1000
   },
   "414088": {
    "arena": "Pavilhão Fidelidade",
@@ -253,7 +238,7 @@
   },
   "414100": {
    "arena": "Pavilhão Clube do Povo de Esgueira",
-   "capacity": 500
+   "capacity": 1000
   },
   "414098": {
    "arena": "Arena de Ovar",
@@ -309,7 +294,7 @@
   },
   "414113": {
    "arena": "Pavilhão Clube do Povo de Esgueira",
-   "capacity": 500
+   "capacity": 1000
   },
   "414114": {
    "arena": "Pavilhão Desportivo da Boavista",
@@ -385,7 +370,7 @@
   },
   "414132": {
    "arena": "Pavilhão Clube do Povo de Esgueira",
-   "capacity": 500
+   "capacity": 1000
   },
   "414128": {
    "arena": "Dragão Arena",
@@ -437,7 +422,7 @@
   },
   "414143": {
    "arena": "Pavilhão Clube do Povo de Esgueira",
-   "capacity": 500
+   "capacity": 1000
   },
   "414144": {
    "arena": "Pavilhão do CAB",

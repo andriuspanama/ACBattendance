@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-14T15:33:34+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -80,15 +80,15 @@
   },
   {
    "club": "Kidsandus Manresa",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.9349,
+   "filling_rate": 0.9388,
    "arenas": [
     {
      "arena": "Pavelló Nou Congost",
-     "games": 6,
+     "games": 7,
      "capacity": 5000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-14",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",

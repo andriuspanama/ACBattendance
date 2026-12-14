@@ -2,8 +2,8 @@
  "league": "BSL",
  "season": "2026-27",
  "played": 86,
- "with_attendance": 84,
- "missing": 2,
+ "with_attendance": 86,
+ "missing": 0,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 5,
@@ -19,7 +19,7 @@
   },
   "Beşiktaş Fuzul": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Biotekno Körfez Basket": {
    "played": 5,
@@ -27,7 +27,7 @@
   },
   "Bursaspor Basketbol": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Esenler Erokspor": {
    "played": 5,
@@ -70,21 +70,6 @@
    "with_attendance": 5
   }
  },
- "games": [
-  {
-   "id": "2026-12-13-besiktas-fuzul-yukatel-denizli-basket",
-   "date": "2026-12-13",
-   "home": "Beşiktaş Fuzul",
-   "away": "Yukatel Denizli Basket",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346360"
-  },
-  {
-   "id": "2026-12-13-bursaspor-basketbol-esenler-erokspor",
-   "date": "2026-12-13",
-   "home": "Bursaspor Basketbol",
-   "away": "Esenler Erokspor",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346359"
-  }
- ],
- "updated": "2026-12-14T05:54:22+00:00"
+ "games": [],
+ "updated": "2026-12-14T15:33:46+00:00"
 }

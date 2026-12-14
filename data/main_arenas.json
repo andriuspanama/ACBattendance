@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-14T15:33:34+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1168,8 +1168,8 @@
    "capacity": 5000,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Kidsandus Manresa"
   },
   "Bayern Munich": {
@@ -1372,9 +1372,9 @@
    "capacity": 1060,
    "league": "LPB",
    "source": "games",
-   "games": 1,
-   "of_games": 1,
-   "league_name": "Queluz O Nosso Prego"
+   "games": 4,
+   "of_games": 5,
+   "league_name": "Queluz | O Nosso Prego"
   },
   "CAB Madeira": {
    "arena": "Pavilhão do CAB",
@@ -1684,8 +1684,8 @@
    "capacity": 6000,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Changwon LG Sakers"
   },
   "Chiba Jets Funabashi": {
@@ -1999,7 +1999,7 @@
    "city": "Aveiro (Esgueira)",
    "lat": 40.65056,
    "lon": -8.62893,
-   "capacity": 500,
+   "capacity": 1000,
    "league": "LPB",
    "source": "games",
    "games": 5,
@@ -6597,7 +6597,6 @@
    "FC Porto": "FC Porto",
    "Ovarense GAVEX": "Ovarense Basquetebol",
    "Portimonense SC": "Portimonense SC",
-   "Queluz O Nosso Prego": "CA Queluz",
    "Queluz | O Nosso Prego": "CA Queluz",
    "SC Braga": "SC Braga",
    "SL Benfica": "SL Benfica",
