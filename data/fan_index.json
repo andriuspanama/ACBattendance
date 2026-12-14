@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-13T22:47:32+00:00",
+ "updated": "2026-12-14T05:54:23+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -14,7 +14,8 @@
    "band_high": 1.1
   },
   "coverage_threshold": 0.85,
-  "min_reported_share": 0.5
+  "min_reported_share": 0.5,
+  "europe_min_population": 11000
  },
  "leagues": {
   "ACB": {
@@ -2335,7 +2336,7 @@
    "club": "Virtus Bologna",
    "population": 869669.0,
    "area": "Bologna",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -2689,7 +2690,7 @@
    "club": "Besiktas J.K.",
    "population": 15754053.0,
    "area": "Istanbul",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 5,
    "average": 4084,
    "eligible": true,
@@ -2725,7 +2726,7 @@
    "club": "Bursaspor Basketbol",
    "population": 2538557.0,
    "area": "Bursa",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 5,
    "average": 3365,
    "eligible": true,
@@ -3027,8 +3028,8 @@
    "eligible": true,
    "filling_rate": 0.7364,
    "arena_full": false,
-   "expected_europe": 709,
-   "index_europe": 1.053,
+   "expected_europe": 730,
+   "index_europe": 1.024,
    "europe_reading": "In line with other European leagues"
   },
   {
@@ -3037,7 +3038,7 @@
    "club": "Olympiacos B.C.",
    "population": 3612459.0,
    "area": "Athina",
-   "home_games": 2,
+   "home_games": 3,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -3063,7 +3064,7 @@
    "club": "Panathinaikos B.C.",
    "population": 3612459.0,
    "area": "Athina",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -3261,7 +3262,7 @@
    "club": "Ironi Ness Ziona B.C.",
    "population": 47268.0,
    "area": "Ness Ziona (municipality)",
-   "home_games": 3,
+   "home_games": 4,
    "reported_games": 2,
    "average": 950,
    "eligible": true,
@@ -3297,7 +3298,7 @@
    "club": "Maccabi Ironi Ramat Gan",
    "population": 172242.0,
    "area": "Ramat Gan (municipality)",
-   "home_games": 4,
+   "home_games": 5,
    "reported_games": 3,
    "average": 633,
    "eligible": true,
@@ -4005,11 +4006,11 @@
    "eligible": true,
    "filling_rate": 0.26,
    "arena_full": false,
-   "expected_europe": 452,
-   "index_europe": 1.149,
+   "expected_europe": 730,
+   "index_europe": 0.713,
    "expected_league": 307,
    "index_league": 1.692,
-   "profile": "Strong in own league and among other European leagues"
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Premijer liga",
@@ -4149,8 +4150,8 @@
    "eligible": true,
    "filling_rate": 0.1333,
    "arena_full": false,
-   "expected_europe": 552,
-   "index_europe": 0.725,
+   "expected_europe": 730,
+   "index_europe": 0.548,
    "expected_league": 311,
    "index_league": 1.286,
    "profile": "Strong in own league, below other European leagues"
@@ -4182,8 +4183,11 @@
    "eligible": true,
    "filling_rate": 0.1067,
    "arena_full": false,
+   "expected_europe": 730,
+   "index_europe": 0.221,
    "expected_league": 302,
-   "index_league": 0.533
+   "index_league": 0.533,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Bonus deild",
@@ -4197,11 +4201,11 @@
    "eligible": true,
    "filling_rate": 0.917,
    "arena_full": true,
-   "expected_europe": 178,
-   "index_europe": 2.97,
+   "expected_europe": 730,
+   "index_europe": 0.726,
    "expected_league": 312,
    "index_league": 1.698,
-   "profile": "Strong in own league and among other European leagues"
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Bonus deild",
@@ -4269,8 +4273,11 @@
    "eligible": true,
    "filling_rate": 0.8533,
    "arena_full": false,
+   "expected_europe": 730,
+   "index_europe": 0.351,
    "expected_league": 294,
-   "index_league": 0.872
+   "index_league": 0.872,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Bonus deild",
@@ -4302,11 +4309,11 @@
    "eligible": true,
    "filling_rate": 0.3115,
    "arena_full": false,
-   "expected_europe": 43,
-   "index_europe": 11.991,
+   "expected_europe": 730,
+   "index_europe": 0.705,
    "expected_league": 307,
    "index_league": 1.673,
-   "profile": "Strong in own league and among other European leagues"
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Bonus deild",
@@ -5786,7 +5793,7 @@
    "club": "CS Valcea 1924",
    "population": 136388.0,
    "area": "Râmnicu Vâlcea FUA",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 5,
    "average": 1182,
    "eligible": true,
@@ -6008,8 +6015,8 @@
    "eligible": true,
    "filling_rate": 0.1583,
    "arena_full": false,
-   "expected_europe": 584,
-   "index_europe": 0.199,
+   "expected_europe": 730,
+   "index_europe": 0.159,
    "expected_league": 171,
    "index_league": 0.68,
    "profile": "Below own league and other European leagues"
@@ -6044,11 +6051,11 @@
    "eligible": true,
    "filling_rate": 0.1944,
    "arena_full": false,
-   "expected_europe": 358,
-   "index_europe": 0.978,
+   "expected_europe": 730,
+   "index_europe": 0.48,
    "expected_league": 166,
    "index_league": 2.107,
-   "profile": "Strong in own league, in line with other European leagues"
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Liga OTP banka",

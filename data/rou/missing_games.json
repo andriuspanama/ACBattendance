@@ -1,9 +1,9 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "played": 67,
+ "played": 68,
  "with_attendance": 61,
- "missing": 6,
+ "missing": 7,
  "clubs": {
   "CS Dinamo Bucuresti": {
    "played": 5,
@@ -18,7 +18,7 @@
    "with_attendance": 5
   },
   "CS Valcea 1924 Ramnicu Valcea": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "CSM CSU Raiffeisen Oradea": {
@@ -104,7 +104,14 @@
    "home": "CSU Sibiu",
    "away": "CSM Petrolul BBA Ploiesti",
    "url": "https://www.romania.basketball/meciuri/2910825"
+  },
+  {
+   "id": "2910817",
+   "date": "2026-12-13",
+   "home": "CS Valcea 1924 Ramnicu Valcea",
+   "away": "SCM Universitatea Craiova",
+   "url": "https://www.romania.basketball/meciuri/2910817"
   }
  ],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-14T05:54:22+00:00"
 }

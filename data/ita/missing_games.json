@@ -1,9 +1,9 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 87,
+ "played": 88,
  "with_attendance": 50,
- "missing": 37,
+ "missing": 38,
  "clubs": {
   "APU Old Wild West Udine": {
    "played": 5,
@@ -66,7 +66,7 @@
    "with_attendance": 0
   },
   "Virtus Costa Bologna": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   }
  },
@@ -329,7 +329,14 @@
    "home": "Longobardi Scafati Basket",
    "away": "Umana Reyer Venezia",
    "url": "https://www.legabasket.it/game/25446"
+  },
+  {
+   "id": "25440",
+   "date": "2026-12-13",
+   "home": "Virtus Costa Bologna",
+   "away": "APU Old Wild West Udine",
+   "url": "https://www.legabasket.it/game/25440"
   }
  ],
- "updated": "2026-12-13T22:47:31+00:00"
+ "updated": "2026-12-14T05:54:22+00:00"
 }
