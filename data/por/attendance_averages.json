@@ -1,7 +1,7 @@
 {
   "league": "LPB",
   "season": "2026-27",
-  "updated": "2026-12-13T22:23:44+00:00",
+  "updated": "2026-12-14T14:58:52+00:00",
   "clubs": [
     {
       "league": "LPB",
@@ -70,22 +70,6 @@
     {
       "league": "LPB",
       "season": "2026-27",
-      "club": "Queluz O Nosso Prego",
-      "home_games_counted": 1,
-      "average": 557,
-      "total": 557,
-      "max": 557,
-      "min": 557,
-      "arenas": [
-        {
-          "arena": "Pavilhão Henrique Miranda",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "LPB",
-      "season": "2026-27",
       "club": "Esgueira Aveiro OLI",
       "home_games_counted": 5,
       "average": 543,
@@ -119,15 +103,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "Queluz | O Nosso Prego",
-      "home_games_counted": 4,
-      "average": 524,
-      "total": 2098,
+      "home_games_counted": 5,
+      "average": 531,
+      "total": 2655,
       "max": 773,
       "min": 252,
       "arenas": [
         {
           "arena": "Pavilhão Henrique Miranda",
-          "games": 3
+          "games": 4
         },
         {
           "arena": "Pavilhão Desportivo dos Lombos",
