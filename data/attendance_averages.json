@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-13T21:39:27+00:00",
+  "updated": "2026-12-14T14:07:27+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -136,22 +136,22 @@
     {
       "league": "ACB",
       "season": "2026-27",
+      "club": "Kidsandus Manresa",
+      "home_games_counted": 7,
+      "average": 4694,
+      "total": 32858,
+      "max": 4886,
+      "min": 4210
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
       "club": "Fiatc Girona",
       "home_games_counted": 6,
       "average": 4684,
       "total": 28102,
       "max": 5546,
       "min": 4021
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Kidsandus Manresa",
-      "home_games_counted": 6,
-      "average": 4675,
-      "total": 28048,
-      "max": 4886,
-      "min": 4210
     },
     {
       "league": "ACB",
