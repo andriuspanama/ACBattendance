@@ -48,6 +48,10 @@ PROFILE = {  # (savos lygos lygis, Europos lygis) -> tekstas, kaip Excel
     ("mid", "mid"): "In line with own league and other European leagues", ("mid", "lo"): "In line with own league, below other European leagues",
     ("lo", "hi"): "Below own league, above other European leagues", ("lo", "mid"): "Below own league, in line with other European leagues",
     ("lo", "lo"): "Below own league and other European leagues"}
+# Europos modelis sudarytas iš klubų, kurių rinka ne mažesnė nei ~11 tūkst. (mažiausia – 11 024).
+# Mažesniems miestams log formulė duoda ~0 ar neigiamą tikėtiną lankomumą (pvz. Islandijos klubai),
+# todėl Europos tikėtinam lankomumui maža rinka skaičiuojama kaip 11 000 (savos lygos indeksui – tikroji).
+EUROPE_MIN_POP = 11000
 EUROPE_READING = {"hi": "Above other European leagues", "mid": "In line with other European leagues", "lo": "Below other European leagues"}
 
 
@@ -231,7 +235,7 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
                 out_clubs.append(c)
                 continue
             lnp = math.log(c["population"])
-            expE = E["intercept"] + E["slope"] * lnp
+            expE = E["intercept"] + E["slope"] * math.log(max(c["population"], EUROPE_MIN_POP))
             if expE > 0:
                 c["expected_europe"] = round(expE)
                 c["index_europe"] = round(c["average"] / expE, 3)
@@ -246,7 +250,8 @@ def build(pop_text: str, model: dict, root: str = ".", season: str = "2026-27", 
             out_clubs.append(c)
     return {"season": season, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "model": {"source": model.get("source"), "europe": E, "thresholds": T,
-                      "coverage_threshold": model.get("coverage_threshold", 0.85), "min_reported_share": 0.5},
+                      "coverage_threshold": model.get("coverage_threshold", 0.85), "min_reported_share": 0.5,
+                      "europe_min_population": EUROPE_MIN_POP},
             "leagues": out_leagues, "clubs": out_clubs, "unmatched": unmatched}
 
 
