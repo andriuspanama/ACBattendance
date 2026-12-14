@@ -1,7 +1,7 @@
 {
   "league": "BSL",
   "season": "2026-27",
-  "updated": "2026-12-13T13:21:14+00:00",
+  "updated": "2026-12-14T07:48:44+00:00",
   "clubs": [
     {
       "league": "BSL",
@@ -16,22 +16,6 @@
         {
           "arena": "Ankara Spor Salonu",
           "games": 6
-        }
-      ]
-    },
-    {
-      "league": "BSL",
-      "season": "2026-27",
-      "club": "Beşiktaş Fuzul",
-      "home_games_counted": 5,
-      "average": 4084,
-      "total": 20420,
-      "max": 6379,
-      "min": 1550,
-      "arenas": [
-        {
-          "arena": "Turkcell Basketbol Gelişim Merkezi",
-          "games": 5
         }
       ]
     },
@@ -70,16 +54,36 @@
     {
       "league": "BSL",
       "season": "2026-27",
+      "club": "Beşiktaş Fuzul",
+      "home_games_counted": 6,
+      "average": 3570,
+      "total": 21420,
+      "max": 6379,
+      "min": 1000,
+      "arenas": [
+        {
+          "arena": "Turkcell Basketbol Gelişim Merkezi",
+          "games": 5
+        },
+        {
+          "arena": "Beşiktaş Akatlar Spor Kompleksi",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "BSL",
+      "season": "2026-27",
       "club": "Bursaspor Basketbol",
-      "home_games_counted": 5,
-      "average": 3365,
-      "total": 16823,
+      "home_games_counted": 6,
+      "average": 3054,
+      "total": 18323,
       "max": 4680,
-      "min": 1740,
+      "min": 1500,
       "arenas": [
         {
           "arena": "Tofaş Spor Salonu",
-          "games": 5
+          "games": 6
         }
       ]
     },
