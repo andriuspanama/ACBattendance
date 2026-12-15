@@ -1,7 +1,7 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-14T14:34:09+00:00",
+  "updated": "2026-12-15T14:14:03+00:00",
   "clubs": [
     {
       "league": "Winner League",
@@ -87,30 +87,14 @@
       "league": "Winner League",
       "season": "2026-27",
       "club": "Bnei Penlink Herzliya",
-      "home_games_counted": 3,
+      "home_games_counted": 4,
       "average": 1150,
-      "total": 3450,
+      "total": 4602,
       "max": 1210,
       "min": 1050,
       "arenas": [
         {
           "arena": "Hayovel Herzliya",
-          "games": 3
-        }
-      ]
-    },
-    {
-      "league": "Winner League",
-      "season": "2026-27",
-      "club": "Hapoel Alfi Benedek Galil Elion",
-      "home_games_counted": 4,
-      "average": 1098,
-      "total": 4390,
-      "max": 1150,
-      "min": 1000,
-      "arenas": [
-        {
-          "arena": "Kfar Blum",
           "games": 4
         }
       ]
@@ -118,16 +102,32 @@
     {
       "league": "Winner League",
       "season": "2026-27",
+      "club": "Hapoel Alfi Benedek Galil Elion",
+      "home_games_counted": 5,
+      "average": 1068,
+      "total": 5340,
+      "max": 1150,
+      "min": 950,
+      "arenas": [
+        {
+          "arena": "Kfar Blum",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Winner League",
+      "season": "2026-27",
       "club": "Hapoel Gilat Telecom Haemek",
-      "home_games_counted": 3,
-      "average": 1064,
-      "total": 3191,
+      "home_games_counted": 4,
+      "average": 1052,
+      "total": 4207,
       "max": 1700,
       "min": 600,
       "arenas": [
         {
           "arena": "Gan Ner",
-          "games": 3
+          "games": 4
         }
       ]
     },

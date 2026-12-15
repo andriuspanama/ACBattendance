@@ -3,10 +3,8 @@
  "source": "basket.co.il",
  "ok": true,
  "error": "",
- "notes": [
-  "Patikrinta 4 sužaistų rungtynių, bet nė vienose nerasta lankomumo"
- ],
- "last_ok": "2026-12-14T14:34:09+00:00",
- "last_new_attendance": "2026-12-06T20:46:54+00:00",
- "run_at": "2026-12-14T14:34:09+00:00"
+ "notes": [],
+ "last_ok": "2026-12-15T14:14:03+00:00",
+ "last_new_attendance": "2026-12-15T14:14:03+00:00",
+ "run_at": "2026-12-15T14:14:03+00:00"
 }
