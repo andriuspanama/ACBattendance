@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-14T15:33:34+00:00",
+ "updated": "2026-12-15T14:38:52+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -5338,8 +5338,8 @@
    "capacity": 2500,
    "league": "Czech NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 8,
+   "games": 8,
+   "of_games": 9,
    "league_name": "SK Slavia Praha ERA NBK"
   },
   "Sloga Uppsala": {
@@ -5875,8 +5875,8 @@
    "capacity": 4000,
    "league": "LPB",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "UD Oliveirense"
   },
   "UEB Cividale": {

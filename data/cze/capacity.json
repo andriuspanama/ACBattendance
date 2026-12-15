@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-15T14:38:52+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -135,15 +135,15 @@
   },
   {
    "club": "SK Slavia Praha ERA NBK",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2500,
-   "weighted_capacity": 2312,
-   "filling_rate": 0.2362,
+   "weighted_capacity": 2333,
+   "filling_rate": 0.2259,
    "arenas": [
     {
      "arena": "Královka Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 2500
     },
     {
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-14",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -589,6 +589,10 @@
   "544637": {
    "arena": "Městská sportovní hala Plzeň",
    "capacity": 1350
+  },
+  "544653": {
+   "arena": "Královka Arena",
+   "capacity": 2500
   }
  }
 }

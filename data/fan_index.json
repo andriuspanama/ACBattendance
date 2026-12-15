@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-14T15:33:47+00:00",
+ "updated": "2026-12-15T14:39:03+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -111,7 +111,7 @@
    "eligible": 14,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 1197,
+   "typical_attendance": 1194,
    "typical_population": 170245
   },
   "Superliga": {
@@ -128,7 +128,7 @@
    "eligible": 12,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 673,
+   "typical_attendance": 672,
    "typical_population": 250860
   },
   "Basketligaen": {
@@ -3119,15 +3119,15 @@
    "population": 110885.0,
    "area": "Herzliya (municipality)",
    "home_games": 5,
-   "reported_games": 3,
+   "reported_games": 4,
    "average": 1150,
    "eligible": true,
-   "filling_rate": 0.9274,
+   "filling_rate": 0.9278,
    "arena_full": true,
    "expected_europe": 2445,
    "index_europe": 0.47,
-   "expected_league": 1153,
-   "index_league": 0.998,
+   "expected_league": 1149,
+   "index_league": 1.001,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3136,17 +3136,17 @@
    "club": "Hapoel Galil Elyon",
    "population": 20656.0,
    "area": "HaGalil HaElyon regional council",
-   "home_games": 4,
-   "reported_games": 4,
-   "average": 1098,
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 1068,
    "eligible": true,
-   "filling_rate": 0.7941,
+   "filling_rate": 0.7728,
    "arena_full": false,
    "expected_europe": 1197,
-   "index_europe": 0.917,
-   "expected_league": 993,
-   "index_league": 1.106,
-   "profile": "Strong in own league, in line with other European leagues"
+   "index_europe": 0.892,
+   "expected_league": 990,
+   "index_league": 1.079,
+   "profile": "In line with own league, below other European leagues"
   },
   {
    "league": "Winner League",
@@ -3162,8 +3162,8 @@
    "arena_full": false,
    "expected_europe": 3541,
    "index_europe": 0.29,
-   "expected_league": 1315,
-   "index_league": 0.781,
+   "expected_league": 1311,
+   "index_league": 0.784,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3173,15 +3173,15 @@
    "population": 41733.0,
    "area": "Emek Yizreel regional council",
    "home_games": 4,
-   "reported_games": 3,
-   "average": 1064,
+   "reported_games": 4,
+   "average": 1052,
    "eligible": true,
-   "filling_rate": 0.5141,
+   "filling_rate": 0.5083,
    "arena_full": false,
    "expected_europe": 1719,
-   "index_europe": 0.619,
-   "expected_league": 1057,
-   "index_league": 1.007,
+   "index_europe": 0.612,
+   "expected_league": 1054,
+   "index_league": 0.998,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3198,8 +3198,8 @@
    "arena_full": false,
    "expected_europe": 5166,
    "index_europe": 0.344,
-   "expected_league": 1597,
-   "index_league": 1.113,
+   "expected_league": 1592,
+   "index_league": 1.117,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3216,8 +3216,8 @@
    "arena_full": false,
    "expected_europe": 1938,
    "index_europe": 0.438,
-   "expected_league": 1085,
-   "index_league": 0.783,
+   "expected_league": 1082,
+   "index_league": 0.785,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3234,8 +3234,8 @@
    "arena_full": false,
    "expected_europe": 2851,
    "index_europe": 0.555,
-   "expected_league": 1210,
-   "index_league": 1.307,
+   "expected_league": 1207,
+   "index_league": 1.311,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3252,8 +3252,8 @@
    "arena_full": false,
    "expected_europe": 4399,
    "index_europe": 0.917,
-   "expected_league": 1457,
-   "index_league": 2.769,
+   "expected_league": 1452,
+   "index_league": 2.777,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -3270,8 +3270,8 @@
    "arena_full": false,
    "expected_europe": 1812,
    "index_europe": 0.524,
-   "expected_league": 1069,
-   "index_league": 0.889,
+   "expected_league": 1065,
+   "index_league": 0.892,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3280,7 +3280,7 @@
    "club": "Ironi Kiryat Ata B.C.",
    "population": 62585.0,
    "area": "Kiryat Ata (municipality)",
-   "home_games": 4,
+   "home_games": 5,
    "reported_games": 3,
    "average": 790,
    "eligible": true,
@@ -3288,8 +3288,8 @@
    "arena_full": false,
    "expected_europe": 2020,
    "index_europe": 0.391,
-   "expected_league": 1096,
-   "index_league": 0.721,
+   "expected_league": 1092,
+   "index_league": 0.723,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3306,8 +3306,8 @@
    "arena_full": false,
    "expected_europe": 2771,
    "index_europe": 0.228,
-   "expected_league": 1199,
-   "index_league": 0.528,
+   "expected_league": 1195,
+   "index_league": 0.53,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3324,8 +3324,8 @@
    "arena_full": false,
    "expected_europe": 5166,
    "index_europe": 1.637,
-   "expected_league": 1597,
-   "index_league": 5.295,
+   "expected_league": 1592,
+   "index_league": 5.311,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -3334,7 +3334,7 @@
    "club": "Maccabi Ashdod B.C.",
    "population": 228562.0,
    "area": "Ashdod (municipality)",
-   "home_games": 4,
+   "home_games": 5,
    "reported_games": 3,
    "average": 628,
    "eligible": true,
@@ -3342,8 +3342,8 @@
    "arena_full": false,
    "expected_europe": 2981,
    "index_europe": 0.211,
-   "expected_league": 1229,
-   "index_league": 0.511,
+   "expected_league": 1226,
+   "index_league": 0.512,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3360,8 +3360,8 @@
    "arena_full": false,
    "expected_europe": 3075,
    "index_europe": 0.392,
-   "expected_league": 1243,
-   "index_league": 0.969,
+   "expected_league": 1239,
+   "index_league": 0.971,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3573,8 +3573,8 @@
    "arena_full": false,
    "expected_europe": 2538,
    "index_europe": 0.403,
-   "expected_league": 633,
-   "index_league": 1.617,
+   "expected_league": 632,
+   "index_league": 1.62,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3591,7 +3591,7 @@
    "arena_full": false,
    "expected_europe": 2682,
    "index_europe": 0.101,
-   "expected_league": 644,
+   "expected_league": 643,
    "index_league": 0.423,
    "profile": "Below own league and other European leagues"
   },
@@ -3609,8 +3609,8 @@
    "arena_full": false,
    "expected_europe": 2893,
    "index_europe": 0.386,
-   "expected_league": 660,
-   "index_league": 1.691,
+   "expected_league": 659,
+   "index_league": 1.693,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3627,8 +3627,8 @@
    "arena_full": false,
    "expected_europe": 3292,
    "index_europe": 0.125,
-   "expected_league": 692,
-   "index_league": 0.595,
+   "expected_league": 691,
+   "index_league": 0.596,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3645,8 +3645,8 @@
    "arena_full": false,
    "expected_europe": 2431,
    "index_europe": 0.158,
-   "expected_league": 625,
-   "index_league": 0.616,
+   "expected_league": 624,
+   "index_league": 0.617,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3663,8 +3663,8 @@
    "arena_full": false,
    "expected_europe": 2781,
    "index_europe": 0.451,
-   "expected_league": 651,
-   "index_league": 1.925,
+   "expected_league": 650,
+   "index_league": 1.928,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3681,8 +3681,8 @@
    "arena_full": false,
    "expected_europe": 3807,
    "index_europe": 0.205,
-   "expected_league": 737,
-   "index_league": 1.06,
+   "expected_league": 735,
+   "index_league": 1.062,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3699,8 +3699,8 @@
    "arena_full": false,
    "expected_europe": 3847,
    "index_europe": 0.149,
-   "expected_league": 740,
-   "index_league": 0.776,
+   "expected_league": 739,
+   "index_league": 0.777,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3709,16 +3709,16 @@
    "club": "Slavia Praha NBK",
    "population": 2216746.0,
    "area": "Praha FUA",
-   "home_games": 8,
-   "reported_games": 8,
-   "average": 546,
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 527,
    "eligible": true,
-   "filling_rate": 0.2362,
+   "filling_rate": 0.2259,
    "arena_full": false,
    "expected_europe": 4668,
-   "index_europe": 0.117,
-   "expected_league": 817,
-   "index_league": 0.669,
+   "index_europe": 0.113,
+   "expected_league": 815,
+   "index_league": 0.646,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3735,8 +3735,8 @@
    "arena_full": false,
    "expected_europe": 2483,
    "index_europe": 0.369,
-   "expected_league": 629,
-   "index_league": 1.457,
+   "expected_league": 628,
+   "index_league": 1.46,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3753,8 +3753,8 @@
    "arena_full": true,
    "expected_europe": 2133,
    "index_europe": 0.362,
-   "expected_league": 603,
-   "index_league": 1.282,
+   "expected_league": 602,
+   "index_league": 1.285,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3771,8 +3771,8 @@
    "arena_full": false,
    "expected_europe": 4668,
    "index_europe": 0.166,
-   "expected_league": 817,
-   "index_league": 0.952,
+   "expected_league": 815,
+   "index_league": 0.953,
    "profile": "In line with own league, below other European leagues"
   },
   {

@@ -1,34 +1,34 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-15T14:38:52+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1240,
    "weighted_capacity": 1240,
-   "filling_rate": 0.9274,
+   "filling_rate": 0.9278,
    "arenas": [
     {
      "arena": "HaYovel Herzliya",
-     "games": 3,
+     "games": 4,
      "capacity": 1240
     }
    ]
   },
   {
    "club": "Hapoel Alfi Benedek Galil Elion",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1382,
    "weighted_capacity": 1382,
-   "filling_rate": 0.7941,
+   "filling_rate": 0.7728,
    "arenas": [
     {
      "arena": "Kfar Blum Hall",
-     "games": 4,
+     "games": 5,
      "capacity": 1382
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "Hapoel Gilat Telecom Haemek",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 2069,
    "weighted_capacity": 2069,
-   "filling_rate": 0.5141,
+   "filling_rate": 0.5083,
    "arenas": [
     {
      "arena": "Haim Ohayon Hall (Gan Ner Sports Hall)",
-     "games": 3,
+     "games": 4,
      "capacity": 2069
     }
    ]
@@ -215,7 +215,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-06",
+ "last_attendance_game": "2026-12-14",
  "games": {
   "26646": {
    "arena": "Menora Mivtachim Arena",
