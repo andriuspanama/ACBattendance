@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-14T14:58:18+00:00",
+  "updated": "2026-12-15T14:31:16+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -139,15 +139,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "SK Slavia Praha ERA NBK",
-      "home_games_counted": 8,
-      "average": 546,
-      "total": 4369,
+      "home_games_counted": 9,
+      "average": 527,
+      "total": 4744,
       "max": 734,
       "min": 187,
       "arenas": [
         {
           "arena": "SH Královka",
-          "games": 7
+          "games": 8
         },
         {
           "arena": "Sportovní centrum ČUS Nymburk",
