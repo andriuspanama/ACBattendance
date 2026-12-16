@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-16T08:55:03+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -35,15 +35,15 @@
   },
   {
    "club": "KTP-Basket",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1600,
    "weighted_capacity": 1600,
-   "filling_rate": 0.6782,
+   "filling_rate": 0.6755,
    "arenas": [
     {
      "arena": "Steveco Areena",
-     "games": 6,
+     "games": 7,
      "capacity": 1600
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-15",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -534,6 +534,10 @@
   },
   "c51db802-a1e7-11f1-8132-4f8ae602483e": {
    "arena": "Töölön Kisahalli",
+   "capacity": 1600
+  },
+  "c5f0e0b3-a1e7-11f1-a6c0-4f8ae602483e": {
+   "arena": "Steveco Areena",
    "capacity": 1600
   }
  }

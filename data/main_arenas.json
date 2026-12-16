@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-15T14:38:52+00:00",
+ "updated": "2026-12-16T08:55:03+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -562,8 +562,8 @@
    "capacity": 2700,
    "league": "Basketligan",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "BC Luleå"
   },
   "BC Nokia": {
@@ -1297,8 +1297,8 @@
    "capacity": 3000,
    "league": "Basketligan",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Borås Basket"
   },
   "Boulazac Basket Dordogne": {
@@ -2584,8 +2584,8 @@
    "capacity": 1000,
    "league": "Basketligaen",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Holbæk-Stenhus"
   },
   "Horsens IC": {
@@ -2737,8 +2737,8 @@
    "capacity": 1700,
    "league": "Basketligan",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Jämtland Basket"
   },
   "Jaszberenyi KSE": {
@@ -3568,8 +3568,8 @@
    "capacity": 1600,
    "league": "Korisliiga",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "KTP-Basket"
   },
   "Kagawa Five Arrows": {
@@ -3931,8 +3931,8 @@
    "capacity": 258,
    "league": "LEBL",
    "source": "games",
-   "games": 2,
-   "of_games": 3,
+   "games": 3,
+   "of_games": 4,
    "league_name": "Latvijas Universitāte"
   },
   "Le Mans Sarthe Basket": {
@@ -5227,8 +5227,8 @@
    "capacity": 5400,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Seoul SK Knights"
   },
   "Seoul Samsung Thunders": {
@@ -5362,8 +5362,8 @@
    "capacity": 2100,
    "league": "Basketligan",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Södertälje BBK"
   },
   "Sokol Lancut": {
@@ -6022,8 +6022,8 @@
    "capacity": 750,
    "league": "Basketligaen",
    "source": "games",
-   "games": 5,
-   "of_games": 6,
+   "games": 6,
+   "of_games": 7,
    "league_name": "Værløse Blue Hawks"
   },
   "Valencia Basket": {

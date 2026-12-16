@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-15T14:38:52+00:00",
+ "updated": "2026-12-16T08:55:03+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -160,15 +160,15 @@
   },
   {
    "club": "UD Oliveirense",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 4000,
    "weighted_capacity": 4000,
-   "filling_rate": 0.146,
+   "filling_rate": 0.1313,
    "arenas": [
     {
      "arena": "Pavilhão Dr. Salvador Machado",
-     "games": 4,
+     "games": 5,
      "capacity": 4000
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-15",
  "games": {
   "414089": {
    "arena": "Pavilhão Henrique Miranda",

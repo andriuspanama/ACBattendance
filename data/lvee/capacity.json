@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-16T08:55:03+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -110,15 +110,15 @@
   },
   {
    "club": "Latvijas Universitāte",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 258,
-   "weighted_capacity": 305,
-   "filling_rate": 0.5186,
+   "weighted_capacity": 294,
+   "filling_rate": 0.5869,
    "arenas": [
     {
      "arena": "O. Kalpaka RTDP",
-     "games": 2,
+     "games": 3,
      "capacity": 258
     },
     {
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-15",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -684,6 +684,10 @@
   "2027212064": {
    "arena": "Forus Spordikeskus Viimsi",
    "capacity": 800
+  },
+  "2027212173": {
+   "arena": "O. Kalpaka RTDP",
+   "capacity": 258
   }
  }
 }

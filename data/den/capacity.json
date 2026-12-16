@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-16T08:55:03+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -105,15 +105,15 @@
   },
   {
    "club": "Holbæk-Stenhus",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.2053,
+   "filling_rate": 0.194,
    "arenas": [
     {
      "arena": "Holbæk Sportsby",
-     "games": 6,
+     "games": 7,
      "capacity": 1000
     }
    ]
@@ -165,15 +165,15 @@
   },
   {
    "club": "Værløse Blue Hawks",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 750,
-   "weighted_capacity": 1125,
-   "filling_rate": 0.1862,
+   "weighted_capacity": 1071,
+   "filling_rate": 0.1943,
    "arenas": [
     {
      "arena": "Søndersøhallen",
-     "games": 5,
+     "games": 6,
      "capacity": 750
     },
     {
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-15",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -486,6 +486,14 @@
   "hfga83krm3": {
    "arena": "Vejlby-Risskov Hallen",
    "capacity": 1800
+  },
+  "hjg48ivwnt": {
+   "arena": "Holbæk Sportsby",
+   "capacity": 1000
+  },
+  "j5cku3s31p": {
+   "arena": "Søndersøhallen",
+   "capacity": 750
   }
  }
 }

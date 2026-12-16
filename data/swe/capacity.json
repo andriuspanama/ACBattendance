@@ -1,34 +1,34 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-16T08:55:03+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2700,
    "weighted_capacity": 2700,
-   "filling_rate": 0.6908,
+   "filling_rate": 0.6636,
    "arenas": [
     {
      "arena": "Luleå Energi Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 2700
     }
    ]
   },
   {
    "club": "Borås Basket",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.4091,
+   "filling_rate": 0.3953,
    "arenas": [
     {
      "arena": "Boråshallen",
-     "games": 8,
+     "games": 9,
      "capacity": 3000
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "Jämtland Basket",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.7548,
+   "filling_rate": 0.7619,
    "arenas": [
     {
      "arena": "Östersunds Sporthall",
-     "games": 7,
+     "games": 8,
      "capacity": 1700
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Södertälje BBK",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2100,
    "weighted_capacity": 2100,
-   "filling_rate": 0.3685,
+   "filling_rate": 0.3798,
    "arenas": [
     {
      "arena": "Täljehallen",
-     "games": 8,
+     "games": 9,
      "capacity": 2100
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-15",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -511,6 +511,22 @@
   "tft3vozp6h": {
    "arena": "Fyrishov",
    "capacity": 2200
+  },
+  "hac53m5uyy": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "k9p1a907hu": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
+  },
+  "mq792d8yxv": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "neftsvccsb": {
+   "arena": "Boråshallen",
+   "capacity": 3000
   }
  }
 }
