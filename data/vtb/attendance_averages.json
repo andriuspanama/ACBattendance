@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-16T08:58:40+00:00",
+  "updated": "2026-12-16T21:33:40+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -90,22 +90,6 @@
     {
       "league": "VTB",
       "season": "2026-27",
-      "club": "UNICS",
-      "home_games_counted": 8,
-      "average": 2618,
-      "total": 20942,
-      "max": 3721,
-      "min": 1629,
-      "arenas": [
-        {
-          "arena": "Basket-Hall",
-          "games": 8
-        }
-      ]
-    },
-    {
-      "league": "VTB",
-      "season": "2026-27",
       "club": "Dynamo",
       "home_games_counted": 6,
       "average": 2510,
@@ -116,6 +100,22 @@
         {
           "arena": "Fetisov Arena",
           "games": 6
+        }
+      ]
+    },
+    {
+      "league": "VTB",
+      "season": "2026-27",
+      "club": "UNICS",
+      "home_games_counted": 9,
+      "average": 2443,
+      "total": 21987,
+      "max": 3721,
+      "min": 1045,
+      "arenas": [
+        {
+          "arena": "Basket-Hall",
+          "games": 9
         }
       ]
     },
@@ -139,15 +139,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "MBA",
-      "home_games_counted": 6,
-      "average": 1578,
-      "total": 9468,
+      "home_games_counted": 7,
+      "average": 1517,
+      "total": 10618,
       "max": 3159,
       "min": 1003,
       "arenas": [
         {
           "arena": "Basket Hall Moscow",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "Avtodor",
-      "home_games_counted": 6,
-      "average": 1490,
-      "total": 8938,
+      "home_games_counted": 7,
+      "average": 1380,
+      "total": 9658,
       "max": 1752,
-      "min": 1048,
+      "min": 720,
       "arenas": [
         {
           "arena": "DS Kristall",
-          "games": 6
+          "games": 7
         }
       ]
     },
