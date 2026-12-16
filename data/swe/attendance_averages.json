@@ -1,24 +1,8 @@
 {
   "league": "Basketligan",
   "season": "2026-27",
-  "updated": "2026-12-15T14:32:20+00:00",
+  "updated": "2026-12-16T08:53:31+00:00",
   "clubs": [
-    {
-      "league": "Basketligan",
-      "season": "2026-27",
-      "club": "BC Luleå",
-      "home_games_counted": 7,
-      "average": 1865,
-      "total": 13056,
-      "max": 2301,
-      "min": 1429,
-      "arenas": [
-        {
-          "arena": "Luleå Energi Arena",
-          "games": 7
-        }
-      ]
-    },
     {
       "league": "Basketligan",
       "season": "2026-27",
@@ -38,16 +22,32 @@
     {
       "league": "Basketligan",
       "season": "2026-27",
+      "club": "BC Luleå",
+      "home_games_counted": 8,
+      "average": 1792,
+      "total": 14334,
+      "max": 2301,
+      "min": 1278,
+      "arenas": [
+        {
+          "arena": "Luleå Energi Arena",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
       "club": "Jämtland Basket",
-      "home_games_counted": 7,
-      "average": 1283,
-      "total": 8982,
+      "home_games_counted": 8,
+      "average": 1295,
+      "total": 10362,
       "max": 1407,
       "min": 1137,
       "arenas": [
         {
           "arena": "Östersunds Sporthall",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -55,15 +55,15 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Borås Basket",
-      "home_games_counted": 8,
-      "average": 1227,
-      "total": 9819,
+      "home_games_counted": 9,
+      "average": 1186,
+      "total": 10674,
       "max": 1579,
-      "min": 985,
+      "min": 855,
       "arenas": [
         {
           "arena": "Boråshallen",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -86,6 +86,22 @@
     {
       "league": "Basketligan",
       "season": "2026-27",
+      "club": "Södertälje BBK",
+      "home_games_counted": 9,
+      "average": 798,
+      "total": 7178,
+      "max": 1235,
+      "min": 523,
+      "arenas": [
+        {
+          "arena": "Täljehallen",
+          "games": 9
+        }
+      ]
+    },
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
       "club": "Köping Stars",
       "home_games_counted": 8,
       "average": 775,
@@ -95,22 +111,6 @@
       "arenas": [
         {
           "arena": "Köpings Bad & Sport",
-          "games": 8
-        }
-      ]
-    },
-    {
-      "league": "Basketligan",
-      "season": "2026-27",
-      "club": "Södertälje BBK",
-      "home_games_counted": 8,
-      "average": 774,
-      "total": 6191,
-      "max": 1235,
-      "min": 523,
-      "arenas": [
-        {
-          "arena": "Täljehallen",
           "games": 8
         }
       ]
