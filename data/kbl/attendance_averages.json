@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-16T09:02:45+00:00",
+  "updated": "2026-12-16T21:38:15+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -23,15 +23,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Busan KCC Egis",
-      "home_games_counted": 10,
-      "average": 3829,
-      "total": 38288,
+      "home_games_counted": 11,
+      "average": 3712,
+      "total": 40835,
       "max": 7330,
       "min": 2009,
       "arenas": [
         {
           "arena": "Sajik Arena",
-          "games": 10
+          "games": 11
         }
       ]
     },
