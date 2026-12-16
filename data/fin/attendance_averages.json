@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-16T08:42:40+00:00",
+  "updated": "2026-12-16T21:14:25+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -39,15 +39,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kipinä Basket",
-      "home_games_counted": 7,
-      "average": 1115,
-      "total": 7808,
+      "home_games_counted": 8,
+      "average": 1094,
+      "total": 8751,
       "max": 1332,
       "min": 845,
       "arenas": [
         {
           "arena": "Äänekoski Areena Pankkari",
-          "games": 6
+          "games": 7
         },
         {
           "arena": "Jyväskylän Monitoimitalo",
@@ -123,15 +123,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kataja Basket",
-      "home_games_counted": 7,
-      "average": 848,
-      "total": 5937,
+      "home_games_counted": 8,
+      "average": 854,
+      "total": 6835,
       "max": 945,
       "min": 770,
       "arenas": [
         {
           "arena": "Motonet Areena",
-          "games": 7
+          "games": 8
         }
       ]
     },
