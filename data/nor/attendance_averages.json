@@ -1,7 +1,7 @@
 {
   "league": "BLNO",
   "season": "2026-27",
-  "updated": "2026-12-16T08:59:57+00:00",
+  "updated": "2026-12-16T21:34:51+00:00",
   "clubs": [
     {
       "league": "BLNO",
@@ -130,26 +130,6 @@
     {
       "league": "BLNO",
       "season": "2026-27",
-      "club": "TNT Towers",
-      "home_games_counted": 5,
-      "average": 90,
-      "total": 449,
-      "max": 120,
-      "min": 65,
-      "arenas": [
-        {
-          "arena": "Eik idrettshall hovedbane",
-          "games": 4
-        },
-        {
-          "arena": "Labakkenhallen",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "BLNO",
-      "season": "2026-27",
       "club": "Nidaros Jets",
       "home_games_counted": 9,
       "average": 89,
@@ -180,6 +160,26 @@
         {
           "arena": "Vulkanhallen",
           "games": 8
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "TNT Towers",
+      "home_games_counted": 6,
+      "average": 86,
+      "total": 518,
+      "max": 120,
+      "min": 65,
+      "arenas": [
+        {
+          "arena": "Eik idrettshall hovedbane",
+          "games": 5
+        },
+        {
+          "arena": "Labakkenhallen",
+          "games": 1
         }
       ]
     }
