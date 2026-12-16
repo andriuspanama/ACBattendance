@@ -1,7 +1,7 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-15T14:38:15+00:00",
+  "updated": "2026-12-16T08:54:10+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
@@ -123,35 +123,19 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "Værløse Blue Hawks",
-      "home_games_counted": 6,
-      "average": 210,
-      "total": 1257,
+      "home_games_counted": 7,
+      "average": 208,
+      "total": 1457,
       "max": 509,
       "min": 90,
       "arenas": [
         {
           "arena": "Søndersøhallen",
-          "games": 5
+          "games": 6
         },
         {
           "arena": "Farum Arena",
           "games": 1
-        }
-      ]
-    },
-    {
-      "league": "Basketligaen",
-      "season": "2026-27",
-      "club": "Holbæk-Stenhus",
-      "home_games_counted": 6,
-      "average": 205,
-      "total": 1232,
-      "max": 254,
-      "min": 161,
-      "arenas": [
-        {
-          "arena": "Holbæk Sportsby",
-          "games": 6
         }
       ]
     },
@@ -172,6 +156,22 @@
         {
           "arena": "Sportsworld Arena Skovlunde",
           "games": 3
+        }
+      ]
+    },
+    {
+      "league": "Basketligaen",
+      "season": "2026-27",
+      "club": "Holbæk-Stenhus",
+      "home_games_counted": 7,
+      "average": 194,
+      "total": 1358,
+      "max": 254,
+      "min": 126,
+      "arenas": [
+        {
+          "arena": "Holbæk Sportsby",
+          "games": 7
         }
       ]
     },
