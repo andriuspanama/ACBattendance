@@ -1,7 +1,7 @@
 {
   "league": "Liga OTP banka",
   "season": "2026-27",
-  "updated": "2026-12-15T14:43:55+00:00",
+  "updated": "2026-12-16T08:59:17+00:00",
   "clubs": [
     {
       "league": "Liga OTP banka",
@@ -135,15 +135,15 @@
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "GGD Šenčur",
-      "home_games_counted": 6,
-      "average": 116,
-      "total": 696,
+      "home_games_counted": 7,
+      "average": 114,
+      "total": 796,
       "max": 150,
       "min": 70,
       "arenas": [
         {
           "arena": "ŠD Šenčur",
-          "games": 5
+          "games": 6
         },
         {
           "arena": "ŠD Storžič",
