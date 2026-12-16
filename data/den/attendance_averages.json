@@ -1,7 +1,7 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-16T08:54:10+00:00",
+  "updated": "2026-12-16T21:29:28+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
@@ -71,15 +71,15 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "BC Copenhagen",
-      "home_games_counted": 4,
-      "average": 444,
-      "total": 1778,
+      "home_games_counted": 5,
+      "average": 443,
+      "total": 2213,
       "max": 563,
       "min": 280,
       "arenas": [
         {
           "arena": "Valbyhallen",
-          "games": 3
+          "games": 4
         },
         {
           "arena": "Nørrebrohallen",
@@ -91,15 +91,15 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "BK Vejen",
-      "home_games_counted": 7,
-      "average": 401,
-      "total": 2810,
+      "home_games_counted": 8,
+      "average": 389,
+      "total": 3110,
       "max": 530,
       "min": 211,
       "arenas": [
         {
           "arena": "Vejen Idrætscenter",
-          "games": 7
+          "games": 8
         }
       ]
     },
