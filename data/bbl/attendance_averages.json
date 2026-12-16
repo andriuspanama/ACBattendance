@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-16T08:44:36+00:00",
+  "updated": "2026-12-16T21:17:13+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -177,15 +177,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Basketball Löwen Braunschweig",
-      "home_games_counted": 6,
-      "average": 3282,
-      "total": 19693,
+      "home_games_counted": 7,
+      "average": 3256,
+      "total": 22791,
       "max": 3590,
       "min": 3004,
       "arenas": [
         {
           "arena": "Volkswagen Halle Braunschweig",
-          "games": 6,
+          "games": 7,
           "capacity": 6358
         }
       ]
