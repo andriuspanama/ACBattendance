@@ -1,21 +1,21 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-16T08:42:21+00:00",
+  "updated": "2026-12-16T21:14:09+00:00",
   "clubs": [
     {
       "league": "NBL",
       "season": "2026-27",
       "club": "Perth Wildcats",
-      "home_games_counted": 11,
-      "average": 11058,
-      "total": 121641,
-      "max": 12808,
+      "home_games_counted": 12,
+      "average": 11258,
+      "total": 135100,
+      "max": 13459,
       "min": 9422,
       "arenas": [
         {
           "arena": "RAC Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
