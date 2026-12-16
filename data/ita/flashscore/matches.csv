@@ -1,7 +1,7 @@
 league,season,match_id,date,home,away,attendance,source_url,checked_at,attempts,arena
 LBA,2026-27,04iLlAFj,2026-11-07,Reggiana,Venezia,,https://www.flashscore.com/match/basketball/reggiana-4IvWGyfG/venezia-nR1rGe9M/?mid=04iLlAFj,2026-12-01T19:56:00+00:00,6,
 LBA,2026-27,0KwJDDfd,2026-12-12,Verona,Cantu,,https://www.flashscore.com/match/basketball/cantu-4jexwVmq/verona-vFDZq8tS/?mid=0KwJDDfd,2026-12-15T14:12:13+00:00,4,PalaOlimpia
-LBA,2026-27,0lDtEQr2,2026-12-13,Virtus Bologna,Udine,,https://www.flashscore.com/match/basketball/udine-42obriQL/virtus-bologna-YwDFycYd/?mid=0lDtEQr2,2026-12-15T14:12:35+00:00,3,Unipol Hall
+LBA,2026-27,0lDtEQr2,2026-12-13,Virtus Bologna,Udine,,https://www.flashscore.com/match/basketball/udine-42obriQL/virtus-bologna-YwDFycYd/?mid=0lDtEQr2,2026-12-16T08:45:42+00:00,4,Unipol Hall
 LBA,2026-27,0poLqOXg,2026-10-18,Basket Napoli,Olimpia Milano,,https://www.flashscore.com/match/basketball/basket-napoli-CMsg9VYk/milan-tUT82gR9/?mid=0poLqOXg,2026-12-01T19:53:24+00:00,5,
 LBA,2026-27,0r40fGzh,2026-10-11,Reggiana,Tortona,,https://www.flashscore.com/match/basketball/derthona-tortona-0OZBANVT/reggiana-4IvWGyfG/?mid=0r40fGzh,2026-12-01T19:54:46+00:00,5,
 LBA,2026-27,0vUCZfHF,2026-12-12,Scafati,Venezia,,https://www.flashscore.com/match/basketball/scafati-x6mFKJfi/venezia-nR1rGe9M/?mid=0vUCZfHF,2026-12-15T14:12:32+00:00,4,Pala Mangano
@@ -9,7 +9,7 @@ LBA,2026-27,633nmcvn,2026-10-24,Varese,Roma,,https://www.flashscore.com/match/ba
 LBA,2026-27,6JkpC0Ji,2026-11-21,Trieste,Reggiana,,https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/reggiana-4IvWGyfG/?mid=6JkpC0Ji,2026-12-01T19:55:34+00:00,7,
 LBA,2026-27,6aD8ctm1,2026-11-01,Udine,Tortona,,https://www.flashscore.com/match/basketball/derthona-tortona-0OZBANVT/udine-42obriQL/?mid=6aD8ctm1,2026-12-01T19:54:53+00:00,5,
 LBA,2026-27,6u78hf54,2026-10-11,Cantu,Basket Napoli,,https://www.flashscore.com/match/basketball/basket-napoli-CMsg9VYk/cantu-4jexwVmq/?mid=6u78hf54,2026-12-01T19:53:14+00:00,5,
-LBA,2026-27,6yXKXYoS,2026-12-13,Varese,Maxima Roma,,https://www.flashscore.com/match/basketball/maxima-roma-G2XVt08c/varese-4hrT8BJq/?mid=6yXKXYoS,2026-12-15T14:12:20+00:00,3,Palasport Lino Oldrini
+LBA,2026-27,6yXKXYoS,2026-12-13,Varese,Maxima Roma,,https://www.flashscore.com/match/basketball/maxima-roma-G2XVt08c/varese-4hrT8BJq/?mid=6yXKXYoS,2026-12-16T08:45:32+00:00,4,Palasport Lino Oldrini
 LBA,2026-27,8fSWuLFL,2026-09-27,Varese,Virtus Bologna,,https://www.flashscore.com/match/basketball/varese-4hrT8BJq/virtus-bologna-YwDFycYd/?mid=8fSWuLFL,2026-12-01T19:57:01+00:00,5,
 LBA,2026-27,8zxwKwg2,2026-09-26,Venezia,Cantu,,https://www.flashscore.com/match/basketball/cantu-4jexwVmq/venezia-nR1rGe9M/?mid=8zxwKwg2,2026-12-01T19:54:37+00:00,5,
 LBA,2026-27,ABQKswin,2026-10-04,Trieste,Venezia,,https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/venezia-nR1rGe9M/?mid=ABQKswin,2026-12-01T19:55:40+00:00,5,
@@ -43,7 +43,7 @@ LBA,2026-27,YcqTs226,2026-10-25,Olimpia Milano,Virtus Bologna,,https://www.flash
 LBA,2026-27,YyCEWCro,2026-10-11,Scafati,Verona,,https://www.flashscore.com/match/basketball/scafati-x6mFKJfi/verona-vFDZq8tS/?mid=YyCEWCro,2026-12-01T19:56:19+00:00,5,
 LBA,2026-27,bZ90a2Il,2026-10-31,Verona,Varese,,https://www.flashscore.com/match/basketball/varese-4hrT8BJq/verona-vFDZq8tS/?mid=bZ90a2Il,2026-12-01T19:56:56+00:00,5,
 LBA,2026-27,bawnfSc6,2026-11-08,Varese,Udine,,https://www.flashscore.com/match/basketball/udine-42obriQL/varese-4hrT8BJq/?mid=bawnfSc6,2026-12-01T19:56:46+00:00,8,
-LBA,2026-27,besaJLKs,2026-12-13,Olimpia Milano,Reggiana,,https://www.flashscore.com/match/basketball/milan-tUT82gR9/reggiana-4IvWGyfG/?mid=besaJLKs,2026-12-15T14:12:24+00:00,3,Unipol Forum
+LBA,2026-27,besaJLKs,2026-12-13,Olimpia Milano,Reggiana,,https://www.flashscore.com/match/basketball/milan-tUT82gR9/reggiana-4IvWGyfG/?mid=besaJLKs,2026-12-16T08:45:35+00:00,4,Unipol Forum
 LBA,2026-27,dAZuLe2M,2026-12-06,Cantu,Varese,,https://www.flashscore.com/match/basketball/cantu-4jexwVmq/varese-4hrT8BJq/?mid=dAZuLe2M,2026-12-09T11:46:41+00:00,5,PalaFitLineDesio
 LBA,2026-27,dhO2L8jS,2026-12-05,Venezia,Tortona,,https://www.flashscore.com/match/basketball/derthona-tortona-0OZBANVT/venezia-nR1rGe9M/?mid=dhO2L8jS,2026-12-08T19:04:17+00:00,6,Palasport Giuseppe Taliercio
 LBA,2026-27,dzsSazOi,2026-11-01,Basket Napoli,Venezia,,https://www.flashscore.com/match/basketball/basket-napoli-CMsg9VYk/venezia-nR1rGe9M/?mid=dzsSazOi,2026-12-01T19:53:41+00:00,5,
@@ -51,7 +51,7 @@ LBA,2026-27,fNzR65sC,2026-11-22,Verona,Udine,,https://www.flashscore.com/match/b
 LBA,2026-27,fm2Ax7QQ,2026-10-11,Olimpia Milano,Treviso,,https://www.flashscore.com/match/basketball/milan-tUT82gR9/treviso-SGAOCDed/?mid=fm2Ax7QQ,2026-12-01T19:55:21+00:00,5,
 LBA,2026-27,fmrDop3s,2026-10-17,Roma,Venezia,,https://www.flashscore.com/match/basketball/bc-roma-lGVwuvwA/venezia-nR1rGe9M/?mid=fmrDop3s,2026-12-01T19:54:05+00:00,5,
 LBA,2026-27,fwLM6pQE,2026-10-25,Maxima Roma,Udine,,https://www.flashscore.com/match/basketball/maxima-roma-G2XVt08c/udine-42obriQL/?mid=fwLM6pQE,2026-12-01T19:55:05+00:00,5,
-LBA,2026-27,hEQ4yHn3,2026-12-13,Trieste,Treviso,,https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/treviso-SGAOCDed/?mid=hEQ4yHn3,2026-12-15T14:12:28+00:00,3,PalaTrieste
+LBA,2026-27,hEQ4yHn3,2026-12-13,Trieste,Treviso,,https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/treviso-SGAOCDed/?mid=hEQ4yHn3,2026-12-16T08:45:38+00:00,4,PalaTrieste
 LBA,2026-27,hIzdW3l2,2026-10-18,Tortona,Maxima Roma,,https://www.flashscore.com/match/basketball/derthona-tortona-0OZBANVT/maxima-roma-G2XVt08c/?mid=hIzdW3l2,2026-12-01T19:54:40+00:00,5,
 LBA,2026-27,hbv7CD7c,2026-11-14,Roma,Verona,,https://www.flashscore.com/match/basketball/bc-roma-lGVwuvwA/verona-vFDZq8tS/?mid=hbv7CD7c,2026-12-01T19:54:08+00:00,8,
 LBA,2026-27,hdFRyUz9,2026-12-12,Roma,Basket Napoli,,https://www.flashscore.com/match/basketball/basket-napoli-CMsg9VYk/bc-roma-lGVwuvwA/?mid=hdFRyUz9,2026-12-15T14:12:09+00:00,4,Palazzetto dello Sport
