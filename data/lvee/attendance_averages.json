@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-16T08:43:38+00:00",
+  "updated": "2026-12-16T21:15:17+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -179,15 +179,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BK Liepaja",
-      "home_games_counted": 6,
-      "average": 430,
-      "total": 2581,
+      "home_games_counted": 7,
+      "average": 458,
+      "total": 3206,
       "max": 660,
       "min": 150,
       "arenas": [
         {
           "arena": "Liepajas Olimpiskais centrs",
-          "games": 6
+          "games": 7
         }
       ]
     },
