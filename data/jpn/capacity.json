@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-16T21:40:45+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Chibajets",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 11000,
-   "weighted_capacity": 10514,
-   "filling_rate": 0.8844,
+   "weighted_capacity": 10549,
+   "filling_rate": 0.8871,
    "arenas": [
     {
      "arena": "LaLa Arena Tokyo-Bay",
-     "games": 12,
+     "games": 13,
      "capacity": 11000
     },
     {
@@ -140,30 +140,30 @@
   },
   {
    "club": "Kobe Storks",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.6649,
+   "filling_rate": 0.6543,
    "arenas": [
     {
      "arena": "Glion Arena Kobe",
-     "games": 11,
+     "games": 12,
      "capacity": 10000
     }
    ]
   },
   {
    "club": "Kyoto Hannaryz",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 4300,
    "weighted_capacity": 4300,
-   "filling_rate": 0.9406,
+   "filling_rate": 0.9396,
    "arenas": [
     {
      "arena": "Nissin Electric Arena Kyoto",
-     "games": 14,
+     "games": 15,
      "capacity": 4300
     }
    ]
@@ -185,15 +185,15 @@
   },
   {
    "club": "Nagasaki Velca",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.9479,
+   "filling_rate": 0.9483,
    "arenas": [
     {
      "arena": "Happiness Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 6000
     }
    ]
@@ -215,15 +215,15 @@
   },
   {
    "club": "Osaka Evessa",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 7056,
-   "weighted_capacity": 7086,
-   "filling_rate": 0.5768,
+   "weighted_capacity": 7083,
+   "filling_rate": 0.5553,
    "arenas": [
     {
      "arena": "Ookini Arena Maishima",
-     "games": 8,
+     "games": 9,
      "capacity": 7056
     },
     {
@@ -235,15 +235,15 @@
   },
   {
    "club": "Ryukyu Golden Kings",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.7975,
+   "filling_rate": 0.8025,
    "arenas": [
     {
      "arena": "Okinawa Suntory Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 10000
     }
    ]
@@ -265,26 +265,26 @@
   },
   {
    "club": "San-En Neophoenix",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 4830,
    "weighted_capacity": 4830,
-   "filling_rate": 0.9456,
+   "filling_rate": 0.9175,
    "arenas": [
     {
      "arena": "Toyohashi City Gymnasium",
-     "games": 3,
+     "games": 4,
      "capacity": 4830
     }
    ]
   },
   {
    "club": "Seahorses Mikawa",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2172,
-   "weighted_capacity": 2334,
-   "filling_rate": 0.9473,
+   "weighted_capacity": 2428,
+   "filling_rate": 0.9557,
    "arenas": [
     {
      "arena": "Kariyashi Taiikukan",
@@ -293,37 +293,37 @@
     },
     {
      "arena": "Wing Arena Kariya",
-     "games": 1,
+     "games": 2,
      "capacity": 2700
     }
    ]
   },
   {
    "club": "Sendai 89ers",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.9052,
+   "filling_rate": 0.9067,
    "arenas": [
     {
      "arena": "Xebio Arena Sendai",
-     "games": 11,
+     "games": 12,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Shiga Lakes",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8799,
+   "filling_rate": 0.8812,
    "arenas": [
     {
      "arena": "Shiga Daihatsu Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 5000
     }
    ]
@@ -360,15 +360,15 @@
   },
   {
    "club": "Tokyo Sunrockers",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.7792,
+   "filling_rate": 0.7687,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 11,
+     "games": 12,
      "capacity": 10000
     }
    ]
@@ -410,22 +410,22 @@
   },
   {
    "club": "Yokohama B-Corsairs",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8656,
+   "filling_rate": 0.8613,
    "arenas": [
     {
      "arena": "Yokohama Buntai",
-     "games": 12,
+     "games": 13,
      "capacity": 5000
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-16",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1542,6 +1542,54 @@
   "506658": {
    "arena": "Happiness Arena",
    "capacity": 6000
+  },
+  "506659": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": 5000
+  },
+  "506660": {
+   "arena": "LaLa Arena Tokyo-Bay",
+   "capacity": 11000
+  },
+  "506661": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
+  "506662": {
+   "arena": "Yokohama Buntai",
+   "capacity": 5000
+  },
+  "506663": {
+   "arena": "Toyohashi City Gymnasium",
+   "capacity": 4830
+  },
+  "506664": {
+   "arena": "Wing Arena Kariya",
+   "capacity": 2700
+  },
+  "506665": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": 5000
+  },
+  "506666": {
+   "arena": "Nissin Electric Arena Kyoto",
+   "capacity": 4300
+  },
+  "506667": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": 7056
+  },
+  "506668": {
+   "arena": "Glion Arena Kobe",
+   "capacity": 10000
+  },
+  "506669": {
+   "arena": "Happiness Arena",
+   "capacity": 6000
+  },
+  "506670": {
+   "arena": "Okinawa Suntory Arena",
+   "capacity": 10000
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-16T21:40:45+00:00",
  "clubs": [
   {
    "club": "ECE Triglav Kranj",
@@ -20,15 +20,15 @@
   },
   {
    "club": "GGD Šenčur",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 800,
-   "weighted_capacity": 733,
-   "filling_rate": 0.1583,
+   "weighted_capacity": 742,
+   "filling_rate": 0.1532,
    "arenas": [
     {
      "arena": "Športna dvorana Šenčur",
-     "games": 5,
+     "games": 6,
      "capacity": 800
     },
     {
@@ -160,7 +160,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-15",
  "games": {
   "109818": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -377,6 +377,10 @@
   "109870": {
    "arena": "Športna dvorana Domžale",
    "capacity": 2500
+  },
+  "109841": {
+   "arena": "Športna dvorana Šenčur",
+   "capacity": 800
   }
  }
 }

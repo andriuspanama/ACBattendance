@@ -1,8 +1,8 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 90,
- "with_attendance": 90,
+ "played": 91,
+ "with_attendance": 91,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
@@ -30,8 +30,8 @@
    "with_attendance": 7
   },
   "Perth Wildcats": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "South East Melbourne Phoenix": {
    "played": 9,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-13T22:47:31+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }

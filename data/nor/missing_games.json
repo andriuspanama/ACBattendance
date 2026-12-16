@@ -1,8 +1,8 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "played": 73,
- "with_attendance": 73,
+ "played": 74,
+ "with_attendance": 74,
  "missing": 0,
  "clubs": {
   "Ammerud BLNO": {
@@ -38,8 +38,8 @@
    "with_attendance": 9
   },
   "TNT Towers": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Tromsø Storm": {
    "played": 6,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-13T22:47:31+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }

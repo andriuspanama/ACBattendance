@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-08T02:56:12+00:00",
+ "updated": "2026-12-16T21:40:45+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Basketball Löwen Braunschweig",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 6358,
    "weighted_capacity": 6358,
-   "filling_rate": 0.5162,
+   "filling_rate": 0.5121,
    "arenas": [
     {
      "arena": "Volkswagen Halle Braunschweig",
-     "games": 6,
+     "games": 7,
      "capacity": 6358
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-07",
+ "last_attendance_game": "2026-12-16",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -668,6 +668,10 @@
   "2006837": {
    "arena": "ratiopharm arena Ulm",
    "capacity": 6000
+  },
+  "2006909": {
+   "arena": "Volkswagen Halle Braunschweig",
+   "capacity": 6358
   }
  }
 }

@@ -1,19 +1,19 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-16T08:55:03+00:00",
+ "updated": "2026-12-16T21:40:45+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5000,
-   "weighted_capacity": 3900,
-   "filling_rate": 0.114,
+   "weighted_capacity": 4120,
+   "filling_rate": 0.1074,
    "arenas": [
     {
      "arena": "Valbyhallen",
-     "games": 3,
+     "games": 4,
      "capacity": 5000
     },
     {
@@ -25,15 +25,15 @@
   },
   {
    "club": "BK Vejen",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1250,
    "weighted_capacity": 1250,
-   "filling_rate": 0.3211,
+   "filling_rate": 0.311,
    "arenas": [
     {
      "arena": "Vejen Idrætscenter",
-     "games": 7,
+     "games": 8,
      "capacity": 1250
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-15",
+ "last_attendance_game": "2026-12-16",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -494,6 +494,18 @@
   "j5cku3s31p": {
    "arena": "Søndersøhallen",
    "capacity": 750
+  },
+  "g7o5evohnz": {
+   "arena": "Vejen Idrætscenter",
+   "capacity": 1250
+  },
+  "qzbv0hxpwu": {
+   "arena": "Valbyhallen",
+   "capacity": 5000
+  },
+  "r3h3l5xu6e": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
   }
  }
 }

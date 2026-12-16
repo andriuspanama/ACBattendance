@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-12T10:05:50+00:00",
+ "updated": "2026-12-16T21:40:45+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Borac Zemun",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2300,
    "weighted_capacity": 2300,
-   "filling_rate": 0.1141,
+   "filling_rate": 0.1,
    "arenas": [
     {
      "arena": "SC Pinki Zemun",
-     "games": 4,
+     "games": 5,
      "capacity": 2300
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Hercegovac Aling-Conel",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 900,
    "weighted_capacity": 900,
-   "filling_rate": 0.5972,
+   "filling_rate": 0.5889,
    "arenas": [
     {
      "arena": "Sportska hala Gajdobra",
-     "games": 4,
+     "games": 5,
      "capacity": 900
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Nis Maxbet",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.51,
+   "filling_rate": 0.5417,
    "arenas": [
     {
      "arena": "Hala OŠ Dušan Radović",
-     "games": 5,
+     "games": 6,
      "capacity": 1000
     }
    ]
@@ -155,30 +155,30 @@
   },
   {
    "club": "Sloboda",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2200,
-   "weighted_capacity": 2251,
-   "filling_rate": 0.8414,
+   "weighted_capacity": 2242,
+   "filling_rate": 0.812,
    "arenas": [
     {
      "arena": "Hala Veliki park",
-     "games": 5,
+     "games": 6,
      "capacity": 2200
     }
    ]
   },
   {
    "club": "Sloga",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3331,
    "weighted_capacity": 3331,
-   "filling_rate": 0.2702,
+   "filling_rate": 0.2762,
    "arenas": [
     {
      "arena": "Nova hala sportova Kraljevo",
-     "games": 4,
+     "games": 5,
      "capacity": 3331
     }
    ]
@@ -230,22 +230,22 @@
   },
   {
    "club": "Zlatibor Mozzart",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 712,
    "weighted_capacity": 712,
-   "filling_rate": 0.6875,
+   "filling_rate": 0.6969,
    "arenas": [
     {
      "arena": "Sportska hala Čajetina",
-     "games": 4,
+     "games": 5,
      "capacity": 712
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-16",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -546,6 +546,30 @@
   "79": {
    "arena": "Arena KK FMP",
    "capacity": 3000
+  },
+  "81": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "82": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
+  },
+  "84": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
+  },
+  "85": {
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
+  },
+  "86": {
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
+  },
+  "87": {
+   "arena": "Sportska hala Čajetina",
+   "capacity": 712
   }
  }
 }

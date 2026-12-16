@@ -1,19 +1,19 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-16T21:40:45+00:00",
  "clubs": [
   {
    "club": "Avtodor",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5500,
    "weighted_capacity": 5500,
-   "filling_rate": 0.2708,
+   "filling_rate": 0.2509,
    "arenas": [
     {
      "arena": "Kristall Ice Palace",
-     "games": 6,
+     "games": 7,
      "capacity": 5500
     }
    ]
@@ -100,15 +100,15 @@
   },
   {
    "club": "MBA",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.3156,
+   "filling_rate": 0.3034,
    "arenas": [
     {
      "arena": "Basket Hall Moscow",
-     "games": 6,
+     "games": 7,
      "capacity": 5000
     }
    ]
@@ -130,15 +130,15 @@
   },
   {
    "club": "UNICS",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 7000,
    "weighted_capacity": 7000,
-   "filling_rate": 0.374,
+   "filling_rate": 0.349,
    "arenas": [
     {
      "arena": "Basket-Hall Kazan",
-     "games": 8,
+     "games": 9,
      "capacity": 7000
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-16",
  "games": {
   "1081832": {
    "arena": "KSK Arena",
@@ -459,6 +459,18 @@
   },
   "1081903": {
    "arena": "Vladimir Vysotsky Sports Palace",
+   "capacity": 5000
+  },
+  "1081904": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
+  },
+  "1081905": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
+  },
+  "1081906": {
+   "arena": "Basket Hall Moscow",
    "capacity": 5000
   }
  }

@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 98,
- "with_attendance": 98,
+ "played": 99,
+ "with_attendance": 99,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -14,8 +14,8 @@
    "with_attendance": 4
   },
   "Basketball Löwen Braunschweig": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "EWE Baskets Oldenburg": {
    "played": 7,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-08T02:56:18+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }

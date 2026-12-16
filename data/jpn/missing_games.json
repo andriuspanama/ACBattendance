@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 279,
- "with_attendance": 279,
+ "played": 291,
+ "with_attendance": 291,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -18,8 +18,8 @@
    "with_attendance": 15
   },
   "Chibajets": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Gunma Crane Thunders": {
    "played": 11,
@@ -38,52 +38,52 @@
    "with_attendance": 11
   },
   "Kobe Storks": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Kyoto Hannaryz": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Levanga Hokkaido": {
    "played": 10,
    "with_attendance": 10
   },
   "Nagasaki Velca": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Nagoya Diamond Dolphins": {
    "played": 7,
    "with_attendance": 7
   },
   "Osaka Evessa": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Ryukyu Golden Kings": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Saga Ballooners": {
    "played": 11,
    "with_attendance": 11
   },
   "San-En Neophoenix": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Seahorses Mikawa": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Sendai 89ers": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Shiga Lakes": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Shimane Susanoo Magic": {
    "played": 12,
@@ -94,8 +94,8 @@
    "with_attendance": 12
   },
   "Tokyo Sunrockers": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Toyama Grouses": {
    "played": 11,
@@ -106,10 +106,10 @@
    "with_attendance": 13
   },
   "Yokohama B-Corsairs": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   }
  },
  "games": [],
- "updated": "2026-12-13T22:47:31+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }

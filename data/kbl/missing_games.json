@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 100,
- "with_attendance": 100,
+ "played": 101,
+ "with_attendance": 101,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -10,8 +10,8 @@
    "with_attendance": 11
   },
   "Busan KCC Egis": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Changwon LG Sakers": {
    "played": 11,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-16T08:55:13+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }

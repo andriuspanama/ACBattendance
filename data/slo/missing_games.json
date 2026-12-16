@@ -1,8 +1,8 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "played": 54,
- "with_attendance": 54,
+ "played": 55,
+ "with_attendance": 55,
  "missing": 0,
  "clubs": {
   "ECE Triglav Kranj": {
@@ -10,8 +10,8 @@
    "with_attendance": 6
   },
   "GGD Šenčur": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Gorica": {
    "played": 5,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-13T22:47:31+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }

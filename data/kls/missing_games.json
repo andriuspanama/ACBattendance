@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 75,
- "with_attendance": 75,
+ "played": 81,
+ "with_attendance": 81,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -10,8 +10,8 @@
    "with_attendance": 5
   },
   "Borac Zemun": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Cacak 94": {
    "played": 4,
@@ -22,8 +22,8 @@
    "with_attendance": 6
   },
   "Hercegovac Aling-Conel": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Kolubara": {
    "played": 4,
@@ -38,20 +38,20 @@
    "with_attendance": 4
   },
   "Nis Maxbet": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Okk Beograd": {
    "played": 4,
    "with_attendance": 4
   },
   "Sloboda": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Sloga": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Spd Radnicki": {
    "played": 5,
@@ -66,10 +66,10 @@
    "with_attendance": 6
   },
   "Zlatibor Mozzart": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   }
  },
  "games": [],
- "updated": "2026-12-12T10:06:03+00:00"
+ "updated": "2026-12-16T21:40:56+00:00"
 }
