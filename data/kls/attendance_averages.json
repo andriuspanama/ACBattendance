@@ -1,25 +1,25 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-16T08:56:33+00:00",
+  "updated": "2026-12-16T21:31:51+00:00",
   "clubs": [
     {
       "league": "KLS",
       "season": "2026-27",
       "club": "Sloboda",
-      "home_games_counted": 5,
-      "average": 1894,
-      "total": 9470,
+      "home_games_counted": 6,
+      "average": 1821,
+      "total": 10925,
       "max": 2455,
-      "min": 1615
+      "min": 1455
     },
     {
       "league": "KLS",
       "season": "2026-27",
       "club": "Sloga",
-      "home_games_counted": 4,
-      "average": 900,
-      "total": 3600,
+      "home_games_counted": 5,
+      "average": 920,
+      "total": 4600,
       "max": 1000,
       "min": 600
     },
@@ -36,30 +36,30 @@
     {
       "league": "KLS",
       "season": "2026-27",
-      "club": "Hercegovac Aling-Conel",
-      "home_games_counted": 4,
-      "average": 538,
-      "total": 2150,
-      "max": 650,
-      "min": 500
-    },
-    {
-      "league": "KLS",
-      "season": "2026-27",
       "club": "Nis Maxbet",
-      "home_games_counted": 5,
-      "average": 510,
-      "total": 2550,
+      "home_games_counted": 6,
+      "average": 542,
+      "total": 3250,
       "max": 800,
       "min": 300
     },
     {
       "league": "KLS",
       "season": "2026-27",
+      "club": "Hercegovac Aling-Conel",
+      "home_games_counted": 5,
+      "average": 530,
+      "total": 2650,
+      "max": 650,
+      "min": 500
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
       "club": "Zlatibor Mozzart",
-      "home_games_counted": 4,
-      "average": 490,
-      "total": 1958,
+      "home_games_counted": 5,
+      "average": 496,
+      "total": 2481,
       "max": 656,
       "min": 170
     },
@@ -107,11 +107,11 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Borac Zemun",
-      "home_games_counted": 4,
-      "average": 262,
-      "total": 1050,
+      "home_games_counted": 5,
+      "average": 230,
+      "total": 1150,
       "max": 400,
-      "min": 150
+      "min": 100
     },
     {
       "league": "KLS",
