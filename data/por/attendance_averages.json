@@ -1,7 +1,7 @@
 {
   "league": "LPB",
   "season": "2026-27",
-  "updated": "2026-12-15T14:31:49+00:00",
+  "updated": "2026-12-16T08:52:53+00:00",
   "clubs": [
     {
       "league": "LPB",
@@ -54,22 +54,6 @@
     {
       "league": "LPB",
       "season": "2026-27",
-      "club": "UD Oliveirense",
-      "home_games_counted": 4,
-      "average": 584,
-      "total": 2336,
-      "max": 783,
-      "min": 367,
-      "arenas": [
-        {
-          "arena": "Simoldes Arena",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "LPB",
-      "season": "2026-27",
       "club": "Esgueira Aveiro OLI",
       "home_games_counted": 5,
       "average": 543,
@@ -116,6 +100,22 @@
         {
           "arena": "Pavilhão Desportivo dos Lombos",
           "games": 1
+        }
+      ]
+    },
+    {
+      "league": "LPB",
+      "season": "2026-27",
+      "club": "UD Oliveirense",
+      "home_games_counted": 5,
+      "average": 525,
+      "total": 2626,
+      "max": 783,
+      "min": 290,
+      "arenas": [
+        {
+          "arena": "Simoldes Arena",
+          "games": 5
         }
       ]
     },
