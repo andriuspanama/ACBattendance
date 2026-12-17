@@ -1,7 +1,7 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-17T22:45:27+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
@@ -120,15 +120,15 @@
   },
   {
    "club": "KK Samobor",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 700,
    "weighted_capacity": 700,
-   "filling_rate": 0.2976,
+   "filling_rate": 0.3061,
    "arenas": [
     {
      "arena": "Sportska dvorana Samobor",
-     "games": 6,
+     "games": 7,
      "capacity": 700
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-17",
  "games": {
   "2893765": {
    "arena": "Sportska dvorana Dubrava",
@@ -465,6 +465,10 @@
   "2893826": {
    "arena": "Sportska dvorana Kostrena",
    "capacity": 2000
+  },
+  "2893835": {
+   "arena": "Sportska dvorana Samobor",
+   "capacity": 700
   }
  }
 }

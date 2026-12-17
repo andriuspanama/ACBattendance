@@ -1,8 +1,8 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "played": 98,
- "with_attendance": 98,
+ "played": 99,
+ "with_attendance": 99,
  "missing": 0,
  "clubs": {
   "BK ARMEX ENERGY Děčín": {
@@ -22,8 +22,8 @@
    "with_attendance": 7
   },
   "BK Olomoucko": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "BK Opava": {
    "played": 8,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-15T14:39:03+00:00"
+ "updated": "2026-12-17T22:45:39+00:00"
 }

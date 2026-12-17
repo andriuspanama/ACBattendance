@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-17T18:21:57+00:00",
+ "updated": "2026-12-17T22:45:27+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -772,8 +772,8 @@
    "capacity": 7120,
    "league": "VTB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Zenit"
   },
   "BC Šiauliai": {
@@ -910,8 +910,8 @@
    "capacity": 2100,
    "league": "Czech NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 8,
+   "games": 8,
+   "of_games": 9,
    "league_name": "BK Olomoucko"
   },
   "BK Opava": {
@@ -946,8 +946,8 @@
    "capacity": 2250,
    "league": "Other",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Patrioti Levice"
   },
   "BK Usti nad Labem": {
@@ -3274,8 +3274,8 @@
    "capacity": 700,
    "league": "Premijer liga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "KK Samobor"
   },
   "KK Sloboda Užice": {

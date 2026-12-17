@@ -1,8 +1,8 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "played": 62,
- "with_attendance": 58,
+ "played": 63,
+ "with_attendance": 59,
  "missing": 4,
  "clubs": {
   "BC Komárno": {
@@ -42,8 +42,8 @@
    "with_attendance": 6
   },
   "Patrioti Levice": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Spišskí Rytieri": {
    "played": 4,
@@ -80,5 +80,5 @@
    "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134518/overview"
   }
  ],
- "updated": "2026-12-13T05:11:09+00:00"
+ "updated": "2026-12-17T22:45:39+00:00"
 }

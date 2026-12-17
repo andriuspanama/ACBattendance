@@ -1,7 +1,7 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-17T22:45:27+00:00",
  "clubs": [
   {
    "club": "Avtodor",
@@ -160,22 +160,22 @@
   },
   {
    "club": "Zenit",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 7120,
    "weighted_capacity": 7120,
-   "filling_rate": 0.6547,
+   "filling_rate": 0.6675,
    "arenas": [
     {
      "arena": "KSK Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 7120
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-17",
  "games": {
   "1081832": {
    "arena": "KSK Arena",
@@ -472,6 +472,10 @@
   "1081906": {
    "arena": "Basket Hall Moscow",
    "capacity": 5000
+  },
+  "1081907": {
+   "arena": "KSK Arena",
+   "capacity": 7120
   }
  }
 }

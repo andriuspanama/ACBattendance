@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-13T05:10:59+00:00",
+ "updated": "2026-12-17T22:45:27+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -140,15 +140,15 @@
   },
   {
    "club": "Patrioti Levice",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2250,
    "weighted_capacity": 2250,
-   "filling_rate": 0.45,
+   "filling_rate": 0.4545,
    "arenas": [
     {
      "arena": "Športová hala Levice",
-     "games": 6,
+     "games": 7,
      "capacity": 2250
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-12",
+ "last_attendance_game": "2026-12-17",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -419,6 +419,10 @@
   "134518": {
    "arena": "Športová hala Vietnamská Bratislava",
    "capacity": 250
+  },
+  "134520": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
   }
  }
 }

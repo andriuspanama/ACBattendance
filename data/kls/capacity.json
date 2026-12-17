@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-17T22:45:27+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -200,15 +200,15 @@
   },
   {
    "club": "Tamis",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 961,
    "weighted_capacity": 961,
-   "filling_rate": 0.1977,
+   "filling_rate": 0.1994,
    "arenas": [
     {
      "arena": "Hala sportova Strelište",
-     "games": 5,
+     "games": 6,
      "capacity": 961
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-17",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -570,6 +570,10 @@
   "87": {
    "arena": "Sportska hala Čajetina",
    "capacity": 712
+  },
+  "83": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
   }
  }
 }
