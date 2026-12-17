@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-17T13:56:13+00:00",
+  "updated": "2026-12-17T22:40:26+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -23,15 +23,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Patrioti Levice",
-      "home_games_counted": 6,
-      "average": 1012,
-      "total": 6075,
+      "home_games_counted": 7,
+      "average": 1023,
+      "total": 7159,
       "max": 1163,
       "min": 882,
       "arenas": [
         {
           "arena": "Haleon Aréna Levice",
-          "games": 6
+          "games": 7
         }
       ]
     },
