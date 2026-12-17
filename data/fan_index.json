@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-16T21:40:56+00:00",
+ "updated": "2026-12-17T07:10:46+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -208,7 +208,7 @@
    "coverage": 1.0,
    "aba_clubs_in_baseline": 2,
    "method": "this season",
-   "typical_attendance": 189,
+   "typical_attendance": 188,
    "typical_population": 29205
   },
   "SBL": {
@@ -3893,7 +3893,7 @@
    "club": "Horsens IC",
    "population": 98806.0,
    "area": "Horsens municipality",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 3,
    "average": 574,
    "eligible": true,
@@ -5981,8 +5981,8 @@
    "arena_full": false,
    "expected_europe": 1957,
    "index_europe": 0.087,
-   "expected_league": 201,
-   "index_league": 0.846,
+   "expected_league": 200,
+   "index_league": 0.851,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6000,7 +6000,7 @@
    "expected_europe": 730,
    "index_europe": 0.156,
    "expected_league": 170,
-   "index_league": 0.669,
+   "index_league": 0.672,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6017,8 +6017,8 @@
    "arena_full": false,
    "expected_europe": 1517,
    "index_europe": 0.277,
-   "expected_league": 191,
-   "index_league": 2.204,
+   "expected_league": 190,
+   "index_league": 2.215,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6035,8 +6035,8 @@
    "arena_full": false,
    "expected_europe": 730,
    "index_europe": 0.48,
-   "expected_league": 166,
-   "index_league": 2.111,
+   "expected_league": 165,
+   "index_league": 2.121,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6053,8 +6053,8 @@
    "arena_full": false,
    "expected_europe": 1656,
    "index_europe": 0.187,
-   "expected_league": 194,
-   "index_league": 1.6,
+   "expected_league": 193,
+   "index_league": 1.608,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6063,13 +6063,13 @@
    "club": "KK Krka",
    "population": 38669.0,
    "area": "Novo mesto (municipality)",
-   "home_games": 5,
-   "reported_games": 5,
-   "average": 144,
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 137,
    "eligible": true,
    "aba": true,
    "note": "ABA club – its indexes use ABA attendance",
-   "filling_rate": 0.0576,
+   "filling_rate": 0.0547,
    "arena_full": false
   },
   {
@@ -6101,8 +6101,8 @@
    "arena_full": false,
    "expected_europe": 774,
    "index_europe": 0.291,
-   "expected_league": 174,
-   "index_league": 1.291,
+   "expected_league": 173,
+   "index_league": 1.297,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6119,8 +6119,8 @@
    "arena_full": false,
    "expected_europe": 855,
    "index_europe": 0.195,
-   "expected_league": 176,
-   "index_league": 0.949,
+   "expected_league": 175,
+   "index_league": 0.954,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -6137,8 +6137,8 @@
    "arena_full": false,
    "expected_europe": 1164,
    "index_europe": 0.119,
-   "expected_league": 183,
-   "index_league": 0.761,
+   "expected_league": 182,
+   "index_league": 0.765,
    "profile": "Below own league and other European leagues"
   },
   {

@@ -1,9 +1,9 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "played": 79,
+ "played": 80,
  "with_attendance": 57,
- "missing": 22,
+ "missing": 23,
  "clubs": {
   "BC Copenhagen": {
    "played": 6,
@@ -34,7 +34,7 @@
    "with_attendance": 7
   },
   "Horsens IC": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 3
   },
   "Randers Cimbria": {
@@ -208,7 +208,14 @@
    "home": "Team FOG Næstved",
    "away": "Horsens IC",
    "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868257/data.json"
+  },
+  {
+   "id": "r3h3l5xu6e",
+   "date": "2026-12-16",
+   "home": "Horsens IC",
+   "away": "Svendborg Rabbits",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868263/data.json"
   }
  ],
- "updated": "2026-12-16T21:40:56+00:00"
+ "updated": "2026-12-17T07:10:45+00:00"
 }
