@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-17T18:21:57+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -5549,7 +5549,7 @@
    "league": "NBL",
    "source": "games",
    "games": 8,
-   "of_games": 9,
+   "of_games": 10,
    "league_name": "Sydney Kings"
   },
   "Syntainics MBC": {
@@ -5908,8 +5908,8 @@
    "capacity": 5831,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Ulsan Hyundai Mobis Phoebus"
   },
   "Umana Reyer Venezia": {

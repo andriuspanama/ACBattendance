@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-15T14:38:52+00:00",
+ "updated": "2026-12-17T18:21:57+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -140,15 +140,15 @@
   },
   {
    "club": "Ironi Lati Kiryat Ata",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.6583,
+   "filling_rate": 0.6206,
    "arenas": [
     {
      "arena": "Remez Hall",
-     "games": 3,
+     "games": 4,
      "capacity": 1200
     }
    ]
@@ -185,15 +185,15 @@
   },
   {
    "club": "Maccabi Rotshtein Ashdod",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 2009,
    "weighted_capacity": 2009,
-   "filling_rate": 0.3124,
+   "filling_rate": 0.333,
    "arenas": [
     {
      "arena": "HaKiriya Arena",
-     "games": 3,
+     "games": 4,
      "capacity": 2009
     }
    ]
