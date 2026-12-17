@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-17T13:55:26+00:00",
+  "updated": "2026-12-17T22:39:43+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -155,15 +155,15 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK Samobor",
-      "home_games_counted": 6,
-      "average": 208,
-      "total": 1250,
+      "home_games_counted": 7,
+      "average": 214,
+      "total": 1500,
       "max": 250,
       "min": 150,
       "arenas": [
         {
           "arena": "Sportska dvorana Samobor",
-          "games": 6
+          "games": 7
         }
       ]
     },
