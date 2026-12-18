@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-18T13:07:32+00:00",
+  "updated": "2026-12-18T22:14:56+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -245,15 +245,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Veolia Towers Hamburg",
-      "home_games_counted": 5,
-      "average": 2990,
-      "total": 14951,
+      "home_games_counted": 6,
+      "average": 3010,
+      "total": 18059,
       "max": 3312,
       "min": 2392,
       "arenas": [
         {
           "arena": "Inselpark Arena",
-          "games": 5,
+          "games": 6,
           "capacity": 3400
         }
       ]
