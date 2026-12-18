@@ -157,8 +157,10 @@ def run_lkl(season: str, root: Path, max_fetch: int) -> int:
     - kiekvienų rungtynių puslapis atidaromas vieną kartą (pakartotinai – tik jei trūko arenos,
       ne dažniau kaip kas 12 val., iki 3 kartų);
     - ne daugiau 12 puslapių per paleidimą, 3–6 s pertrauka tarp jų;
-    - jei svetainė atsako „uždrausta“ / patikra prieš robotus – iškart sustojama ir 3 d. nebandoma
-      (tuo metu naudojama klubo arena iš lapo „Arenas“)."""
+    - jei svetainė atsako „uždrausta“ / patikra prieš robotus – iškart sustojama ir 7 d. nebandoma
+      (tuo metu naudojama klubo arena iš lapo „Arenas“). Nuo 2026-12 lkl.lt (Cloudflare) blokuoja GitHub
+      serverius iš karto, todėl blokavimas laikomas įprasta būsena: puslapyje įspėjimo nėra (klubų arenos
+      iš lapo teisingos), o jei lkl.lt vėl ims atsakyti – tikros arenos bus užpildytos automatiškai."""
     import random
     ddir = root / "data" / "lkl"
     games = load_json(ddir / "lkl_games.json", {})
@@ -169,24 +171,25 @@ def run_lkl(season: str, root: Path, max_fetch: int) -> int:
     s.headers["Referer"] = "https://lkl.lt/rezultatai"
     BLOCK["hits"] = 0
     err = ""
+    quiet = False      # užblokuota / pauzė – ne klaida puslapiui (naudojamos klubų arenos)
     opened = 0
 
     def pause() -> None:
-        meta["paused_until"] = (now + timedelta(days=3)).isoformat(timespec="seconds")
+        meta["paused_until"] = (now + timedelta(days=7)).isoformat(timespec="seconds")
 
     def get_page(url: str):
         r = s.get(url, timeout=30)
         if blocked(r):
             pause()
             raise PermissionError(f"lkl.lt atsisakė duoti puslapį ({BLOCK['last']}) – greičiausiai laiko robotu; "
-                                  f"kitas bandymas po 3 d.")
+                                  f"kitas bandymas po 7 d.")
         return r
 
     paused = meta.get("paused_until", "")
     skipped = bool(paused and paused > now.isoformat())
     if skipped:
-        print(f"LKL: lkl.lt skaitymas sustabdytas iki {paused} (buvo blokuota)")
-        err = f"lkl.lt buvo užblokavęs skaitymą – pauzė iki {paused[:10]}; arenos imamos iš lapo „Arenas“ (klubo arena)"
+        print(f"LKL: lkl.lt skaitymas sustabdytas iki {paused} (buvo blokuota); arenos imamos iš lapo „Arenas“ (klubo arena)")
+        quiet = True
     else:
         try:
             first_run = not games
@@ -226,7 +229,8 @@ def run_lkl(season: str, root: Path, max_fetch: int) -> int:
                 err = f"lkl.lt atidaryta {opened} rungtynių puslapių, bet arenos nerasta – puslapis pasikeitė"
             meta.pop("paused_until", None)
         except PermissionError as e:
-            err = str(e)
+            print(f"LKL: {e}; arenos imamos iš lapo „Arenas“ (klubo arena)")
+            quiet = True
         except Exception as e:  # noqa: BLE001
             m = str(e)
             err = ("lkl.lt nepasiekiama arba neatsako" if re.search(r"ConnectionPool|Max retries|timed out|Timeout", m)
@@ -258,7 +262,7 @@ def run_lkl(season: str, root: Path, max_fetch: int) -> int:
     save_json(ddir / "game_arenas.json", out)
     print(f"LKL: lkl.lt rungtynių {len(games)}, susieta su Flashscore {len(out)}")
     write_status(ddir, "LKL", "lkl.lt (arenos)", not err, err)
-    return 1 if err and not skipped else 0   # per pauzę GitHub nebežymi raudonai (laiškas jau išsiųstas)
+    return 1 if err else 0   # blokavimas / pauzė (quiet) – ne klaida: nei raudono GitHub, nei įspėjimo puslapyje
 
 
 def main() -> int:
