@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-18T13:47:35+00:00",
+ "updated": "2026-12-18T19:06:54+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -128,7 +128,7 @@
    "eligible": 12,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 669,
+   "typical_attendance": 667,
    "typical_population": 250860
   },
   "Basketligaen": {
@@ -3573,8 +3573,8 @@
    "arena_full": false,
    "expected_europe": 2538,
    "index_europe": 0.403,
-   "expected_league": 629,
-   "index_league": 1.627,
+   "expected_league": 628,
+   "index_league": 1.63,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3591,8 +3591,8 @@
    "arena_full": false,
    "expected_europe": 2682,
    "index_europe": 0.101,
-   "expected_league": 640,
-   "index_league": 0.425,
+   "expected_league": 639,
+   "index_league": 0.426,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3609,8 +3609,8 @@
    "arena_full": false,
    "expected_europe": 2893,
    "index_europe": 0.386,
-   "expected_league": 656,
-   "index_league": 1.701,
+   "expected_league": 655,
+   "index_league": 1.704,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3627,8 +3627,8 @@
    "arena_full": false,
    "expected_europe": 3292,
    "index_europe": 0.125,
-   "expected_league": 688,
-   "index_league": 0.599,
+   "expected_league": 687,
+   "index_league": 0.6,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3645,8 +3645,8 @@
    "arena_full": false,
    "expected_europe": 2431,
    "index_europe": 0.151,
-   "expected_league": 621,
-   "index_league": 0.591,
+   "expected_league": 620,
+   "index_league": 0.592,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3663,8 +3663,8 @@
    "arena_full": false,
    "expected_europe": 2781,
    "index_europe": 0.451,
-   "expected_league": 647,
-   "index_league": 1.937,
+   "expected_league": 646,
+   "index_league": 1.941,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3681,8 +3681,8 @@
    "arena_full": false,
    "expected_europe": 3807,
    "index_europe": 0.205,
-   "expected_league": 732,
-   "index_league": 1.067,
+   "expected_league": 731,
+   "index_league": 1.069,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3691,16 +3691,16 @@
    "club": "Basket Brno",
    "population": 734109.0,
    "area": "Brno FUA",
-   "home_games": 9,
-   "reported_games": 9,
-   "average": 574,
+   "home_games": 10,
+   "reported_games": 10,
+   "average": 562,
    "eligible": true,
-   "filling_rate": 0.1981,
+   "filling_rate": 0.1939,
    "arena_full": false,
    "expected_europe": 3847,
-   "index_europe": 0.149,
-   "expected_league": 736,
-   "index_league": 0.78,
+   "index_europe": 0.146,
+   "expected_league": 734,
+   "index_league": 0.765,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3717,8 +3717,8 @@
    "arena_full": false,
    "expected_europe": 4668,
    "index_europe": 0.113,
-   "expected_league": 812,
-   "index_league": 0.649,
+   "expected_league": 810,
+   "index_league": 0.651,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3735,8 +3735,8 @@
    "arena_full": false,
    "expected_europe": 2483,
    "index_europe": 0.369,
-   "expected_league": 625,
-   "index_league": 1.466,
+   "expected_league": 624,
+   "index_league": 1.469,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3753,8 +3753,8 @@
    "arena_full": true,
    "expected_europe": 2133,
    "index_europe": 0.362,
-   "expected_league": 599,
-   "index_league": 1.29,
+   "expected_league": 598,
+   "index_league": 1.293,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3771,8 +3771,8 @@
    "arena_full": false,
    "expected_europe": 4668,
    "index_europe": 0.166,
-   "expected_league": 812,
-   "index_league": 0.957,
+   "expected_league": 810,
+   "index_league": 0.959,
    "profile": "In line with own league, below other European leagues"
   },
   {

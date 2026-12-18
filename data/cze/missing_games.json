@@ -1,8 +1,8 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "played": 99,
- "with_attendance": 99,
+ "played": 100,
+ "with_attendance": 100,
  "missing": 0,
  "clubs": {
   "BK ARMEX ENERGY Děčín": {
@@ -34,8 +34,8 @@
    "with_attendance": 9
   },
   "PUMPA Basket Brno": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "SK Slavia Praha ERA NBK": {
    "played": 9,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-17T22:45:39+00:00"
+ "updated": "2026-12-18T19:06:54+00:00"
 }

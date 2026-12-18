@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-17T22:45:27+00:00",
+ "updated": "2026-12-18T19:06:40+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -120,15 +120,15 @@
   },
   {
    "club": "PUMPA Basket Brno",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 2900,
    "weighted_capacity": 2900,
-   "filling_rate": 0.1981,
+   "filling_rate": 0.1939,
    "arenas": [
     {
      "arena": "STAREZ ARÉNA Vodova",
-     "games": 9,
+     "games": 10,
      "capacity": 2900
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-17",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -597,6 +597,10 @@
   "544645": {
    "arena": "Sportcentrum DDM",
    "capacity": 2100
+  },
+  "544646": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
   }
  }
 }
