@@ -1,7 +1,7 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-12T12:16:00+00:00",
+ "updated": "2026-12-18T06:29:23+00:00",
  "clubs": [
   {
    "club": "Grindavík",
@@ -65,45 +65,50 @@
   },
   {
    "club": "Njarðvík",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1100,
-   "weighted_capacity": 1100,
-   "filling_rate": 0.3895,
+   "weighted_capacity": 1000,
+   "filling_rate": 0.4403,
    "arenas": [
     {
      "arena": "IceMar-höllin",
      "games": 5,
      "capacity": 1100
+    },
+    {
+     "arena": "Ljónagryfjan",
+     "games": 1,
+     "capacity": 500
     }
    ]
   },
   {
    "club": "Sindri",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 300,
    "weighted_capacity": 300,
-   "filling_rate": 0.8533,
+   "filling_rate": 0.845,
    "arenas": [
     {
      "arena": "Ice Lagoon höllin",
-     "games": 5,
+     "games": 6,
      "capacity": 300
     }
    ]
   },
   {
    "club": "Stjarnan",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1391,
    "weighted_capacity": 1391,
-   "filling_rate": 0.33,
+   "filling_rate": 0.3695,
    "arenas": [
     {
      "arena": "ÞG Verk höllin",
-     "games": 4,
+     "games": 5,
      "capacity": 1391
     }
    ]
@@ -155,15 +160,15 @@
   },
   {
    "club": "Ármann",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2300,
    "weighted_capacity": 2300,
-   "filling_rate": 0.0611,
+   "filling_rate": 0.0597,
    "arenas": [
     {
      "arena": "Laugardalshöll",
-     "games": 4,
+     "games": 5,
      "capacity": 2300
     }
    ]
@@ -185,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-11",
+ "last_attendance_game": "2026-12-17",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -402,6 +407,22 @@
   "6153511": {
    "arena": "Ice Lagoon höllin",
    "capacity": 300
+  },
+  "6153514": {
+   "arena": "Ljónagryfjan",
+   "capacity": 500
+  },
+  "6153515": {
+   "arena": "Laugardalshöll",
+   "capacity": 2300
+  },
+  "6153516": {
+   "arena": "Ice Lagoon höllin",
+   "capacity": 300
+  },
+  "6153517": {
+   "arena": "ÞG Verk höllin",
+   "capacity": 1391
   }
  }
 }

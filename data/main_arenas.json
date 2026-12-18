@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-17T22:45:27+00:00",
+ "updated": "2026-12-18T06:29:23+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -313,8 +313,8 @@
    "capacity": 2300,
    "league": "Bonus deild",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Ármann"
   },
   "Astoria Bydgoszcz": {
@@ -4457,7 +4457,7 @@
    "league": "Bonus deild",
    "source": "games",
    "games": 5,
-   "of_games": 5,
+   "of_games": 6,
    "league_name": "Njarðvík"
   },
   "Norrkoping Dolphins": {
@@ -5314,8 +5314,8 @@
    "capacity": 300,
    "league": "Bonus deild",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Sindri"
   },
   "Slask Wroclaw": {
@@ -5500,8 +5500,8 @@
    "capacity": 1391,
    "league": "Bonus deild",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Stjarnan"
   },
   "Suwon KT Sonicboom": {

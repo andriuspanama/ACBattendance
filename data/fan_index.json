@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-17T22:45:40+00:00",
+ "updated": "2026-12-18T06:29:34+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -151,7 +151,7 @@
    "eligible": 12,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 335,
+   "typical_attendance": 337,
    "typical_population": 11427
   },
   "B.Premier": {
@@ -4185,8 +4185,8 @@
    "arena_full": false,
    "expected_europe": 730,
    "index_europe": 0.221,
-   "expected_league": 302,
-   "index_league": 0.533,
+   "expected_league": 304,
+   "index_league": 0.529,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4203,8 +4203,8 @@
    "arena_full": true,
    "expected_europe": 730,
    "index_europe": 0.726,
-   "expected_league": 312,
-   "index_league": 1.698,
+   "expected_league": 315,
+   "index_league": 1.684,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4221,8 +4221,8 @@
    "arena_full": false,
    "expected_europe": 3052,
    "index_europe": 0.151,
-   "expected_league": 440,
-   "index_league": 1.047,
+   "expected_league": 444,
+   "index_league": 1.038,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4239,8 +4239,8 @@
    "arena_full": false,
    "expected_europe": 1267,
    "index_europe": 0.271,
-   "expected_league": 356,
-   "index_league": 0.964,
+   "expected_league": 359,
+   "index_league": 0.957,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4249,16 +4249,16 @@
    "club": "Njardvik",
    "population": 22697.0,
    "area": "Reykjanesbær (municipality)",
-   "home_games": 5,
-   "reported_games": 5,
-   "average": 428,
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 440,
    "eligible": true,
-   "filling_rate": 0.3895,
+   "filling_rate": 0.4403,
    "arena_full": false,
    "expected_europe": 1267,
-   "index_europe": 0.338,
-   "expected_league": 356,
-   "index_league": 1.203,
+   "index_europe": 0.347,
+   "expected_league": 359,
+   "index_league": 1.227,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4267,16 +4267,16 @@
    "club": "Sindri",
    "population": 2631.0,
    "area": "Sveitarfélagið Hornafjörður (municipality)",
-   "home_games": 5,
-   "reported_games": 5,
-   "average": 256,
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 254,
    "eligible": true,
-   "filling_rate": 0.8533,
+   "filling_rate": 0.845,
    "arena_full": false,
    "expected_europe": 730,
-   "index_europe": 0.351,
-   "expected_league": 294,
-   "index_league": 0.872,
+   "index_europe": 0.348,
+   "expected_league": 296,
+   "index_league": 0.858,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4285,16 +4285,16 @@
    "club": "Stjarnan",
    "population": 20724.0,
    "area": "Garðabær (municipality)",
-   "home_games": 4,
-   "reported_games": 4,
-   "average": 459,
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 514,
    "eligible": true,
-   "filling_rate": 0.33,
+   "filling_rate": 0.3695,
    "arena_full": false,
    "expected_europe": 1200,
-   "index_europe": 0.383,
-   "expected_league": 353,
-   "index_league": 1.301,
+   "index_europe": 0.428,
+   "expected_league": 356,
+   "index_league": 1.445,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4311,8 +4311,8 @@
    "arena_full": false,
    "expected_europe": 730,
    "index_europe": 0.705,
-   "expected_league": 307,
-   "index_league": 1.673,
+   "expected_league": 310,
+   "index_league": 1.66,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4329,8 +4329,8 @@
    "arena_full": false,
    "expected_europe": 3052,
    "index_europe": 0.084,
-   "expected_league": 440,
-   "index_league": 0.579,
+   "expected_league": 444,
+   "index_league": 0.574,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4347,8 +4347,8 @@
    "arena_full": false,
    "expected_europe": 1200,
    "index_europe": 0.397,
-   "expected_league": 353,
-   "index_league": 1.349,
+   "expected_league": 356,
+   "index_league": 1.338,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4357,16 +4357,16 @@
    "club": "Armann Reykjavik",
    "population": 251555.0,
    "area": "Reykjavík",
-   "home_games": 4,
-   "reported_games": 4,
-   "average": 140,
+   "home_games": 5,
+   "reported_games": 5,
+   "average": 137,
    "eligible": true,
-   "filling_rate": 0.0611,
+   "filling_rate": 0.0597,
    "arena_full": false,
    "expected_europe": 3052,
-   "index_europe": 0.046,
-   "expected_league": 440,
-   "index_league": 0.318,
+   "index_europe": 0.045,
+   "expected_league": 444,
+   "index_league": 0.308,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4383,8 +4383,8 @@
    "arena_full": false,
    "expected_europe": 3052,
    "index_europe": 0.059,
-   "expected_league": 440,
-   "index_league": 0.411,
+   "expected_league": 444,
+   "index_league": 0.408,
    "profile": "Below own league and other European leagues"
   },
   {
