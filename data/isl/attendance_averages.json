@@ -1,7 +1,7 @@
 {
   "league": "Bonus deild",
   "season": "2026-27",
-  "updated": "2026-12-18T13:39:15+00:00",
+  "updated": "2026-12-18T22:40:28+00:00",
   "clubs": [
     {
       "league": "Bonus deild",
@@ -122,22 +122,6 @@
     {
       "league": "Bonus deild",
       "season": "2026-27",
-      "club": "Valur",
-      "home_games_counted": 5,
-      "average": 255,
-      "total": 1275,
-      "max": 423,
-      "min": 97,
-      "arenas": [
-        {
-          "arena": "N1-höllin á Hlíðarenda",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "Bonus deild",
-      "season": "2026-27",
       "club": "Sindri",
       "home_games_counted": 6,
       "average": 254,
@@ -147,6 +131,22 @@
       "arenas": [
         {
           "arena": "Ice Lagoon höllin",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Bonus deild",
+      "season": "2026-27",
+      "club": "Valur",
+      "home_games_counted": 6,
+      "average": 234,
+      "total": 1402,
+      "max": 423,
+      "min": 97,
+      "arenas": [
+        {
+          "arena": "N1-höllin á Hlíðarenda",
           "games": 6
         }
       ]
@@ -171,15 +171,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "Grindavík",
-      "home_games_counted": 5,
-      "average": 161,
-      "total": 804,
+      "home_games_counted": 6,
+      "average": 167,
+      "total": 1002,
       "max": 205,
       "min": 113,
       "arenas": [
         {
           "arena": "HS Orku-höllin",
-          "games": 5
+          "games": 6
         }
       ]
     },
