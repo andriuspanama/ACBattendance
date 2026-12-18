@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-18T06:29:23+00:00",
+ "updated": "2026-12-18T13:47:21+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -812,6 +812,10 @@
   "105508": {
    "arena": "Coliseum Burgos",
    "capacity": 9604
+  },
+  "105509": {
+   "arena": "Pavelló Nou Congost",
+   "capacity": 5000
   }
  }
 }

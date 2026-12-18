@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 291,
- "with_attendance": 291,
+ "played": 296,
+ "with_attendance": 296,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -18,8 +18,8 @@
    "with_attendance": 15
   },
   "Chibajets": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Gunma Crane Thunders": {
    "played": 11,
@@ -58,8 +58,8 @@
    "with_attendance": 7
   },
   "Osaka Evessa": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Ryukyu Golden Kings": {
    "played": 10,
@@ -70,12 +70,12 @@
    "with_attendance": 11
   },
   "San-En Neophoenix": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Seahorses Mikawa": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "Sendai 89ers": {
    "played": 12,
@@ -98,8 +98,8 @@
    "with_attendance": 12
   },
   "Toyama Grouses": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Utsunomiya Brex": {
    "played": 13,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-16T21:40:56+00:00"
+ "updated": "2026-12-18T13:47:35+00:00"
 }

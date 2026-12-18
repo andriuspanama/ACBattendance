@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 102,
- "with_attendance": 102,
+ "played": 103,
+ "with_attendance": 103,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -30,8 +30,8 @@
    "with_attendance": 11
   },
   "Seoul Samsung Thunders": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Suwon KT Sonicboom": {
    "played": 9,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-17T18:22:13+00:00"
+ "updated": "2026-12-18T13:47:35+00:00"
 }

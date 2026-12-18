@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-18T06:29:23+00:00",
+ "updated": "2026-12-18T13:47:21+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1696,8 +1696,8 @@
    "capacity": 11000,
    "league": "B.Premier",
    "source": "games",
-   "games": 13,
-   "of_games": 14,
+   "games": 14,
+   "of_games": 15,
    "league_name": "Chibajets"
   },
   "Cholet Basket": {
@@ -4579,8 +4579,8 @@
    "capacity": 7056,
    "league": "B.Premier",
    "source": "games",
-   "games": 9,
-   "of_games": 10,
+   "games": 10,
+   "of_games": 11,
    "league_name": "Osaka Evessa"
   },
   "Ovarense Basquetebol": {
@@ -5155,8 +5155,8 @@
    "capacity": 4830,
    "league": "B.Premier",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "San-En Neophoenix"
   },
   "Saski Baskonia": {
@@ -5216,7 +5216,7 @@
    "league": "B.Premier",
    "source": "games",
    "games": 6,
-   "of_games": 8,
+   "of_games": 9,
    "league_name": "Seahorses Mikawa"
   },
   "Seoul SK Knights": {
@@ -5239,8 +5239,8 @@
    "capacity": 5400,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Seoul Samsung Thunders"
   },
   "Shandong Hi-Speed Kirin": {
@@ -5758,8 +5758,8 @@
    "capacity": 5035,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Toyama Grouses"
   },
   "Trabzonspor B.K.": {
