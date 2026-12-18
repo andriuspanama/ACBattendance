@@ -1,21 +1,21 @@
 {
   "league": "Basketligan",
   "season": "2026-27",
-  "updated": "2026-12-18T13:31:21+00:00",
+  "updated": "2026-12-18T22:31:33+00:00",
   "clubs": [
     {
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Norrköping Dolphins",
-      "home_games_counted": 8,
-      "average": 1796,
-      "total": 14371,
+      "home_games_counted": 9,
+      "average": 1803,
+      "total": 16230,
       "max": 2354,
       "min": 1230,
       "arenas": [
         {
           "arena": "Stadium Arena",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -71,15 +71,15 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Nässjö Basket",
-      "home_games_counted": 8,
-      "average": 807,
-      "total": 6453,
-      "max": 983,
+      "home_games_counted": 9,
+      "average": 831,
+      "total": 7476,
+      "max": 1023,
       "min": 423,
       "arenas": [
         {
           "arena": "Sporthallen",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -119,15 +119,15 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Umeå Basket",
-      "home_games_counted": 6,
-      "average": 693,
-      "total": 4156,
+      "home_games_counted": 7,
+      "average": 708,
+      "total": 4957,
       "max": 907,
       "min": 585,
       "arenas": [
         {
           "arena": "Umeå Energi Arena",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -167,15 +167,15 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Högsbo Lions",
-      "home_games_counted": 9,
-      "average": 568,
-      "total": 5116,
+      "home_games_counted": 10,
+      "average": 544,
+      "total": 5441,
       "max": 1012,
       "min": 207,
       "arenas": [
         {
           "arena": "Gothia Arena",
-          "games": 9
+          "games": 10
         }
       ]
     }
