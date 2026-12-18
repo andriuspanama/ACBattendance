@@ -135,11 +135,11 @@ def _note_block(r) -> None:
         BLOCK["last"] = f"HTTP {r.status_code} {r.url.split('?')[0]}"
 
 
-def get(sess: requests.Session, url: str, *, expect_json=False, tries=3, **kw):
+def get(sess: requests.Session, url: str, *, expect_json=False, tries=3, timeout=30, **kw):
     last = None
     for i in range(tries):
         try:
-            r = sess.get(url, timeout=30, **kw)
+            r = sess.get(url, timeout=timeout, **kw)
             if "charset" not in (r.headers.get("Content-Type") or "").lower() and \
                     (r.encoding or "").lower() in ("", "iso-8859-1", "latin-1"):
                 r.encoding = "utf-8"        # be nurodytos koduotės requests spėja Latin-1 (sugadina graikų raides)
@@ -1205,11 +1205,14 @@ def run_isr(args) -> int:
 
 CZ = "https://cz.basketball"
 CZ_SEED_TEAM = "421"       # bet kuris NBL klubas: iš jo puslapio randami visi kiti (varžovai)
+# 2026-27 NBL klubai (kad nereikėtų priklausyti nuo vieno puslapio; nauji randami ir toliau per varžovus)
+CZ_TEAMS = ["421", "4", "7", "8", "9", "62", "762", "9568", "12456", "13466", "14696", "15876"]
+CZ_TIMEOUT = 90            # cz.basketball kartais atsako per 20 s ir ilgiau – laukiama ilgiau nei kitur
 
 
 def cz_team(sess, tid: str, start: str) -> tuple[str, list[dict]]:
     """Komandos puslapis: pavadinimas ir šio sezono NBL rungtynės (zapas id, namie?, data, varžovo id, rezultatas)."""
-    soup = BeautifulSoup(get(sess, f"{CZ}/tym/{tid}").text, "html.parser")
+    soup = BeautifulSoup(get(sess, f"{CZ}/tym/{tid}", timeout=CZ_TIMEOUT).text, "html.parser")
     h1 = soup.find("h1")
     name = clean(h1.get_text(" ", strip=True)) if h1 else ""
     if not name and soup.title:
@@ -1237,26 +1240,44 @@ def cz_team(sess, tid: str, start: str) -> tuple[str, list[dict]]:
 def run_cze(args) -> int:
     ctx = Ctx(NAMES["cze"], args.data_dir or DIRS["cze"], args.season)
     sess = make_session(CZ + "/")
-    names, games, todo_t, seen = {}, {}, [CZ_SEED_TEAM], set()
+    names, games, todo_t, seen, failed = {}, {}, list(CZ_TEAMS), set(), []
     while todo_t and len(seen) < 24:
         tid = todo_t.pop(0)
         if tid in seen:
             continue
         seen.add(tid)
-        names[tid], rows = cz_team(sess, tid, ctx.start)
+        try:
+            names[tid], rows = cz_team(sess, tid, ctx.start)
+        except Exception as e:  # noqa: BLE001 – lėtas/neatsakantis puslapis: praleidžiama, kitas kartas bandys vėl
+            print(f"  ! klubo puslapis /tym/{tid} neperskaitytas: {e}", file=sys.stderr)
+            failed.append(tid)
+            if len(failed) >= 3 and len(failed) == len(seen):   # pirmi 3 iš eilės neatsako – svetainė neveikia
+                break
+            continue
         for r in rows:
             if r["opp"] and r["opp"] not in seen and r["opp"] not in todo_t:
                 todo_t.append(r["opp"])
             if r["home"] and r["played"]:
                 games[r["zid"]] = (r["date"], tid, r["opp"])
         time.sleep(args.delay)
-    print(f"Czech NBL: klubų {len(seen)}, sužaistų namų rungtynių {len(games)}")
+    ok_t = len(seen) - len(failed)
+    print(f"Czech NBL: klubų {len(seen)} (neperskaityta {len(failed)}), sužaistų namų rungtynių {len(games)}")
+    if ok_t < len(seen) / 2:   # perskaityta mažiau nei pusė klubų – tai jau tikra problema (rodoma puslapyje)
+        raise RuntimeError(f"cz.basketball: perskaityta tik {ok_t} iš {len(seen)} klubų puslapių (svetainė neatsako)")
+    # pavienis neperskaitytas klubas – be įspėjimo puslapyje: jo naujos namų rungtynės bus paimtos kitą kartą
     ctx.listed = len(games)
     for zid, (d, h, a) in sorted(games.items(), key=lambda x: x[1][0]):
         if not ctx.wants(zid):
             continue
+        if not names.get(h) or not names.get(a):   # varžovo puslapis neperskaitytas – be pavadinimo nesaugoma
+            continue
         url = f"{CZ}/zapas/{zid}"
-        t = re.sub(r"\s+", " ", BeautifulSoup(get(sess, url).text, "html.parser").get_text(" "))
+        try:
+            html = get(sess, url, timeout=CZ_TIMEOUT).text
+        except Exception as e:  # noqa: BLE001 – praleidžiama, bandys kitą kartą (bandymas neskaičiuojamas)
+            print(f"  ! {url} neperskaitytas: {e}", file=sys.stderr)
+            continue
+        t = re.sub(r"\s+", " ", BeautifulSoup(html, "html.parser").get_text(" "))
         if "Základní část" not in t:       # tik reguliarusis sezonas (be play-off, nadstavby)
             continue
         hall = re.search(r"\d{1,2}\.\s*\d{1,2}\.\s*\d{4}\s*-\s*\d{1,2}:\d{2}\s+(.+?)\s+Muži:", t)
