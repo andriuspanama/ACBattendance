@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 104,
- "with_attendance": 104,
+ "played": 105,
+ "with_attendance": 105,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -14,8 +14,8 @@
    "with_attendance": 7
   },
   "BK Ogre": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "BK Ventspils": {
    "played": 5,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-16T21:40:56+00:00"
+ "updated": "2026-12-18T22:43:06+00:00"
 }

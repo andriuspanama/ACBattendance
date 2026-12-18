@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -175,22 +175,22 @@
   },
   {
    "club": "Tapiolan Honka",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1570,
    "weighted_capacity": 1570,
-   "filling_rate": 0.611,
+   "filling_rate": 0.6058,
    "arenas": [
     {
      "arena": "Tapiolan Liikuntahalli",
-     "games": 7,
+     "games": 8,
      "capacity": 1570
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -547,6 +547,10 @@
   "c8ed440f-a1e7-11f1-a5c8-6f863314a23a": {
    "arena": "Äänekoski Areena Pankkari",
    "capacity": 1300
+  },
+  "c9c28837-a1e7-11f1-8fef-4d1f3a1635d1": {
+   "arena": "Tapiolan Liikuntahalli",
+   "capacity": 1570
   }
  }
 }

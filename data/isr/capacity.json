@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-17T18:21:57+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -521,37 +521,41 @@
    "arena": "Zisman Hall",
    "capacity": 1400
   },
-  "26679": {
-   "arena": "Conch Arena",
-   "capacity": 3009
-  },
-  "26723": {
-   "arena": "Shlomo Group Arena",
-   "capacity": 3536
-  },
   "26724": {
    "arena": "Lev Hamoshava",
    "capacity": 1300
   },
-  "26725": {
-   "arena": "Kfar Blum Hall",
-   "capacity": 1382
+  "26679": {
+   "arena": "Conch Arena",
+   "capacity": 3009
   },
   "26726": {
    "arena": "Beit Maccabi Rishon LeZion",
    "capacity": 1620
   },
+  "26723": {
+   "arena": "Shlomo Group Arena",
+   "capacity": 3536
+  },
+  "26725": {
+   "arena": "Kfar Blum Hall",
+   "capacity": 1382
+  },
   "26727": {
    "arena": "Haim Ohayon Hall (Gan Ner Sports Hall)",
    "capacity": 2069
   },
-  "26728": {
-   "arena": "Conch Arena",
-   "capacity": 3009
-  },
   "26729": {
    "arena": "Begin Arena",
    "capacity": 1374
+  },
+  "26728": {
+   "arena": "Remez Hall",
+   "capacity": 1200
+  },
+  "26732": {
+   "arena": "Holon Toto Hall",
+   "capacity": 5337
   },
   "26730": {
    "arena": "Lev Hamoshava",
@@ -560,10 +564,6 @@
   "26731": {
    "arena": "Menora Mivtachim Arena",
    "capacity": 10871
-  },
-  "26732": {
-   "arena": "Holon Toto Hall",
-   "capacity": 5337
   },
   "26733": {
    "arena": "Pais Arena Jerusalem",
@@ -826,8 +826,8 @@
    "capacity": 2069
   },
   "26805": {
-   "arena": "HaKiriya Arena",
-   "capacity": 2009
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26806": {
    "arena": "Kfar Blum Hall",

@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -35,15 +35,15 @@
   },
   {
    "club": "BK Ogre",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.3432,
+   "filling_rate": 0.3787,
    "arenas": [
     {
      "arena": "Sporta arena Ogre",
-     "games": 8,
+     "games": 9,
      "capacity": 1700
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -692,6 +692,10 @@
   "2027212189": {
    "arena": "Liepajas Olimpiskais centrs",
    "capacity": 2500
+  },
+  "2027212093": {
+   "arena": "Sporta arena Ogre",
+   "capacity": 1700
   }
  }
 }

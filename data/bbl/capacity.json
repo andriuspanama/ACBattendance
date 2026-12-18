@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -245,15 +245,15 @@
   },
   {
    "club": "Veolia Towers Hamburg",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3400,
    "weighted_capacity": 3400,
-   "filling_rate": 0.8795,
+   "filling_rate": 0.8852,
    "arenas": [
     {
      "arena": "Inselpark Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 3400
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -672,6 +672,10 @@
   "2006909": {
    "arena": "Volkswagen Halle Braunschweig",
    "capacity": 6358
+  },
+  "2006820": {
+   "arena": "Inselpark Arena",
+   "capacity": 3400
   }
  }
 }

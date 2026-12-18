@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-16T08:55:03+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Högsbo Lions",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1000,
    "weighted_capacity": 1001,
-   "filling_rate": 0.5677,
+   "filling_rate": 0.5434,
    "arenas": [
     {
      "arena": "Gothia Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 1000
     }
    ]
@@ -80,30 +80,30 @@
   },
   {
    "club": "Norrköping Dolphins",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.5132,
+   "filling_rate": 0.5152,
    "arenas": [
     {
      "arena": "Stadium Arena Norrköping",
-     "games": 8,
+     "games": 9,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "Nässjö Basket",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.6722,
+   "filling_rate": 0.6922,
    "arenas": [
     {
      "arena": "Nässjö Sporthall",
-     "games": 8,
+     "games": 9,
      "capacity": 1200
     }
    ]
@@ -140,15 +140,15 @@
   },
   {
    "club": "Umeå Basket",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4075,
+   "filling_rate": 0.4166,
    "arenas": [
     {
      "arena": "Umeå Energi Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 1700
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-15",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -527,6 +527,22 @@
   "neftsvccsb": {
    "arena": "Boråshallen",
    "capacity": 3000
+  },
+  "dtq8jjzd6d": {
+   "arena": "Gothia Arena",
+   "capacity": 1000
+  },
+  "ly8y83cs0h": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
+  },
+  "og8h66pbpb": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "tgsidyzu91": {
+   "arena": "Umeå Energi Arena",
+   "capacity": 1700
   }
  }
 }

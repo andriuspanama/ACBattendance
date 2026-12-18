@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 99,
- "with_attendance": 99,
+ "played": 100,
+ "with_attendance": 100,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -70,8 +70,8 @@
    "with_attendance": 5
   },
   "Veolia Towers Hamburg": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "ratiopharm ulm": {
    "played": 5,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-16T21:40:56+00:00"
+ "updated": "2026-12-18T22:43:06+00:00"
 }

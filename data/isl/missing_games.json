@@ -1,13 +1,13 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "played": 58,
- "with_attendance": 58,
+ "played": 60,
+ "with_attendance": 60,
  "missing": 0,
  "clubs": {
   "Grindavík": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Höttur": {
    "played": 4,
@@ -38,8 +38,8 @@
    "with_attendance": 4
   },
   "Valur": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Álftanes": {
    "played": 5,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-18T06:29:33+00:00"
+ "updated": "2026-12-18T22:43:06+00:00"
 }

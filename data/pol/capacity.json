@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -210,30 +210,30 @@
   },
   {
    "club": "PGE Start Lublin",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4119,
    "weighted_capacity": 4119,
-   "filling_rate": 0.2253,
+   "filling_rate": 0.2435,
    "arenas": [
     {
      "arena": "MOSiR Globus",
-     "games": 5,
+     "games": 6,
      "capacity": 4119
     }
    ]
   },
   {
    "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3086,
    "weighted_capacity": 3086,
-   "filling_rate": 0.8641,
+   "filling_rate": 0.8085,
    "arenas": [
     {
      "arena": "3mk Arena Ostrów",
-     "games": 3,
+     "games": 4,
      "capacity": 3086
     }
    ]
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -563,6 +563,14 @@
   "223535": {
    "arena": "HWS Centrum im.Z.Cybulskiego",
    "capacity": 2944
+  },
+  "223541": {
+   "arena": "MOSiR Globus",
+   "capacity": 4119
+  },
+  "223546": {
+   "arena": "3mk Arena Ostrów",
+   "capacity": 3086
   }
  }
 }

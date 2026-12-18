@@ -1,19 +1,19 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-18T06:29:23+00:00",
+ "updated": "2026-12-18T22:42:54+00:00",
  "clubs": [
   {
    "club": "Grindavík",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1507,
    "weighted_capacity": 1507,
-   "filling_rate": 0.1067,
+   "filling_rate": 0.1108,
    "arenas": [
     {
      "arena": "HS Orku-höllin",
-     "games": 5,
+     "games": 6,
      "capacity": 1507
     }
    ]
@@ -130,15 +130,15 @@
   },
   {
    "club": "Valur",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1983,
    "weighted_capacity": 1983,
-   "filling_rate": 0.1286,
+   "filling_rate": 0.1178,
    "arenas": [
     {
      "arena": "N1-höllin á Hlíðarenda",
-     "games": 5,
+     "games": 6,
      "capacity": 1983
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-17",
+ "last_attendance_game": "2026-12-18",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -423,6 +423,14 @@
   "6153517": {
    "arena": "ÞG Verk höllin",
    "capacity": 1391
+  },
+  "6153512": {
+   "arena": "N1-höllin á Hlíðarenda",
+   "capacity": 1983
+  },
+  "6153513": {
+   "arena": "HS Orku-höllin",
+   "capacity": 1507
   }
  }
 }
