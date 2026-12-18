@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-18T13:28:27+00:00",
+  "updated": "2026-12-18T22:29:49+00:00",
   "games": {
-    "checked": 81,
-    "with_attendance": 81
+    "checked": 83,
+    "with_attendance": 83
   },
   "clubs": [
     {
@@ -61,11 +61,11 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Ostrow Wielkopolski",
-      "home_games_counted": 4,
-      "average": 2662,
-      "total": 10650,
+      "home_games_counted": 5,
+      "average": 2526,
+      "total": 12630,
       "max": 2950,
-      "min": 2400
+      "min": 1980
     },
     {
       "league": "PLK",
@@ -161,10 +161,10 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Lublin",
-      "home_games_counted": 6,
-      "average": 929,
-      "total": 5576,
-      "max": 1056,
+      "home_games_counted": 7,
+      "average": 993,
+      "total": 6954,
+      "max": 1378,
       "min": 713
     }
   ]
