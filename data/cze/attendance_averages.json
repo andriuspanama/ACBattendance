@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-17T22:36:44+00:00",
+  "updated": "2026-12-18T19:05:04+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -123,15 +123,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "PUMPA Basket Brno",
-      "home_games_counted": 9,
-      "average": 574,
-      "total": 5170,
+      "home_games_counted": 10,
+      "average": 562,
+      "total": 5622,
       "max": 805,
       "min": 428,
       "arenas": [
         {
           "arena": "STAREZ ARÉNA VODOVA hala 1",
-          "games": 9
+          "games": 10
         }
       ]
     },

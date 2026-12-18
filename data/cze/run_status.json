@@ -1,10 +1,10 @@
 {
  "league": "Czech NBL",
  "source": "cz.basketball",
- "ok": false,
- "error": "klaida skaitant svetainę: svetainė nepasiekiama arba neatsako",
+ "ok": true,
+ "error": "",
  "notes": [],
- "last_ok": "2026-12-17T13:51:49+00:00",
- "last_new_attendance": "2026-12-17T22:36:44+00:00",
- "run_at": "2026-12-18T06:01:06+00:00"
+ "last_ok": "2026-12-18T19:05:05+00:00",
+ "last_new_attendance": "2026-12-18T19:05:05+00:00",
+ "run_at": "2026-12-18T19:05:05+00:00"
 }
