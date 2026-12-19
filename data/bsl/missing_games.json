@@ -1,9 +1,9 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 86,
+ "played": 87,
  "with_attendance": 86,
- "missing": 0,
+ "missing": 1,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 5,
@@ -58,7 +58,7 @@
    "with_attendance": 5
   },
   "Trabzonspor": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Türk Telekom": {
@@ -70,6 +70,14 @@
    "with_attendance": 5
   }
  },
- "games": [],
- "updated": "2026-12-14T15:33:46+00:00"
+ "games": [
+  {
+   "id": "2026-12-18-trabzonspor-galatasaray-mct-technic",
+   "date": "2026-12-18",
+   "home": "Trabzonspor",
+   "away": "Galatasaray Mct Technıc",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346363"
+  }
+ ],
+ "updated": "2026-12-19T06:07:57+00:00"
 }

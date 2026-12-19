@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-19T06:07:44+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -4591,8 +4591,8 @@
    "capacity": 3000,
    "league": "LPB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Ovarense GAVEX"
   },
   "PAOK BC": {
@@ -4990,8 +4990,8 @@
    "capacity": 1200,
    "league": "LPB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "SC Braga"
   },
   "SCABB": {
@@ -5065,8 +5065,8 @@
    "capacity": 2456,
    "league": "LPB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "SL Benfica"
   },
   "SLUC Nancy Basket": {
@@ -5443,8 +5443,8 @@
    "capacity": 3001,
    "league": "LPB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Sporting CP"
   },
   "Sršni Pisek": {

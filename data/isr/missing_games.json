@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 62,
+ "played": 63,
  "with_attendance": 54,
- "missing": 8,
+ "missing": 9,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -30,7 +30,7 @@
    "with_attendance": 3
   },
   "Hapoel Maoz Daniel Holon": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "Hapoel Midtown Jerusalem": {
@@ -118,7 +118,14 @@
    "home": "Maccabi Cnaan Group Ramat Gan",
    "away": "Maccabi Rapyd Tel Aviv",
    "url": "https://basket.co.il/game-zone.asp?GameId=26705&lang=en"
+  },
+  {
+   "id": "26709",
+   "date": "2026-12-18",
+   "home": "Hapoel Maoz Daniel Holon",
+   "away": "Maccabi Rotshtein Ashdod",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26709&lang=en"
   }
  ],
- "updated": "2026-12-17T18:22:13+00:00"
+ "updated": "2026-12-19T06:07:57+00:00"
 }

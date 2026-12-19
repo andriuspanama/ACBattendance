@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-16T08:55:03+00:00",
+ "updated": "2026-12-19T06:07:44+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -431,6 +431,30 @@
   "414096": {
    "arena": "Pavilhão Dr. Salvador Machado",
    "capacity": 4000
+  },
+  "414145": {
+   "arena": "Dragão Arena",
+   "capacity": 2179
+  },
+  "414146": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414147": {
+   "arena": "Pavilhão Fidelidade",
+   "capacity": 2456
+  },
+  "414148": {
+   "arena": "Pavilhão Desportivo Unidade Vimaranense",
+   "capacity": 2500
+  },
+  "414149": {
+   "arena": "AMCO Arena",
+   "capacity": 1200
+  },
+  "414150": {
+   "arena": "Arena de Ovar",
+   "capacity": 3000
   }
  }
 }

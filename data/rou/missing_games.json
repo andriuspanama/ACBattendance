@@ -1,9 +1,9 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "played": 68,
+ "played": 69,
  "with_attendance": 61,
- "missing": 7,
+ "missing": 8,
  "clubs": {
   "CS Dinamo Bucuresti": {
    "played": 5,
@@ -14,7 +14,7 @@
    "with_attendance": 5
   },
   "CS SCM Politehnica Timisoara": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "CS Valcea 1924 Ramnicu Valcea": {
@@ -111,7 +111,14 @@
    "home": "CS Valcea 1924 Ramnicu Valcea",
    "away": "SCM Universitatea Craiova",
    "url": "https://www.romania.basketball/meciuri/2910817"
+  },
+  {
+   "id": "2910833",
+   "date": "2026-12-18",
+   "home": "CS SCM Politehnica Timisoara",
+   "away": "CS Valcea 1924 Ramnicu Valcea",
+   "url": "https://www.romania.basketball/meciuri/2910833"
   }
  ],
- "updated": "2026-12-14T05:54:22+00:00"
+ "updated": "2026-12-19T06:07:57+00:00"
 }

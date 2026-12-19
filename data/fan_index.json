@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-18T22:43:07+00:00",
+ "updated": "2026-12-19T06:07:57+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -2882,7 +2882,7 @@
    "club": "Trabzonspor B.K.",
    "population": 574362.0,
    "area": "Trabzon",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 5,
    "average": 2419,
    "eligible": true,
@@ -3238,7 +3238,7 @@
    "club": "Hapoel Holon",
    "population": 191829.0,
    "area": "Holon (municipality)",
-   "home_games": 4,
+   "home_games": 5,
    "reported_games": 4,
    "average": 1582,
    "eligible": true,
@@ -5769,7 +5769,7 @@
    "club": "SCM Timisoara",
    "population": 364325.0,
    "area": "Timișoara FUA",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 5,
    "average": 470,
    "eligible": true,
