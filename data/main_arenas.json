@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-19T13:09:28+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -301,8 +301,8 @@
    "capacity": 4010,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "AMW Arka Gdynia"
   },
   "Armann Reykjavik": {
@@ -523,8 +523,8 @@
    "capacity": 1475,
    "league": "SBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "BC Komárno"
   },
   "BC Kretinga": {
@@ -610,8 +610,8 @@
    "capacity": 7000,
    "league": "VTB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "BETCITY PARMA"
   },
   "BC Parnu": {
@@ -1017,15 +1017,15 @@
    "source": "sheet"
   },
   "BMS Herlev": {
-   "arena": "Herlevhallen",
-   "city": "Herlev",
-   "lat": 55.73444,
-   "lon": 12.42111,
-   "capacity": 2000,
+   "arena": "Sportsworld Arena Skovlunde",
+   "city": "Skovlunde",
+   "lat": 55.721469,
+   "lon": 12.412115,
+   "capacity": 200,
    "league": "Basketligaen",
    "source": "games",
    "games": 4,
-   "of_games": 7,
+   "of_games": 8,
    "league_name": "BMS Herlev"
   },
   "Baerum Basket": {
@@ -1528,8 +1528,8 @@
    "capacity": 1700,
    "league": "Europe",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "CSM Corona Brasov"
   },
   "CSM Galati": {
@@ -2197,8 +2197,8 @@
    "capacity": 746,
    "league": "BLNO",
    "source": "games",
-   "games": 7,
-   "of_games": 8,
+   "games": 8,
+   "of_games": 9,
    "league_name": "Fyllingen"
   },
   "G.S. Lavrio B.C.": {
@@ -3535,8 +3535,8 @@
    "capacity": 2000,
    "league": "Other",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "KK DepoLink Škrljevo"
   },
   "KR Reykjavik": {
@@ -3952,8 +3952,8 @@
    "capacity": 1991,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 5,
+   "games": 5,
+   "of_games": 6,
    "league_name": "Legia Warszawa"
   },
   "Levanga Hokkaido": {
@@ -5806,8 +5806,8 @@
    "capacity": 497,
    "league": "BLNO",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Tromsø Storm"
   },
   "Tryhoop Okayama": {

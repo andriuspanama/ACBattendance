@@ -1,19 +1,19 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 4010,
    "weighted_capacity": 4010,
-   "filling_rate": 0.7324,
+   "filling_rate": 0.7012,
    "arenas": [
     {
      "arena": "Polsat Plus Arena Gdynia",
-     "games": 4,
+     "games": 5,
      "capacity": 4010
     }
    ]
@@ -175,15 +175,15 @@
   },
   {
    "club": "Legia Warszawa",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1991,
-   "weighted_capacity": 2854,
-   "filling_rate": 0.7752,
+   "weighted_capacity": 2710,
+   "filling_rate": 0.7719,
    "arenas": [
     {
      "arena": "OSiR Warszawa Bemowo",
-     "games": 4,
+     "games": 5,
      "capacity": 1991
     },
     {
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -571,6 +571,14 @@
   "223546": {
    "arena": "3mk Arena Ostrów",
    "capacity": 3086
+  },
+  "223544": {
+   "arena": "OSiR Warszawa Bemowo",
+   "capacity": 1991
+  },
+  "223548": {
+   "arena": "Polsat Plus Arena Gdynia",
+   "capacity": 4010
   }
  }
 }

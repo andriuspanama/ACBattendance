@@ -1,8 +1,8 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "played": 74,
- "with_attendance": 74,
+ "played": 76,
+ "with_attendance": 76,
  "missing": 0,
  "clubs": {
   "Ammerud BLNO": {
@@ -22,8 +22,8 @@
    "with_attendance": 10
   },
   "Fyllingen": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "Gimle": {
    "played": 8,
@@ -42,10 +42,10 @@
    "with_attendance": 6
   },
   "Tromsø Storm": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   }
  },
  "games": [],
- "updated": "2026-12-16T21:40:56+00:00"
+ "updated": "2026-12-19T17:37:14+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "played": 75,
- "with_attendance": 75,
+ "played": 76,
+ "with_attendance": 76,
  "missing": 0,
  "clubs": {
   "Avtodor": {
@@ -10,8 +10,8 @@
    "with_attendance": 7
   },
   "BETCITY PARMA": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "CSKA": {
    "played": 7,
@@ -51,5 +51,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-17T22:45:39+00:00"
+ "updated": "2026-12-19T17:37:14+00:00"
 }

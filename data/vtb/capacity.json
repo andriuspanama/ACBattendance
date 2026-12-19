@@ -1,7 +1,7 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-17T22:45:27+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": [
   {
    "club": "Avtodor",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BETCITY PARMA",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 7000,
    "weighted_capacity": 7000,
-   "filling_rate": 0.7921,
+   "filling_rate": 0.8086,
    "arenas": [
     {
      "arena": "Molot Sports Palace",
-     "games": 5,
+     "games": 6,
      "capacity": 7000
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-17",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "1081832": {
    "arena": "KSK Arena",
@@ -476,6 +476,10 @@
   "1081907": {
    "arena": "KSK Arena",
    "capacity": 7120
+  },
+  "1081908": {
+   "arena": "Molot Sports Palace",
+   "capacity": 7000
   }
  }
 }

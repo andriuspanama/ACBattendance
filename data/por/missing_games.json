@@ -1,8 +1,8 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "played": 60,
- "with_attendance": 57,
+ "played": 61,
+ "with_attendance": 58,
  "missing": 3,
  "clubs": {
   "CAB Madeira": {
@@ -38,8 +38,8 @@
    "with_attendance": 5
   },
   "SL Benfica": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Sporting CP": {
    "played": 6,
@@ -77,5 +77,5 @@
    "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414137"
   }
  ],
- "updated": "2026-12-16T08:55:13+00:00"
+ "updated": "2026-12-19T17:37:14+00:00"
 }

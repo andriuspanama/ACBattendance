@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -40,21 +40,21 @@
   },
   {
    "club": "BMS Herlev",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
-   "capacity": 2000,
-   "weighted_capacity": 1100,
-   "filling_rate": 0.1774,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
+   "capacity": 200,
+   "weighted_capacity": 971,
+   "filling_rate": 0.1987,
    "arenas": [
+    {
+     "arena": "Sportsworld Arena Skovlunde",
+     "games": 4,
+     "capacity": 200
+    },
     {
      "arena": "Herlevhallen",
      "games": 3,
      "capacity": 2000
-    },
-    {
-     "arena": "Sportsworld Arena Skovlunde",
-     "games": 3,
-     "capacity": 200
     }
    ]
   },
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -506,6 +506,10 @@
   "r3h3l5xu6e": {
    "arena": "Forum Horsens",
    "capacity": 4000
+  },
+  "m1yepyzudv": {
+   "arena": "Sportsworld Arena Skovlunde",
+   "capacity": 200
   }
  }
 }

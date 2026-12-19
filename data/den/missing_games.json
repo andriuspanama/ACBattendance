@@ -1,8 +1,8 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "played": 80,
- "with_attendance": 57,
+ "played": 81,
+ "with_attendance": 58,
  "missing": 23,
  "clubs": {
   "BC Copenhagen": {
@@ -14,8 +14,8 @@
    "with_attendance": 8
   },
   "BMS Herlev": {
-   "played": 7,
-   "with_attendance": 6
+   "played": 8,
+   "with_attendance": 7
   },
   "Bakken Bears": {
    "played": 6,
@@ -217,5 +217,5 @@
    "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868263/data.json"
   }
  ],
- "updated": "2026-12-17T07:10:45+00:00"
+ "updated": "2026-12-19T17:37:14+00:00"
 }

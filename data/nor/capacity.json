@@ -1,7 +1,7 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "updated": "2026-12-16T21:40:45+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": [
   {
    "club": "Ammerud BLNO",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Fyllingen",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 746,
-   "weighted_capacity": 903,
-   "filling_rate": 0.3423,
+   "weighted_capacity": 885,
+   "filling_rate": 0.3571,
    "arenas": [
     {
      "arena": "Fyllingsdalen idrettshall",
-     "games": 7,
+     "games": 8,
      "capacity": 746
     },
     {
@@ -155,22 +155,22 @@
   },
   {
    "club": "Tromsø Storm",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 497,
    "weighted_capacity": 497,
-   "filling_rate": 0.6412,
+   "filling_rate": 0.5927,
    "arenas": [
     {
      "arena": "Rødtindhallen",
-     "games": 6,
+     "games": 7,
      "capacity": 497
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "8426729": {
    "arena": "Rødtindhallen",
@@ -467,6 +467,14 @@
   "8426766": {
    "arena": "Eik idrettshall",
    "capacity": 550
+  },
+  "8426719": {
+   "arena": "Rødtindhallen",
+   "capacity": 497
+  },
+  "8426837": {
+   "arena": "Fyllingsdalen idrettshall",
+   "capacity": 746
   }
  }
 }

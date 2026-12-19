@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-19T06:07:44+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -130,15 +130,15 @@
   },
   {
    "club": "SL Benfica",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2456,
    "weighted_capacity": 2456,
-   "filling_rate": 0.2545,
+   "filling_rate": 0.2387,
    "arenas": [
     {
      "arena": "Pavilhão Fidelidade",
-     "games": 6,
+     "games": 7,
      "capacity": 2456
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-15",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "414089": {
    "arena": "Pavilhão Henrique Miranda",

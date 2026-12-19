@@ -1,19 +1,19 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-17T22:45:27+00:00",
+ "updated": "2026-12-19T17:37:04+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1475,
    "weighted_capacity": 1475,
-   "filling_rate": 0.2508,
+   "filling_rate": 0.2542,
    "arenas": [
     {
      "arena": "Mestská športová hala Komárno",
-     "games": 5,
+     "games": 6,
      "capacity": 1475
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-17",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -423,6 +423,10 @@
   "134520": {
    "arena": "Športová hala Levice",
    "capacity": 2250
+  },
+  "134522": {
+   "arena": "Mestská športová hala Komárno",
+   "capacity": 1475
   }
  }
 }
