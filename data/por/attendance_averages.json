@@ -1,7 +1,7 @@
 {
   "league": "LPB",
   "season": "2026-27",
-  "updated": "2026-12-19T17:25:45+00:00",
+  "updated": "2026-12-19T21:46:56+00:00",
   "clubs": [
     {
       "league": "LPB",
@@ -23,15 +23,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "FC Porto",
-      "home_games_counted": 4,
-      "average": 1006,
-      "total": 4022,
+      "home_games_counted": 5,
+      "average": 952,
+      "total": 4762,
       "max": 1680,
       "min": 694,
       "arenas": [
         {
           "arena": "Pavilhão Dragão Arena",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "Sporting CP",
-      "home_games_counted": 6,
-      "average": 376,
-      "total": 2255,
+      "home_games_counted": 7,
+      "average": 381,
+      "total": 2669,
       "max": 550,
       "min": 266,
       "arenas": [
         {
           "arena": "Pavilhão João Rocha",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -139,15 +139,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "SC Braga",
-      "home_games_counted": 5,
-      "average": 328,
-      "total": 1641,
+      "home_games_counted": 6,
+      "average": 302,
+      "total": 1815,
       "max": 383,
-      "min": 271,
+      "min": 174,
       "arenas": [
         {
           "arena": "AMCO Arena",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "Vitória SC",
-      "home_games_counted": 5,
-      "average": 218,
-      "total": 1088,
+      "home_games_counted": 6,
+      "average": 203,
+      "total": 1220,
       "max": 310,
-      "min": 181,
+      "min": 132,
       "arenas": [
         {
           "arena": "Pavilhão Unidade Vimaranense",
-          "games": 5
+          "games": 6
         }
       ]
     },
