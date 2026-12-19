@@ -1,21 +1,21 @@
 {
   "league": "Liga OTP banka",
   "season": "2026-27",
-  "updated": "2026-12-19T17:32:56+00:00",
+  "updated": "2026-12-19T21:53:46+00:00",
   "clubs": [
     {
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "Gorica",
-      "home_games_counted": 5,
-      "average": 420,
-      "total": 2100,
+      "home_games_counted": 6,
+      "average": 417,
+      "total": 2500,
       "max": 500,
       "min": 400,
       "arenas": [
         {
           "arena": "ŠD OŠ Milojke Štrukelj",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -23,15 +23,15 @@
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "Hopsi Polzela",
-      "home_games_counted": 5,
-      "average": 350,
-      "total": 1750,
-      "max": 400,
+      "home_games_counted": 6,
+      "average": 375,
+      "total": 2250,
+      "max": 500,
       "min": 300,
       "arenas": [
         {
           "arena": "ŠD Polzela",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -39,15 +39,15 @@
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "Kansai Helios Domžale",
-      "home_games_counted": 5,
-      "average": 310,
-      "total": 1548,
+      "home_games_counted": 6,
+      "average": 308,
+      "total": 1848,
       "max": 400,
       "min": 198,
       "arenas": [
         {
           "arena": "ŠD Domžale",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -103,15 +103,15 @@
       "league": "Liga OTP banka",
       "season": "2026-27",
       "club": "Šentjur",
-      "home_games_counted": 5,
-      "average": 139,
-      "total": 696,
-      "max": 200,
+      "home_games_counted": 6,
+      "average": 154,
+      "total": 926,
+      "max": 230,
       "min": 100,
       "arenas": [
         {
           "arena": "ŠD Šentjur",
-          "games": 5
+          "games": 6
         }
       ]
     },
