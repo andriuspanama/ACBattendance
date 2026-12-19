@@ -1,7 +1,7 @@
 {
   "league": "BLNO",
   "season": "2026-27",
-  "updated": "2026-12-19T17:33:36+00:00",
+  "updated": "2026-12-19T21:54:18+00:00",
   "clubs": [
     {
       "league": "BLNO",
@@ -99,15 +99,15 @@
       "league": "BLNO",
       "season": "2026-27",
       "club": "Ammerud BLNO",
-      "home_games_counted": 6,
-      "average": 139,
-      "total": 835,
+      "home_games_counted": 7,
+      "average": 147,
+      "total": 1030,
       "max": 245,
       "min": 95,
       "arenas": [
         {
           "arena": "Apalløkka 1",
-          "games": 6
+          "games": 7
         }
       ]
     },
