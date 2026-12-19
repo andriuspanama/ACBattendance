@@ -1,21 +1,21 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-19T12:32:19+00:00",
+  "updated": "2026-12-19T21:30:27+00:00",
   "clubs": [
     {
       "league": "LEBL",
       "season": "2026-27",
       "club": "Tartu Ülikool Maks & Moorits",
-      "home_games_counted": 7,
-      "average": 1201,
-      "total": 8406,
+      "home_games_counted": 8,
+      "average": 1140,
+      "total": 9117,
       "max": 1915,
       "min": 635,
       "arenas": [
         {
           "arena": "Tartu TÜ sph (Kullami peaväljak)",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -79,15 +79,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BK Ventspils",
-      "home_games_counted": 5,
-      "average": 821,
-      "total": 4103,
+      "home_games_counted": 6,
+      "average": 791,
+      "total": 4746,
       "max": 1476,
       "min": 317,
       "arenas": [
         {
           "arena": "Olimpiskais centrs Ventspils",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -95,15 +95,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "TalTech/ALEXELA",
-      "home_games_counted": 7,
-      "average": 686,
-      "total": 4804,
-      "max": 794,
+      "home_games_counted": 8,
+      "average": 728,
+      "total": 5828,
+      "max": 1024,
       "min": 471,
       "arenas": [
         {
           "arena": "Tallinn TalTech Spordihoone",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -211,15 +211,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Keila KK",
-      "home_games_counted": 8,
-      "average": 406,
-      "total": 3247,
+      "home_games_counted": 9,
+      "average": 393,
+      "total": 3533,
       "max": 627,
-      "min": 304,
+      "min": 286,
       "arenas": [
         {
           "arena": "Keila Tervisekeskus",
-          "games": 8
+          "games": 9
         }
       ]
     },
