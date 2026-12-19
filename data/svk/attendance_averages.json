@@ -1,21 +1,21 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-19T17:29:35+00:00",
+  "updated": "2026-12-19T21:50:49+00:00",
   "clubs": [
     {
       "league": "SBL",
       "season": "2026-27",
       "club": "BC Prievidza",
-      "home_games_counted": 5,
-      "average": 1707,
-      "total": 8536,
+      "home_games_counted": 6,
+      "average": 1616,
+      "total": 9698,
       "max": 2146,
-      "min": 1519,
+      "min": 1162,
       "arenas": [
         {
           "arena": "Športová hala Prievidza",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "MBK Baník Handlová",
-      "home_games_counted": 5,
-      "average": 503,
-      "total": 2517,
+      "home_games_counted": 6,
+      "average": 494,
+      "total": 2967,
       "max": 830,
       "min": 321,
       "arenas": [
         {
           "arena": "Športová hala Handlová",
-          "games": 5
+          "games": 6
         }
       ]
     },
