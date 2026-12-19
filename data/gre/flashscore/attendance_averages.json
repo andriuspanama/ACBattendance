@@ -1,10 +1,10 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-19T12:45:00+00:00",
+  "updated": "2026-12-19T21:41:01+00:00",
   "games": {
-    "checked": 70,
-    "with_attendance": 21
+    "checked": 75,
+    "with_attendance": 23
   },
   "clubs": [
     {
@@ -21,11 +21,11 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Aris",
-      "home_games_counted": 4,
-      "average": 5868,
-      "total": 23472,
+      "home_games_counted": 5,
+      "average": 5494,
+      "total": 27472,
       "max": 6152,
-      "min": 5420
+      "min": 4000
     },
     {
       "league": "GBL",
@@ -81,9 +81,9 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Vikos",
-      "home_games_counted": 3,
-      "average": 1167,
-      "total": 3500,
+      "home_games_counted": 4,
+      "average": 1125,
+      "total": 4500,
       "max": 1500,
       "min": 1000
     },
