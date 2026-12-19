@@ -1,7 +1,7 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-19T12:33:48+00:00",
+  "updated": "2026-12-19T21:31:53+00:00",
   "clubs": [
     {
       "league": "LBA",
@@ -159,15 +159,15 @@
       "league": "LBA",
       "season": "2026-27",
       "club": "Bertram Derthona Tortona",
-      "home_games_counted": 5,
-      "average": 2877,
-      "total": 14387,
+      "home_games_counted": 6,
+      "average": 2818,
+      "total": 16906,
       "max": 4022,
       "min": 2413,
       "arenas": [
         {
           "arena": "Nova Arena",
-          "games": 5
+          "games": 6
         }
       ]
     },
