@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-19T12:53:55+00:00",
+  "updated": "2026-12-19T17:29:35+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -139,15 +139,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "BC Komárno",
-      "home_games_counted": 5,
-      "average": 370,
-      "total": 1850,
+      "home_games_counted": 6,
+      "average": 375,
+      "total": 2250,
       "max": 450,
       "min": 300,
       "arenas": [
         {
           "arena": "Mestská športová hala Komárno",
-          "games": 4
+          "games": 5
         },
         {
           "arena": "City sports Hall",
