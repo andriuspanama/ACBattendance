@@ -1,7 +1,7 @@
 {
   "league": "Basketligan",
   "season": "2026-27",
-  "updated": "2026-12-19T17:26:47+00:00",
+  "updated": "2026-12-19T21:47:35+00:00",
   "clubs": [
     {
       "league": "Basketligan",
@@ -151,15 +151,15 @@
       "league": "Basketligan",
       "season": "2026-27",
       "club": "Sloga Uppsala Basket",
-      "home_games_counted": 8,
-      "average": 594,
-      "total": 4754,
+      "home_games_counted": 9,
+      "average": 577,
+      "total": 5196,
       "max": 1642,
       "min": 235,
       "arenas": [
         {
           "arena": "Fyrishov",
-          "games": 8
+          "games": 9
         }
       ]
     },
