@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-19T17:28:50+00:00",
+  "updated": "2026-12-19T21:50:03+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -23,15 +23,15 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK Split",
-      "home_games_counted": 5,
-      "average": 780,
-      "total": 3900,
+      "home_games_counted": 6,
+      "average": 733,
+      "total": 4400,
       "max": 1500,
       "min": 400,
       "arenas": [
         {
           "arena": "Mala dvorana KK Split",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -71,15 +71,15 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK Zabok",
-      "home_games_counted": 5,
-      "average": 400,
-      "total": 2000,
+      "home_games_counted": 6,
+      "average": 417,
+      "total": 2500,
       "max": 600,
       "min": 200,
       "arenas": [
         {
           "arena": "Gradska sportska dvorana Zabok",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -191,9 +191,9 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK Virtus Zagreb",
-      "home_games_counted": 6,
-      "average": 175,
-      "total": 1050,
+      "home_games_counted": 7,
+      "average": 164,
+      "total": 1150,
       "max": 300,
       "min": 100,
       "arenas": [
@@ -203,7 +203,7 @@
         },
         {
           "arena": "SD Sutinska vrela",
-          "games": 2
+          "games": 3
         }
       ]
     }
