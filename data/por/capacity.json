@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-19T17:37:04+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -50,15 +50,15 @@
   },
   {
    "club": "FC Porto",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2179,
    "weighted_capacity": 2179,
-   "filling_rate": 0.4615,
+   "filling_rate": 0.4371,
    "arenas": [
     {
      "arena": "Dragão Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 2179
     }
    ]
@@ -115,15 +115,15 @@
   },
   {
    "club": "SC Braga",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.2735,
+   "filling_rate": 0.2521,
    "arenas": [
     {
      "arena": "AMCO Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 1200
     }
    ]
@@ -145,15 +145,15 @@
   },
   {
    "club": "Sporting CP",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3001,
    "weighted_capacity": 3001,
-   "filling_rate": 0.1252,
+   "filling_rate": 0.1271,
    "arenas": [
     {
      "arena": "Pavilhão João Rocha",
-     "games": 6,
+     "games": 7,
      "capacity": 3001
     }
    ]
@@ -175,15 +175,15 @@
   },
   {
    "club": "Vitória SC",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.087,
+   "filling_rate": 0.0813,
    "arenas": [
     {
      "arena": "Pavilhão Desportivo Unidade Vimaranense",
-     "games": 5,
+     "games": 6,
      "capacity": 2500
     }
    ]

@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 97,
- "with_attendance": 95,
+ "played": 100,
+ "with_attendance": 98,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -42,16 +42,16 @@
    "with_attendance": 4
   },
   "HKK Široki TT Kabeli": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Igokea m:tel": {
    "played": 7,
    "with_attendance": 7
   },
   "Krka": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Mega Superbet": {
    "played": 4,
@@ -70,8 +70,8 @@
    "with_attendance": 3
   },
   "Slovan Bratislava": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Spartak Office Shoes": {
    "played": 6,
@@ -102,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-18T22:43:06+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }

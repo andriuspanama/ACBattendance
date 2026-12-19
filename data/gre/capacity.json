@@ -1,19 +1,19 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "Aris",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6200,
    "weighted_capacity": 6200,
-   "filling_rate": 0.9465,
+   "filling_rate": 0.8862,
    "arenas": [
     {
      "arena": "ΑΛΕΞΑΝΔΡΕΙΟ",
-     "games": 4,
+     "games": 5,
      "capacity": 6200
     }
    ]
@@ -110,22 +110,22 @@
   },
   {
    "club": "Vikos",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1060,
-   "weighted_capacity": 1207,
-   "filling_rate": 0.9669,
+   "weighted_capacity": 1170,
+   "filling_rate": 0.9615,
    "arenas": [
     {
      "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
-     "games": 3,
+     "games": 4,
      "capacity": 1060
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -406,6 +406,26 @@
   "B524306F": {
    "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
    "capacity": 1060
+  },
+  "0AF871B4": {
+   "arena": "ΙΒΑΝΩΦΕΙΟ",
+   "capacity": 2580
+  },
+  "616254A3": {
+   "arena": "Κ.Γ. ΙΩΑΝΝΙΝΩΝ «ΣΙΔΕΡΗΣ ΚΑΡΑΔΗΜΑΣ»",
+   "capacity": 1060
+  },
+  "6233FBAF": {
+   "arena": "ΑΛΕΞΑΝΔΡΕΙΟ",
+   "capacity": 6200
+  },
+  "90B23209": {
+   "arena": "Κ.Γ. «ΠΑΝ. ΧΑΝΙΩΤΗΣ» ΑΝΩ ΜΕΡΑ ΜΥΚΟΝΟΥ",
+   "capacity": 1014
+  },
+  "EE5EC285": {
+   "arena": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
+   "capacity": 1700
   }
  }
 }

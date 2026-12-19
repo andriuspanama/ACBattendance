@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-19T17:37:04+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -240,15 +240,15 @@
   },
   {
    "club": "WKS Śląsk Wrocław",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.9486,
+   "filling_rate": 0.9163,
    "arenas": [
     {
      "arena": "Hala Orbita",
-     "games": 4,
+     "games": 5,
      "capacity": 3000
     }
    ]
@@ -571,6 +571,10 @@
   "223546": {
    "arena": "3mk Arena Ostrów",
    "capacity": 3086
+  },
+  "223543": {
+   "arena": "Hala Orbita",
+   "capacity": 3000
   },
   "223544": {
    "arena": "OSiR Warszawa Bemowo",

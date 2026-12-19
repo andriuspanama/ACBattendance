@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 100,
- "with_attendance": 100,
+ "played": 102,
+ "with_attendance": 102,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -10,8 +10,8 @@
    "with_attendance": 6
   },
   "BMA365 Bamberg Baskets": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Basketball Löwen Braunschweig": {
    "played": 7,
@@ -34,8 +34,8 @@
    "with_attendance": 6
   },
   "NINERS Chemnitz": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Phoenix Hagen": {
    "played": 6,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-18T22:43:06+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }

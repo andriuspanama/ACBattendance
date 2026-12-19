@@ -1,8 +1,8 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "played": 61,
- "with_attendance": 58,
+ "played": 65,
+ "with_attendance": 62,
  "missing": 3,
  "clubs": {
   "CAB Madeira": {
@@ -18,8 +18,8 @@
    "with_attendance": 5
   },
   "FC Porto": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Ovarense GAVEX": {
    "played": 5,
@@ -34,24 +34,24 @@
    "with_attendance": 5
   },
   "SC Braga": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "SL Benfica": {
    "played": 7,
    "with_attendance": 7
   },
   "Sporting CP": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "UD Oliveirense": {
    "played": 5,
    "with_attendance": 5
   },
   "Vitória SC": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   }
  },
  "games": [
@@ -77,5 +77,5 @@
    "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414137"
   }
  ],
- "updated": "2026-12-19T17:37:14+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }

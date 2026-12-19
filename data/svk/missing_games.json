@@ -1,8 +1,8 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "played": 64,
- "with_attendance": 60,
+ "played": 66,
+ "with_attendance": 62,
  "missing": 4,
  "clubs": {
   "BC Komárno": {
@@ -10,8 +10,8 @@
    "with_attendance": 6
   },
   "BC Prievidza": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "BC SLOVAN Bratislava": {
    "played": 7,
@@ -34,8 +34,8 @@
    "with_attendance": 2
   },
   "MBK Baník Handlová": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Nitra Blue Wings": {
    "played": 6,
@@ -80,5 +80,5 @@
    "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134518/overview"
   }
  ],
- "updated": "2026-12-19T17:37:14+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }

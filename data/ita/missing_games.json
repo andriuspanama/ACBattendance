@@ -1,8 +1,8 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 88,
- "with_attendance": 50,
+ "played": 89,
+ "with_attendance": 51,
  "missing": 38,
  "clubs": {
   "APU Old Wild West Udine": {
@@ -22,8 +22,8 @@
    "with_attendance": 5
   },
   "Bertram Derthona Tortona": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Dolomiti Energia Trentino": {
    "played": 6,
@@ -338,5 +338,5 @@
    "url": "https://www.legabasket.it/game/25440"
   }
  ],
- "updated": "2026-12-14T05:54:22+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }

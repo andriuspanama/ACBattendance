@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BMA365 Bamberg Baskets",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5700,
    "weighted_capacity": 5700,
-   "filling_rate": 0.779,
+   "filling_rate": 0.7813,
    "arenas": [
     {
      "arena": "Brose Arena Bamberg",
-     "games": 4,
+     "games": 5,
      "capacity": 5700
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "NINERS Chemnitz",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8281,
+   "filling_rate": 0.8237,
    "arenas": [
     {
      "arena": "Messe Chemnitz",
-     "games": 5,
+     "games": 6,
      "capacity": 5000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -676,6 +676,18 @@
   "2006820": {
    "arena": "Inselpark Arena",
    "capacity": 3400
+  },
+  "2006821": {
+   "arena": "Messe Chemnitz",
+   "capacity": 5000
+  },
+  "2006822": {
+   "arena": "Brose Arena Bamberg",
+   "capacity": 5700
+  },
+  "2006823": {
+   "arena": "tectake ARENA Würzburg",
+   "capacity": 3140
   }
  }
 }

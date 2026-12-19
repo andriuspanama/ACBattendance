@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Bertram Derthona Tortona",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.5755,
+   "filling_rate": 0.5635,
    "arenas": [
     {
      "arena": "Nova Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 5000
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "25602": {
    "arena": "Palaverde",
@@ -528,6 +528,22 @@
   "25447": {
    "arena": "Itelyum Arena",
    "capacity": 5677
+  },
+  "25448": {
+   "arena": "Nova Arena",
+   "capacity": 5000
+  },
+  "25451": {
+   "arena": "Alcott Arena",
+   "capacity": 3980
+  },
+  "25454": {
+   "arena": "PalaDesio",
+   "capacity": 6500
+  },
+  "25455": {
+   "arena": "PalaCarnera Credifriuli",
+   "capacity": 3500
   }
  }
 }

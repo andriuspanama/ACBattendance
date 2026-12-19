@@ -1,7 +1,7 @@
 {
  "league": "Liga OTP banka",
  "season": "2026-27",
- "updated": "2026-12-17T07:10:35+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "ECE Triglav Kranj",
@@ -40,45 +40,45 @@
   },
   {
    "club": "Gorica",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 900,
    "weighted_capacity": 900,
-   "filling_rate": 0.4667,
+   "filling_rate": 0.463,
    "arenas": [
     {
      "arena": "Športna dvorana OŠ Milojke Štrukelj",
-     "games": 5,
+     "games": 6,
      "capacity": 900
     }
    ]
   },
   {
    "club": "Hopsi Polzela",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1800,
    "weighted_capacity": 1800,
-   "filling_rate": 0.1944,
+   "filling_rate": 0.2083,
    "arenas": [
     {
      "arena": "Športna dvorana Polzela",
-     "games": 5,
+     "games": 6,
      "capacity": 1800
     }
    ]
   },
   {
    "club": "Kansai Helios Domžale",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.1238,
+   "filling_rate": 0.1232,
    "arenas": [
     {
      "arena": "Športna dvorana Domžale",
-     "games": 5,
+     "games": 6,
      "capacity": 2500
     }
    ]
@@ -145,22 +145,22 @@
   },
   {
    "club": "Šentjur",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.174,
+   "filling_rate": 0.1929,
    "arenas": [
     {
      "arena": "Dvorana OŠ Hruševec",
-     "games": 5,
+     "games": 6,
      "capacity": 800
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-16",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "109818": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -385,6 +385,22 @@
   "109874": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
    "capacity": 2500
+  },
+  "109873": {
+   "arena": "Dvorana OŠ Hruševec",
+   "capacity": 800
+  },
+  "109875": {
+   "arena": "Športna dvorana Domžale",
+   "capacity": 2500
+  },
+  "109876": {
+   "arena": "Športna dvorana OŠ Milojke Štrukelj",
+   "capacity": 900
+  },
+  "109877": {
+   "arena": "Športna dvorana Polzela",
+   "capacity": 1800
   }
  }
 }

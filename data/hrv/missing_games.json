@@ -1,8 +1,8 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "played": 68,
- "with_attendance": 68,
+ "played": 71,
+ "with_attendance": 71,
  "missing": 0,
  "clubs": {
   "KK Alkar": {
@@ -38,16 +38,16 @@
    "with_attendance": 7
   },
   "KK Split": {
-   "played": 5,
-   "with_attendance": 5
-  },
-  "KK Virtus Zagreb": {
    "played": 6,
    "with_attendance": 6
   },
+  "KK Virtus Zagreb": {
+   "played": 7,
+   "with_attendance": 7
+  },
   "KK Zabok": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "KK Zadar": {
    "played": 4,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-19T17:37:14+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-19T17:37:04+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BC Prievidza",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3400,
    "weighted_capacity": 3400,
-   "filling_rate": 0.5021,
+   "filling_rate": 0.4754,
    "arenas": [
     {
      "arena": "Niké Aréna",
-     "games": 5,
+     "games": 6,
      "capacity": 3400
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "MBK Baník Handlová",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.4195,
+   "filling_rate": 0.4121,
    "arenas": [
     {
      "arena": "Športová hala Handlová",
-     "games": 5,
+     "games": 6,
      "capacity": 1200
     }
    ]
@@ -424,9 +424,17 @@
    "arena": "Športová hala Levice",
    "capacity": 2250
   },
+  "134521": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
+  },
   "134522": {
    "arena": "Mestská športová hala Komárno",
    "capacity": 1475
+  },
+  "134523": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
   }
  }
 }

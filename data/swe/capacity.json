@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -110,15 +110,15 @@
   },
   {
    "club": "Sloga Uppsala Basket",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2200,
    "weighted_capacity": 2200,
-   "filling_rate": 0.2701,
+   "filling_rate": 0.2624,
    "arenas": [
     {
      "arena": "Fyrishov",
-     "games": 8,
+     "games": 9,
      "capacity": 2200
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -543,6 +543,10 @@
   "tgsidyzu91": {
    "arena": "Umeå Energi Arena",
    "capacity": 1700
+  },
+  "b2nuncmrp1": {
+   "arena": "Fyrishov",
+   "capacity": 2200
   }
  }
 }

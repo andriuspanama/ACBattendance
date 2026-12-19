@@ -1,19 +1,19 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "updated": "2026-12-19T17:37:04+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "Ammerud BLNO",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 400,
    "weighted_capacity": 400,
-   "filling_rate": 0.3479,
+   "filling_rate": 0.3679,
    "arenas": [
     {
      "arena": "Apalløkka flerbrukshall",
-     "games": 6,
+     "games": 7,
      "capacity": 400
     }
    ]
@@ -471,6 +471,10 @@
   "8426719": {
    "arena": "Rødtindhallen",
    "capacity": 497
+  },
+  "8426833": {
+   "arena": "Apalløkka flerbrukshall",
+   "capacity": 400
   },
   "8426837": {
    "arena": "Fyllingsdalen idrettshall",

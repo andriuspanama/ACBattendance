@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -150,15 +150,15 @@
   },
   {
    "club": "HKK Široki TT Kabeli",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 4500,
    "weighted_capacity": 4500,
-   "filling_rate": 0.5833,
+   "filling_rate": 0.5333,
    "arenas": [
     {
      "arena": "GSD Pecara",
-     "games": 4,
+     "games": 5,
      "capacity": 4500
     }
    ]
@@ -180,15 +180,15 @@
   },
   {
    "club": "Krka",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.3,
+   "filling_rate": 0.3029,
    "arenas": [
     {
      "arena": "ŠD Leona Štuklja Novo Mesto",
-     "games": 6,
+     "games": 7,
      "capacity": 2500
     }
    ]
@@ -270,15 +270,15 @@
   },
   {
    "club": "Slovan Bratislava",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3200,
    "weighted_capacity": 3200,
-   "filling_rate": 0.4092,
+   "filling_rate": 0.4154,
    "arenas": [
     {
      "arena": "GOPASS Arena",
-     "games": 3,
+     "games": 4,
      "capacity": 3200
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -724,6 +724,18 @@
   "119": {
    "arena": "Dvorana Goran Čengić",
    "capacity": 1500
+  },
+  "112": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "113": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "115": {
+   "arena": "GSD Pecara",
+   "capacity": 4500
   }
  }
 }

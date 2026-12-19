@@ -1,7 +1,7 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-19T17:37:04+00:00",
+ "updated": "2026-12-19T22:02:43+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
@@ -135,26 +135,26 @@
   },
   {
    "club": "KK Split",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.2229,
+   "filling_rate": 0.2095,
    "arenas": [
     {
      "arena": "Mala dvorana KK Split",
-     "games": 5,
+     "games": 6,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "KK Virtus Zagreb",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5400,
-   "weighted_capacity": 4033,
-   "filling_rate": 0.0434,
+   "weighted_capacity": 3643,
+   "filling_rate": 0.0451,
    "arenas": [
     {
      "arena": "Košarkaški centar Dražen Petrović",
@@ -163,22 +163,22 @@
     },
     {
      "arena": "Sportska dvorana Sutinska vrela",
-     "games": 2,
+     "games": 3,
      "capacity": 1300
     }
    ]
   },
   {
    "club": "KK Zabok",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.1333,
+   "filling_rate": 0.1389,
    "arenas": [
     {
      "arena": "Gradska sportska dvorana Zabok",
-     "games": 5,
+     "games": 6,
      "capacity": 3000
     }
    ]
@@ -470,9 +470,21 @@
    "arena": "Sportska dvorana Samobor",
    "capacity": 700
   },
+  "2893817": {
+   "arena": "Mala dvorana KK Split",
+   "capacity": 3500
+  },
+  "2893820": {
+   "arena": "Sportska dvorana Sutinska vrela",
+   "capacity": 1300
+  },
   "2893821": {
    "arena": "Sportska dvorana Kostrena",
    "capacity": 2000
+  },
+  "2893831": {
+   "arena": "Gradska sportska dvorana Zabok",
+   "capacity": 3000
   }
  }
 }

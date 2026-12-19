@@ -1,8 +1,8 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "played": 70,
- "with_attendance": 21,
+ "played": 72,
+ "with_attendance": 23,
  "missing": 49,
  "clubs": {
   "Aek": {
@@ -10,8 +10,8 @@
    "with_attendance": 0
   },
   "Aris": {
-   "played": 5,
-   "with_attendance": 4
+   "played": 6,
+   "with_attendance": 5
   },
   "Iraklis": {
    "played": 5,
@@ -58,8 +58,8 @@
    "with_attendance": 1
   },
   "Vikos": {
-   "played": 4,
-   "with_attendance": 3
+   "played": 5,
+   "with_attendance": 4
   }
  },
  "games": [
@@ -407,5 +407,5 @@
    "url": "https://www.flashscore.com/match/basketball/olympiacos-piraeus-ptNXXDf6/paok-4UTqgXPe/?mid=4ITCzXUH"
   }
  ],
- "updated": "2026-12-14T05:54:22+00:00"
+ "updated": "2026-12-19T22:02:54+00:00"
 }
