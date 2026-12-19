@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-19T12:32:36+00:00",
+  "updated": "2026-12-19T21:30:47+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -75,15 +75,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "HKK Široki TT Kabeli",
-      "home_games_counted": 4,
-      "average": 2625,
-      "total": 10500,
+      "home_games_counted": 5,
+      "average": 2400,
+      "total": 12000,
       "max": 3500,
       "min": 1500,
       "arenas": [
         {
           "arena": "GSD Pecara",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Slovan Bratislava",
-      "home_games_counted": 3,
-      "average": 1309,
-      "total": 3928,
-      "max": 1357,
+      "home_games_counted": 4,
+      "average": 1329,
+      "total": 5317,
+      "max": 1389,
       "min": 1274,
       "arenas": [
         {
           "arena": "GOPASS Arena",
-          "games": 3
+          "games": 4
         }
       ]
     },
@@ -271,15 +271,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Krka",
-      "home_games_counted": 6,
-      "average": 750,
-      "total": 4500,
+      "home_games_counted": 7,
+      "average": 757,
+      "total": 5300,
       "max": 1800,
       "min": 400,
       "arenas": [
         {
           "arena": "ŠD Leona Štuklja Novo Mesto",
-          "games": 6
+          "games": 7
         }
       ]
     },
