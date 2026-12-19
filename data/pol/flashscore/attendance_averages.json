@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-19T17:25:27+00:00",
+  "updated": "2026-12-19T21:46:21+00:00",
   "games": {
-    "checked": 85,
-    "with_attendance": 85
+    "checked": 86,
+    "with_attendance": 86
   },
   "clubs": [
     {
@@ -30,22 +30,22 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Slask Wroclaw",
-      "home_games_counted": 4,
-      "average": 2846,
-      "total": 11383,
-      "max": 2988,
-      "min": 2732
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Gdynia",
       "home_games_counted": 6,
       "average": 2817,
       "total": 16900,
       "max": 3811,
       "min": 2311
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Slask Wroclaw",
+      "home_games_counted": 5,
+      "average": 2749,
+      "total": 13745,
+      "max": 2988,
+      "min": 2362
     },
     {
       "league": "PLK",

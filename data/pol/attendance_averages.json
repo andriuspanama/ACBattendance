@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-19T17:25:37+00:00",
+  "updated": "2026-12-19T21:46:30+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -38,22 +38,6 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "WKS Śląsk Wrocław",
-      "home_games_counted": 4,
-      "average": 2846,
-      "total": 11383,
-      "max": 2988,
-      "min": 2732,
-      "arenas": [
-        {
-          "arena": "Hala Orbita",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "AMW Arka Gdynia",
       "home_games_counted": 5,
       "average": 2812,
@@ -63,6 +47,22 @@
       "arenas": [
         {
           "arena": "Polsat Plus Arena Gdynia",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "WKS Śląsk Wrocław",
+      "home_games_counted": 5,
+      "average": 2749,
+      "total": 13745,
+      "max": 2988,
+      "min": 2362,
+      "arenas": [
+        {
+          "arena": "Hala Orbita",
           "games": 5
         }
       ]
