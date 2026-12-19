@@ -1,7 +1,7 @@
 {
   "league": "LPB",
   "season": "2026-27",
-  "updated": "2026-12-19T12:51:03+00:00",
+  "updated": "2026-12-19T17:25:45+00:00",
   "clubs": [
     {
       "league": "LPB",
@@ -39,15 +39,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "SL Benfica",
-      "home_games_counted": 6,
-      "average": 625,
-      "total": 3750,
+      "home_games_counted": 7,
+      "average": 586,
+      "total": 4104,
       "max": 1122,
-      "min": 449,
+      "min": 354,
       "arenas": [
         {
           "arena": "Pavilhão Fidelidade",
-          "games": 6
+          "games": 7
         }
       ]
     },
