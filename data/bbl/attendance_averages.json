@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-19T12:36:59+00:00",
+  "updated": "2026-12-19T21:32:37+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -109,15 +109,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "BMA365 Bamberg Baskets",
-      "home_games_counted": 4,
-      "average": 4440,
-      "total": 17761,
+      "home_games_counted": 5,
+      "average": 4453,
+      "total": 22266,
       "max": 5027,
       "min": 4023,
       "arenas": [
         {
           "arena": "Brose Arena Bamberg",
-          "games": 4,
+          "games": 5,
           "capacity": 5700
         }
       ]
@@ -126,15 +126,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "NINERS Chemnitz",
-      "home_games_counted": 5,
-      "average": 4141,
-      "total": 20703,
+      "home_games_counted": 6,
+      "average": 4118,
+      "total": 24711,
       "max": 4532,
       "min": 3858,
       "arenas": [
         {
           "arena": "Messe Chemnitz",
-          "games": 5,
+          "games": 6,
           "capacity": 5000
         }
       ]
