@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-19T12:53:21+00:00",
+  "updated": "2026-12-19T17:28:50+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -55,15 +55,15 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK DepoLink Škrljevo",
-      "home_games_counted": 5,
-      "average": 520,
-      "total": 2600,
+      "home_games_counted": 6,
+      "average": 467,
+      "total": 2800,
       "max": 700,
-      "min": 400,
+      "min": 200,
       "arenas": [
         {
           "arena": "Sportska dvorana Kostrena",
-          "games": 5
+          "games": 6
         }
       ]
     },
