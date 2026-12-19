@@ -1,7 +1,7 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-19T12:52:07+00:00",
+  "updated": "2026-12-19T17:27:37+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
@@ -142,26 +142,6 @@
     {
       "league": "Basketligaen",
       "season": "2026-27",
-      "club": "BMS Herlev",
-      "home_games_counted": 6,
-      "average": 195,
-      "total": 1171,
-      "max": 309,
-      "min": 110,
-      "arenas": [
-        {
-          "arena": "Sportsworld Arena Herlev",
-          "games": 3
-        },
-        {
-          "arena": "Sportsworld Arena Skovlunde",
-          "games": 3
-        }
-      ]
-    },
-    {
-      "league": "Basketligaen",
-      "season": "2026-27",
       "club": "Holbæk-Stenhus",
       "home_games_counted": 7,
       "average": 194,
@@ -172,6 +152,26 @@
         {
           "arena": "Holbæk Sportsby",
           "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Basketligaen",
+      "season": "2026-27",
+      "club": "BMS Herlev",
+      "home_games_counted": 7,
+      "average": 193,
+      "total": 1351,
+      "max": 309,
+      "min": 110,
+      "arenas": [
+        {
+          "arena": "Sportsworld Arena Skovlunde",
+          "games": 4
+        },
+        {
+          "arena": "Sportsworld Arena Herlev",
+          "games": 3
         }
       ]
     },
