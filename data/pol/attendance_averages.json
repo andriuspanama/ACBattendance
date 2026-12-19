@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-19T12:50:13+00:00",
+  "updated": "2026-12-19T17:25:37+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -38,22 +38,6 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "AMW Arka Gdynia",
-      "home_games_counted": 4,
-      "average": 2937,
-      "total": 11748,
-      "max": 3811,
-      "min": 2475,
-      "arenas": [
-        {
-          "arena": "Polsat Plus Arena Gdynia",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "WKS Śląsk Wrocław",
       "home_games_counted": 4,
       "average": 2846,
@@ -64,6 +48,22 @@
         {
           "arena": "Hala Orbita",
           "games": 4
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "AMW Arka Gdynia",
+      "home_games_counted": 5,
+      "average": 2812,
+      "total": 14059,
+      "max": 3811,
+      "min": 2311,
+      "arenas": [
+        {
+          "arena": "Polsat Plus Arena Gdynia",
+          "games": 5
         }
       ]
     },
@@ -106,26 +106,6 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Legia Warszawa",
-      "home_games_counted": 5,
-      "average": 2212,
-      "total": 11061,
-      "max": 4112,
-      "min": 1328,
-      "arenas": [
-        {
-          "arena": "OSiR Warszawa Bemowo",
-          "games": 4
-        },
-        {
-          "arena": "Torwar",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Górnik Zamek Książ Wałbrzych",
       "home_games_counted": 4,
       "average": 2154,
@@ -152,6 +132,26 @@
         {
           "arena": "HWS Centrum im.Z.Cybulskiego",
           "games": 6
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Legia Warszawa",
+      "home_games_counted": 6,
+      "average": 2092,
+      "total": 12550,
+      "max": 4112,
+      "min": 1328,
+      "arenas": [
+        {
+          "arena": "OSiR Warszawa Bemowo",
+          "games": 5
+        },
+        {
+          "arena": "Torwar",
+          "games": 1
         }
       ]
     },
