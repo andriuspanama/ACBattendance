@@ -1,7 +1,7 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-19T12:47:50+00:00",
+  "updated": "2026-12-19T21:42:49+00:00",
   "clubs": [
     {
       "league": "LKL",
@@ -67,9 +67,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Juventus",
-      "home_games_counted": 7,
-      "average": 1730,
-      "total": 12107,
+      "home_games_counted": 8,
+      "average": 1688,
+      "total": 13501,
       "max": 2968,
       "min": 1073
     },
@@ -77,9 +77,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Gargzdai",
-      "home_games_counted": 7,
-      "average": 1349,
-      "total": 9444,
+      "home_games_counted": 8,
+      "average": 1368,
+      "total": 10944,
       "max": 1500,
       "min": 1156
     },
@@ -97,9 +97,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Jonava",
-      "home_games_counted": 7,
-      "average": 795,
-      "total": 5568,
+      "home_games_counted": 8,
+      "average": 791,
+      "total": 6326,
       "max": 941,
       "min": 712
     }
