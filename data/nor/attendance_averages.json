@@ -1,7 +1,7 @@
 {
   "league": "BLNO",
   "season": "2026-27",
-  "updated": "2026-12-19T12:58:06+00:00",
+  "updated": "2026-12-19T17:33:36+00:00",
   "clubs": [
     {
       "league": "BLNO",
@@ -22,32 +22,16 @@
     {
       "league": "BLNO",
       "season": "2026-27",
-      "club": "Tromsø Storm",
-      "home_games_counted": 6,
-      "average": 319,
-      "total": 1912,
-      "max": 497,
-      "min": 200,
-      "arenas": [
-        {
-          "arena": "Rødtindhallen",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "BLNO",
-      "season": "2026-27",
       "club": "Fyllingen",
-      "home_games_counted": 8,
-      "average": 309,
-      "total": 2472,
+      "home_games_counted": 9,
+      "average": 316,
+      "total": 2845,
       "max": 720,
       "min": 170,
       "arenas": [
         {
           "arena": "Fyllingsdalen Idrettshall BLNO",
-          "games": 4
+          "games": 5
         },
         {
           "arena": "Fyllingsdalen idrettshall",
@@ -56,6 +40,22 @@
         {
           "arena": "Kongsberghallen",
           "games": 1
+        }
+      ]
+    },
+    {
+      "league": "BLNO",
+      "season": "2026-27",
+      "club": "Tromsø Storm",
+      "home_games_counted": 7,
+      "average": 295,
+      "total": 2062,
+      "max": 497,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Rødtindhallen",
+          "games": 7
         }
       ]
     },
