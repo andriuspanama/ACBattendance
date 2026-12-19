@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-19T05:58:25+00:00",
+  "updated": "2026-12-19T13:00:49+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -23,15 +23,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Busan KCC Egis",
-      "home_games_counted": 11,
-      "average": 3712,
-      "total": 40835,
+      "home_games_counted": 12,
+      "average": 3770,
+      "total": 45243,
       "max": 7330,
       "min": 2009,
       "arenas": [
         {
           "arena": "Sajik Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -39,15 +39,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Seoul SK Knights",
-      "home_games_counted": 11,
-      "average": 3680,
-      "total": 40485,
+      "home_games_counted": 12,
+      "average": 3694,
+      "total": 44323,
       "max": 5203,
       "min": 2518,
       "arenas": [
         {
           "arena": "Jamsil Students' Gymnasium",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -135,15 +135,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Suwon KT Sonicboom",
-      "home_games_counted": 9,
-      "average": 2357,
-      "total": 21212,
+      "home_games_counted": 10,
+      "average": 2428,
+      "total": 24275,
       "max": 3424,
       "min": 1011,
       "arenas": [
         {
           "arena": "Suwon KT Sonicboom Arena",
-          "games": 9
+          "games": 10
         }
       ]
     },
