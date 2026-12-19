@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 296,
- "with_attendance": 296,
+ "played": 305,
+ "with_attendance": 305,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -10,28 +10,28 @@
    "with_attendance": 11
   },
   "Altiri Chiba": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Alvark Tokyo": {
-   "played": 15,
-   "with_attendance": 15
+   "played": 16,
+   "with_attendance": 16
   },
   "Chibajets": {
    "played": 15,
    "with_attendance": 15
   },
   "Gunma Crane Thunders": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Hiroshima Dragonflies": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Ibaraki Robots": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Kawasaki Brave Thunders": {
    "played": 11,
@@ -46,8 +46,8 @@
    "with_attendance": 15
   },
   "Levanga Hokkaido": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Nagasaki Velca": {
    "played": 13,
@@ -62,16 +62,16 @@
    "with_attendance": 11
   },
   "Ryukyu Golden Kings": {
-   "played": 10,
-   "with_attendance": 10
-  },
-  "Saga Ballooners": {
    "played": 11,
    "with_attendance": 11
   },
+  "Saga Ballooners": {
+   "played": 12,
+   "with_attendance": 12
+  },
   "San-En Neophoenix": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Seahorses Mikawa": {
    "played": 9,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-18T13:47:35+00:00"
+ "updated": "2026-12-19T13:09:41+00:00"
 }

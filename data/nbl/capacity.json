@@ -1,19 +1,19 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-17T18:21:57+00:00",
+ "updated": "2026-12-19T13:09:28+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 10050,
    "weighted_capacity": 10050,
-   "filling_rate": 0.9975,
+   "filling_rate": 0.9977,
    "arenas": [
     {
      "arena": "Adelaide Entertainment Centre",
-     "games": 9,
+     "games": 10,
      "capacity": 10050
     }
    ]
@@ -120,15 +120,15 @@
   },
   {
    "club": "South East Melbourne Phoenix",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 10500,
-   "weighted_capacity": 8857,
-   "filling_rate": 0.7308,
+   "weighted_capacity": 9021,
+   "filling_rate": 0.7528,
    "arenas": [
     {
      "arena": "John Cain Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 10500
     },
     {
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-17",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -554,6 +554,14 @@
   "3754e87b-58ad-11f1-bcdd-c1f492925f49": {
    "arena": "AIS Arena",
    "capacity": 4200
+  },
+  "375a042e-58ad-11f1-a652-5bbfc6dce39b": {
+   "arena": "Adelaide Entertainment Centre",
+   "capacity": 10050
+  },
+  "375df79f-58ad-11f1-b396-39b3918ccc00": {
+   "arena": "John Cain Arena",
+   "capacity": 10500
   }
  }
 }

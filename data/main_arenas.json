@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-19T06:07:44+00:00",
+ "updated": "2026-12-19T13:09:28+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -94,8 +94,8 @@
    "capacity": 10050,
    "league": "NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Adelaide 36ers"
   },
   "Aix Maurienne Savoie Basket AMSB": {
@@ -178,8 +178,8 @@
    "capacity": 7548,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Altiri Chiba"
   },
   "Alvark Tokyo": {
@@ -190,8 +190,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 15,
-   "of_games": 15,
+   "games": 16,
+   "of_games": 16,
    "league_name": "Alvark Tokyo"
   },
   "Alytus Patriotai": {
@@ -1351,8 +1351,8 @@
    "capacity": 14099,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Busan KCC Egis"
   },
   "Buyukcekmece Basketbol": {
@@ -2392,8 +2392,8 @@
    "capacity": 5250,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Gunma Crane Thunders"
   },
   "HKK Široki": {
@@ -2560,8 +2560,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 8,
-   "of_games": 12,
+   "games": 9,
+   "of_games": 13,
    "league_name": "Hiroshima Dragonflies"
   },
   "Hogsbo Basket": {
@@ -3964,8 +3964,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Levanga Hokkaido"
   },
   "Liaoning Flying Leopards": {
@@ -4969,8 +4969,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Ryukyu Golden Kings"
   },
   "SAM Basket Massagno": {
@@ -5113,8 +5113,8 @@
    "capacity": 8400,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Saga Ballooners"
   },
   "Saint - Quentin BB": {
@@ -5155,8 +5155,8 @@
    "capacity": 4830,
    "league": "B.Premier",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "San-En Neophoenix"
   },
   "Saski Baskonia": {
@@ -5227,8 +5227,8 @@
    "capacity": 5400,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Seoul SK Knights"
   },
   "Seoul Samsung Thunders": {
@@ -5392,8 +5392,8 @@
    "capacity": 10500,
    "league": "NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 9,
+   "games": 8,
+   "of_games": 10,
    "league_name": "South East Melbourne Phoenix"
   },
   "Spirou Basket": {
@@ -5512,8 +5512,8 @@
    "capacity": 3660,
    "league": "KBL",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Suwon KT Sonicboom"
   },
   "Svendborg Rabbits": {

@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-18T13:47:21+00:00",
+ "updated": "2026-12-19T13:09:28+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -20,30 +20,30 @@
   },
   {
    "club": "Altiri Chiba",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 7548,
    "weighted_capacity": 7548,
-   "filling_rate": 0.5794,
+   "filling_rate": 0.5778,
    "arenas": [
     {
      "arena": "Chibagin Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 7548
     }
    ]
   },
   {
    "club": "Alvark Tokyo",
-   "home_games_counted": 15,
-   "games_with_capacity": 15,
+   "home_games_counted": 16,
+   "games_with_capacity": 16,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8652,
+   "filling_rate": 0.8645,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 15,
+     "games": 16,
      "capacity": 10000
     }
    ]
@@ -70,30 +70,30 @@
   },
   {
    "club": "Gunma Crane Thunders",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 5250,
    "weighted_capacity": 5250,
-   "filling_rate": 0.9682,
+   "filling_rate": 0.97,
    "arenas": [
     {
      "arena": "Openhouse Arena Ota",
-     "games": 11,
+     "games": 12,
      "capacity": 5250
     }
    ]
   },
   {
    "club": "Hiroshima Dragonflies",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 10000,
-   "weighted_capacity": 8087,
-   "filling_rate": 0.504,
+   "weighted_capacity": 8234,
+   "filling_rate": 0.5056,
    "arenas": [
     {
      "arena": "Hiroshima Green Arena",
-     "games": 8,
+     "games": 9,
      "capacity": 10000
     },
     {
@@ -110,7 +110,7 @@
   },
   {
    "club": "Ibaraki Robots",
-   "home_games_counted": 12,
+   "home_games_counted": 13,
    "games_with_capacity": 12,
    "capacity": 5000,
    "weighted_capacity": 5000,
@@ -120,6 +120,11 @@
      "arena": "Adastria Mito Arena",
      "games": 12,
      "capacity": 5000
+    },
+    {
+     "arena": "Hitachi City Ikenokawa Sakura Arena",
+     "games": 1,
+     "capacity": null
     }
    ]
   },
@@ -170,15 +175,15 @@
   },
   {
    "club": "Levanga Hokkaido",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.5748,
+   "filling_rate": 0.5772,
    "arenas": [
     {
      "arena": "Hokkai Kitayell",
-     "games": 10,
+     "games": 11,
      "capacity": 10000
     }
    ]
@@ -235,45 +240,45 @@
   },
   {
    "club": "Ryukyu Golden Kings",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8025,
+   "filling_rate": 0.8023,
    "arenas": [
     {
      "arena": "Okinawa Suntory Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 10000
     }
    ]
   },
   {
    "club": "Saga Ballooners",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 8400,
    "weighted_capacity": 8400,
-   "filling_rate": 0.6257,
+   "filling_rate": 0.6201,
    "arenas": [
     {
      "arena": "Saga Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 8400
     }
    ]
   },
   {
    "club": "San-En Neophoenix",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4830,
    "weighted_capacity": 4830,
-   "filling_rate": 0.9015,
+   "filling_rate": 0.9104,
    "arenas": [
     {
      "arena": "Toyohashi City Gymnasium",
-     "games": 5,
+     "games": 6,
      "capacity": 4830
     }
    ]
@@ -424,8 +429,16 @@
    ]
   }
  ],
- "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "unknown_arenas": [
+  {
+   "arena": "Hitachi City Ikenokawa Sakura Arena",
+   "games": 1,
+   "clubs": [
+    "Ibaraki Robots"
+   ]
+  }
+ ],
+ "last_attendance_game": "2026-12-19",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1610,6 +1623,42 @@
   "506676": {
    "arena": "Ookini Arena Maishima",
    "capacity": 7056
+  },
+  "506671": {
+   "arena": "Chibagin Arena",
+   "capacity": 7548
+  },
+  "506677": {
+   "arena": "Hokkai Kitayell",
+   "capacity": 10000
+  },
+  "506678": {
+   "arena": "Hitachi City Ikenokawa Sakura Arena",
+   "capacity": null
+  },
+  "506679": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": 5250
+  },
+  "506680": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
+  "506681": {
+   "arena": "Toyohashi City Gymnasium",
+   "capacity": 4830
+  },
+  "506682": {
+   "arena": "Hiroshima Green Arena",
+   "capacity": 10000
+  },
+  "506683": {
+   "arena": "Saga Arena",
+   "capacity": 8400
+  },
+  "506684": {
+   "arena": "Okinawa Suntory Arena",
+   "capacity": 10000
   }
  }
 }

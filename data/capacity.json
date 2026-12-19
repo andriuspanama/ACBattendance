@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-18T13:47:21+00:00",
+ "updated": "2026-12-19T13:09:28+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -816,6 +816,14 @@
   "105509": {
    "arena": "Pavelló Nou Congost",
    "capacity": 5000
+  },
+  "105510": {
+   "arena": "Multiusos Fontes do Sar",
+   "capacity": 6000
+  },
+  "105511": {
+   "arena": "Palacio de Deportes José María Martín Carpena",
+   "capacity": 10699
   }
  }
 }

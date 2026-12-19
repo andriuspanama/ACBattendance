@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-18T13:47:21+00:00",
+ "updated": "2026-12-19T13:09:28+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Busan KCC Egis",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 14099,
    "weighted_capacity": 14099,
-   "filling_rate": 0.2633,
+   "filling_rate": 0.2674,
    "arenas": [
     {
      "arena": "Sajik Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 14099
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Seoul SK Knights",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 5400,
    "weighted_capacity": 5400,
-   "filling_rate": 0.6816,
+   "filling_rate": 0.684,
    "arenas": [
     {
      "arena": "Jamsil Students' Gymnasium",
-     "games": 11,
+     "games": 12,
      "capacity": 5400
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Suwon KT Sonicboom",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 3660,
    "weighted_capacity": 3660,
-   "filling_rate": 0.644,
+   "filling_rate": 0.6633,
    "arenas": [
     {
      "arena": "Suwon KT Sonicboom Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 3660
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -568,6 +568,18 @@
   "S49G01N103": {
    "arena": "Jamsil Students' Gymnasium",
    "capacity": 5400
+  },
+  "S49G01N104": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
+  },
+  "S49G01N105": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N106": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
   }
  }
 }

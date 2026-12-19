@@ -1,13 +1,13 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 92,
- "with_attendance": 92,
+ "played": 94,
+ "with_attendance": 94,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Brisbane Bullets": {
    "played": 9,
@@ -34,8 +34,8 @@
    "with_attendance": 12
   },
   "South East Melbourne Phoenix": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Sydney Kings": {
    "played": 10,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-17T18:22:13+00:00"
+ "updated": "2026-12-19T13:09:41+00:00"
 }
