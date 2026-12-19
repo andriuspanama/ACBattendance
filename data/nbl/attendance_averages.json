@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-19T05:28:14+00:00",
+  "updated": "2026-12-19T12:31:09+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -23,15 +23,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Adelaide 36ers",
-      "home_games_counted": 9,
-      "average": 10025,
-      "total": 90223,
-      "max": 10047,
+      "home_games_counted": 10,
+      "average": 10028,
+      "total": 100277,
+      "max": 10054,
       "min": 9931,
       "arenas": [
         {
           "arena": "Adelaide Entertainment Centre",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -75,15 +75,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "South East Melbourne Phoenix",
-      "home_games_counted": 9,
-      "average": 6473,
-      "total": 58256,
+      "home_games_counted": 10,
+      "average": 6792,
+      "total": 67916,
       "max": 10175,
       "min": 1838,
       "arenas": [
         {
           "arena": "John Cain Arena",
-          "games": 7
+          "games": 8
         },
         {
           "arena": "State Basketball Centre",
