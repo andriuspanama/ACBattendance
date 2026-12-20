@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-19T21:51:26+00:00",
+  "updated": "2026-12-20T05:49:06+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -36,22 +36,22 @@
     {
       "league": "KLS",
       "season": "2026-27",
-      "club": "Nis Maxbet",
-      "home_games_counted": 6,
-      "average": 542,
-      "total": 3250,
-      "max": 800,
-      "min": 300
-    },
-    {
-      "league": "KLS",
-      "season": "2026-27",
       "club": "Hercegovac Aling-Conel",
       "home_games_counted": 5,
       "average": 530,
       "total": 2650,
       "max": 650,
       "min": 500
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Nis Maxbet",
+      "home_games_counted": 7,
+      "average": 521,
+      "total": 3650,
+      "max": 800,
+      "min": 300
     },
     {
       "league": "KLS",
@@ -87,9 +87,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Vojvodina Mts",
-      "home_games_counted": 6,
-      "average": 367,
-      "total": 2200,
+      "home_games_counted": 7,
+      "average": 386,
+      "total": 2700,
       "max": 500,
       "min": 250
     },
