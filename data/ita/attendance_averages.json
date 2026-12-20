@@ -1,7 +1,7 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-20T12:41:33+00:00",
+  "updated": "2026-12-20T21:48:32+00:00",
   "clubs": [
     {
       "league": "LBA",
@@ -78,6 +78,22 @@
     {
       "league": "LBA",
       "season": "2026-27",
+      "club": "Nutribullet Treviso Basket",
+      "home_games_counted": 6,
+      "average": 4584,
+      "total": 27504,
+      "max": 5198,
+      "min": 3840,
+      "arenas": [
+        {
+          "arena": "Palaverde",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "LBA",
+      "season": "2026-27",
       "club": "Acqua S.Bernardo Cantù",
       "home_games_counted": 2,
       "average": 4512,
@@ -88,22 +104,6 @@
         {
           "arena": "PalaDesio",
           "games": 2
-        }
-      ]
-    },
-    {
-      "league": "LBA",
-      "season": "2026-27",
-      "club": "Nutribullet Treviso Basket",
-      "home_games_counted": 5,
-      "average": 4499,
-      "total": 22495,
-      "max": 5198,
-      "min": 3840,
-      "arenas": [
-        {
-          "arena": "Palaverde",
-          "games": 5
         }
       ]
     },
