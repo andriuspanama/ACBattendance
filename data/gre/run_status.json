@@ -1,10 +1,10 @@
 {
  "league": "GBL",
  "source": "esake.gr + Flashscore",
- "ok": true,
- "error": "",
+ "ok": false,
+ "error": "klaida skaitant svetainę: svetainė nepasiekiama arba neatsako",
  "notes": [],
  "last_ok": "2026-12-20T05:39:40+00:00",
  "last_new_attendance": "2026-12-19T21:42:00+00:00",
- "run_at": "2026-12-20T05:39:40+00:00"
+ "run_at": "2026-12-20T21:59:21+00:00"
 }

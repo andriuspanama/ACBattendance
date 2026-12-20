@@ -1,6 +1,7 @@
 league,season,club,home_games_counted,average,total,max,min
 GBL,2026-27,PAOK,1,9000,9000,9000,9000
 GBL,2026-27,Aris,5,5494,27472,6152,4000
+GBL,2026-27,Panathinaikos,1,3859,3859,3859,3859
 GBL,2026-27,Karditsas,4,3000,12000,3500,2500
 GBL,2026-27,Iraklis,2,2400,4800,3000,1800
 GBL,2026-27,Promitheas,1,2000,2000,2000,2000
@@ -12,5 +13,4 @@ GBL,2026-27,Athens,0,,0,,
 GBL,2026-27,Kolossos Rhodes,0,,0,,
 GBL,2026-27,Maroussi,0,,0,,
 GBL,2026-27,Olympiacos,0,,0,,
-GBL,2026-27,Panathinaikos,0,,0,,
 GBL,2026-27,Peristeri,0,,0,,

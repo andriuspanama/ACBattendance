@@ -1,10 +1,10 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-20T12:51:41+00:00",
+  "updated": "2026-12-20T21:55:37+00:00",
   "games": {
-    "checked": 75,
-    "with_attendance": 23
+    "checked": 77,
+    "with_attendance": 24
   },
   "clubs": [
     {
@@ -26,6 +26,16 @@
       "total": 27472,
       "max": 6152,
       "min": 4000
+    },
+    {
+      "league": "GBL",
+      "season": "2026-27",
+      "club": "Panathinaikos",
+      "home_games_counted": 1,
+      "average": 3859,
+      "total": 3859,
+      "max": 3859,
+      "min": 3859
     },
     {
       "league": "GBL",
@@ -131,16 +141,6 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Olympiacos",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Panathinaikos",
       "home_games_counted": 0,
       "average": null,
       "total": 0,
