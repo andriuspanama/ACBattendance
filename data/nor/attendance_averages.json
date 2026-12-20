@@ -1,21 +1,21 @@
 {
   "league": "BLNO",
   "season": "2026-27",
-  "updated": "2026-12-20T13:05:30+00:00",
+  "updated": "2026-12-20T22:07:54+00:00",
   "clubs": [
     {
       "league": "BLNO",
       "season": "2026-27",
       "club": "Kongsberg Miners",
-      "home_games_counted": 7,
-      "average": 478,
-      "total": 3345,
+      "home_games_counted": 8,
+      "average": 450,
+      "total": 3597,
       "max": 1120,
       "min": 217,
       "arenas": [
         {
           "arena": "Kongsberghallen",
-          "games": 7
+          "games": 8
         }
       ]
     },
