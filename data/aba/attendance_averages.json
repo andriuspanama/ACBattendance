@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-20T12:38:39+00:00",
+  "updated": "2026-12-20T21:47:14+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -43,15 +43,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Crvena zvezda Meridianbet",
-      "home_games_counted": 5,
-      "average": 2666,
-      "total": 13329,
+      "home_games_counted": 6,
+      "average": 2499,
+      "total": 14993,
       "max": 4149,
       "min": 1371,
       "arenas": [
         {
           "arena": "Košarkaška dvorana Aleksandar Nikolić",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -59,15 +59,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Zadar",
-      "home_games_counted": 5,
-      "average": 2640,
-      "total": 13200,
+      "home_games_counted": 6,
+      "average": 2450,
+      "total": 14700,
       "max": 5500,
       "min": 1200,
       "arenas": [
         {
           "arena": "Dvorana Krešimir Ćosić",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -187,15 +187,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "BC Vienna",
-      "home_games_counted": 5,
-      "average": 1010,
-      "total": 5050,
-      "max": 1600,
+      "home_games_counted": 6,
+      "average": 1142,
+      "total": 6850,
+      "max": 1800,
       "min": 600,
       "arenas": [
         {
           "arena": "BC Vienna Arena",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -216,6 +216,22 @@
         {
           "arena": "Arena Stožice",
           "games": 1
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
+      "club": "Mega Superbet",
+      "home_games_counted": 5,
+      "average": 980,
+      "total": 4902,
+      "max": 2000,
+      "min": 350,
+      "arenas": [
+        {
+          "arena": "Hala sportova Ranko Žeravica",
+          "games": 5
         }
       ]
     },
@@ -280,22 +296,6 @@
         {
           "arena": "ŠD Leona Štuklja Novo Mesto",
           "games": 7
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
-      "club": "Mega Superbet",
-      "home_games_counted": 4,
-      "average": 726,
-      "total": 2902,
-      "max": 1200,
-      "min": 350,
-      "arenas": [
-        {
-          "arena": "Hala sportova Ranko Žeravica",
-          "games": 4
         }
       ]
     },
