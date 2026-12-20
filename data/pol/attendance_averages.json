@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-20T12:56:06+00:00",
+  "updated": "2026-12-20T21:58:45+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -107,15 +107,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Górnik Zamek Książ Wałbrzych",
-      "home_games_counted": 4,
-      "average": 2154,
-      "total": 8614,
-      "max": 2176,
+      "home_games_counted": 5,
+      "average": 2165,
+      "total": 10825,
+      "max": 2211,
       "min": 2112,
       "arenas": [
         {
           "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -247,15 +247,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Dziki Warszawa",
-      "home_games_counted": 2,
-      "average": 1234,
-      "total": 2467,
-      "max": 1237,
+      "home_games_counted": 3,
+      "average": 1236,
+      "total": 3707,
+      "max": 1240,
       "min": 1230,
       "arenas": [
         {
           "arena": "Hala Koło",
-          "games": 2
+          "games": 3
         }
       ]
     },
