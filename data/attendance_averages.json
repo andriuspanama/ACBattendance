@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-19T21:19:52+00:00",
+  "updated": "2026-12-20T05:02:22+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -107,9 +107,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Ilerna Lleida",
-      "home_games_counted": 6,
-      "average": 5641,
-      "total": 33846,
+      "home_games_counted": 7,
+      "average": 5652,
+      "total": 39563,
       "max": 5804,
       "min": 5361
     },
