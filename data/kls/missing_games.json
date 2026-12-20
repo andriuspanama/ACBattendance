@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 82,
- "with_attendance": 82,
+ "played": 84,
+ "with_attendance": 84,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -38,8 +38,8 @@
    "with_attendance": 4
   },
   "Nis Maxbet": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Okk Beograd": {
    "played": 4,
@@ -62,8 +62,8 @@
    "with_attendance": 6
   },
   "Vojvodina Mts": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Zlatibor Mozzart": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-17T22:45:39+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

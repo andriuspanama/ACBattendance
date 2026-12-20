@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 305,
- "with_attendance": 305,
+ "played": 306,
+ "with_attendance": 306,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -58,8 +58,8 @@
    "with_attendance": 7
   },
   "Osaka Evessa": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Ryukyu Golden Kings": {
    "played": 11,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-19T13:09:41+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

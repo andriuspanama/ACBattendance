@@ -1,16 +1,16 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "played": 69,
+ "played": 74,
  "with_attendance": 61,
- "missing": 8,
+ "missing": 13,
  "clubs": {
   "CS Dinamo Bucuresti": {
    "played": 5,
    "with_attendance": 4
   },
   "CS Rapid Bucuresti": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "CS SCM Politehnica Timisoara": {
@@ -22,15 +22,15 @@
    "with_attendance": 5
   },
   "CSM CSU Raiffeisen Oradea": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "CSM Corona Brasov": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "CSM Galati": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 4
   },
   "CSM Petrolul BBA Ploiesti": {
@@ -38,7 +38,7 @@
    "with_attendance": 5
   },
   "CSM Targu Mures": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "CSO Voluntari": {
@@ -118,7 +118,42 @@
    "home": "CS SCM Politehnica Timisoara",
    "away": "CS Valcea 1924 Ramnicu Valcea",
    "url": "https://www.romania.basketball/meciuri/2910833"
+  },
+  {
+   "id": "2910827",
+   "date": "2026-12-19",
+   "home": "CS Rapid Bucuresti",
+   "away": "CSO Voluntari",
+   "url": "https://www.romania.basketball/meciuri/2910827"
+  },
+  {
+   "id": "2910831",
+   "date": "2026-12-19",
+   "home": "CSM Galati",
+   "away": "FC Arges Pitesti",
+   "url": "https://www.romania.basketball/meciuri/2910831"
+  },
+  {
+   "id": "2910835",
+   "date": "2026-12-19",
+   "home": "CSM Corona Brasov",
+   "away": "CS Dinamo Bucuresti",
+   "url": "https://www.romania.basketball/meciuri/2910835"
+  },
+  {
+   "id": "2910839",
+   "date": "2026-12-19",
+   "home": "CSM Targu Mures",
+   "away": "CSU Sibiu",
+   "url": "https://www.romania.basketball/meciuri/2910839"
+  },
+  {
+   "id": "2910841",
+   "date": "2026-12-19",
+   "home": "CSM CSU Raiffeisen Oradea",
+   "away": "CSM Petrolul BBA Ploiesti",
+   "url": "https://www.romania.basketball/meciuri/2910841"
   }
  ],
- "updated": "2026-12-19T06:07:57+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 102,
- "with_attendance": 102,
+ "played": 103,
+ "with_attendance": 103,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -26,8 +26,8 @@
    "with_attendance": 7
   },
   "Fitness First Würzburg Baskets": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "MHP RIESEN Ludwigsburg": {
    "played": 6,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-19T22:02:54+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

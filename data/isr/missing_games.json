@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 63,
+ "played": 64,
  "with_attendance": 54,
- "missing": 9,
+ "missing": 10,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -58,7 +58,7 @@
    "with_attendance": 4
   },
   "Maccabi Tapuzina Rishon LeZion": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   }
  },
@@ -125,7 +125,14 @@
    "home": "Hapoel Maoz Daniel Holon",
    "away": "Maccabi Rotshtein Ashdod",
    "url": "https://basket.co.il/game-zone.asp?GameId=26709&lang=en"
+  },
+  {
+   "id": "26710",
+   "date": "2026-12-19",
+   "home": "Maccabi Tapuzina Rishon LeZion",
+   "away": "Hapoel IBI Tel Aviv",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26710&lang=en"
   }
  ],
- "updated": "2026-12-19T06:07:57+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-19T13:09:28+00:00",
+ "updated": "2026-12-20T06:12:12+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -220,15 +220,15 @@
   },
   {
    "club": "Osaka Evessa",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 7056,
-   "weighted_capacity": 7081,
-   "filling_rate": 0.5463,
+   "weighted_capacity": 7079,
+   "filling_rate": 0.564,
    "arenas": [
     {
      "arena": "Ookini Arena Maishima",
-     "games": 10,
+     "games": 11,
      "capacity": 7056
     },
     {
@@ -438,7 +438,7 @@
    ]
   }
  ],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1659,6 +1659,10 @@
   "506684": {
    "arena": "Okinawa Suntory Arena",
    "capacity": 10000
+  },
+  "506693": {
+   "arena": "Ookini Arena Maishima",
+   "capacity": 7056
   }
  }
 }

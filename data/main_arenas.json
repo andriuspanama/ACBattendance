@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-20T06:12:12+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2098,8 +2098,8 @@
    "capacity": 6100,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Ilerna Lleida"
   },
   "Fortitudo Bologna": {
@@ -4579,8 +4579,8 @@
    "capacity": 7056,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 11,
+   "games": 11,
+   "of_games": 12,
    "league_name": "Osaka Evessa"
   },
   "Ovarense Basquetebol": {

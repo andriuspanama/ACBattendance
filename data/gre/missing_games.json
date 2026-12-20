@@ -1,9 +1,9 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "played": 72,
+ "played": 75,
  "with_attendance": 23,
- "missing": 49,
+ "missing": 52,
  "clubs": {
   "Aek": {
    "played": 5,
@@ -14,7 +14,7 @@
    "with_attendance": 5
   },
   "Iraklis": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 2
   },
   "Karditsas": {
@@ -30,11 +30,11 @@
    "with_attendance": 3
   },
   "Maroussi": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 0
   },
   "Mykonos": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 3
   },
   "Olympiacos": {
@@ -405,7 +405,28 @@
    "home": "Olympiacos",
    "away": "PAOK",
    "url": "https://www.flashscore.com/match/basketball/olympiacos-piraeus-ptNXXDf6/paok-4UTqgXPe/?mid=4ITCzXUH"
+  },
+  {
+   "id": "0AF871B4",
+   "date": "2026-12-19",
+   "home": "Iraklis",
+   "away": "Kolossos Rhodes",
+   "url": "https://www.flashscore.com/match/basketball/iraklis-SGslKQ8c/kolossos-rhodes-GYAcmr6n/?mid=6TSO5Qlm"
+  },
+  {
+   "id": "90B23209",
+   "date": "2026-12-19",
+   "home": "Mykonos",
+   "away": "Karditsas",
+   "url": "https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/mykonos-Iqi5attH/?mid=8zE50VC7"
+  },
+  {
+   "id": "EE5EC285",
+   "date": "2026-12-19",
+   "home": "Maroussi",
+   "away": "PAOK",
+   "url": "https://www.flashscore.com/match/basketball/maroussi-K8AGZZPg/paok-4UTqgXPe/?mid=hpRW34Ja"
   }
  ],
- "updated": "2026-12-19T22:02:54+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

@@ -1,9 +1,9 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "played": 65,
+ "played": 66,
  "with_attendance": 62,
- "missing": 3,
+ "missing": 4,
  "clubs": {
   "CAB Madeira": {
    "played": 4,
@@ -22,7 +22,7 @@
    "with_attendance": 5
   },
   "Ovarense GAVEX": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 2
   },
   "Portimonense SC": {
@@ -75,7 +75,14 @@
    "home": "Ovarense GAVEX",
    "away": "Esgueira Aveiro OLI",
    "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414137"
+  },
+  {
+   "id": "414150",
+   "date": "2026-12-19",
+   "home": "Ovarense GAVEX",
+   "away": "Portimonense SC",
+   "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414150"
   }
  ],
- "updated": "2026-12-19T22:02:54+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

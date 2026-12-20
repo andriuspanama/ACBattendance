@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-17T22:45:27+00:00",
+ "updated": "2026-12-20T06:12:12+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -125,15 +125,15 @@
   },
   {
    "club": "Nis Maxbet",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.5417,
+   "filling_rate": 0.5214,
    "arenas": [
     {
      "arena": "Hala OŠ Dušan Radović",
-     "games": 6,
+     "games": 7,
      "capacity": 1000
     }
    ]
@@ -215,15 +215,15 @@
   },
   {
    "club": "Vojvodina Mts",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.7333,
+   "filling_rate": 0.7714,
    "arenas": [
     {
      "arena": "SPC Vojvodina",
-     "games": 6,
+     "games": 7,
      "capacity": 500
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-17",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -574,6 +574,14 @@
   "83": {
    "arena": "Hala sportova Strelište",
    "capacity": 961
+  },
+  "92": {
+   "arena": "SPC Vojvodina",
+   "capacity": 500
+  },
+  "96": {
+   "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
   }
  }
 }

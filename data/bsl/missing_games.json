@@ -1,12 +1,12 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 87,
+ "played": 90,
  "with_attendance": 86,
- "missing": 1,
+ "missing": 4,
  "clubs": {
   "Aliağa Petkim Spor": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Anadolu Efes": {
@@ -22,7 +22,7 @@
    "with_attendance": 6
   },
   "Biotekno Körfez Basket": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Bursaspor Basketbol": {
@@ -66,7 +66,7 @@
    "with_attendance": 6
   },
   "Yukatel Denizli Basket": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   }
  },
@@ -77,7 +77,28 @@
    "home": "Trabzonspor",
    "away": "Galatasaray Mct Technıc",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346363"
+  },
+  {
+   "id": "2026-12-19-aliaga-petkim-spor-karsiyaka",
+   "date": "2026-12-19",
+   "home": "Aliağa Petkim Spor",
+   "away": "Karşıyaka",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346366"
+  },
+  {
+   "id": "2026-12-19-biotekno-korfez-basket-bursaspor-basketbol",
+   "date": "2026-12-19",
+   "home": "Biotekno Körfez Basket",
+   "away": "Bursaspor Basketbol",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346367"
+  },
+  {
+   "id": "2026-12-19-yukatel-denizli-basket-pizzabulls-bordo-bandirma",
+   "date": "2026-12-19",
+   "home": "Yukatel Denizli Basket",
+   "away": "Pizzabulls Bordo Bandırma",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346369"
   }
  ],
- "updated": "2026-12-19T06:07:57+00:00"
+ "updated": "2026-12-20T06:12:22+00:00"
 }

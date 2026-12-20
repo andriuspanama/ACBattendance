@@ -1,9 +1,9 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 108,
- "with_attendance": 108,
- "missing": 0,
+ "played": 111,
+ "with_attendance": 109,
+ "missing": 2,
  "clubs": {
   "Asisa Joventut": {
    "played": 6,
@@ -22,8 +22,8 @@
    "with_attendance": 6
   },
   "Ilerna Lleida": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Kidsandus Manresa": {
    "played": 7,
@@ -66,11 +66,11 @@
    "with_attendance": 6
   },
   "Ucam Murcia": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Unicaja": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Valencia Basket": {
@@ -78,6 +78,21 @@
    "with_attendance": 5
   }
  },
- "games": [],
- "updated": "2026-12-14T15:33:46+00:00"
+ "games": [
+  {
+   "id": "105483",
+   "date": "",
+   "home": "Ucam Murcia",
+   "away": "Recoletas Salud San Pablo Burgos",
+   "url": "https://live.acb.com/partidos/ucam-murcia-vs-recoletas-salud-san-pablo-burgos-105483/resumen"
+  },
+  {
+   "id": "105484",
+   "date": "",
+   "home": "Unicaja",
+   "away": "Asisa Joventut",
+   "url": "https://live.acb.com/partidos/unicaja-vs-asisa-joventut-105484/resumen"
+  }
+ ],
+ "updated": "2026-12-20T06:12:22+00:00"
 }
