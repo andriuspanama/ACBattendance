@@ -1,8 +1,8 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 64,
- "with_attendance": 54,
+ "played": 65,
+ "with_attendance": 55,
  "missing": 10,
  "clubs": {
   "Bnei Penlink Herzliya": {
@@ -34,8 +34,8 @@
    "with_attendance": 4
   },
   "Hapoel Midtown Jerusalem": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Ironi Hai Motors Ness Ziona": {
    "played": 4,
@@ -134,5 +134,5 @@
    "url": "https://basket.co.il/game-zone.asp?GameId=26710&lang=en"
   }
  ],
- "updated": "2026-12-20T06:12:22+00:00"
+ "updated": "2026-12-20T22:18:42+00:00"
 }

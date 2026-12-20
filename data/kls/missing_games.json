@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 84,
- "with_attendance": 84,
+ "played": 85,
+ "with_attendance": 85,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -14,8 +14,8 @@
    "with_attendance": 5
   },
   "Cacak 94": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Dynamic Balkan Bet": {
    "played": 6,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T06:12:22+00:00"
+ "updated": "2026-12-20T22:18:42+00:00"
 }

@@ -1,19 +1,19 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1530,
-   "weighted_capacity": 1544,
-   "filling_rate": 0.6541,
+   "weighted_capacity": 1587,
+   "filling_rate": 0.7195,
    "arenas": [
     {
      "arena": "BC Vienna Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 1530
     }
    ]
@@ -105,15 +105,15 @@
   },
   {
    "club": "Crvena zvezda Meridianbet",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 8000,
    "weighted_capacity": 8000,
-   "filling_rate": 0.3332,
+   "filling_rate": 0.3124,
    "arenas": [
     {
      "arena": "Košarkaška dvorana Aleksandar Nikolić",
-     "games": 5,
+     "games": 6,
      "capacity": 8000
     }
    ]
@@ -195,15 +195,15 @@
   },
   {
    "club": "Mega Superbet",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.1451,
+   "filling_rate": 0.1961,
    "arenas": [
     {
      "arena": "Hala sportova Ranko Žeravica",
-     "games": 4,
+     "games": 5,
      "capacity": 5000
     }
    ]
@@ -320,22 +320,22 @@
   },
   {
    "club": "Zadar",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 8500,
    "weighted_capacity": 8500,
-   "filling_rate": 0.3106,
+   "filling_rate": 0.2882,
    "arenas": [
     {
      "arena": "Dvorana Krešimir Ćosić",
-     "games": 5,
+     "games": 6,
      "capacity": 8500
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -736,6 +736,22 @@
   "115": {
    "arena": "GSD Pecara",
    "capacity": 4500
+  },
+  "111": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
+  },
+  "116": {
+   "arena": "Hala sportova Ranko Žeravica",
+   "capacity": 5000
+  },
+  "117": {
+   "arena": "BC Vienna Arena",
+   "capacity": 1530
+  },
+  "118": {
+   "arena": "Dvorana Krešimir Ćosić",
+   "capacity": 8500
   }
  }
 }

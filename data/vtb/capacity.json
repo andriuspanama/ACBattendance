@@ -1,19 +1,19 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-20T13:13:25+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "Avtodor",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 5500,
    "weighted_capacity": 5500,
-   "filling_rate": 0.2509,
+   "filling_rate": 0.2425,
    "arenas": [
     {
      "arena": "Kristall Ice Palace",
-     "games": 7,
+     "games": 8,
      "capacity": 5500
     }
    ]
@@ -100,15 +100,15 @@
   },
   {
    "club": "MBA",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.3034,
+   "filling_rate": 0.2955,
    "arenas": [
     {
      "arena": "Basket Hall Moscow",
-     "games": 7,
+     "games": 8,
      "capacity": 5000
     }
    ]
@@ -481,9 +481,17 @@
    "arena": "Molot Sports Palace",
    "capacity": 7000
   },
+  "1081846": {
+   "arena": "Basket Hall Moscow",
+   "capacity": 5000
+  },
   "1081909": {
    "arena": "DIVS Uralochka",
    "capacity": 5000
+  },
+  "1081910": {
+   "arena": "Kristall Ice Palace",
+   "capacity": 5500
   }
  }
 }

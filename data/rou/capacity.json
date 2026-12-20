@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -522,6 +522,10 @@
   "2910841": {
    "arena": "Arena Antonio Alexe",
    "capacity": 2500
+  },
+  "2910926": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
   }
  }
 }

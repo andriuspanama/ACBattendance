@@ -1,20 +1,25 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-20T06:12:12+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 13488,
-   "weighted_capacity": 13488,
-   "filling_rate": 0.6834,
+   "weighted_capacity": 12816,
+   "filling_rate": 0.7104,
    "arenas": [
     {
      "arena": "Uber Arena",
      "games": 6,
      "capacity": 13488
+    },
+    {
+     "arena": "Max-Schmeling Halle Berlin",
+     "games": 1,
+     "capacity": 8787
     }
    ]
   },
@@ -35,15 +40,15 @@
   },
   {
    "club": "Basketball Löwen Braunschweig",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 6358,
    "weighted_capacity": 6358,
-   "filling_rate": 0.5121,
+   "filling_rate": 0.5136,
    "arenas": [
     {
      "arena": "Volkswagen Halle Braunschweig",
-     "games": 7,
+     "games": 8,
      "capacity": 6358
     }
    ]
@@ -200,15 +205,15 @@
   },
   {
    "club": "Science City Jena",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3125,
    "weighted_capacity": 3125,
-   "filling_rate": 0.8348,
+   "filling_rate": 0.8623,
    "arenas": [
     {
      "arena": "Sparkassen-Arena Jena",
-     "games": 5,
+     "games": 6,
      "capacity": 3125
     }
    ]
@@ -230,15 +235,15 @@
   },
   {
    "club": "VET-CONCEPT Gladiators Trier",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5495,
-   "weighted_capacity": 5525,
-   "filling_rate": 0.9897,
+   "weighted_capacity": 5532,
+   "filling_rate": 0.9914,
    "arenas": [
     {
      "arena": "SWT-Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 5495
     }
    ]
@@ -275,7 +280,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -688,6 +693,26 @@
   "2006823": {
    "arena": "tectake ARENA Würzburg",
    "capacity": 3140
+  },
+  "2006824": {
+   "arena": "Max-Schmeling Halle Berlin",
+   "capacity": 8787
+  },
+  "2006825": {
+   "arena": "Telekom Dome Bonn",
+   "capacity": 6000
+  },
+  "2006826": {
+   "arena": "Sparkassen-Arena Jena",
+   "capacity": 3125
+  },
+  "2006827": {
+   "arena": "Volkswagen Halle Braunschweig",
+   "capacity": 6358
+  },
+  "2006828": {
+   "arena": "SWT-Arena",
+   "capacity": 5495
   }
  }
 }

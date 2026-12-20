@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-20T13:13:25+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -137,7 +137,7 @@
    "league": "BBL",
    "source": "games",
    "games": 6,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "ALBA BERLIN"
   },
   "Alftanes": {
@@ -397,8 +397,8 @@
    "capacity": 5500,
    "league": "VTB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Avtodor"
   },
   "BC Balkan Botevgrad": {
@@ -751,8 +751,8 @@
    "capacity": 1530,
    "league": "ABA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "BC Vienna"
   },
   "BC Yambol": {
@@ -1495,8 +1495,8 @@
    "capacity": 500,
    "league": "LNBM",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Steaua Bucuresti"
   },
   "CSKA Moscow": {
@@ -1903,8 +1903,8 @@
    "capacity": 1298,
    "league": "PLK",
    "source": "games",
-   "games": 2,
-   "of_games": 2,
+   "games": 3,
+   "of_games": 3,
    "league_name": "Dziki Warszawa"
   },
   "ESSM Le Portel": {
@@ -2311,8 +2311,8 @@
    "capacity": 5495,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "VET-CONCEPT Gladiators Trier"
   },
   "Gladsaxe BK": {
@@ -2335,8 +2335,8 @@
    "capacity": 3000,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Górnik Zamek Książ Wałbrzych"
   },
   "Goyang Sono Skygunners": {
@@ -2920,8 +2920,8 @@
    "capacity": 8000,
    "league": "ABA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Crvena zvezda Meridianbet"
   },
   "KK Dinamo Zagreb": {
@@ -3148,8 +3148,8 @@
    "capacity": 5000,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Mega Superbet"
   },
   "KK Metalac Valjevo": {
@@ -3460,8 +3460,8 @@
    "capacity": 8500,
    "league": "ABA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Zadar"
   },
   "KK Zlatibor": {
@@ -3688,8 +3688,8 @@
    "capacity": 800,
    "league": "LEBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Keila Basket"
   },
   "Keila KK": {
@@ -3778,8 +3778,8 @@
    "capacity": 2000,
    "league": "BLNO",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Kongsberg Miners"
   },
   "Koping Stars": {
@@ -4054,8 +4054,8 @@
    "capacity": 6358,
    "league": "BBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Basketball Löwen Braunschweig"
   },
   "Lugano Tigers": {
@@ -4075,8 +4075,8 @@
    "capacity": 5000,
    "league": "VTB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "MBA"
   },
   "MBK Banik Handlova": {
@@ -4203,15 +4203,15 @@
    "league_name": "Maroussi"
   },
   "Maxima Roma": {
-   "arena": "PalaEur",
+   "arena": "Palazzetto dello Sport",
    "city": "Roma",
-   "lat": 41.82526,
-   "lon": 12.46658,
-   "capacity": 11200,
+   "lat": 41.9296,
+   "lon": 12.47075,
+   "capacity": 3500,
    "league": "LBA",
    "source": "games",
    "games": 3,
-   "of_games": 5,
+   "of_games": 6,
    "league_name": "Maxima Roma"
   },
   "Mažeikiai Basketball": {
@@ -4654,8 +4654,8 @@
    "capacity": 4530,
    "league": "LBA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "UNA Hotels Reggio Emilia"
   },
   "Pallacanestro Trieste": {
@@ -4903,8 +4903,8 @@
    "capacity": 2400,
    "league": "LEBL",
    "source": "games",
-   "games": 5,
-   "of_games": 8,
+   "games": 6,
+   "of_games": 9,
    "league_name": "Rigas Ekselences Juniori"
   },
   "Rigas Zelli": {
@@ -5203,8 +5203,8 @@
    "capacity": 3125,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Science City Jena"
   },
   "Seahorses Mikawa": {
@@ -5662,8 +5662,8 @@
    "capacity": 6000,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Telekom Baskets Bonn"
   },
   "Tigers Tubingen": {
@@ -5920,8 +5920,8 @@
    "capacity": 3509,
    "league": "LBA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Umana Reyer Venezia"
   },
   "Umea Basket": {
@@ -5965,8 +5965,8 @@
    "capacity": 5344,
    "league": "LBA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Nutribullet Treviso Basket"
   },
   "Uppsala Basket": {
@@ -6285,6 +6285,7 @@
    "BMA365 Bamberg Baskets": "Bamberg Baskets",
    "Basketball Löwen Braunschweig": "Lowen Braunschweig",
    "EWE Baskets Oldenburg": "EWE Baskets Oldenburg",
+   "FC Bayern Basketball": "Bayern Munich",
    "FC Bayern München Basketball": "Bayern Munich",
    "Fitness First Würzburg Baskets": "Wurzburg Baskets",
    "MHP RIESEN Ludwigsburg": "MHP Riesen Ludwigsburg",

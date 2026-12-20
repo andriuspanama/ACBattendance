@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-20T06:12:12+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Cacak 94",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1000,
    "weighted_capacity": 1000,
    "filling_rate": 0.2,
    "arenas": [
     {
      "arena": "Hala Mladost Atenica",
-     "games": 4,
+     "games": 5,
      "capacity": 1000
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -581,6 +581,10 @@
   },
   "96": {
    "arena": "Hala OŠ Dušan Radović",
+   "capacity": 1000
+  },
+  "89": {
+   "arena": "Hala Mladost Atenica",
    "capacity": 1000
   }
  }

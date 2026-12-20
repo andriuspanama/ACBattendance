@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -110,15 +110,15 @@
   },
   {
    "club": "Hapoel Midtown Jerusalem",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 11600,
    "weighted_capacity": 11600,
-   "filling_rate": 0.3477,
+   "filling_rate": 0.3458,
    "arenas": [
     {
      "arena": "Pais Arena Jerusalem",
-     "games": 4,
+     "games": 5,
      "capacity": 11600
     }
    ]
@@ -215,7 +215,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-14",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "26646": {
    "arena": "Menora Mivtachim Arena",

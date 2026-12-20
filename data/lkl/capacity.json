@@ -1,7 +1,7 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-20T22:18:28+00:00",
  "clubs": [
   {
    "club": "Gargzdai",
@@ -125,37 +125,37 @@
   },
   {
    "club": "Taurage",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2020,
-   "weighted_capacity": 2050,
-   "filling_rate": 0.9236,
+   "weighted_capacity": 2046,
+   "filling_rate": 0.926,
    "arenas": [
     {
      "arena": "Tauragės Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 2020
     }
    ]
   },
   {
    "club": "Zalgiris Kaunas",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 15415,
    "weighted_capacity": 15415,
-   "filling_rate": 0.3638,
+   "filling_rate": 0.3454,
    "arenas": [
     {
      "arena": "Žalgirio arena",
-     "games": 6,
+     "games": 7,
      "capacity": 15415
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "0SH0jQv0": {
    "arena": "Arena Vilnius",
@@ -224,6 +224,10 @@
   "ImKNkvWb": {
    "arena": "Utenos daugiafunkcis sporto centras",
    "capacity": 2500
+  },
+  "ImbgqUlU": {
+   "arena": "Tauragės Arena",
+   "capacity": 2020
   },
   "KWO7qIRF": {
    "arena": "Švyturio arena",
@@ -396,6 +400,10 @@
   "pvzZ5Bwf": {
    "arena": "Švyturio arena",
    "capacity": 6200
+  },
+  "pz0oojKH": {
+   "arena": "Žalgirio arena",
+   "capacity": 15415
   },
   "tngJjZYr": {
    "arena": "Utenos daugiafunkcis sporto centras",

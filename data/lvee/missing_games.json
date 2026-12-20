@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 109,
- "with_attendance": 109,
+ "played": 111,
+ "with_attendance": 111,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -26,8 +26,8 @@
    "with_attendance": 8
   },
   "Keila Basket": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Keila KK": {
    "played": 9,
@@ -38,8 +38,8 @@
    "with_attendance": 4
   },
   "Rigas Ekselences Juniori": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "Rīgas Zeļļi": {
    "played": 9,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-19T22:02:54+00:00"
+ "updated": "2026-12-20T22:18:42+00:00"
 }

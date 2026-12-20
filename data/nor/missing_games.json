@@ -1,8 +1,8 @@
 {
  "league": "BLNO",
  "season": "2026-27",
- "played": 77,
- "with_attendance": 77,
+ "played": 78,
+ "with_attendance": 78,
  "missing": 0,
  "clubs": {
   "Ammerud BLNO": {
@@ -30,8 +30,8 @@
    "with_attendance": 8
   },
   "Kongsberg Miners": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Nidaros Jets": {
    "played": 9,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-19T22:02:54+00:00"
+ "updated": "2026-12-20T22:18:42+00:00"
 }

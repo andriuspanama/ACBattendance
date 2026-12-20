@@ -1,13 +1,13 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "played": 77,
- "with_attendance": 77,
+ "played": 79,
+ "with_attendance": 79,
  "missing": 0,
  "clubs": {
   "Avtodor": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "BETCITY PARMA": {
    "played": 6,
@@ -30,8 +30,8 @@
    "with_attendance": 7
   },
   "MBA": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Samara": {
    "played": 8,
@@ -51,5 +51,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T13:13:38+00:00"
+ "updated": "2026-12-20T22:18:42+00:00"
 }
