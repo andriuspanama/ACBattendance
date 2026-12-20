@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-20T13:04:19+00:00",
+  "updated": "2026-12-20T22:06:39+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -139,15 +139,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "MBA",
-      "home_games_counted": 7,
-      "average": 1517,
-      "total": 10618,
+      "home_games_counted": 8,
+      "average": 1478,
+      "total": 11820,
       "max": 3159,
       "min": 1003,
       "arenas": [
         {
           "arena": "Basket Hall Moscow",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "Avtodor",
-      "home_games_counted": 7,
-      "average": 1380,
-      "total": 9658,
+      "home_games_counted": 8,
+      "average": 1334,
+      "total": 10670,
       "max": 1752,
       "min": 720,
       "arenas": [
         {
           "arena": "DS Kristall",
-          "games": 7
+          "games": 8
         }
       ]
     },
