@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-20T05:02:22+00:00",
+  "updated": "2026-12-20T12:18:57+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -17,11 +17,11 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Unicaja",
-      "home_games_counted": 5,
-      "average": 10000,
-      "total": 50002,
+      "home_games_counted": 6,
+      "average": 9872,
+      "total": 59229,
       "max": 10681,
-      "min": 9275
+      "min": 9227
     },
     {
       "league": "ACB",
@@ -86,22 +86,22 @@
     {
       "league": "ACB",
       "season": "2026-27",
+      "club": "Ucam Murcia",
+      "home_games_counted": 7,
+      "average": 6358,
+      "total": 44508,
+      "max": 7211,
+      "min": 5819
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
       "club": "Leyma Coruna",
       "home_games_counted": 7,
       "average": 6345,
       "total": 44417,
       "max": 7958,
       "min": 5514
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Ucam Murcia",
-      "home_games_counted": 6,
-      "average": 6305,
-      "total": 37828,
-      "max": 7211,
-      "min": 5819
     },
     {
       "league": "ACB",
@@ -137,9 +137,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Kidsandus Manresa",
-      "home_games_counted": 7,
-      "average": 4694,
-      "total": 32858,
+      "home_games_counted": 8,
+      "average": 4711,
+      "total": 37688,
       "max": 4886,
       "min": 4210
     },
