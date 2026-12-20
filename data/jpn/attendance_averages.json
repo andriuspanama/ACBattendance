@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-19T21:52:37+00:00",
+  "updated": "2026-12-20T05:50:12+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -395,15 +395,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Osaka Evessa",
-      "home_games_counted": 11,
-      "average": 3868,
-      "total": 42550,
+      "home_games_counted": 12,
+      "average": 3992,
+      "total": 47905,
       "max": 5949,
       "min": 2395,
       "arenas": [
         {
           "arena": "Ookini Arena Maishima",
-          "games": 10
+          "games": 11
         },
         {
           "arena": "Asue Arena Osaka",
