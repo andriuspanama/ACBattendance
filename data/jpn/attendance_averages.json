@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-20T05:50:12+00:00",
+  "updated": "2026-12-20T13:03:04+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -23,15 +23,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Chibajets",
-      "home_games_counted": 15,
-      "average": 9381,
-      "total": 140721,
+      "home_games_counted": 16,
+      "average": 9429,
+      "total": 150866,
       "max": 10636,
       "min": 4682,
       "arenas": [
         {
           "arena": "Lala Arena Tokyo-Bay",
-          "games": 14
+          "games": 15
         },
         {
           "arena": "Funabashi Arena",
@@ -43,15 +43,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Alvark Tokyo",
-      "home_games_counted": 16,
-      "average": 8645,
-      "total": 138324,
+      "home_games_counted": 17,
+      "average": 8631,
+      "total": 146732,
       "max": 9591,
       "min": 7445,
       "arenas": [
         {
           "arena": "Toyota Arena Tokyo",
-          "games": 16
+          "games": 17
         }
       ]
     },
@@ -59,15 +59,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Ryukyu Golden Kings",
-      "home_games_counted": 11,
-      "average": 8023,
-      "total": 88256,
+      "home_games_counted": 12,
+      "average": 7990,
+      "total": 95881,
       "max": 8601,
       "min": 7302,
       "arenas": [
         {
           "arena": "Okinawa Suntory Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Levanga Hokkaido",
-      "home_games_counted": 11,
-      "average": 5772,
-      "total": 63491,
+      "home_games_counted": 12,
+      "average": 5786,
+      "total": 69428,
       "max": 6347,
       "min": 5045,
       "arenas": [
         {
           "arena": "Hokkai Kita-Yale",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -139,15 +139,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Saga Ballooners",
-      "home_games_counted": 12,
-      "average": 5209,
-      "total": 62511,
+      "home_games_counted": 13,
+      "average": 5174,
+      "total": 67266,
       "max": 7903,
       "min": 3586,
       "arenas": [
         {
           "arena": "Saga Arena",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Gunma Crane Thunders",
-      "home_games_counted": 12,
-      "average": 5093,
-      "total": 61113,
-      "max": 5219,
+      "home_games_counted": 13,
+      "average": 5104,
+      "total": 66355,
+      "max": 5242,
       "min": 4911,
       "arenas": [
         {
           "arena": "Openhouse Arena Ota",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -223,15 +223,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Toyama Grouses",
-      "home_games_counted": 12,
-      "average": 4469,
-      "total": 53623,
+      "home_games_counted": 13,
+      "average": 4482,
+      "total": 58267,
       "max": 5012,
       "min": 4148,
       "arenas": [
         {
           "arena": "Ykk Ap Arena",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -287,15 +287,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Altiri Chiba",
-      "home_games_counted": 11,
-      "average": 4362,
-      "total": 47977,
+      "home_games_counted": 12,
+      "average": 4335,
+      "total": 52025,
       "max": 4763,
       "min": 4023,
       "arenas": [
         {
           "arena": "Chibagin Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -319,15 +319,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Hiroshima Dragonflies",
-      "home_games_counted": 13,
-      "average": 4163,
-      "total": 54121,
+      "home_games_counted": 14,
+      "average": 4230,
+      "total": 59219,
       "max": 5558,
       "min": 2706,
       "arenas": [
         {
           "arena": "Hiroshima Green Arena",
-          "games": 9
+          "games": 10
         },
         {
           "arena": "Fpco Arena Fukuyama",
@@ -335,26 +335,6 @@
         },
         {
           "arena": "Hiroshima Sun Plaza Hall",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
-      "club": "Ibaraki Robots",
-      "home_games_counted": 13,
-      "average": 4120,
-      "total": 53566,
-      "max": 4778,
-      "min": 3012,
-      "arenas": [
-        {
-          "arena": "Adastria Mito Arena",
-          "games": 12
-        },
-        {
-          "arena": "Hitachi City Ikenokawa Sakura Arena",
           "games": 1
         }
       ]
@@ -372,6 +352,26 @@
         {
           "arena": "Nissin Electric Arena Kyoto",
           "games": 15
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Ibaraki Robots",
+      "home_games_counted": 14,
+      "average": 4008,
+      "total": 56110,
+      "max": 4778,
+      "min": 2544,
+      "arenas": [
+        {
+          "arena": "Adastria Mito Arena",
+          "games": 12
+        },
+        {
+          "arena": "Hitachi City Ikenokawa Sakura Arena",
+          "games": 2
         }
       ]
     },
@@ -431,9 +431,9 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Seahorses Mikawa",
-      "home_games_counted": 9,
-      "average": 2380,
-      "total": 21423,
+      "home_games_counted": 10,
+      "average": 2451,
+      "total": 24506,
       "max": 3303,
       "min": 1802,
       "arenas": [
@@ -443,7 +443,7 @@
         },
         {
           "arena": "Wing Arena Kariya",
-          "games": 3
+          "games": 4
         }
       ]
     }
