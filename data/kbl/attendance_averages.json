@@ -1,21 +1,21 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-20T05:55:09+00:00",
+  "updated": "2026-12-20T13:08:27+00:00",
   "clubs": [
     {
       "league": "KBL",
       "season": "2026-27",
       "club": "Goyang Sono Skygunners",
-      "home_games_counted": 9,
-      "average": 4316,
-      "total": 38840,
+      "home_games_counted": 10,
+      "average": 4356,
+      "total": 43558,
       "max": 6300,
       "min": 2674,
       "arenas": [
         {
           "arena": "Goyang Sono Arena",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -71,31 +71,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Anyang Jung Kwan Jang Red Boosters",
-      "home_games_counted": 11,
-      "average": 3311,
-      "total": 36425,
+      "home_games_counted": 12,
+      "average": 3403,
+      "total": 40841,
       "max": 4714,
       "min": 1987,
       "arenas": [
         {
           "arena": "Anyang Jung Kwan Jang Arena",
-          "games": 11
-        }
-      ]
-    },
-    {
-      "league": "KBL",
-      "season": "2026-27",
-      "club": "Seoul Samsung Thunders",
-      "home_games_counted": 11,
-      "average": 3265,
-      "total": 35918,
-      "max": 5084,
-      "min": 1675,
-      "arenas": [
-        {
-          "arena": "Jamsil Students' Gymnasium",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -112,6 +96,22 @@
         {
           "arena": "Wonju DB Promy Arena",
           "games": 9
+        }
+      ]
+    },
+    {
+      "league": "KBL",
+      "season": "2026-27",
+      "club": "Seoul Samsung Thunders",
+      "home_games_counted": 12,
+      "average": 3234,
+      "total": 38805,
+      "max": 5084,
+      "min": 1675,
+      "arenas": [
+        {
+          "arena": "Jamsil Students' Gymnasium",
+          "games": 12
         }
       ]
     },
