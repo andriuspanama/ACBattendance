@@ -1,15 +1,15 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-20T12:43:01+00:00",
+  "updated": "2026-12-20T21:49:31+00:00",
   "clubs": [
     {
       "league": "BBL",
       "season": "2026-27",
       "club": "ALBA BERLIN",
-      "home_games_counted": 6,
-      "average": 9218,
-      "total": 55310,
+      "home_games_counted": 7,
+      "average": 9104,
+      "total": 63730,
       "max": 13488,
       "min": 6711,
       "arenas": [
@@ -17,6 +17,11 @@
           "arena": "Uber Arena",
           "games": 6,
           "capacity": 13488
+        },
+        {
+          "arena": "Max-Schmeling Halle Berlin",
+          "games": 1,
+          "capacity": 8787
         }
       ]
     },
@@ -41,15 +46,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "VET-CONCEPT Gladiators Trier",
-      "home_games_counted": 5,
-      "average": 5468,
-      "total": 27340,
+      "home_games_counted": 6,
+      "average": 5485,
+      "total": 32910,
       "max": 5570,
       "min": 5400,
       "arenas": [
         {
           "arena": "SWT-Arena",
-          "games": 5,
+          "games": 6,
           "capacity": 5400
         }
       ]
@@ -177,15 +182,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Basketball Löwen Braunschweig",
-      "home_games_counted": 7,
-      "average": 3256,
-      "total": 22791,
+      "home_games_counted": 8,
+      "average": 3266,
+      "total": 26125,
       "max": 3590,
       "min": 3004,
       "arenas": [
         {
           "arena": "Volkswagen Halle Braunschweig",
-          "games": 7,
+          "games": 8,
           "capacity": 6358
         }
       ]
@@ -279,15 +284,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Science City Jena",
-      "home_games_counted": 5,
-      "average": 2609,
-      "total": 13043,
+      "home_games_counted": 6,
+      "average": 2695,
+      "total": 16168,
       "max": 3125,
       "min": 2181,
       "arenas": [
         {
           "arena": "Sparkassen-Arena Jena",
-          "games": 5,
+          "games": 6,
           "capacity": 3125
         }
       ]
