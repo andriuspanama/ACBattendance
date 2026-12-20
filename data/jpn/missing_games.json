@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 306,
- "with_attendance": 306,
+ "played": 317,
+ "with_attendance": 317,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -10,28 +10,28 @@
    "with_attendance": 11
   },
   "Altiri Chiba": {
-   "played": 11,
-   "with_attendance": 11
-  },
-  "Alvark Tokyo": {
-   "played": 16,
-   "with_attendance": 16
-  },
-  "Chibajets": {
-   "played": 15,
-   "with_attendance": 15
-  },
-  "Gunma Crane Thunders": {
    "played": 12,
    "with_attendance": 12
   },
-  "Hiroshima Dragonflies": {
+  "Alvark Tokyo": {
+   "played": 17,
+   "with_attendance": 17
+  },
+  "Chibajets": {
+   "played": 16,
+   "with_attendance": 16
+  },
+  "Gunma Crane Thunders": {
    "played": 13,
    "with_attendance": 13
   },
+  "Hiroshima Dragonflies": {
+   "played": 14,
+   "with_attendance": 14
+  },
   "Ibaraki Robots": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Kawasaki Brave Thunders": {
    "played": 11,
@@ -46,8 +46,8 @@
    "with_attendance": 15
   },
   "Levanga Hokkaido": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Nagasaki Velca": {
    "played": 13,
@@ -62,20 +62,20 @@
    "with_attendance": 12
   },
   "Ryukyu Golden Kings": {
-   "played": 11,
-   "with_attendance": 11
-  },
-  "Saga Ballooners": {
    "played": 12,
    "with_attendance": 12
+  },
+  "Saga Ballooners": {
+   "played": 13,
+   "with_attendance": 13
   },
   "San-En Neophoenix": {
    "played": 6,
    "with_attendance": 6
   },
   "Seahorses Mikawa": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "Sendai 89ers": {
    "played": 12,
@@ -98,8 +98,8 @@
    "with_attendance": 12
   },
   "Toyama Grouses": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Utsunomiya Brex": {
    "played": 13,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T06:12:22+00:00"
+ "updated": "2026-12-20T13:13:38+00:00"
 }

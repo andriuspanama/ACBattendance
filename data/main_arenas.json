@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-20T06:12:12+00:00",
+ "updated": "2026-12-20T13:13:25+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -31,8 +31,8 @@
    "capacity": 9025,
    "league": "GBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Aek"
   },
   "AEK Larnaca B.C.": {
@@ -178,8 +178,8 @@
    "capacity": 7548,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Altiri Chiba"
   },
   "Alvark Tokyo": {
@@ -190,8 +190,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 16,
-   "of_games": 16,
+   "games": 17,
+   "of_games": 17,
    "league_name": "Alvark Tokyo"
   },
   "Alytus Patriotai": {
@@ -256,8 +256,8 @@
    "capacity": 6690,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Anyang Jung Kwan Jang Red Boosters"
   },
   "Aomori Wats": {
@@ -739,8 +739,8 @@
    "capacity": 5000,
    "league": "VTB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Uralmash"
   },
   "BC Vienna": {
@@ -1168,8 +1168,8 @@
    "capacity": 5000,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Kidsandus Manresa"
   },
   "Bayern Munich": {
@@ -1630,8 +1630,8 @@
    "capacity": 5300,
    "league": "NBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Cairns Taipans"
   },
   "Caledonia Gladiators": {
@@ -1696,8 +1696,8 @@
    "capacity": 11000,
    "league": "B.Premier",
    "source": "games",
-   "games": 14,
-   "of_games": 15,
+   "games": 15,
+   "of_games": 16,
    "league_name": "Chibajets"
   },
   "Cholet Basket": {
@@ -2347,8 +2347,8 @@
    "capacity": 6216,
    "league": "KBL",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Goyang Sono Skygunners"
   },
   "Graz Eagles": {
@@ -2392,8 +2392,8 @@
    "capacity": 5250,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Gunma Crane Thunders"
   },
   "HKK Široki": {
@@ -2560,8 +2560,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 9,
-   "of_games": 13,
+   "games": 10,
+   "of_games": 14,
    "league_name": "Hiroshima Dragonflies"
   },
   "Hogsbo Basket": {
@@ -2653,8 +2653,8 @@
    "capacity": 6000,
    "league": "NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Illawarra Hawks"
   },
   "Iraklis B.C.": {
@@ -3964,8 +3964,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Levanga Hokkaido"
   },
   "Liaoning Flying Leopards": {
@@ -4969,8 +4969,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Ryukyu Golden Kings"
   },
   "SAM Basket Massagno": {
@@ -5113,8 +5113,8 @@
    "capacity": 8400,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Saga Ballooners"
   },
   "Saint - Quentin BB": {
@@ -5216,7 +5216,7 @@
    "league": "B.Premier",
    "source": "games",
    "games": 6,
-   "of_games": 9,
+   "of_games": 10,
    "league_name": "Seahorses Mikawa"
   },
   "Seoul SK Knights": {
@@ -5239,8 +5239,8 @@
    "capacity": 5400,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Seoul Samsung Thunders"
   },
   "Shandong Hi-Speed Kirin": {
@@ -5758,8 +5758,8 @@
    "capacity": 5035,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Toyama Grouses"
   },
   "Trabzonspor B.K.": {
@@ -5863,8 +5863,8 @@
    "capacity": 7454,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Ucam Murcia"
   },
   "UD Oliveirense": {
@@ -5944,8 +5944,8 @@
    "capacity": 10699,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Unicaja"
   },
   "Union Neuchatel": {

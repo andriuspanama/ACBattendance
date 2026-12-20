@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-20T13:13:25+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -426,6 +426,10 @@
   "EE5EC285": {
    "arena": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
    "capacity": 1700
+  },
+  "910DB48C": {
+   "arena": "SUNEL ARENA",
+   "capacity": 9025
   }
  }
 }

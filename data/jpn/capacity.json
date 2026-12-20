@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-20T06:12:12+00:00",
+ "updated": "2026-12-20T13:13:25+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -20,45 +20,45 @@
   },
   {
    "club": "Altiri Chiba",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 7548,
    "weighted_capacity": 7548,
-   "filling_rate": 0.5778,
+   "filling_rate": 0.5744,
    "arenas": [
     {
      "arena": "Chibagin Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 7548
     }
    ]
   },
   {
    "club": "Alvark Tokyo",
-   "home_games_counted": 16,
-   "games_with_capacity": 16,
+   "home_games_counted": 17,
+   "games_with_capacity": 17,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8645,
+   "filling_rate": 0.8631,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 16,
+     "games": 17,
      "capacity": 10000
     }
    ]
   },
   {
    "club": "Chibajets",
-   "home_games_counted": 15,
-   "games_with_capacity": 15,
+   "home_games_counted": 16,
+   "games_with_capacity": 16,
    "capacity": 11000,
-   "weighted_capacity": 10579,
-   "filling_rate": 0.8868,
+   "weighted_capacity": 10605,
+   "filling_rate": 0.8891,
    "arenas": [
     {
      "arena": "LaLa Arena Tokyo-Bay",
-     "games": 14,
+     "games": 15,
      "capacity": 11000
     },
     {
@@ -70,30 +70,30 @@
   },
   {
    "club": "Gunma Crane Thunders",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5250,
    "weighted_capacity": 5250,
-   "filling_rate": 0.97,
+   "filling_rate": 0.9722,
    "arenas": [
     {
      "arena": "Openhouse Arena Ota",
-     "games": 12,
+     "games": 13,
      "capacity": 5250
     }
    ]
   },
   {
    "club": "Hiroshima Dragonflies",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 10000,
-   "weighted_capacity": 8234,
-   "filling_rate": 0.5056,
+   "weighted_capacity": 8360,
+   "filling_rate": 0.5059,
    "arenas": [
     {
      "arena": "Hiroshima Green Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 10000
     },
     {
@@ -110,7 +110,7 @@
   },
   {
    "club": "Ibaraki Robots",
-   "home_games_counted": 13,
+   "home_games_counted": 14,
    "games_with_capacity": 12,
    "capacity": 5000,
    "weighted_capacity": 5000,
@@ -123,7 +123,7 @@
     },
     {
      "arena": "Hitachi City Ikenokawa Sakura Arena",
-     "games": 1,
+     "games": 2,
      "capacity": null
     }
    ]
@@ -175,15 +175,15 @@
   },
   {
    "club": "Levanga Hokkaido",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.5772,
+   "filling_rate": 0.5786,
    "arenas": [
     {
      "arena": "Hokkai Kitayell",
-     "games": 11,
+     "games": 12,
      "capacity": 10000
     }
    ]
@@ -240,30 +240,30 @@
   },
   {
    "club": "Ryukyu Golden Kings",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8023,
+   "filling_rate": 0.799,
    "arenas": [
     {
      "arena": "Okinawa Suntory Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 10000
     }
    ]
   },
   {
    "club": "Saga Ballooners",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 8400,
    "weighted_capacity": 8400,
-   "filling_rate": 0.6201,
+   "filling_rate": 0.616,
    "arenas": [
     {
      "arena": "Saga Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 8400
     }
    ]
@@ -285,11 +285,11 @@
   },
   {
    "club": "Seahorses Mikawa",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 2172,
-   "weighted_capacity": 2476,
-   "filling_rate": 0.9614,
+   "weighted_capacity": 2537,
+   "filling_rate": 0.9661,
    "arenas": [
     {
      "arena": "Kariyashi Taiikukan",
@@ -298,7 +298,7 @@
     },
     {
      "arena": "Wing Arena Kariya",
-     "games": 3,
+     "games": 4,
      "capacity": 2700
     }
    ]
@@ -380,15 +380,15 @@
   },
   {
    "club": "Toyama Grouses",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5035,
    "weighted_capacity": 5035,
-   "filling_rate": 0.8875,
+   "filling_rate": 0.8902,
    "arenas": [
     {
      "arena": "YKK AP Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 5035
     }
    ]
@@ -432,7 +432,7 @@
  "unknown_arenas": [
   {
    "arena": "Hitachi City Ikenokawa Sakura Arena",
-   "games": 1,
+   "games": 2,
    "clubs": [
     "Ibaraki Robots"
    ]
@@ -1660,9 +1660,53 @@
    "arena": "Okinawa Suntory Arena",
    "capacity": 10000
   },
+  "506685": {
+   "arena": "Hokkai Kitayell",
+   "capacity": 10000
+  },
+  "506686": {
+   "arena": "Hitachi City Ikenokawa Sakura Arena",
+   "capacity": null
+  },
+  "506687": {
+   "arena": "Openhouse Arena Ota",
+   "capacity": 5250
+  },
+  "506688": {
+   "arena": "Chibagin Arena",
+   "capacity": 7548
+  },
+  "506689": {
+   "arena": "LaLa Arena Tokyo-Bay",
+   "capacity": 11000
+  },
+  "506690": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
+  "506691": {
+   "arena": "YKK AP Arena",
+   "capacity": 5035
+  },
+  "506692": {
+   "arena": "Wing Arena Kariya",
+   "capacity": 2700
+  },
   "506693": {
    "arena": "Ookini Arena Maishima",
    "capacity": 7056
+  },
+  "506694": {
+   "arena": "Hiroshima Green Arena",
+   "capacity": 10000
+  },
+  "506695": {
+   "arena": "Saga Arena",
+   "capacity": 8400
+  },
+  "506696": {
+   "arena": "Okinawa Suntory Arena",
+   "capacity": 10000
   }
  }
 }

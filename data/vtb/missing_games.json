@@ -1,8 +1,8 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "played": 76,
- "with_attendance": 76,
+ "played": 77,
+ "with_attendance": 77,
  "missing": 0,
  "clubs": {
   "Avtodor": {
@@ -42,8 +42,8 @@
    "with_attendance": 9
   },
   "Uralmash": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Zenit": {
    "played": 6,
@@ -51,5 +51,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-19T17:37:14+00:00"
+ "updated": "2026-12-20T13:13:38+00:00"
 }

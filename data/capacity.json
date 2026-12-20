@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-20T06:12:12+00:00",
+ "updated": "2026-12-20T13:13:25+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -80,15 +80,15 @@
   },
   {
    "club": "Kidsandus Manresa",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.9388,
+   "filling_rate": 0.9422,
    "arenas": [
     {
      "arena": "Pavelló Nou Congost",
-     "games": 7,
+     "games": 8,
      "capacity": 5000
     }
    ]
@@ -230,30 +230,30 @@
   },
   {
    "club": "Ucam Murcia",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 7454,
    "weighted_capacity": 7454,
-   "filling_rate": 0.8458,
+   "filling_rate": 0.853,
    "arenas": [
     {
      "arena": "Palacio de Deportes de Murcia",
-     "games": 6,
+     "games": 7,
      "capacity": 7454
     }
    ]
   },
   {
    "club": "Unicaja",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10699,
    "weighted_capacity": 10699,
-   "filling_rate": 0.9347,
+   "filling_rate": 0.9227,
    "arenas": [
     {
      "arena": "Palacio de Deportes José María Martín Carpena",
-     "games": 5,
+     "games": 6,
      "capacity": 10699
     }
    ]
