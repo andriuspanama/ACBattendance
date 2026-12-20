@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-20T12:38:13+00:00",
+  "updated": "2026-12-20T21:46:52+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -247,15 +247,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Keila Basket",
-      "home_games_counted": 6,
-      "average": 145,
-      "total": 868,
+      "home_games_counted": 7,
+      "average": 149,
+      "total": 1040,
       "max": 209,
       "min": 35,
       "arenas": [
         {
           "arena": "Keila Tervisekeskus",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -263,15 +263,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Rigas Ekselences Juniori",
-      "home_games_counted": 8,
-      "average": 131,
-      "total": 1050,
+      "home_games_counted": 9,
+      "average": 128,
+      "total": 1155,
       "max": 185,
       "min": 82,
       "arenas": [
         {
           "arena": "Komandas Sporta Spelu Halle",
-          "games": 5
+          "games": 6
         },
         {
           "arena": "Daugavas sporta nams",
