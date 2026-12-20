@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-20T05:50:46+00:00",
+  "updated": "2026-12-20T13:04:19+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -75,15 +75,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "Uralmash",
-      "home_games_counted": 6,
-      "average": 3200,
-      "total": 19203,
+      "home_games_counted": 7,
+      "average": 3154,
+      "total": 22077,
       "max": 4467,
       "min": 2417,
       "arenas": [
         {
           "arena": "GAUSO Dvorets Igrovykh Vidov Sporta",
-          "games": 6
+          "games": 7
         }
       ]
     },
