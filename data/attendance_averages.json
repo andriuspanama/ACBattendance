@@ -1,15 +1,15 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-20T21:38:01+00:00",
+  "updated": "2026-12-21T05:42:22+00:00",
   "clubs": [
     {
       "league": "ACB",
       "season": "2026-27",
       "club": "Valencia Basket",
-      "home_games_counted": 5,
-      "average": 11558,
-      "total": 57791,
+      "home_games_counted": 6,
+      "average": 11790,
+      "total": 70741,
       "max": 13111,
       "min": 9104
     },
@@ -37,21 +37,31 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Surne Bilbao",
-      "home_games_counted": 6,
-      "average": 8461,
-      "total": 50764,
-      "max": 9321,
+      "home_games_counted": 7,
+      "average": 8586,
+      "total": 60102,
+      "max": 9338,
       "min": 7823
     },
     {
       "league": "ACB",
       "season": "2026-27",
       "club": "Kosner Baskonia",
-      "home_games_counted": 6,
-      "average": 8238,
-      "total": 49425,
+      "home_games_counted": 7,
+      "average": 8117,
+      "total": 56816,
       "max": 9360,
       "min": 7194
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
+      "club": "Casademont Zaragoza",
+      "home_games_counted": 6,
+      "average": 7505,
+      "total": 45029,
+      "max": 9611,
+      "min": 6067
     },
     {
       "league": "ACB",
@@ -62,16 +72,6 @@
       "total": 51180,
       "max": 9372,
       "min": 6468
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Casademont Zaragoza",
-      "home_games_counted": 5,
-      "average": 7084,
-      "total": 35418,
-      "max": 8406,
-      "min": 6067
     },
     {
       "league": "ACB",
@@ -117,10 +117,10 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Monbus Obradoiro",
-      "home_games_counted": 5,
-      "average": 5492,
-      "total": 27459,
-      "max": 5976,
+      "home_games_counted": 6,
+      "average": 5584,
+      "total": 33501,
+      "max": 6042,
       "min": 5171
     },
     {
