@@ -1,52 +1,20 @@
 {
   "league": "LNBM",
   "season": "2026-27",
-  "updated": "2026-12-21T16:23:02+00:00",
+  "updated": "2026-12-21T21:40:32+00:00",
   "clubs": [
     {
       "league": "LNBM",
       "season": "2026-27",
       "club": "FC Arges Pitesti",
-      "home_games_counted": 4,
-      "average": 1847,
-      "total": 7387,
+      "home_games_counted": 5,
+      "average": 1772,
+      "total": 8862,
       "max": 2254,
-      "min": 1500,
+      "min": 1475,
       "arenas": [
         {
           "arena": "Pitesti Arena",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "LNBM",
-      "season": "2026-27",
-      "club": "CSU Sibiu",
-      "home_games_counted": 4,
-      "average": 1418,
-      "total": 5670,
-      "max": 1620,
-      "min": 1145,
-      "arenas": [
-        {
-          "arena": "Transilvania Sibiu",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "LNBM",
-      "season": "2026-27",
-      "club": "CSM Targu Mures",
-      "home_games_counted": 5,
-      "average": 1318,
-      "total": 6590,
-      "max": 1550,
-      "min": 1050,
-      "arenas": [
-        {
-          "arena": "Sporturilor Targu Mures",
           "games": 5
         }
       ]
@@ -54,10 +22,58 @@
     {
       "league": "LNBM",
       "season": "2026-27",
+      "club": "CSM Targu Mures",
+      "home_games_counted": 6,
+      "average": 1348,
+      "total": 8090,
+      "max": 1550,
+      "min": 1050,
+      "arenas": [
+        {
+          "arena": "Sporturilor Targu Mures",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "LNBM",
+      "season": "2026-27",
+      "club": "CSU Sibiu",
+      "home_games_counted": 5,
+      "average": 1296,
+      "total": 6480,
+      "max": 1620,
+      "min": 810,
+      "arenas": [
+        {
+          "arena": "Transilvania Sibiu",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "LNBM",
+      "season": "2026-27",
+      "club": "CS Valcea 1924 Ramnicu Valcea",
+      "home_games_counted": 6,
+      "average": 1202,
+      "total": 7209,
+      "max": 1812,
+      "min": 603,
+      "arenas": [
+        {
+          "arena": "Traian Ramnicu Valcea",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "LNBM",
+      "season": "2026-27",
       "club": "CSM CSU Raiffeisen Oradea",
-      "home_games_counted": 4,
-      "average": 1186,
-      "total": 4746,
+      "home_games_counted": 5,
+      "average": 1175,
+      "total": 5873,
       "max": 1456,
       "min": 986,
       "arenas": [
@@ -67,23 +83,7 @@
         },
         {
           "arena": "Arena Antonio Alexe",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "LNBM",
-      "season": "2026-27",
-      "club": "CS Valcea 1924 Ramnicu Valcea",
-      "home_games_counted": 5,
-      "average": 1182,
-      "total": 5909,
-      "max": 1812,
-      "min": 603,
-      "arenas": [
-        {
-          "arena": "Traian Ramnicu Valcea",
-          "games": 5
+          "games": 2
         }
       ]
     },
@@ -91,15 +91,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CS SCM Politehnica Timisoara",
-      "home_games_counted": 5,
-      "average": 470,
-      "total": 2350,
+      "home_games_counted": 6,
+      "average": 442,
+      "total": 2650,
       "max": 600,
       "min": 300,
       "arenas": [
         {
           "arena": "Constantin Jude Timisoara",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CS Rapid Bucuresti",
-      "home_games_counted": 5,
-      "average": 351,
-      "total": 1757,
+      "home_games_counted": 6,
+      "average": 377,
+      "total": 2260,
       "max": 512,
       "min": 244,
       "arenas": [
         {
           "arena": "Rapid Bucuresti",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -175,15 +175,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CSO Voluntari",
-      "home_games_counted": 5,
-      "average": 271,
-      "total": 1356,
+      "home_games_counted": 6,
+      "average": 258,
+      "total": 1545,
       "max": 365,
-      "min": 200,
+      "min": 189,
       "arenas": [
         {
           "arena": "Gabriela Szabo Voluntari",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -223,15 +223,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "Steaua Bucuresti",
-      "home_games_counted": 4,
-      "average": 200,
-      "total": 801,
+      "home_games_counted": 6,
+      "average": 186,
+      "total": 1113,
       "max": 250,
-      "min": 117,
+      "min": 112,
       "arenas": [
         {
           "arena": "Mihai Viteazul Bucuresti",
-          "games": 4
+          "games": 6
         }
       ]
     }
