@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 85,
- "with_attendance": 85,
+ "played": 87,
+ "with_attendance": 87,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -30,12 +30,12 @@
    "with_attendance": 4
   },
   "Metalac": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Mladost Maxbet": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Nis Maxbet": {
    "played": 7,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T22:18:42+00:00"
+ "updated": "2026-12-21T07:11:37+00:00"
 }

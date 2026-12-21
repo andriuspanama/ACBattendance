@@ -1,9 +1,9 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 107,
+ "played": 108,
  "with_attendance": 107,
- "missing": 0,
+ "missing": 1,
  "clubs": {
   "ALBA BERLIN": {
    "played": 7,
@@ -62,7 +62,7 @@
    "with_attendance": 6
   },
   "Telekom Baskets Bonn": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "VET-CONCEPT Gladiators Trier": {
@@ -78,6 +78,14 @@
    "with_attendance": 5
   }
  },
- "games": [],
- "updated": "2026-12-20T22:18:42+00:00"
+ "games": [
+  {
+   "id": "2006825",
+   "date": "2026-12-20",
+   "home": "Telekom Baskets Bonn",
+   "away": "SKYLINERS",
+   "url": "https://www.easycredit-bbl.de/spiele/2006825"
+  }
+ ],
+ "updated": "2026-12-21T07:11:37+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-21T07:11:24+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1132,8 +1132,8 @@
    "capacity": 10744,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Casademont Zaragoza"
   },
   "Basquet Coruna": {
@@ -1252,8 +1252,8 @@
    "capacity": 10014,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Surne Bilbao"
   },
   "Bisons Loimaa": {
@@ -4528,8 +4528,8 @@
    "capacity": 6000,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Monbus Obradoiro"
   },
   "Olimpia Milano": {
@@ -4699,8 +4699,8 @@
    "capacity": 19000,
    "league": "GBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Panathinaikos"
   },
   "Panionios B.C.": {
@@ -5167,8 +5167,8 @@
    "capacity": 15504,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Kosner Baskonia"
   },
   "Scafati Basket": {
@@ -6034,8 +6034,8 @@
    "capacity": 15600,
    "league": "ACB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Valencia Basket"
   },
   "Valmiera Glass/ViA": {

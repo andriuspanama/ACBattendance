@@ -1,16 +1,16 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 90,
+ "played": 94,
  "with_attendance": 86,
- "missing": 4,
+ "missing": 8,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
    "with_attendance": 5
   },
   "Anadolu Efes": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Bahçeşehir Koleji": {
@@ -30,11 +30,11 @@
    "with_attendance": 6
   },
   "Esenler Erokspor": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Fenerbahçe Tarfin": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Galatasaray Mct Technıc": {
@@ -54,7 +54,7 @@
    "with_attendance": 6
   },
   "Tofaş": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Trabzonspor": {
@@ -98,7 +98,35 @@
    "home": "Yukatel Denizli Basket",
    "away": "Pizzabulls Bordo Bandırma",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346369"
+  },
+  {
+   "id": "2026-12-20-anadolu-efes-bahcesehir-koleji",
+   "date": "2026-12-20",
+   "home": "Anadolu Efes",
+   "away": "Bahçeşehir Koleji",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346362"
+  },
+  {
+   "id": "2026-12-20-esenler-erokspor-besiktas-fuzul",
+   "date": "2026-12-20",
+   "home": "Esenler Erokspor",
+   "away": "Beşiktaş Fuzul",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346368"
+  },
+  {
+   "id": "2026-12-20-fenerbahce-tarfin-turk-telekom",
+   "date": "2026-12-20",
+   "home": "Fenerbahçe Tarfin",
+   "away": "Türk Telekom",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346364"
+  },
+  {
+   "id": "2026-12-20-tofas-glint-cayirova-belediyesi",
+   "date": "2026-12-20",
+   "home": "Tofaş",
+   "away": "Glint Çayırova Belediyesi",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346365"
   }
  ],
- "updated": "2026-12-20T06:12:22+00:00"
+ "updated": "2026-12-21T07:11:37+00:00"
 }

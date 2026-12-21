@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 65,
+ "played": 66,
  "with_attendance": 55,
- "missing": 10,
+ "missing": 11,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -18,7 +18,7 @@
    "with_attendance": 3
   },
   "Hapoel Gilat Telecom Haemek": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "Hapoel IBI Tel Aviv": {
@@ -132,7 +132,14 @@
    "home": "Maccabi Tapuzina Rishon LeZion",
    "away": "Hapoel IBI Tel Aviv",
    "url": "https://basket.co.il/game-zone.asp?GameId=26710&lang=en"
+  },
+  {
+   "id": "26712",
+   "date": "2026-12-20",
+   "home": "Hapoel Gilat Telecom Haemek",
+   "away": "Maccabi Rapyd Tel Aviv",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26712&lang=en"
   }
  ],
- "updated": "2026-12-20T22:18:42+00:00"
+ "updated": "2026-12-21T07:11:37+00:00"
 }

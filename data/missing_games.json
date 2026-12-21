@@ -1,8 +1,8 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 112,
- "with_attendance": 112,
+ "played": 117,
+ "with_attendance": 117,
  "missing": 0,
  "clubs": {
   "Asisa Joventut": {
@@ -14,8 +14,8 @@
    "with_attendance": 6
   },
   "Casademont Zaragoza": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Fiatc Girona": {
    "played": 6,
@@ -30,8 +30,8 @@
    "with_attendance": 8
   },
   "Kosner Baskonia": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "La Laguna Tenerife": {
    "played": 7,
@@ -42,8 +42,8 @@
    "with_attendance": 7
   },
   "Monbus Obradoiro": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Morabanc Andorra": {
    "played": 6,
@@ -62,8 +62,8 @@
    "with_attendance": 6
   },
   "Surne Bilbao": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Ucam Murcia": {
    "played": 7,
@@ -74,10 +74,10 @@
    "with_attendance": 6
   },
   "Valencia Basket": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   }
  },
  "games": [],
- "updated": "2026-12-20T13:13:38+00:00"
+ "updated": "2026-12-21T07:11:37+00:00"
 }

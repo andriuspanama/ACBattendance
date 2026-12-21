@@ -1,9 +1,9 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 93,
+ "played": 96,
  "with_attendance": 52,
- "missing": 41,
+ "missing": 44,
  "clubs": {
   "APU Old Wild West Udine": {
    "played": 6,
@@ -34,7 +34,7 @@
    "with_attendance": 0
   },
   "Maxima Roma": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Napoli Basketball": {
@@ -58,11 +58,11 @@
    "with_attendance": 0
   },
   "UNA Hotels Reggio Emilia": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 5
   },
   "Umana Reyer Venezia": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   },
   "Virtus Costa Bologna": {
@@ -357,7 +357,28 @@
    "home": "APU Old Wild West Udine",
    "away": "BC Roma",
    "url": "https://www.legabasket.it/game/25455"
+  },
+  {
+   "id": "25450",
+   "date": "2026-12-20",
+   "home": "Umana Reyer Venezia",
+   "away": "Armani Olimpia Milano",
+   "url": "https://www.legabasket.it/game/25450"
+  },
+  {
+   "id": "25452",
+   "date": "2026-12-20",
+   "home": "Maxima Roma",
+   "away": "Pallacanestro Trieste",
+   "url": "https://www.legabasket.it/game/25452"
+  },
+  {
+   "id": "25453",
+   "date": "2026-12-20",
+   "home": "UNA Hotels Reggio Emilia",
+   "away": "Virtus Costa Bologna",
+   "url": "https://www.legabasket.it/game/25453"
   }
  ],
- "updated": "2026-12-20T22:18:42+00:00"
+ "updated": "2026-12-21T07:11:37+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-20T13:13:25+00:00",
+ "updated": "2026-12-21T07:11:24+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -94,6 +94,21 @@
    ]
   },
   {
+   "club": "Panathinaikos",
+   "home_games_counted": 1,
+   "games_with_capacity": 1,
+   "capacity": 19000,
+   "weighted_capacity": 19000,
+   "filling_rate": 0.2031,
+   "arenas": [
+    {
+     "arena": "TELEKOM CENTER ATHENS",
+     "games": 1,
+     "capacity": 19000
+    }
+   ]
+  },
+  {
    "club": "Promitheas",
    "home_games_counted": 1,
    "games_with_capacity": 1,
@@ -125,7 +140,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -426,6 +441,10 @@
   "EE5EC285": {
    "arena": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
    "capacity": 1700
+  },
+  "03F94621": {
+   "arena": "TELEKOM CENTER ATHENS",
+   "capacity": 19000
   },
   "910DB48C": {
    "arena": "SUNEL ARENA",

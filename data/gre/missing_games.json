@@ -1,12 +1,12 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "played": 75,
- "with_attendance": 23,
- "missing": 52,
+ "played": 77,
+ "with_attendance": 24,
+ "missing": 53,
  "clubs": {
   "Aek": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   },
   "Aris": {
@@ -46,8 +46,8 @@
    "with_attendance": 1
   },
   "Panathinaikos": {
-   "played": 6,
-   "with_attendance": 0
+   "played": 7,
+   "with_attendance": 1
   },
   "Peristeri": {
    "played": 5,
@@ -426,7 +426,14 @@
    "home": "Maroussi",
    "away": "PAOK",
    "url": "https://www.flashscore.com/match/basketball/maroussi-K8AGZZPg/paok-4UTqgXPe/?mid=hpRW34Ja"
+  },
+  {
+   "id": "910DB48C",
+   "date": "2026-12-20",
+   "home": "Aek",
+   "away": "Olympiacos",
+   "url": "https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/olympiacos-piraeus-ptNXXDf6/?mid=nkRThEpn"
   }
  ],
- "updated": "2026-12-20T06:12:22+00:00"
+ "updated": "2026-12-21T07:11:37+00:00"
 }
