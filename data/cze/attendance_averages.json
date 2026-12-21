@@ -1,21 +1,21 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-21T16:20:37+00:00",
+  "updated": "2026-12-21T21:33:36+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK Opava",
-      "home_games_counted": 8,
-      "average": 1254,
-      "total": 10034,
+      "home_games_counted": 9,
+      "average": 1248,
+      "total": 11229,
       "max": 1395,
       "min": 1054,
       "arenas": [
         {
           "arena": "Víceúčelová hala Opava",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -23,15 +23,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK KVIS Pardubice",
-      "home_games_counted": 8,
-      "average": 1116,
-      "total": 8931,
+      "home_games_counted": 9,
+      "average": 1131,
+      "total": 10181,
       "max": 2540,
       "min": 757,
       "arenas": [
         {
           "arena": "hala Gymnázium",
-          "games": 7
+          "games": 8
         },
         {
           "arena": "enteria arena",
@@ -43,15 +43,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK ARMEX ENERGY Děčín",
-      "home_games_counted": 8,
-      "average": 1023,
-      "total": 8187,
+      "home_games_counted": 9,
+      "average": 1009,
+      "total": 9077,
       "max": 1200,
       "min": 817,
       "arenas": [
         {
           "arena": "ARMEX ENERGY Sportcentrum",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -75,15 +75,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "NH Ostrava",
-      "home_games_counted": 9,
-      "average": 781,
-      "total": 7031,
+      "home_games_counted": 10,
+      "average": 794,
+      "total": 7941,
       "max": 1200,
       "min": 374,
       "arenas": [
         {
           "arena": "SH Ostrava-Tatran",
-          "games": 9
+          "games": 10
         }
       ]
     },
