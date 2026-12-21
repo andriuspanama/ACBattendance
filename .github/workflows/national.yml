@@ -98,7 +98,8 @@ jobs:
       # bandome paimti iš Flashscore (tik trūkstamoms rungtynėms; oficialus skaičius niekada nekeičiamas)
       - name: Ar reikia Flashscore atsarginio varianto
         id: fsneed
-        if: steps.pick.outputs.skip != 'true' && matrix.fs != false
+        # toJSON: be jo nenurodytas fs (null) GitHub'e lygus false – atsarginis variantas būdavo praleidžiamas visoms lygoms
+        if: steps.pick.outputs.skip != 'true' && toJSON(matrix.fs) != 'false'
         run: |
           if python flashscore_attendance.py --missing-check "${{ matrix.dir }}" $([ "${{ matrix.league }}" = kls ] || echo --need-arena); then
             echo "need=true" >> "$GITHUB_OUTPUT"
