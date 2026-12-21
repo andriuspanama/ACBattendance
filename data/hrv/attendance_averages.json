@@ -1,7 +1,7 @@
 {
   "league": "Premijer liga",
   "season": "2026-27",
-  "updated": "2026-12-20T12:59:47+00:00",
+  "updated": "2026-12-21T06:33:35+00:00",
   "clubs": [
     {
       "league": "Premijer liga",
@@ -39,15 +39,19 @@
       "league": "Premijer liga",
       "season": "2026-27",
       "club": "KK Cibona",
-      "home_games_counted": 5,
-      "average": 590,
-      "total": 2950,
+      "home_games_counted": 6,
+      "average": 533,
+      "total": 3200,
       "max": 1500,
       "min": 250,
       "arenas": [
         {
           "arena": "Košarkaški centar Dražen Petrović",
           "games": 5
+        },
+        {
+          "arena": "SD Sutinska vrela",
+          "games": 1
         }
       ]
     },
