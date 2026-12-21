@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-21T06:30:01+00:00",
+  "updated": "2026-12-21T21:55:55+00:00",
   "games": {
-    "checked": 88,
-    "with_attendance": 88
+    "checked": 89,
+    "with_attendance": 89
   },
   "clubs": [
     {
@@ -131,9 +131,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Gliwice",
-      "home_games_counted": 5,
-      "average": 1604,
-      "total": 8020,
+      "home_games_counted": 6,
+      "average": 1555,
+      "total": 9332,
       "max": 4050,
       "min": 823
     },
