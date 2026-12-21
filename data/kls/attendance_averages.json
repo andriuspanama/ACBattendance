@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-21T16:24:53+00:00",
+  "updated": "2026-12-21T21:42:48+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -27,9 +27,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Spd Radnicki",
-      "home_games_counted": 5,
-      "average": 700,
-      "total": 3500,
+      "home_games_counted": 6,
+      "average": 667,
+      "total": 4000,
       "max": 1000,
       "min": 500
     },
@@ -77,9 +77,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Dynamic Balkan Bet",
-      "home_games_counted": 6,
-      "average": 434,
-      "total": 2603,
+      "home_games_counted": 7,
+      "average": 422,
+      "total": 2953,
       "max": 500,
       "min": 350
     },
