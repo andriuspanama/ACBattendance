@@ -16,8 +16,14 @@ Flashscore pavadinimas, club_name – oficialus), arba (2) pavadinimai sutampa, 
 viduje ir toks oficialus klubas lygoje tik vienas. Kitu atveju neatspėjama – pavadinimas išvedamas į žurnalą,
 kad jį būtų galima įrašyti į team_aliases.csv.
 
+Kai oficiali svetainė visai neveikia (--add-new, kol kas Czech NBL): sužaistos Flashscore rungtynės, kurių
+oficialiame faile nėra, PRIDEDAMOS (match_id „fs-<Flashscore id>“, oficialūs klubų vardai, arena – klubo
+dažniausia oficiali arena). Kai oficiali svetainė vėl veikia, official_attendance.py tokias eilutes pakeičia
+oficialiomis. Su --add-new į run_status.json rašoma „pavyko“ su pastaba (be klaidos ir be GitHub laiško).
+
 Naudojimas:
   python flashscore_fill.py --league fin --season 2026-27 --data-dir data/fin
+  python flashscore_fill.py --league cze --season 2026-27 --data-dir data/cze --add-new
 """
 from __future__ import annotations
 
@@ -30,6 +36,8 @@ from pathlib import Path
 from official_attendance import (Ctx, NAMES, DIRS, compute_averages, write_outputs, save_matches,
                                  fs_full_name, _fs_words, to_int, today)
 from flashscore_attendance import load_matches as load_fs_matches
+from run_status import write_status
+from collections import Counter
 
 
 def load_alias_file(path: Path) -> dict:
@@ -76,11 +84,50 @@ def day_diff(a: str, b: str) -> int | None:
         return None
 
 
+def add_new(ctx, args, fs_all, clubs, alias, unmatched) -> int:
+    """Sužaistos Flashscore rungtynės su lankomumu, kurių oficialiame faile nėra – pridedamos."""
+    off = [m for m in ctx.matches.values() if m.get("season") == args.season and m.get("date")]
+    # klubo dažniausia oficiali namų arena (kad atitiktų lapo „Arenas“ pavadinimus)
+    arenas = {}
+    for c in clubs:
+        cnt = Counter((m.get("arena") or "").strip() for m in off
+                      if m.get("home") == c and not m["match_id"].startswith("fs-") and (m.get("arena") or "").strip())
+        arenas[c] = cnt.most_common(1)[0][0] if cnt else ""
+    added = 0
+    for r in fs_all:
+        if not to_int(r.get("attendance")) or not r.get("date") or r["date"] > today():
+            continue
+        url = r.get("source_url", "")
+        ch = candidates(fs_full_name(r.get("home", ""), url), clubs, alias)
+        ca = candidates(fs_full_name(r.get("away", ""), url), clubs, alias)
+        if len(ch) != 1 or len(ca) != 1:
+            for side, got in (("home", ch), ("away", ca)):
+                if len(got) != 1:
+                    unmatched.add(fs_full_name(r.get(side, ""), url))
+            continue
+        h, a = ch[0], ca[0]
+        if any(m.get("home") == h and m.get("away") == a and (day_diff(m["date"], r["date"]) or 0) <= 1 for m in off):
+            continue          # jau yra (oficiali arba anksčiau pridėta)
+        mid = f"fs-{r['match_id']}"
+        ctx.matches[mid] = {"league": ctx.league, "season": args.season, "match_id": mid, "date": r["date"],
+                            "home": h, "away": a, "attendance": str(to_int(r["attendance"])), "source_url": url,
+                            "checked_at": r.get("checked_at", ""), "attempts": "1", "arena": arenas.get(h, ""),
+                            "capacity": ""}
+        off.append(ctx.matches[mid])
+        added += 1
+        print(f"  + NAUJA {r['date']} {h} – {a}: {ctx.matches[mid]['attendance']} (Flashscore; arena {arenas.get(h, '')})")
+    print(f"--- pridėta naujų rungtynių iš Flashscore: {added}")
+    return added
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--league", required=True, help="aus, fin, lvee, aba, ita arba isr")
     ap.add_argument("--season", default="2026-27")
     ap.add_argument("--data-dir", default=None)
+    ap.add_argument("--add-new", action="store_true",
+                    help="oficiali svetainė neveikia: pridėti naujas sužaistas rungtynes iš Flashscore")
+    ap.add_argument("--source", default="", help="oficialios svetainės pavadinimas pastabai (pvz. cz.basketball)")
     args = ap.parse_args()
     key = args.league
     if key not in NAMES:
@@ -146,12 +193,18 @@ def main() -> int:
                 for side, got in (("home", ch), ("away", ca)):
                     if len(got) != 1:
                         unmatched.add(fs_full_name(r.get(side, ""), url))
+    added = add_new(ctx, args, fs_all, clubs, alias, unmatched) if args.add_new else 0
     if unmatched:
         print("Neatpažinti Flashscore klubai (jei tai oficialaus klubo kitas pavadinimas – įrašykite į "
               f"{data_dir}/team_aliases.csv): " + "; ".join(sorted(unmatched)))
     print(f"--- užpildyta iš Flashscore: lankomumas {filled}, arena {filled_arena}; dviprasmiškų: {ambiguous}")
 
-    if filled or filled_arena or cleared:
+    if args.add_new:
+        src = args.source or "oficiali svetainė"
+        write_status(data_dir, NAMES[key], f"{src} → Flashscore", True,
+                     notes=[f"{src} šiuo metu neveikia – naujos rungtynės ir lankomumas imami iš Flashscore"],
+                     new_attendance=added + filled)
+    if filled or filled_arena or cleared or added:
         save_matches(ctx.path, ctx.matches)
         rows, unresolved = compute_averages(ctx.matches, ctx.season, ctx.league)
         write_outputs(ctx.dir, rows, unresolved, ctx.season, ctx.league)

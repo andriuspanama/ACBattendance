@@ -1288,7 +1288,30 @@ def run_cze(args) -> int:
         time.sleep(args.delay)
         if ctx.tried >= args.max_fetch:
             break
+    drop_fs_duplicates(ctx)
     return ctx.finish()
+
+
+def drop_fs_duplicates(ctx) -> None:
+    """Kol oficiali svetainė neveikė, rungtynės galėjo būti įrašytos iš Flashscore (match_id „fs-…“,
+    flashscore_fill.py --add-new). Kai tos pačios rungtynės (tie patys klubai, ±1 d.) jau yra iš oficialios
+    svetainės – Flashscore eilutė pašalinama, kad nebūtų dubliuota (oficialus skaičius svarbesnis)."""
+    off = [m for k, m in ctx.matches.items() if not k.startswith("fs-") and m.get("date")]
+    for k in [k for k in ctx.matches if k.startswith("fs-")]:
+        m = ctx.matches[k]
+        try:
+            d0 = datetime.strptime(m.get("date", ""), "%Y-%m-%d")
+        except ValueError:
+            continue
+        for o in off:
+            if o.get("home") == m.get("home") and o.get("away") == m.get("away"):
+                try:
+                    if abs((datetime.strptime(o["date"], "%Y-%m-%d") - d0).days) <= 1:
+                        print(f"  Flashscore eilutė {k} pakeista oficialia {o['match_id']}")
+                        del ctx.matches[k]
+                        break
+                except ValueError:
+                    pass
 
 
 # --------------------------------------------------------------------------- Portugalija (Liga Betclic, fpb.pt)

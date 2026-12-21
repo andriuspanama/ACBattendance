@@ -103,6 +103,11 @@ jobs:
           if python flashscore_attendance.py --missing-check "${{ matrix.dir }}" $([ "${{ matrix.league }}" = kls ] || echo --need-arena); then
             echo "need=true" >> "$GITHUB_OUTPUT"
           fi
+          # Czech NBL: jei cz.basketball neveikia – naujos rungtynės imamos iš Flashscore (flashscore_fill.py --add-new)
+          if [ "${{ matrix.league }}" = cze ] && [ "${{ steps.collect.outcome }}" = failure ]; then
+            echo "need=true" >> "$GITHUB_OUTPUT"
+            echo "addnew=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Flashscore lankomumas (atsarginis)
         id: fs
@@ -121,9 +126,16 @@ jobs:
           python flashscore_attendance.py --league "${{ matrix.league }}" --season "$SEASON" --max-fetch 80 --max-pages 15 --no-averages $EXTRA
 
       - name: Užpildyti trūkstamas rungtynes iš Flashscore
+        id: fill
         if: steps.fsneed.outputs.need == 'true'
         continue-on-error: true
-        run: python flashscore_fill.py --league "${{ matrix.league }}" --season "$SEASON" --data-dir "${{ matrix.dir }}"
+        run: |
+          EXTRA=""
+          # naujos rungtynės pridedamos tik jei Flashscore ką tik sėkmingai perskaitytas (ne seni duomenys)
+          if [ "${{ steps.fsneed.outputs.addnew }}" = true ] && [ "${{ steps.fs.outcome }}" = success ]; then
+            EXTRA="--add-new --source cz.basketball"
+          fi
+          python flashscore_fill.py --league "${{ matrix.league }}" --season "$SEASON" --data-dir "${{ matrix.dir }}" $EXTRA
 
       - name: Įrašyti pakeitimus
         if: steps.pick.outputs.skip != 'true'
@@ -142,8 +154,11 @@ jobs:
           done
           exit 1
 
+      # Czech NBL: jei cz.basketball neveikia, bet Flashscore pakeitė – ne klaida (puslapyje tik pastaba, laiško nėra)
       - name: Pranešti apie nepavykusį nuskaitymą
-        if: steps.collect.outcome == 'failure'
+        if: >-
+          steps.collect.outcome == 'failure' &&
+          !(steps.fsneed.outputs.addnew == 'true' && steps.fs.outcome == 'success' && steps.fill.outcome == 'success')
         run: |
           echo "::error::${{ matrix.league }}: lygos svetainės nuskaityti nepavyko – žr. žurnalą aukščiau. Puslapyje rodomas įspėjimas (run_status.json)."
           exit 1
