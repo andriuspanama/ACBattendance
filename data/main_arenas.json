@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-21T21:38:45+00:00",
+ "updated": "2026-12-21T22:04:38+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2236,8 +2236,8 @@
    "capacity": 1092,
    "league": "PLK",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Euvic GTK Gliwice"
   },
   "Galatasaray S.K.": {
@@ -2642,7 +2642,7 @@
    "league": "B.Premier",
    "source": "games",
    "games": 12,
-   "of_games": 12,
+   "of_games": 14,
    "league_name": "Ibaraki Robots"
   },
   "Illawarra Hawks": {

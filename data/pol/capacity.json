@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-21T22:04:38+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -120,15 +120,15 @@
   },
   {
    "club": "Euvic GTK Gliwice",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1092,
-   "weighted_capacity": 3556,
-   "filling_rate": 0.4511,
+   "weighted_capacity": 3182,
+   "filling_rate": 0.4888,
    "arenas": [
     {
      "arena": "Prezero Arena Gliwice",
-     "games": 4,
+     "games": 5,
      "capacity": 1092
     },
     {
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-21",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -591,6 +591,10 @@
   "223547": {
    "arena": "Hala Koło",
    "capacity": 1298
+  },
+  "223545": {
+   "arena": "Prezero Arena Gliwice",
+   "capacity": 1092
   }
  }
 }

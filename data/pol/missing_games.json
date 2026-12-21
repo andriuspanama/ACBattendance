@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 80,
- "with_attendance": 80,
+ "played": 81,
+ "with_attendance": 81,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -34,8 +34,8 @@
    "with_attendance": 4
   },
   "Euvic GTK Gliwice": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Górnik Zamek Książ Wałbrzych": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T22:18:42+00:00"
+ "updated": "2026-12-21T22:04:49+00:00"
 }

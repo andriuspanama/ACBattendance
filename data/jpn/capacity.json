@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-20T13:13:25+00:00",
+ "updated": "2026-12-21T22:04:38+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -111,10 +111,10 @@
   {
    "club": "Ibaraki Robots",
    "home_games_counted": 14,
-   "games_with_capacity": 12,
+   "games_with_capacity": 14,
    "capacity": 5000,
-   "weighted_capacity": 5000,
-   "filling_rate": 0.8426,
+   "weighted_capacity": 4716,
+   "filling_rate": 0.8498,
    "arenas": [
     {
      "arena": "Adastria Mito Arena",
@@ -124,7 +124,7 @@
     {
      "arena": "Hitachi City Ikenokawa Sakura Arena",
      "games": 2,
-     "capacity": null
+     "capacity": 3012
     }
    ]
   },
@@ -429,15 +429,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Hitachi City Ikenokawa Sakura Arena",
-   "games": 2,
-   "clubs": [
-    "Ibaraki Robots"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2026-12-20",
  "games": {
   "506381": {
@@ -1634,7 +1626,7 @@
   },
   "506678": {
    "arena": "Hitachi City Ikenokawa Sakura Arena",
-   "capacity": null
+   "capacity": 3012
   },
   "506679": {
    "arena": "Openhouse Arena Ota",
@@ -1666,7 +1658,7 @@
   },
   "506686": {
    "arena": "Hitachi City Ikenokawa Sakura Arena",
-   "capacity": null
+   "capacity": 3012
   },
   "506687": {
    "arena": "Openhouse Arena Ota",
