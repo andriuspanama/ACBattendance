@@ -1,19 +1,19 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-18T19:06:40+00:00",
+ "updated": "2026-12-21T21:38:45+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.8528,
+   "filling_rate": 0.8405,
    "arenas": [
     {
      "arena": "ARMEX ENERGY Sportcentrum",
-     "games": 8,
+     "games": 9,
      "capacity": 1200
     }
    ]
@@ -35,15 +35,15 @@
   },
   {
    "club": "BK KVIS Pardubice",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1400,
-   "weighted_capacity": 2512,
-   "filling_rate": 0.4443,
+   "weighted_capacity": 2389,
+   "filling_rate": 0.4735,
    "arenas": [
     {
      "arena": "Sportovní hala Dašická",
-     "games": 7,
+     "games": 8,
      "capacity": 1400
     },
     {
@@ -90,30 +90,30 @@
   },
   {
    "club": "BK Opava",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 3006,
    "weighted_capacity": 3006,
-   "filling_rate": 0.4172,
+   "filling_rate": 0.4151,
    "arenas": [
     {
      "arena": "Víceúčelová hala Opava",
-     "games": 8,
+     "games": 9,
      "capacity": 3006
     }
    ]
   },
   {
    "club": "NH Ostrava",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4595,
+   "filling_rate": 0.4671,
    "arenas": [
     {
      "arena": "Hala Tatran",
-     "games": 9,
+     "games": 10,
      "capacity": 1700
     }
    ]
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-19",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -601,6 +601,22 @@
   "544646": {
    "arena": "STAREZ ARÉNA Vodova",
    "capacity": 2900
+  },
+  "fs-0f0ku2b6": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "fs-KGbZrpas": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "fs-bojq1qLP": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "fs-hUdssOTg": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   }
  }
 }

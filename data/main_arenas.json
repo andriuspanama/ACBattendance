@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-21T07:11:24+00:00",
+ "updated": "2026-12-21T21:38:45+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -814,8 +814,8 @@
    "capacity": 1200,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "BK ARMEX ENERGY Děčín"
   },
   "BK GAPA Hradec Kralove": {
@@ -922,8 +922,8 @@
    "capacity": 3006,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "BK Opava"
   },
   "BK Pardubice": {
@@ -934,8 +934,8 @@
    "capacity": 1400,
    "league": "Czech NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 8,
+   "games": 8,
+   "of_games": 9,
    "league_name": "BK KVIS Pardubice"
   },
   "BK Patrioti Levice": {
@@ -1351,8 +1351,8 @@
    "capacity": 14099,
    "league": "KBL",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Busan KCC Egis"
   },
   "Buyukcekmece Basketbol": {
@@ -4282,8 +4282,8 @@
    "capacity": 1700,
    "league": "Czech NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "NH Ostrava"
   },
   "NKA Universitas Pecs": {
@@ -5638,8 +5638,8 @@
    "capacity": 4340,
    "league": "NBL",
    "source": "games",
-   "games": 6,
-   "of_games": 8,
+   "games": 7,
+   "of_games": 9,
    "league_name": "Tasmania JackJumpers"
   },
   "Team FOG Naestved": {

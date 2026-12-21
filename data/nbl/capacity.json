@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-20T13:13:25+00:00",
+ "updated": "2026-12-21T21:38:45+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -165,15 +165,15 @@
   },
   {
    "club": "Tasmania JackJumpers",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 4340,
-   "weighted_capacity": 4070,
-   "filling_rate": 0.9994,
+   "weighted_capacity": 4100,
+   "filling_rate": 0.9995,
    "arenas": [
     {
      "arena": "MyState Bank Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 4340
     },
     {
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-21",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -570,6 +570,10 @@
   "3761d184-58ad-11f1-84ea-411a11259918": {
    "arena": "WIN Entertainment Centre",
    "capacity": 6000
+  },
+  "37596f75-58ad-11f1-af00-fdfc50d4d18e": {
+   "arena": "MyState Bank Arena",
+   "capacity": 4340
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-21T21:38:45+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -220,15 +220,15 @@
   },
   {
    "club": "Telekom Baskets Bonn",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.9058,
+   "filling_rate": 0.9092,
    "arenas": [
     {
      "arena": "Telekom Dome Bonn",
-     "games": 6,
+     "games": 7,
      "capacity": 6000
     }
    ]

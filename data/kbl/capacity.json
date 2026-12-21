@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-20T13:13:25+00:00",
+ "updated": "2026-12-21T21:38:45+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Busan KCC Egis",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 14099,
    "weighted_capacity": 14099,
-   "filling_rate": 0.2674,
+   "filling_rate": 0.2632,
    "arenas": [
     {
      "arena": "Sajik Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 14099
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-21",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -592,6 +592,10 @@
   "S49G01N109": {
    "arena": "Jamsil Students' Gymnasium",
    "capacity": 5400
+  },
+  "S49G01N110": {
+   "arena": "Sajik Arena",
+   "capacity": 14099
   }
  }
 }
