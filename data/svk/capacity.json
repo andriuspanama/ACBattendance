@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-21T21:49:19+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Inter Basket",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 250,
    "weighted_capacity": 250,
-   "filling_rate": 1.0,
+   "filling_rate": 0.9667,
    "arenas": [
     {
      "arena": "Športová hala Vietnamská Bratislava",
-     "games": 5,
+     "games": 6,
      "capacity": 250
     }
    ]

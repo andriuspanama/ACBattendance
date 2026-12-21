@@ -2,8 +2,8 @@
  "league": "SBL",
  "season": "2026-27",
  "played": 66,
- "with_attendance": 62,
- "missing": 4,
+ "with_attendance": 63,
+ "missing": 3,
  "clubs": {
   "BC Komárno": {
    "played": 6,
@@ -23,7 +23,7 @@
   },
   "Inter Basket": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Iskra Svit": {
    "played": 7,
@@ -71,14 +71,7 @@
    "home": "Košice Wolves",
    "away": "MBK Baník Handlová",
    "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134494/overview"
-  },
-  {
-   "id": "134518",
-   "date": "2026-12-12",
-   "home": "Inter Basket",
-   "away": "BC Komárno",
-   "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134518/overview"
   }
  ],
- "updated": "2026-12-19T22:02:54+00:00"
+ "updated": "2026-12-21T21:49:33+00:00"
 }

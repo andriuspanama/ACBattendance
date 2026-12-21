@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-21T21:49:19+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -20,56 +20,56 @@
   },
   {
    "club": "CS Rapid Bucuresti",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.2343,
+   "filling_rate": 0.2511,
    "arenas": [
     {
      "arena": "Sala Polivalentă Rapid",
-     "games": 5,
+     "games": 6,
      "capacity": 1500
     }
    ]
   },
   {
    "club": "CS SCM Politehnica Timisoara",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.3357,
+   "filling_rate": 0.3155,
    "arenas": [
     {
      "arena": "Sala Constantin Jude",
-     "games": 5,
+     "games": 6,
      "capacity": 1400
     }
    ]
   },
   {
    "club": "CS Valcea 1924 Ramnicu Valcea",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2239,
    "weighted_capacity": 2239,
-   "filling_rate": 0.5278,
+   "filling_rate": 0.5366,
    "arenas": [
     {
      "arena": "Sala Sporturilor Traian",
-     "games": 5,
+     "games": 6,
      "capacity": 2239
     }
    ]
   },
   {
    "club": "CSM CSU Raiffeisen Oradea",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5200,
-   "weighted_capacity": 4525,
-   "filling_rate": 0.2622,
+   "weighted_capacity": 4120,
+   "filling_rate": 0.2851,
    "arenas": [
     {
      "arena": "Oradea Arena",
@@ -78,7 +78,7 @@
     },
     {
      "arena": "Arena Antonio Alexe",
-     "games": 1,
+     "games": 2,
      "capacity": 2500
     }
    ]
@@ -135,60 +135,60 @@
   },
   {
    "club": "CSM Targu Mures",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2000,
    "weighted_capacity": 2000,
-   "filling_rate": 0.659,
+   "filling_rate": 0.6742,
    "arenas": [
     {
      "arena": "Sala Sporturilor Târgu Mureș",
-     "games": 5,
+     "games": 6,
      "capacity": 2000
     }
    ]
   },
   {
    "club": "CSO Voluntari",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1176,
    "weighted_capacity": 1176,
-   "filling_rate": 0.2306,
+   "filling_rate": 0.219,
    "arenas": [
     {
      "arena": "Sala Gabriela Szabo",
-     "games": 5,
+     "games": 6,
      "capacity": 1176
     }
    ]
   },
   {
    "club": "CSU Sibiu",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1850,
    "weighted_capacity": 1850,
-   "filling_rate": 0.7662,
+   "filling_rate": 0.7005,
    "arenas": [
     {
      "arena": "Sala Transilvania",
-     "games": 4,
+     "games": 5,
      "capacity": 1850
     }
    ]
   },
   {
    "club": "FC Arges Pitesti",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2000,
-   "weighted_capacity": 2064,
-   "filling_rate": 0.895,
+   "weighted_capacity": 2051,
+   "filling_rate": 0.8642,
    "arenas": [
     {
      "arena": "Sala Sporturilor Trivale",
-     "games": 4,
+     "games": 5,
      "capacity": 2000
     }
    ]
@@ -210,22 +210,22 @@
   },
   {
    "club": "Steaua Bucuresti",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.4005,
+   "filling_rate": 0.371,
    "arenas": [
     {
      "arena": "Sala Mihai Viteazu",
-     "games": 4,
+     "games": 6,
      "capacity": 500
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-07",
+ "last_attendance_game": "2026-12-20",
  "games": {
   "2910760": {
    "arena": "Sala Sporturilor Trivale",

@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-21T07:11:24+00:00",
+ "updated": "2026-12-21T21:49:19+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Dynamic Balkan Bet",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.1446,
+   "filling_rate": 0.1406,
    "arenas": [
     {
      "arena": "Arena KK FMP",
-     "games": 6,
+     "games": 7,
      "capacity": 3000
     }
    ]
@@ -185,15 +185,15 @@
   },
   {
    "club": "Spd Radnicki",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5320,
    "weighted_capacity": 5320,
-   "filling_rate": 0.1316,
+   "filling_rate": 0.1253,
    "arenas": [
     {
      "arena": "Hala Jezero",
-     "games": 5,
+     "games": 6,
      "capacity": 5320
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-21",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -594,6 +594,14 @@
   "91": {
    "arena": "Sportski centar Mionica",
    "capacity": 2000
+  },
+  "94": {
+   "arena": "Arena KK FMP",
+   "capacity": 3000
+  },
+  "95": {
+   "arena": "Hala Jezero",
+   "capacity": 5320
   }
  }
 }

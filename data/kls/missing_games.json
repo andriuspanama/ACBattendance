@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 87,
- "with_attendance": 87,
+ "played": 89,
+ "with_attendance": 89,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -18,8 +18,8 @@
    "with_attendance": 5
   },
   "Dynamic Balkan Bet": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Hercegovac Aling-Conel": {
    "played": 5,
@@ -54,8 +54,8 @@
    "with_attendance": 5
   },
   "Spd Radnicki": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Tamis": {
    "played": 6,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-21T07:11:37+00:00"
+ "updated": "2026-12-21T21:49:33+00:00"
 }
