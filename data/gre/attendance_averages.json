@@ -1,7 +1,7 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-20T12:52:49+00:00",
+  "updated": "2026-12-21T06:19:50+00:00",
   "clubs": [
     {
       "league": "GBL",
@@ -32,6 +32,22 @@
         {
           "arena": "ΑΛΕΞΑΝΔΡΕΙΟ",
           "games": 5
+        }
+      ]
+    },
+    {
+      "league": "GBL",
+      "season": "2026-27",
+      "club": "Panathinaikos",
+      "home_games_counted": 1,
+      "average": 3859,
+      "total": 3859,
+      "max": 3859,
+      "min": 3859,
+      "arenas": [
+        {
+          "arena": "TELEKOM CENTER ATHENS",
+          "games": 1
         }
       ]
     },
@@ -169,16 +185,6 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Olympiacos",
-      "home_games_counted": 0,
-      "average": null,
-      "total": 0,
-      "max": null,
-      "min": null
-    },
-    {
-      "league": "GBL",
-      "season": "2026-27",
-      "club": "Panathinaikos",
       "home_games_counted": 0,
       "average": null,
       "total": 0,
