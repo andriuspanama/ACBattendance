@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-22T14:47:06+00:00",
+  "updated": "2026-12-22T23:43:13+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -157,9 +157,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Bkk Radnicki",
-      "home_games_counted": 5,
-      "average": 130,
-      "total": 650,
+      "home_games_counted": 6,
+      "average": 125,
+      "total": 750,
       "max": 200,
       "min": 100
     }
