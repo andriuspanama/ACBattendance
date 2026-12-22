@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-21T21:38:45+00:00",
+ "updated": "2026-12-22T19:53:32+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -90,15 +90,15 @@
   },
   {
    "club": "NZ Breakers",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 9740,
    "weighted_capacity": 9740,
-   "filling_rate": 0.4407,
+   "filling_rate": 0.4463,
    "arenas": [
     {
      "arena": "Spark Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 9740
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-21",
+ "last_attendance_game": "2026-12-22",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -574,6 +574,10 @@
   "37596f75-58ad-11f1-af00-fdfc50d4d18e": {
    "arena": "MyState Bank Arena",
    "capacity": 4340
+  },
+  "375b49f9-58ad-11f1-94c1-5dfcf5a874c7": {
+   "arena": "Spark Arena",
+   "capacity": 9740
   }
  }
 }

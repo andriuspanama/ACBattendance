@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-21T21:38:45+00:00",
+ "updated": "2026-12-22T19:53:32+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -95,15 +95,15 @@
   },
   {
    "club": "Seoul Samsung Thunders",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5400,
    "weighted_capacity": 5400,
-   "filling_rate": 0.5988,
+   "filling_rate": 0.5914,
    "arenas": [
     {
      "arena": "Jamsil Students' Gymnasium",
-     "games": 12,
+     "games": 13,
      "capacity": 5400
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-21",
+ "last_attendance_game": "2026-12-22",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -596,6 +596,10 @@
   "S49G01N110": {
    "arena": "Sajik Arena",
    "capacity": 14099
+  },
+  "S49G01N111": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
   }
  }
 }
