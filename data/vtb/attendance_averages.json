@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-22T14:49:20+00:00",
+  "updated": "2026-12-22T23:44:49+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -23,35 +23,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "Zenit",
-      "home_games_counted": 6,
-      "average": 4752,
-      "total": 28515,
+      "home_games_counted": 7,
+      "average": 4650,
+      "total": 32552,
       "max": 6105,
       "min": 3547,
       "arenas": [
         {
           "arena": "CSC Arena",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "VTB",
-      "season": "2026-27",
-      "club": "CSKA",
-      "home_games_counted": 7,
-      "average": 3769,
-      "total": 26386,
-      "max": 8523,
-      "min": 1121,
-      "arenas": [
-        {
-          "arena": "Megasport",
-          "games": 4
-        },
-        {
-          "arena": "Basket Hall Moscow",
-          "games": 3
+          "games": 7
         }
       ]
     },
@@ -68,6 +48,26 @@
         {
           "arena": "SK Basket-Hall",
           "games": 7
+        }
+      ]
+    },
+    {
+      "league": "VTB",
+      "season": "2026-27",
+      "club": "CSKA",
+      "home_games_counted": 8,
+      "average": 3445,
+      "total": 27561,
+      "max": 8523,
+      "min": 1121,
+      "arenas": [
+        {
+          "arena": "Megasport",
+          "games": 4
+        },
+        {
+          "arena": "Basket Hall Moscow",
+          "games": 4
         }
       ]
     },
