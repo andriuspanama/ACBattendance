@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-22T01:16:03+00:00",
+  "updated": "2026-12-22T14:54:19+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -103,15 +103,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Seoul Samsung Thunders",
-      "home_games_counted": 12,
-      "average": 3234,
-      "total": 38805,
+      "home_games_counted": 13,
+      "average": 3193,
+      "total": 41513,
       "max": 5084,
       "min": 1675,
       "arenas": [
         {
           "arena": "Jamsil Students' Gymnasium",
-          "games": 12
+          "games": 13
         }
       ]
     },
