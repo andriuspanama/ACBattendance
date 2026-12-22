@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-22T14:46:30+00:00",
+  "updated": "2026-12-22T23:42:24+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -75,15 +75,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Spišskí Rytieri",
-      "home_games_counted": 4,
-      "average": 628,
-      "total": 2510,
+      "home_games_counted": 5,
+      "average": 588,
+      "total": 2942,
       "max": 1000,
       "min": 410,
       "arenas": [
         {
           "arena": "Mestská športová hala Spišská Nová Ves",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Košice Wolves",
-      "home_games_counted": 2,
-      "average": 400,
-      "total": 800,
+      "home_games_counted": 3,
+      "average": 383,
+      "total": 1150,
       "max": 500,
       "min": 300,
       "arenas": [
         {
           "arena": "Stará jazdiareň Košice",
-          "games": 2
+          "games": 3
         }
       ]
     },
