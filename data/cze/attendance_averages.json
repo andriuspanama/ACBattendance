@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-22T14:41:00+00:00",
+  "updated": "2026-12-22T23:37:42+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -59,15 +59,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "SLUNETA Ústí nad Labem",
-      "home_games_counted": 8,
-      "average": 916,
-      "total": 7330,
+      "home_games_counted": 9,
+      "average": 930,
+      "total": 8372,
       "max": 1159,
       "min": 507,
       "arenas": [
         {
           "arena": "Sportcentrum SLUNETA",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -90,32 +90,32 @@
     {
       "league": "Czech NBL",
       "season": "2026-27",
-      "club": "USK Praha",
-      "home_games_counted": 8,
-      "average": 777,
-      "total": 6219,
-      "max": 1251,
-      "min": 521,
+      "club": "Sršni Photomate Písek",
+      "home_games_counted": 9,
+      "average": 774,
+      "total": 6966,
+      "max": 800,
+      "min": 698,
       "arenas": [
         {
-          "arena": "SH Folimanka",
-          "games": 8
+          "arena": "Sportovní hala Sokol",
+          "games": 9
         }
       ]
     },
     {
       "league": "Czech NBL",
       "season": "2026-27",
-      "club": "Sršni Photomate Písek",
-      "home_games_counted": 8,
-      "average": 773,
-      "total": 6186,
-      "max": 800,
-      "min": 698,
+      "club": "USK Praha",
+      "home_games_counted": 9,
+      "average": 774,
+      "total": 6970,
+      "max": 1251,
+      "min": 521,
       "arenas": [
         {
-          "arena": "Sportovní hala Sokol",
-          "games": 8
+          "arena": "SH Folimanka",
+          "games": 9
         }
       ]
     },
@@ -159,15 +159,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK Loko BaliMania Plzeň",
-      "home_games_counted": 7,
-      "average": 412,
-      "total": 2883,
+      "home_games_counted": 8,
+      "average": 425,
+      "total": 3400,
       "max": 556,
       "min": 271,
       "arenas": [
         {
           "arena": "Městská sportovní hala",
-          "games": 7
+          "games": 8
         }
       ]
     },
