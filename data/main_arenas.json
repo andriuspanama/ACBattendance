@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-21T22:04:38+00:00",
+ "updated": "2026-12-22T07:29:38+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -3037,8 +3037,8 @@
    "capacity": 4500,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 5,
+   "games": 5,
+   "of_games": 6,
    "league_name": "Perspektiva Ilirija"
   },
   "KK Kansai Helios Domžale": {

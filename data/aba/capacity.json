@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-22T07:29:38+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -235,15 +235,15 @@
   },
   {
    "club": "Perspektiva Ilirija",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 4500,
-   "weighted_capacity": 6495,
-   "filling_rate": 0.154,
+   "weighted_capacity": 6096,
+   "filling_rate": 0.14,
    "arenas": [
     {
      "arena": "Mala dvorana Tivoli",
-     "games": 3,
+     "games": 4,
      "capacity": 4500
     },
     {
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-21",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -752,6 +752,10 @@
   "118": {
    "arena": "Dvorana Krešimir Ćosić",
    "capacity": 8500
+  },
+  "120": {
+   "arena": "Mala dvorana Tivoli",
+   "capacity": 4500
   }
  }
 }

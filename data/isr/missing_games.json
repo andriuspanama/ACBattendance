@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 66,
- "with_attendance": 55,
- "missing": 11,
+ "played": 69,
+ "with_attendance": 56,
+ "missing": 13,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -14,8 +14,8 @@
    "with_attendance": 5
   },
   "Hapoel Altshuler Shaham Beer Sheva/Dimona": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Hapoel Gilat Telecom Haemek": {
    "played": 5,
@@ -38,11 +38,11 @@
    "with_attendance": 5
   },
   "Ironi Hai Motors Ness Ziona": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 2
   },
   "Ironi Lati Kiryat Ata": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 4
   },
   "Maccabi Cnaan Group Ramat Gan": {
@@ -139,7 +139,21 @@
    "home": "Hapoel Gilat Telecom Haemek",
    "away": "Maccabi Rapyd Tel Aviv",
    "url": "https://basket.co.il/game-zone.asp?GameId=26712&lang=en"
+  },
+  {
+   "id": "26714",
+   "date": "2026-12-21",
+   "home": "Ironi Hai Motors Ness Ziona",
+   "away": "Hapoel Irony Eilat",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26714&lang=en"
+  },
+  {
+   "id": "26715",
+   "date": "2026-12-21",
+   "home": "Ironi Lati Kiryat Ata",
+   "away": "Hapoel Alfi Benedek Galil Elion",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26715&lang=en"
   }
  ],
- "updated": "2026-12-21T07:11:37+00:00"
+ "updated": "2026-12-22T07:29:56+00:00"
 }
