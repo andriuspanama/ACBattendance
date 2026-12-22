@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-22T14:22:25+00:00",
+  "updated": "2026-12-22T23:20:13+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -162,6 +162,22 @@
     {
       "league": "LEBL",
       "season": "2026-27",
+      "club": "BK Liepaja",
+      "home_games_counted": 8,
+      "average": 491,
+      "total": 3931,
+      "max": 725,
+      "min": 150,
+      "arenas": [
+        {
+          "arena": "Liepajas Olimpiskais centrs",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "LEBL",
+      "season": "2026-27",
       "club": "Bigbank/Kalev",
       "home_games_counted": 8,
       "average": 489,
@@ -172,22 +188,6 @@
         {
           "arena": "Nord Spordihoone",
           "games": 8
-        }
-      ]
-    },
-    {
-      "league": "LEBL",
-      "season": "2026-27",
-      "club": "BK Liepaja",
-      "home_games_counted": 7,
-      "average": 458,
-      "total": 3206,
-      "max": 660,
-      "min": 150,
-      "arenas": [
-        {
-          "arena": "Liepajas Olimpiskais centrs",
-          "games": 7
         }
       ]
     },
@@ -227,15 +227,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Latvijas Universitāte",
-      "home_games_counted": 4,
-      "average": 172,
-      "total": 689,
+      "home_games_counted": 5,
+      "average": 151,
+      "total": 756,
       "max": 214,
-      "min": 125,
+      "min": 67,
       "arenas": [
         {
           "arena": "O. Kalpaka RTDP",
-          "games": 3
+          "games": 4
         },
         {
           "arena": "Marupe SC",
