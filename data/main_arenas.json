@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-22T19:53:32+00:00",
+ "updated": "2026-12-23T07:10:19+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -772,8 +772,8 @@
    "capacity": 7120,
    "league": "VTB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Zenit"
   },
   "BC Šiauliai": {
@@ -874,8 +874,8 @@
    "capacity": 2500,
    "league": "LEBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "BK Liepaja"
   },
   "BK Lokomotiva Plzen": {
@@ -886,8 +886,8 @@
    "capacity": 1350,
    "league": "Czech NBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "BK Loko BaliMania Plzeň"
   },
   "BK Ogre": {
@@ -958,8 +958,8 @@
    "capacity": 1500,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "SLUNETA Ústí nad Labem"
   },
   "BK VEF Riga": {
@@ -1500,15 +1500,15 @@
    "league_name": "Steaua Bucuresti"
   },
   "CSKA Moscow": {
-   "arena": "Megasport Arena",
+   "arena": "Basket Hall Moscow",
    "city": "Moscow",
-   "lat": 55.7866476,
-   "lon": 37.5397098,
-   "capacity": 13344,
+   "lat": 55.7572764,
+   "lon": 37.4434239,
+   "capacity": 5000,
    "league": "VTB",
    "source": "games",
    "games": 4,
-   "of_games": 7,
+   "of_games": 8,
    "league_name": "CSKA"
   },
   "CSM Constanta": {
@@ -3847,8 +3847,8 @@
    "capacity": 850,
    "league": "SBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Košice Wolves"
   },
   "Kufstein Towers": {
@@ -3931,8 +3931,8 @@
    "capacity": 258,
    "league": "LEBL",
    "source": "games",
-   "games": 3,
-   "of_games": 4,
+   "games": 4,
+   "of_games": 5,
    "league_name": "Latvijas Universitāte"
   },
   "Le Mans Sarthe Basket": {
@@ -5413,8 +5413,8 @@
    "capacity": 1160,
    "league": "Other",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Spišskí Rytieri"
   },
   "Spojnia Stargard": {
@@ -5455,8 +5455,8 @@
    "capacity": 800,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Sršni Photomate Písek"
   },
   "Stade Rochelais Basket": {
@@ -5896,8 +5896,8 @@
    "capacity": 1300,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "USK Praha"
   },
   "Ulsan Hyundai Mobis Phoebus": {

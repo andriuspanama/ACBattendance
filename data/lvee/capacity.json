@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-23T07:10:19+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BK Liepaja",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.1832,
+   "filling_rate": 0.1966,
    "arenas": [
     {
      "arena": "Liepajas Olimpiskais centrs",
-     "games": 7,
+     "games": 8,
      "capacity": 2500
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Latvijas Universitāte",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 258,
-   "weighted_capacity": 294,
-   "filling_rate": 0.5869,
+   "weighted_capacity": 286,
+   "filling_rate": 0.5279,
    "arenas": [
     {
      "arena": "O. Kalpaka RTDP",
-     "games": 3,
+     "games": 4,
      "capacity": 258
     },
     {
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-22",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -720,6 +720,14 @@
   "2027212152": {
    "arena": "Komandas Sporta Spelu Halle",
    "capacity": 2400
+  },
+  "2027212174": {
+   "arena": "O. Kalpaka RTDP",
+   "capacity": 258
+  },
+  "2027212190": {
+   "arena": "Liepajas Olimpiskais centrs",
+   "capacity": 2500
   }
  }
 }

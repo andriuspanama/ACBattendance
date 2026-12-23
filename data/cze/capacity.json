@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-21T21:38:45+00:00",
+ "updated": "2026-12-23T07:10:19+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -55,15 +55,15 @@
   },
   {
    "club": "BK Loko BaliMania Plzeň",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1350,
    "weighted_capacity": 1350,
-   "filling_rate": 0.3051,
+   "filling_rate": 0.3148,
    "arenas": [
     {
      "arena": "Městská sportovní hala Plzeň",
-     "games": 7,
+     "games": 8,
      "capacity": 1350
     }
    ]
@@ -155,52 +155,52 @@
   },
   {
    "club": "SLUNETA Ústí nad Labem",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.6108,
+   "filling_rate": 0.6201,
    "arenas": [
     {
      "arena": "Sportcentrum Sluneta",
-     "games": 8,
+     "games": 9,
      "capacity": 1500
     }
    ]
   },
   {
    "club": "Sršni Photomate Písek",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.9666,
+   "filling_rate": 0.9675,
    "arenas": [
     {
      "arena": "Sportovní hala Sokol Písek",
-     "games": 8,
+     "games": 9,
      "capacity": 800
     }
    ]
   },
   {
    "club": "USK Praha",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1300,
    "weighted_capacity": 1300,
-   "filling_rate": 0.598,
+   "filling_rate": 0.5957,
    "arenas": [
     {
      "arena": "Sportovní hala Folimanka",
-     "games": 8,
+     "games": 9,
      "capacity": 1300
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-22",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -617,6 +617,22 @@
   "fs-hUdssOTg": {
    "arena": "Sportovní hala Dašická",
    "capacity": 1400
+  },
+  "fs-A7rViurC": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "fs-QNpNGit1": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 800
+  },
+  "fs-YcynAMct": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "fs-rZexjJCO": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
   }
  }
 }

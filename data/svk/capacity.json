@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-21T21:49:19+00:00",
+ "updated": "2026-12-23T07:10:19+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -95,15 +95,15 @@
   },
   {
    "club": "Košice Wolves",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 850,
    "weighted_capacity": 850,
-   "filling_rate": 0.4706,
+   "filling_rate": 0.451,
    "arenas": [
     {
      "arena": "Stará jazdiareň Košice",
-     "games": 2,
+     "games": 3,
      "capacity": 850
     }
    ]
@@ -155,22 +155,22 @@
   },
   {
    "club": "Spišskí Rytieri",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1160,
    "weighted_capacity": 1160,
-   "filling_rate": 0.5409,
+   "filling_rate": 0.5072,
    "arenas": [
     {
      "arena": "Mestská športová hala Spišská Nová Ves",
-     "games": 4,
+     "games": 5,
      "capacity": 1160
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-22",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -435,6 +435,14 @@
   "134523": {
    "arena": "Športová hala Handlová",
    "capacity": 1200
+  },
+  "134524": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
+  },
+  "134570": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "capacity": 1160
   }
  }
 }

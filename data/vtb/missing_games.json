@@ -1,8 +1,8 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "played": 79,
- "with_attendance": 79,
+ "played": 81,
+ "with_attendance": 81,
  "missing": 0,
  "clubs": {
   "Avtodor": {
@@ -14,8 +14,8 @@
    "with_attendance": 6
   },
   "CSKA": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Dynamo": {
    "played": 6,
@@ -46,10 +46,10 @@
    "with_attendance": 7
   },
   "Zenit": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   }
  },
  "games": [],
- "updated": "2026-12-20T22:18:42+00:00"
+ "updated": "2026-12-23T07:10:34+00:00"
 }

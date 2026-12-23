@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 111,
- "with_attendance": 111,
+ "played": 113,
+ "with_attendance": 113,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -10,8 +10,8 @@
    "with_attendance": 7
   },
   "BK Liepaja": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "BK Ogre": {
    "played": 9,
@@ -34,8 +34,8 @@
    "with_attendance": 9
   },
   "Latvijas Universitāte": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Rigas Ekselences Juniori": {
    "played": 9,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T22:18:42+00:00"
+ "updated": "2026-12-23T07:10:34+00:00"
 }
