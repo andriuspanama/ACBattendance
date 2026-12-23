@@ -1,21 +1,21 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-23T06:50:10+00:00",
+  "updated": "2026-12-23T14:51:35+00:00",
   "clubs": [
     {
       "league": "KBL",
       "season": "2026-27",
       "club": "Goyang Sono Skygunners",
-      "home_games_counted": 10,
-      "average": 4356,
-      "total": 43558,
+      "home_games_counted": 11,
+      "average": 4299,
+      "total": 47289,
       "max": 6300,
       "min": 2674,
       "arenas": [
         {
           "arena": "Goyang Sono Arena",
-          "games": 10
+          "games": 11
         }
       ]
     },
