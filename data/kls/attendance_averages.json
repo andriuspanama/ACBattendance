@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-23T14:43:53+00:00",
+  "updated": "2026-12-23T23:41:11+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -136,22 +136,22 @@
     {
       "league": "KLS",
       "season": "2026-27",
-      "club": "Okk Beograd",
-      "home_games_counted": 4,
-      "average": 175,
-      "total": 700,
-      "max": 300,
-      "min": 50
-    },
-    {
-      "league": "KLS",
-      "season": "2026-27",
       "club": "Mladost Maxbet",
       "home_games_counted": 5,
       "average": 172,
       "total": 860,
       "max": 200,
       "min": 150
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
+      "club": "Okk Beograd",
+      "home_games_counted": 5,
+      "average": 160,
+      "total": 800,
+      "max": 300,
+      "min": 50
     },
     {
       "league": "KLS",
