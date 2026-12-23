@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-21T07:11:24+00:00",
+ "updated": "2026-12-23T19:33:53+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -864,6 +864,18 @@
   "105521": {
    "arena": "Multiusos Fontes do Sar",
    "capacity": 6000
+  },
+  "105522": {
+   "arena": "Pavelló Toni Martí",
+   "capacity": 5001
+  },
+  "105523": {
+   "arena": "Palacio de Deportes de Murcia",
+   "capacity": 7454
+  },
+  "105524": {
+   "arena": "Roig Arena",
+   "capacity": 15600
   }
  }
 }

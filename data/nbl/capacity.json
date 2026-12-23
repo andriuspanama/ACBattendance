@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-22T19:53:32+00:00",
+ "updated": "2026-12-23T19:33:53+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -75,15 +75,15 @@
   },
   {
    "club": "Melbourne United",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 10500,
    "weighted_capacity": 10500,
-   "filling_rate": 0.7593,
+   "filling_rate": 0.7784,
    "arenas": [
     {
      "arena": "John Cain Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 10500
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-22",
+ "last_attendance_game": "2026-12-23",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -578,6 +578,10 @@
   "375b49f9-58ad-11f1-94c1-5dfcf5a874c7": {
    "arena": "Spark Arena",
    "capacity": 9740
+  },
+  "3759b81c-58ad-11f1-a957-a93048d70593": {
+   "arena": "John Cain Arena",
+   "capacity": 10500
   }
  }
 }

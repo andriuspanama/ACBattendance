@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-22T07:29:38+00:00",
+ "updated": "2026-12-23T19:33:53+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Hapoel Gilat Telecom Haemek",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2069,
    "weighted_capacity": 2069,
-   "filling_rate": 0.5083,
+   "filling_rate": 0.582,
    "arenas": [
     {
      "arena": "Haim Ohayon Hall (Gan Ner Sports Hall)",
-     "games": 4,
+     "games": 5,
      "capacity": 2069
     }
    ]

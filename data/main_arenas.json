@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-23T07:10:19+00:00",
+ "updated": "2026-12-23T19:33:53+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2347,8 +2347,8 @@
    "capacity": 6216,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Goyang Sono Skygunners"
   },
   "Graz Eagles": {
@@ -4231,8 +4231,8 @@
    "capacity": 10500,
    "league": "NBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Melbourne United"
   },
   "Mersin MSK": {

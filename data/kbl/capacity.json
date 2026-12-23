@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-22T19:53:32+00:00",
+ "updated": "2026-12-23T19:33:53+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Goyang Sono Skygunners",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 6216,
    "weighted_capacity": 6224,
-   "filling_rate": 0.6998,
+   "filling_rate": 0.6908,
    "arenas": [
     {
      "arena": "Goyang Sono Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 6216
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-22",
+ "last_attendance_game": "2026-12-23",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -600,6 +600,10 @@
   "S49G01N111": {
    "arena": "Jamsil Students' Gymnasium",
    "capacity": 5400
+  },
+  "S49G01N112": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
   }
  }
 }
