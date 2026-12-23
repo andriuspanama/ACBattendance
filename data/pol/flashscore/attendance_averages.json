@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-23T14:27:32+00:00",
+  "updated": "2026-12-23T23:34:46+00:00",
   "games": {
-    "checked": 89,
-    "with_attendance": 89
+    "checked": 92,
+    "with_attendance": 92
   },
   "clubs": [
     {
@@ -30,22 +30,22 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Gdynia",
-      "home_games_counted": 6,
-      "average": 2817,
-      "total": 16900,
-      "max": 3811,
-      "min": 2311
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Slask Wroclaw",
       "home_games_counted": 5,
       "average": 2749,
       "total": 13745,
       "max": 2988,
       "min": 2362
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
+      "club": "Gdynia",
+      "home_games_counted": 7,
+      "average": 2718,
+      "total": 19023,
+      "max": 3811,
+      "min": 2123
     },
     {
       "league": "PLK",
@@ -61,9 +61,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Ostrow Wielkopolski",
-      "home_games_counted": 5,
-      "average": 2526,
-      "total": 12630,
+      "home_games_counted": 6,
+      "average": 2479,
+      "total": 14873,
       "max": 2950,
       "min": 1980
     },
@@ -101,9 +101,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Czarni Slupsk",
-      "home_games_counted": 5,
-      "average": 1890,
-      "total": 9452,
+      "home_games_counted": 6,
+      "average": 1897,
+      "total": 11384,
       "max": 1988,
       "min": 1781
     },

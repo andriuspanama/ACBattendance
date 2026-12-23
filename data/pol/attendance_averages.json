@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-23T14:27:41+00:00",
+  "updated": "2026-12-23T23:34:57+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -32,22 +32,6 @@
         {
           "arena": "Hala Mistrzów",
           "games": 6
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
-      "club": "AMW Arka Gdynia",
-      "home_games_counted": 5,
-      "average": 2812,
-      "total": 14059,
-      "max": 3811,
-      "min": 2311,
-      "arenas": [
-        {
-          "arena": "Polsat Plus Arena Gdynia",
-          "games": 5
         }
       ]
     },
@@ -90,16 +74,32 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "AMW Arka Gdynia",
+      "home_games_counted": 6,
+      "average": 2697,
+      "total": 16182,
+      "max": 3811,
+      "min": 2123,
+      "arenas": [
+        {
+          "arena": "Polsat Plus Arena Gdynia",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-      "home_games_counted": 4,
-      "average": 2495,
-      "total": 9980,
+      "home_games_counted": 5,
+      "average": 2445,
+      "total": 12223,
       "max": 2950,
       "min": 1980,
       "arenas": [
         {
           "arena": "3mk Arena Ostrów",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -159,15 +159,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Energa Czarni Słupsk",
-      "home_games_counted": 5,
-      "average": 1890,
-      "total": 9452,
+      "home_games_counted": 6,
+      "average": 1897,
+      "total": 11384,
       "max": 1988,
       "min": 1781,
       "arenas": [
         {
           "arena": "Hala Gryfia",
-          "games": 5
+          "games": 6
         }
       ]
     },
