@@ -1,7 +1,7 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-23T06:24:05+00:00",
+  "updated": "2026-12-23T14:05:44+00:00",
   "clubs": [
     {
       "league": "Winner League",
@@ -70,6 +70,22 @@
     {
       "league": "Winner League",
       "season": "2026-27",
+      "club": "Hapoel Gilat Telecom Haemek",
+      "home_games_counted": 5,
+      "average": 1204,
+      "total": 6021,
+      "max": 1814,
+      "min": 600,
+      "arenas": [
+        {
+          "arena": "Gan Ner",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Winner League",
+      "season": "2026-27",
       "club": "Maccabi Tapuzina Rishon LeZion",
       "home_games_counted": 5,
       "average": 1204,
@@ -112,22 +128,6 @@
         {
           "arena": "Kfar Blum",
           "games": 5
-        }
-      ]
-    },
-    {
-      "league": "Winner League",
-      "season": "2026-27",
-      "club": "Hapoel Gilat Telecom Haemek",
-      "home_games_counted": 4,
-      "average": 1052,
-      "total": 4207,
-      "max": 1700,
-      "min": 600,
-      "arenas": [
-        {
-          "arena": "Gan Ner",
-          "games": 4
         }
       ]
     },
