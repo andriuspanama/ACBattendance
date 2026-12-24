@@ -1,7 +1,7 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-24T06:26:26+00:00",
+  "updated": "2026-12-24T18:59:54+00:00",
   "clubs": [
     {
       "league": "Winner League",
@@ -151,15 +151,15 @@
       "league": "Winner League",
       "season": "2026-27",
       "club": "Ironi Hai Motors Ness Ziona",
-      "home_games_counted": 2,
-      "average": 950,
-      "total": 1900,
+      "home_games_counted": 3,
+      "average": 861,
+      "total": 2584,
       "max": 1150,
-      "min": 750,
+      "min": 684,
       "arenas": [
         {
           "arena": "Lev Hamoshava Ness Ziona",
-          "games": 2
+          "games": 3
         }
       ]
     },
@@ -183,15 +183,15 @@
       "league": "Winner League",
       "season": "2026-27",
       "club": "Ironi Lati Kiryat Ata",
-      "home_games_counted": 4,
-      "average": 745,
-      "total": 2979,
+      "home_games_counted": 5,
+      "average": 705,
+      "total": 3527,
       "max": 1061,
       "min": 359,
       "arenas": [
         {
           "arena": "Remez Kiryat Ata",
-          "games": 4
+          "games": 5
         }
       ]
     },
