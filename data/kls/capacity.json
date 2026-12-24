@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-23T07:10:19+00:00",
+ "updated": "2026-12-24T07:21:14+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -140,15 +140,15 @@
   },
   {
    "club": "Okk Beograd",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 700,
    "weighted_capacity": 700,
-   "filling_rate": 0.25,
+   "filling_rate": 0.2286,
    "arenas": [
     {
      "arena": "Dejan Milojević Training Center",
-     "games": 4,
+     "games": 5,
      "capacity": 700
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-22",
+ "last_attendance_game": "2026-12-23",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -606,6 +606,10 @@
   "93": {
    "arena": "Košarkaška dvorana Aleksandar Nikolić",
    "capacity": 8000
+  },
+  "88": {
+   "arena": "Dejan Milojević Training Center",
+   "capacity": 700
   }
  }
 }

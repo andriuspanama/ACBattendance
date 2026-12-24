@@ -1,13 +1,13 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 81,
- "with_attendance": 81,
+ "played": 84,
+ "with_attendance": 84,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Anwil Włocławek": {
    "played": 6,
@@ -26,8 +26,8 @@
    "with_attendance": 6
   },
   "Energa Czarni Słupsk": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Energa Trefl Sopot": {
    "played": 4,
@@ -58,8 +58,8 @@
    "with_attendance": 6
   },
   "Tasomix Rosiek Stal Ostrów Wielkopolski": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "WKS Śląsk Wrocław": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-21T22:04:49+00:00"
+ "updated": "2026-12-24T07:21:32+00:00"
 }

@@ -1,19 +1,19 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-21T22:04:38+00:00",
+ "updated": "2026-12-24T07:21:14+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4010,
    "weighted_capacity": 4010,
-   "filling_rate": 0.7012,
+   "filling_rate": 0.6726,
    "arenas": [
     {
      "arena": "Polsat Plus Arena Gdynia",
-     "games": 5,
+     "games": 6,
      "capacity": 4010
     }
    ]
@@ -85,15 +85,15 @@
   },
   {
    "club": "Energa Czarni Słupsk",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2249,
    "weighted_capacity": 2249,
-   "filling_rate": 0.8406,
+   "filling_rate": 0.8436,
    "arenas": [
     {
      "arena": "Hala Gryfia",
-     "games": 5,
+     "games": 6,
      "capacity": 2249
     }
    ]
@@ -225,15 +225,15 @@
   },
   {
    "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3086,
    "weighted_capacity": 3086,
-   "filling_rate": 0.8085,
+   "filling_rate": 0.7922,
    "arenas": [
     {
      "arena": "3mk Arena Ostrów",
-     "games": 4,
+     "games": 5,
      "capacity": 3086
     }
    ]
@@ -270,7 +270,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-21",
+ "last_attendance_game": "2026-12-23",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -595,6 +595,18 @@
   "223545": {
    "arena": "Prezero Arena Gliwice",
    "capacity": 1092
+  },
+  "223558": {
+   "arena": "Hala Gryfia",
+   "capacity": 2249
+  },
+  "223561": {
+   "arena": "3mk Arena Ostrów",
+   "capacity": 3086
+  },
+  "223563": {
+   "arena": "Polsat Plus Arena Gdynia",
+   "capacity": 4010
   }
  }
 }

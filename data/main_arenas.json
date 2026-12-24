@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-23T19:33:53+00:00",
+ "updated": "2026-12-24T07:21:14+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -301,8 +301,8 @@
    "capacity": 4010,
    "league": "PLK",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "AMW Arka Gdynia"
   },
   "Armann Reykjavik": {
@@ -1786,8 +1786,8 @@
    "capacity": 2249,
    "league": "PLK",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Energa Czarni Słupsk"
   },
   "DEAC (Kosarlabda Akademia)": {
@@ -5476,8 +5476,8 @@
    "capacity": 3086,
    "league": "PLK",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Tasomix Rosiek Stal Ostrów Wielkopolski"
   },
   "Start Lublin": {

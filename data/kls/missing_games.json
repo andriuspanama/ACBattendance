@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 90,
- "with_attendance": 90,
+ "played": 91,
+ "with_attendance": 91,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -42,8 +42,8 @@
    "with_attendance": 7
   },
   "Okk Beograd": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Sloboda": {
    "played": 6,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-23T07:10:34+00:00"
+ "updated": "2026-12-24T07:21:32+00:00"
 }
