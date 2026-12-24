@@ -2,8 +2,8 @@
  "league": "Winner League",
  "season": "2026-27",
  "played": 69,
- "with_attendance": 57,
- "missing": 12,
+ "with_attendance": 59,
+ "missing": 10,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -39,11 +39,11 @@
   },
   "Ironi Hai Motors Ness Ziona": {
    "played": 5,
-   "with_attendance": 2
+   "with_attendance": 3
   },
   "Ironi Lati Kiryat Ata": {
    "played": 6,
-   "with_attendance": 4
+   "with_attendance": 5
   },
   "Maccabi Cnaan Group Ramat Gan": {
    "played": 5,
@@ -132,21 +132,7 @@
    "home": "Maccabi Tapuzina Rishon LeZion",
    "away": "Hapoel IBI Tel Aviv",
    "url": "https://basket.co.il/game-zone.asp?GameId=26710&lang=en"
-  },
-  {
-   "id": "26714",
-   "date": "2026-12-21",
-   "home": "Ironi Hai Motors Ness Ziona",
-   "away": "Hapoel Irony Eilat",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26714&lang=en"
-  },
-  {
-   "id": "26715",
-   "date": "2026-12-21",
-   "home": "Ironi Lati Kiryat Ata",
-   "away": "Hapoel Alfi Benedek Galil Elion",
-   "url": "https://basket.co.il/game-zone.asp?GameId=26715&lang=en"
   }
  ],
- "updated": "2026-12-23T19:34:04+00:00"
+ "updated": "2026-12-24T19:29:47+00:00"
 }

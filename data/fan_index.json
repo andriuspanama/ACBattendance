@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-24T07:21:32+00:00",
+ "updated": "2026-12-24T19:29:48+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -108,11 +108,11 @@
   },
   "Winner League": {
    "clubs": 14,
-   "eligible": 13,
-   "coverage": 0.929,
+   "eligible": 14,
+   "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 1233,
-   "typical_population": 189431
+   "typical_attendance": 1194,
+   "typical_population": 170245
   },
   "Superliga": {
    "clubs": 11,
@@ -167,7 +167,7 @@
    "eligible": 10,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 3134,
+   "typical_attendance": 3135,
    "typical_population": 1577838
   },
   "KLS": {
@@ -1084,11 +1084,11 @@
    "club": "Adelaide 36ers",
    "population": 1491015.0,
    "area": "Greater Adelaide",
-   "home_games": 10,
-   "reported_games": 10,
+   "home_games": 11,
+   "reported_games": 11,
    "average": 10028,
    "eligible": true,
-   "filling_rate": 0.9977,
+   "filling_rate": 0.9978,
    "arena_full": true,
    "expected_europe": 4373,
    "index_europe": 2.293,
@@ -3152,8 +3152,8 @@
    "arena_full": true,
    "expected_europe": 2445,
    "index_europe": 0.47,
-   "expected_league": 1175,
-   "index_league": 0.978,
+   "expected_league": 1149,
+   "index_league": 1.0,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3170,8 +3170,8 @@
    "arena_full": false,
    "expected_europe": 1197,
    "index_europe": 0.892,
-   "expected_league": 1012,
-   "index_league": 1.055,
+   "expected_league": 990,
+   "index_league": 1.079,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -3188,8 +3188,8 @@
    "arena_full": false,
    "expected_europe": 3541,
    "index_europe": 0.296,
-   "expected_league": 1341,
-   "index_league": 0.783,
+   "expected_league": 1311,
+   "index_league": 0.801,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3206,8 +3206,8 @@
    "arena_full": false,
    "expected_europe": 1719,
    "index_europe": 0.7,
-   "expected_league": 1078,
-   "index_league": 1.117,
+   "expected_league": 1054,
+   "index_league": 1.143,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3224,9 +3224,9 @@
    "arena_full": false,
    "expected_europe": 5166,
    "index_europe": 0.344,
-   "expected_league": 1628,
-   "index_league": 1.092,
-   "profile": "In line with own league, below other European leagues"
+   "expected_league": 1592,
+   "index_league": 1.117,
+   "profile": "Strong in own league, below other European leagues"
   },
   {
    "league": "Winner League",
@@ -3242,8 +3242,8 @@
    "arena_full": false,
    "expected_europe": 1938,
    "index_europe": 0.438,
-   "expected_league": 1106,
-   "index_league": 0.767,
+   "expected_league": 1082,
+   "index_league": 0.785,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3260,8 +3260,8 @@
    "arena_full": false,
    "expected_europe": 2851,
    "index_europe": 0.555,
-   "expected_league": 1234,
-   "index_league": 1.282,
+   "expected_league": 1207,
+   "index_league": 1.311,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -3278,8 +3278,8 @@
    "arena_full": false,
    "expected_europe": 4399,
    "index_europe": 0.912,
-   "expected_league": 1485,
-   "index_league": 2.7,
+   "expected_league": 1453,
+   "index_league": 2.761,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -3289,12 +3289,16 @@
    "population": 47268.0,
    "area": "Ness Ziona (municipality)",
    "home_games": 5,
-   "reported_games": 2,
-   "average": 950,
-   "eligible": false,
-   "filling_rate": 0.7308,
+   "reported_games": 3,
+   "average": 861,
+   "eligible": true,
+   "filling_rate": 0.6626,
    "arena_full": false,
-   "note": "attendance published for under 50% of home games"
+   "expected_europe": 1812,
+   "index_europe": 0.475,
+   "expected_league": 1066,
+   "index_league": 0.808,
+   "profile": "Below own league and other European leagues"
   },
   {
    "league": "Winner League",
@@ -3303,15 +3307,15 @@
    "population": 62585.0,
    "area": "Kiryat Ata (municipality)",
    "home_games": 6,
-   "reported_games": 4,
-   "average": 745,
+   "reported_games": 5,
+   "average": 705,
    "eligible": true,
-   "filling_rate": 0.6206,
+   "filling_rate": 0.5878,
    "arena_full": false,
    "expected_europe": 2020,
-   "index_europe": 0.369,
-   "expected_league": 1117,
-   "index_league": 0.667,
+   "index_europe": 0.349,
+   "expected_league": 1092,
+   "index_league": 0.645,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3328,8 +3332,8 @@
    "arena_full": false,
    "expected_europe": 2771,
    "index_europe": 0.228,
-   "expected_league": 1222,
-   "index_league": 0.518,
+   "expected_league": 1195,
+   "index_league": 0.53,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3346,8 +3350,8 @@
    "arena_full": false,
    "expected_europe": 5166,
    "index_europe": 1.637,
-   "expected_league": 1628,
-   "index_league": 5.193,
+   "expected_league": 1592,
+   "index_league": 5.31,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -3364,8 +3368,8 @@
    "arena_full": false,
    "expected_europe": 2981,
    "index_europe": 0.224,
-   "expected_league": 1254,
-   "index_league": 0.534,
+   "expected_league": 1226,
+   "index_league": 0.546,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -3382,8 +3386,8 @@
    "arena_full": false,
    "expected_europe": 3075,
    "index_europe": 0.392,
-   "expected_league": 1268,
-   "index_league": 0.95,
+   "expected_league": 1240,
+   "index_league": 0.971,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4891,7 +4895,7 @@
    "arena_full": false,
    "expected_europe": 3649,
    "index_europe": 0.932,
-   "expected_league": 2859,
+   "expected_league": 2860,
    "index_league": 1.19,
    "profile": "Strong in own league, in line with other European leagues"
   },
@@ -4901,16 +4905,16 @@
    "club": "Busan KCC Egis",
    "population": 4401140.0,
    "area": "Busan FUA (OECD 2023)",
-   "home_games": 13,
-   "reported_games": 13,
-   "average": 3710,
+   "home_games": 14,
+   "reported_games": 14,
+   "average": 3681,
    "eligible": true,
-   "filling_rate": 0.2632,
+   "filling_rate": 0.2611,
    "arena_full": false,
    "expected_europe": 5177,
-   "index_europe": 0.717,
-   "expected_league": 3433,
-   "index_league": 1.081,
+   "index_europe": 0.711,
+   "expected_league": 3434,
+   "index_league": 1.072,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4927,7 +4931,7 @@
    "arena_full": false,
    "expected_europe": 4127,
    "index_europe": 0.829,
-   "expected_league": 3027,
+   "expected_league": 3028,
    "index_league": 1.13,
    "profile": "Strong in own league, below other European leagues"
   },
@@ -4945,7 +4949,7 @@
    "arena_full": false,
    "expected_europe": 4712,
    "index_europe": 0.549,
-   "expected_league": 3247,
+   "expected_league": 3248,
    "index_league": 0.796,
    "profile": "Below own league and other European leagues"
   },
@@ -4963,8 +4967,8 @@
    "arena_full": false,
    "expected_europe": 4117,
    "index_europe": 1.044,
-   "expected_league": 3024,
-   "index_league": 1.422,
+   "expected_league": 3025,
+   "index_league": 1.421,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4981,7 +4985,7 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.573,
-   "expected_league": 3996,
+   "expected_league": 3997,
    "index_league": 0.924,
    "profile": "In line with own league, below other European leagues"
   },
@@ -4999,7 +5003,7 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.495,
-   "expected_league": 3996,
+   "expected_league": 3997,
    "index_league": 0.799,
    "profile": "Below own league and other European leagues"
   },
@@ -5009,16 +5013,16 @@
    "club": "Suwon KT Sonicboom",
    "population": 1186417.0,
    "area": "Suwon city (MOIS resident registration, Oct 2026)",
-   "home_games": 10,
-   "reported_games": 10,
-   "average": 2428,
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 2454,
    "eligible": true,
-   "filling_rate": 0.6633,
+   "filling_rate": 0.6704,
    "arena_full": false,
    "expected_europe": 4204,
-   "index_europe": 0.578,
-   "expected_league": 3055,
-   "index_league": 0.795,
+   "index_europe": 0.584,
+   "expected_league": 3056,
+   "index_league": 0.803,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5035,7 +5039,7 @@
    "arena_full": false,
    "expected_europe": 3986,
    "index_europe": 0.564,
-   "expected_league": 2977,
+   "expected_league": 2978,
    "index_league": 0.755,
    "profile": "Below own league and other European leagues"
   },
@@ -5053,7 +5057,7 @@
    "arena_full": false,
    "expected_europe": 3322,
    "index_europe": 0.975,
-   "expected_league": 2749,
+   "expected_league": 2750,
    "index_league": 1.178,
    "profile": "Strong in own league, in line with other European leagues"
   },

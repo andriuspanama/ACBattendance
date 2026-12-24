@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-24T07:21:14+00:00",
+ "updated": "2026-12-24T19:29:30+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -94,8 +94,8 @@
    "capacity": 10050,
    "league": "NBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Adelaide 36ers"
   },
   "Aix Maurienne Savoie Basket AMSB": {
@@ -1351,8 +1351,8 @@
    "capacity": 14099,
    "league": "KBL",
    "source": "games",
-   "games": 13,
-   "of_games": 13,
+   "games": 14,
+   "of_games": 14,
    "league_name": "Busan KCC Egis"
   },
   "Buyukcekmece Basketbol": {
@@ -5512,8 +5512,8 @@
    "capacity": 3660,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Suwon KT Sonicboom"
   },
   "Svendborg Rabbits": {
