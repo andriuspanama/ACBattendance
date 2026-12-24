@@ -74,9 +74,13 @@ jobs:
 
       - name: Įdiegti priklausomybes
         if: steps.pick.outputs.skip != 'true'
+        continue-on-error: true   # GitHub sutrikimas – ne laiškas, kitas paleidimas bandys vėl
         run: |
-          pip install requests beautifulsoup4 playwright
-          playwright install chromium --with-deps
+          for i in 1 2 3; do
+            pip install requests beautifulsoup4 playwright && playwright install chromium --with-deps && exit 0
+            sleep 20
+          done
+          exit 1
 
       - name: Surinkti lankomumą (${{ matrix.league }})
         id: collect
@@ -160,6 +164,5 @@ jobs:
         if: >-
           steps.collect.outcome == 'failure' &&
           !(steps.fsneed.outputs.addnew == 'true' && steps.fs.outcome == 'success' && steps.fill.outcome == 'success')
-        run: |
-          echo "::error::${{ matrix.league }}: lygos svetainės nuskaityti nepavyko – žr. žurnalą aukščiau. Puslapyje rodomas įspėjimas (run_status.json)."
-          exit 1
+        # laiškas (raudonas paleidimas) – tik jei nepavyksta ilgiau nei parą; žr. run_status.py
+        run: python run_status.py --alert "${{ matrix.dir }}"

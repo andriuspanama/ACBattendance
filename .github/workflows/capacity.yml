@@ -37,7 +37,13 @@ jobs:
           python-version: "3.12"
 
       - name: Įdiegti priklausomybes
-        run: pip install requests
+        continue-on-error: true   # GitHub sutrikimas – ne laiškas, kitas paleidimas bandys vėl
+        run: |
+          for i in 1 2 3; do
+            pip install requests && exit 0
+            sleep 20
+          done
+          exit 1
 
       - name: ACB ir LKL rungtynių arenos
         id: arenas
@@ -45,7 +51,12 @@ jobs:
         run: python game_arenas.py --season "$SEASON"
 
       - name: Perskaičiuoti talpas
-        run: python capacities.py --sheet-id "$SHEET_ID" --sheet "$SHEET_NAME" --season "$SEASON"
+        run: |
+          for i in 1 2 3; do   # trumpas Google Sheets sutrikimas – bandoma dar kartą
+            python capacities.py --sheet-id "$SHEET_ID" --sheet "$SHEET_NAME" --season "$SEASON" && exit 0
+            sleep 60
+          done
+          exit 1
 
       - name: Rungtynės be lankomumo (puslapyje „su lankomumu / iš viso“)
         continue-on-error: true
@@ -73,6 +84,5 @@ jobs:
 
       - name: Pranešti apie nepavykusį nuskaitymą
         if: steps.arenas.outcome == 'failure'
-        run: |
-          echo "::error::ACB/LKL arenų (live.acb.com, lkl.lt) nuskaityti nepavyko – žr. žurnalą aukščiau. Puslapyje rodomas įspėjimas (run_status.json)."
-          exit 1
+        # laiškas (raudonas paleidimas) – tik jei nepavyksta ilgiau nei parą; žr. run_status.py
+        run: python run_status.py --alert data data/lkl

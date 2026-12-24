@@ -34,9 +34,13 @@ jobs:
           python-version: "3.12"
 
       - name: Įdiegti priklausomybes
+        continue-on-error: true   # GitHub sutrikimas – ne laiškas, kitas paleidimas bandys vėl
         run: |
-          pip install requests beautifulsoup4 playwright
-          playwright install chromium --with-deps
+          for i in 1 2 3; do
+            pip install requests beautifulsoup4 playwright && playwright install chromium --with-deps && exit 0
+            sleep 20
+          done
+          exit 1
 
       - name: Flashscore lankomumas
         id: fs
@@ -88,6 +92,5 @@ jobs:
 
       - name: Pranešti apie nepavykusį nuskaitymą
         if: steps.fs.outcome == 'failure' || steps.official.outcome == 'failure'
-        run: |
-          echo "::error::GBL: Flashscore arba esake.gr nuskaityti nepavyko – žr. žurnalą aukščiau. Puslapyje rodomas įspėjimas (run_status.json)."
-          exit 1
+        # laiškas (raudonas paleidimas) – tik jei nepavyksta ilgiau nei parą; žr. run_status.py
+        run: python run_status.py --alert data/gre

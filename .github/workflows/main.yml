@@ -36,7 +36,12 @@ jobs:
           python-version: "3.12"
 
       - name: Įdiegti priklausomybes
-        run: pip install requests beautifulsoup4
+        run: |
+          for i in 1 2 3; do
+            pip install requests beautifulsoup4 && exit 0
+            sleep 20
+          done
+          exit 1
 
       - name: Surinkti ACB lankomumą
         continue-on-error: true
@@ -72,6 +77,9 @@ jobs:
             echo "Pakeitimų nėra"
           else
             git commit -m "Lankomumo duomenys: $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase && git push && exit 0
+              sleep $((RANDOM % 15 + 5))
+            done
+            exit 1
           fi
