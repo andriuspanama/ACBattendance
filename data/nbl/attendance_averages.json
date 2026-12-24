@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-24T06:23:13+00:00",
+  "updated": "2026-12-24T18:56:22+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -23,15 +23,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Adelaide 36ers",
-      "home_games_counted": 10,
+      "home_games_counted": 11,
       "average": 10028,
-      "total": 100277,
+      "total": 110313,
       "max": 10054,
       "min": 9931,
       "arenas": [
         {
           "arena": "Adelaide Entertainment Centre",
-          "games": 10
+          "games": 11
         }
       ]
     },
