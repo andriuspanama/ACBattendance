@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-25T06:27:50+00:00",
+  "updated": "2026-12-25T18:52:05+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -27,15 +27,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Dubai Basketball",
-      "home_games_counted": 4,
-      "average": 3541,
-      "total": 14163,
+      "home_games_counted": 5,
+      "average": 3530,
+      "total": 17649,
       "max": 3941,
       "min": 3400,
       "arenas": [
         {
           "arena": "Coca Cola Arena",
-          "games": 4
+          "games": 5
         }
       ]
     },
