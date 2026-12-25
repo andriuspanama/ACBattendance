@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-25T07:14:18+00:00",
+  "updated": "2026-12-25T19:11:37+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -107,15 +107,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Levanga Hokkaido",
-      "home_games_counted": 12,
-      "average": 5786,
-      "total": 69428,
+      "home_games_counted": 13,
+      "average": 5773,
+      "total": 75053,
       "max": 6347,
       "min": 5045,
       "arenas": [
         {
           "arena": "Hokkai Kita-Yale",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Utsunomiya Brex",
-      "home_games_counted": 13,
-      "average": 4772,
-      "total": 62035,
+      "home_games_counted": 14,
+      "average": 4742,
+      "total": 66382,
       "max": 6206,
       "min": 4084,
       "arenas": [
         {
           "arena": "Tochigin Brex Arena Utsunomiya",
-          "games": 9
+          "games": 10
         },
         {
           "arena": "Nikkan Arena Tochigi",
