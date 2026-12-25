@@ -1,21 +1,21 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-24T23:27:53+00:00",
+  "updated": "2026-12-25T07:19:38+00:00",
   "clubs": [
     {
       "league": "KBL",
       "season": "2026-27",
       "club": "Goyang Sono Skygunners",
-      "home_games_counted": 11,
-      "average": 4299,
-      "total": 47289,
+      "home_games_counted": 12,
+      "average": 4461,
+      "total": 53537,
       "max": 6300,
       "min": 2674,
       "arenas": [
         {
           "arena": "Goyang Sono Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -55,15 +55,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Changwon LG Sakers",
-      "home_games_counted": 11,
-      "average": 3421,
-      "total": 37635,
-      "max": 4540,
+      "home_games_counted": 12,
+      "average": 3515,
+      "total": 42184,
+      "max": 4549,
       "min": 2202,
       "arenas": [
         {
           "arena": "Changwon Gymnasium",
-          "games": 11
+          "games": 12
         }
       ]
     },
