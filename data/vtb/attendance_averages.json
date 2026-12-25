@@ -1,21 +1,21 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-25T07:14:49+00:00",
+  "updated": "2026-12-25T19:12:25+00:00",
   "clubs": [
     {
       "league": "VTB",
       "season": "2026-27",
       "club": "BETCITY PARMA",
-      "home_games_counted": 6,
-      "average": 5660,
-      "total": 33962,
+      "home_games_counted": 7,
+      "average": 5501,
+      "total": 38506,
       "max": 6238,
       "min": 4308,
       "arenas": [
         {
           "arena": "UDS Molot",
-          "games": 6
+          "games": 7
         }
       ]
     },
