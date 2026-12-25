@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-24T19:29:30+00:00",
+ "updated": "2026-12-25T07:37:34+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Changwon LG Sakers",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.5702,
+   "filling_rate": 0.5859,
    "arenas": [
     {
      "arena": "Changwon Gymnasium",
-     "games": 11,
+     "games": 12,
      "capacity": 6000
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Goyang Sono Skygunners",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 6216,
-   "weighted_capacity": 6224,
-   "filling_rate": 0.6908,
+   "weighted_capacity": 6226,
+   "filling_rate": 0.7166,
    "arenas": [
     {
      "arena": "Goyang Sono Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 6216
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-24",
+ "last_attendance_game": "2026-12-25",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -612,6 +612,14 @@
   "S49G01N114": {
    "arena": "Suwon KT Sonicboom Arena",
    "capacity": 3660
+  },
+  "S49G01N115": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N116": {
+   "arena": "Changwon Gymnasium",
+   "capacity": 6000
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-24T19:29:48+00:00",
+ "updated": "2026-12-25T07:37:44+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -167,7 +167,7 @@
    "eligible": 10,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 3135,
+   "typical_attendance": 3157,
    "typical_population": 1577838
   },
   "KLS": {
@@ -4895,8 +4895,8 @@
    "arena_full": false,
    "expected_europe": 3649,
    "index_europe": 0.932,
-   "expected_league": 2860,
-   "index_league": 1.19,
+   "expected_league": 2880,
+   "index_league": 1.181,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4913,8 +4913,8 @@
    "arena_full": false,
    "expected_europe": 5177,
    "index_europe": 0.711,
-   "expected_league": 3434,
-   "index_league": 1.072,
+   "expected_league": 3459,
+   "index_league": 1.064,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4923,16 +4923,16 @@
    "club": "Changwon LG Sakers",
    "population": 1069241.0,
    "area": "Changwon FUA (OECD 2023)",
-   "home_games": 11,
-   "reported_games": 11,
-   "average": 3421,
+   "home_games": 12,
+   "reported_games": 12,
+   "average": 3515,
    "eligible": true,
-   "filling_rate": 0.5702,
+   "filling_rate": 0.5859,
    "arena_full": false,
    "expected_europe": 4127,
-   "index_europe": 0.829,
-   "expected_league": 3028,
-   "index_league": 1.13,
+   "index_europe": 0.852,
+   "expected_league": 3050,
+   "index_league": 1.153,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4949,8 +4949,8 @@
    "arena_full": false,
    "expected_europe": 4712,
    "index_europe": 0.549,
-   "expected_league": 3248,
-   "index_league": 0.796,
+   "expected_league": 3271,
+   "index_league": 0.791,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4959,16 +4959,16 @@
    "club": "Goyang Sono Skygunners",
    "population": 1055960.0,
    "area": "Goyang city (MOIS resident registration, Oct 2026)",
-   "home_games": 11,
-   "reported_games": 11,
-   "average": 4299,
+   "home_games": 12,
+   "reported_games": 12,
+   "average": 4461,
    "eligible": true,
-   "filling_rate": 0.6908,
+   "filling_rate": 0.7166,
    "arena_full": false,
    "expected_europe": 4117,
-   "index_europe": 1.044,
-   "expected_league": 3025,
-   "index_league": 1.421,
+   "index_europe": 1.083,
+   "expected_league": 3046,
+   "index_league": 1.464,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4985,8 +4985,8 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.573,
-   "expected_league": 3997,
-   "index_league": 0.924,
+   "expected_league": 4026,
+   "index_league": 0.918,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -5003,8 +5003,8 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.495,
-   "expected_league": 3997,
-   "index_league": 0.799,
+   "expected_league": 4026,
+   "index_league": 0.793,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5021,8 +5021,8 @@
    "arena_full": false,
    "expected_europe": 4204,
    "index_europe": 0.584,
-   "expected_league": 3056,
-   "index_league": 0.803,
+   "expected_league": 3078,
+   "index_league": 0.797,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5039,8 +5039,8 @@
    "arena_full": false,
    "expected_europe": 3986,
    "index_europe": 0.564,
-   "expected_league": 2978,
-   "index_league": 0.755,
+   "expected_league": 2999,
+   "index_league": 0.75,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5057,8 +5057,8 @@
    "arena_full": false,
    "expected_europe": 3322,
    "index_europe": 0.975,
-   "expected_league": 2750,
-   "index_league": 1.178,
+   "expected_league": 2769,
+   "index_league": 1.169,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-24T19:29:30+00:00",
+ "updated": "2026-12-25T07:37:34+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1684,8 +1684,8 @@
    "capacity": 6000,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Changwon LG Sakers"
   },
   "Chiba Jets Funabashi": {
@@ -2347,8 +2347,8 @@
    "capacity": 6216,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Goyang Sono Skygunners"
   },
   "Graz Eagles": {
