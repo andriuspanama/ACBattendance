@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-21T22:04:38+00:00",
+ "updated": "2026-12-25T19:16:36+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -175,15 +175,15 @@
   },
   {
    "club": "Levanga Hokkaido",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.5786,
+   "filling_rate": 0.5773,
    "arenas": [
     {
      "arena": "Hokkai Kitayell",
-     "games": 12,
+     "games": 13,
      "capacity": 10000
     }
    ]
@@ -395,15 +395,15 @@
   },
   {
    "club": "Utsunomiya Brex",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 4500,
-   "weighted_capacity": 5026,
-   "filling_rate": 0.9494,
+   "weighted_capacity": 4989,
+   "filling_rate": 0.9505,
    "arenas": [
     {
      "arena": "Tochigin Brex Arena Utsunomiya",
-     "games": 9,
+     "games": 10,
      "capacity": 4500
     },
     {
@@ -430,7 +430,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-25",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1699,6 +1699,14 @@
   "506696": {
    "arena": "Okinawa Suntory Arena",
    "capacity": 10000
+  },
+  "506697": {
+   "arena": "Hokkai Kitayell",
+   "capacity": 10000
+  },
+  "506698": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": 4500
   }
  }
 }

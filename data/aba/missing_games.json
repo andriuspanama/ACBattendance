@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 105,
- "with_attendance": 103,
+ "played": 106,
+ "with_attendance": 104,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -34,8 +34,8 @@
    "with_attendance": 6
   },
   "Dubai Basketball": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "FMP": {
    "played": 4,
@@ -102,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-22T07:29:56+00:00"
+ "updated": "2026-12-25T19:16:54+00:00"
 }

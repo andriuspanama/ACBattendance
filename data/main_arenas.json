@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-25T07:37:34+00:00",
+ "updated": "2026-12-25T19:16:36+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -610,8 +610,8 @@
    "capacity": 7000,
    "league": "VTB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "BETCITY PARMA"
   },
   "BC Parnu": {
@@ -1891,8 +1891,8 @@
    "capacity": 15000,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Dubai Basketball"
   },
   "Dziki Warszawa": {
@@ -3964,8 +3964,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Levanga Hokkaido"
   },
   "Liaoning Flying Leopards": {
@@ -5548,8 +5548,8 @@
    "capacity": 18000,
    "league": "NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 10,
+   "games": 9,
+   "of_games": 11,
    "league_name": "Sydney Kings"
   },
   "Syntainics MBC": {
@@ -6010,8 +6010,8 @@
    "capacity": 4500,
    "league": "B.Premier",
    "source": "games",
-   "games": 9,
-   "of_games": 13,
+   "games": 10,
+   "of_games": 14,
    "league_name": "Utsunomiya Brex"
   },
   "Vaerlose BBK": {

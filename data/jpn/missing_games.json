@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 317,
- "with_attendance": 317,
+ "played": 319,
+ "with_attendance": 319,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -46,8 +46,8 @@
    "with_attendance": 15
   },
   "Levanga Hokkaido": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Nagasaki Velca": {
    "played": 13,
@@ -102,8 +102,8 @@
    "with_attendance": 13
   },
   "Utsunomiya Brex": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Yokohama B-Corsairs": {
    "played": 13,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-20T13:13:38+00:00"
+ "updated": "2026-12-25T19:16:54+00:00"
 }

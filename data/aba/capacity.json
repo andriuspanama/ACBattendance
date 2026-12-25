@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-22T07:29:38+00:00",
+ "updated": "2026-12-25T19:16:36+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -120,15 +120,15 @@
   },
   {
    "club": "Dubai Basketball",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 15000,
    "weighted_capacity": 15000,
-   "filling_rate": 0.2361,
+   "filling_rate": 0.2353,
    "arenas": [
     {
      "arena": "Coca Cola Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 15000
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-21",
+ "last_attendance_game": "2026-12-25",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -756,6 +756,10 @@
   "120": {
    "arena": "Mala dvorana Tivoli",
    "capacity": 4500
+  },
+  "127": {
+   "arena": "Coca Cola Arena",
+   "capacity": 15000
   }
  }
 }
