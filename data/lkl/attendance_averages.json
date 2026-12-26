@@ -1,7 +1,7 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-26T13:46:39+00:00",
+  "updated": "2026-12-26T22:27:47+00:00",
   "clubs": [
     {
       "league": "LKL",
@@ -47,9 +47,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Taurage",
-      "home_games_counted": 7,
-      "average": 1894,
-      "total": 13260,
+      "home_games_counted": 8,
+      "average": 1908,
+      "total": 15260,
       "max": 2200,
       "min": 1780
     },
@@ -97,10 +97,10 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Jonava",
-      "home_games_counted": 8,
-      "average": 791,
-      "total": 6326,
-      "max": 941,
+      "home_games_counted": 9,
+      "average": 947,
+      "total": 8526,
+      "max": 2200,
       "min": 712
     }
   ]
