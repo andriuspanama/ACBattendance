@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-26T06:56:03+00:00",
+  "updated": "2026-12-26T13:58:26+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -90,22 +90,6 @@
     {
       "league": "VTB",
       "season": "2026-27",
-      "club": "Dynamo",
-      "home_games_counted": 6,
-      "average": 2510,
-      "total": 15061,
-      "max": 4500,
-      "min": 1147,
-      "arenas": [
-        {
-          "arena": "Fetisov Arena",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "VTB",
-      "season": "2026-27",
       "club": "UNICS",
       "home_games_counted": 9,
       "average": 2443,
@@ -116,6 +100,22 @@
         {
           "arena": "Basket-Hall",
           "games": 9
+        }
+      ]
+    },
+    {
+      "league": "VTB",
+      "season": "2026-27",
+      "club": "Dynamo",
+      "home_games_counted": 7,
+      "average": 2381,
+      "total": 16667,
+      "max": 4500,
+      "min": 1147,
+      "arenas": [
+        {
+          "arena": "Fetisov Arena",
+          "games": 7
         }
       ]
     },
