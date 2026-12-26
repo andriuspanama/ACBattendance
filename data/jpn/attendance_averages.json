@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-25T19:11:37+00:00",
+  "updated": "2026-12-26T06:55:29+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -206,22 +206,6 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
-      "club": "Shimane Susanoo Magic",
-      "home_games_counted": 12,
-      "average": 4514,
-      "total": 54163,
-      "max": 5008,
-      "min": 4037,
-      "arenas": [
-        {
-          "arena": "Bandai Namco Arena Matsue",
-          "games": 12
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
       "club": "Toyama Grouses",
       "home_games_counted": 13,
       "average": 4482,
@@ -231,6 +215,22 @@
       "arenas": [
         {
           "arena": "Ykk Ap Arena",
+          "games": 13
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Shimane Susanoo Magic",
+      "home_games_counted": 13,
+      "average": 4458,
+      "total": 57951,
+      "max": 5008,
+      "min": 3788,
+      "arenas": [
+        {
+          "arena": "Bandai Namco Arena Matsue",
           "games": 13
         }
       ]
