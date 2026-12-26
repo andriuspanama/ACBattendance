@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-26T13:50:11+00:00",
+  "updated": "2026-12-26T22:30:20+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -55,15 +55,19 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "WKS Śląsk Wrocław",
-      "home_games_counted": 5,
-      "average": 2749,
-      "total": 13745,
-      "max": 2988,
+      "home_games_counted": 6,
+      "average": 3102,
+      "total": 18613,
+      "max": 4868,
       "min": 2362,
       "arenas": [
         {
           "arena": "Hala Orbita",
           "games": 5
+        },
+        {
+          "arena": "Hala Stulecia",
+          "games": 1
         }
       ]
     },
@@ -175,15 +179,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Energa Czarni Słupsk",
-      "home_games_counted": 6,
-      "average": 1897,
-      "total": 11384,
-      "max": 1988,
+      "home_games_counted": 7,
+      "average": 1912,
+      "total": 13382,
+      "max": 1998,
       "min": 1781,
       "arenas": [
         {
           "arena": "Hala Gryfia",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -247,15 +251,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Arriva Lotto Twarde Pierniki Toruń",
-      "home_games_counted": 5,
-      "average": 1244,
-      "total": 6222,
-      "max": 1784,
+      "home_games_counted": 6,
+      "average": 1457,
+      "total": 8741,
+      "max": 2519,
       "min": 783,
       "arenas": [
         {
           "arena": "Kujawsko-Pomorska Arena Toruń",
-          "games": 5
+          "games": 6
         }
       ]
     },
