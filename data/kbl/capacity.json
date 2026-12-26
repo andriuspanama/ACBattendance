@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-26T07:12:36+00:00",
+ "updated": "2026-12-26T18:00:27+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -110,15 +110,15 @@
   },
   {
    "club": "Suwon KT Sonicboom",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 3660,
    "weighted_capacity": 3660,
-   "filling_rate": 0.6704,
+   "filling_rate": 0.6976,
    "arenas": [
     {
      "arena": "Suwon KT Sonicboom Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 3660
     }
    ]
@@ -628,6 +628,10 @@
   "S49G01N118": {
    "arena": "Wonju DB Promy Arena",
    "capacity": 4600
+  },
+  "S49G01N119": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
   }
  }
 }

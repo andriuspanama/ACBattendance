@@ -1,8 +1,8 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "played": 82,
- "with_attendance": 82,
+ "played": 83,
+ "with_attendance": 83,
  "missing": 0,
  "clubs": {
   "Avtodor": {
@@ -18,8 +18,8 @@
    "with_attendance": 8
   },
   "Dynamo": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Enisey": {
    "played": 7,
@@ -51,5 +51,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-25T19:16:54+00:00"
+ "updated": "2026-12-26T18:00:45+00:00"
 }

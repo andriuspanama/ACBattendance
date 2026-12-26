@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-24T07:21:14+00:00",
+ "updated": "2026-12-26T18:00:27+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -209,6 +209,21 @@
    ]
   },
   {
+   "club": "ORLEN Zastal Zielona Góra",
+   "home_games_counted": 1,
+   "games_with_capacity": 1,
+   "capacity": 5080,
+   "weighted_capacity": 5080,
+   "filling_rate": 0.9841,
+   "arenas": [
+    {
+     "arena": "Centrum Rekreacyjno-Sportowe",
+     "games": 1,
+     "capacity": 5080
+    }
+   ]
+  },
+  {
    "club": "PGE Start Lublin",
    "home_games_counted": 6,
    "games_with_capacity": 6,
@@ -270,7 +285,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-23",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -607,6 +622,10 @@
   "223563": {
    "arena": "Polsat Plus Arena Gdynia",
    "capacity": 4010
+  },
+  "223549": {
+   "arena": "Centrum Rekreacyjno-Sportowe",
+   "capacity": 5080
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-25T19:16:36+00:00",
+ "updated": "2026-12-26T18:00:27+00:00",
  "clubs": [
   {
    "club": "Avtodor",
@@ -55,15 +55,15 @@
   },
   {
    "club": "Dynamo",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5500,
    "weighted_capacity": 5500,
-   "filling_rate": 0.4564,
+   "filling_rate": 0.4329,
    "arenas": [
     {
      "arena": "Fetisov Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 5500
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-25",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "1081832": {
    "arena": "KSK Arena",
@@ -504,6 +504,10 @@
   "1081913": {
    "arena": "Molot Sports Palace",
    "capacity": 7000
+  },
+  "1081914": {
+   "arena": "Fetisov Arena",
+   "capacity": 5500
   }
  }
 }

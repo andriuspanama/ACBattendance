@@ -1,17 +1,17 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 320,
- "with_attendance": 320,
+ "played": 330,
+ "with_attendance": 330,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
-   "played": 11,
-   "with_attendance": 11
-  },
-  "Altiri Chiba": {
    "played": 12,
    "with_attendance": 12
+  },
+  "Altiri Chiba": {
+   "played": 13,
+   "with_attendance": 13
   },
   "Alvark Tokyo": {
    "played": 17,
@@ -34,16 +34,16 @@
    "with_attendance": 14
   },
   "Kawasaki Brave Thunders": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Kobe Storks": {
    "played": 12,
    "with_attendance": 12
   },
   "Kyoto Hannaryz": {
-   "played": 15,
-   "with_attendance": 15
+   "played": 16,
+   "with_attendance": 16
   },
   "Levanga Hokkaido": {
    "played": 13,
@@ -54,8 +54,8 @@
    "with_attendance": 13
   },
   "Nagoya Diamond Dolphins": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Osaka Evessa": {
    "played": 12,
@@ -74,28 +74,28 @@
    "with_attendance": 6
   },
   "Seahorses Mikawa": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Sendai 89ers": {
    "played": 12,
    "with_attendance": 12
   },
   "Shiga Lakes": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Shimane Susanoo Magic": {
    "played": 13,
    "with_attendance": 13
   },
   "Shinshu Brave Warriors": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Tokyo Sunrockers": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Toyama Grouses": {
    "played": 13,
@@ -106,10 +106,10 @@
    "with_attendance": 14
   },
   "Yokohama B-Corsairs": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   }
  },
  "games": [],
- "updated": "2026-12-26T07:12:47+00:00"
+ "updated": "2026-12-26T18:00:45+00:00"
 }

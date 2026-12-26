@@ -1,8 +1,8 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 101,
- "with_attendance": 101,
+ "played": 102,
+ "with_attendance": 102,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
@@ -42,10 +42,10 @@
    "with_attendance": 11
   },
   "Tasmania JackJumpers": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   }
  },
  "games": [],
- "updated": "2026-12-25T19:16:54+00:00"
+ "updated": "2026-12-26T18:00:45+00:00"
 }
