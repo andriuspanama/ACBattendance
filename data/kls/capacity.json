@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-24T07:21:14+00:00",
+ "updated": "2026-12-26T07:12:36+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Hercegovac Aling-Conel",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 900,
    "weighted_capacity": 900,
-   "filling_rate": 0.5889,
+   "filling_rate": 0.5926,
    "arenas": [
     {
      "arena": "Sportska hala Gajdobra",
-     "games": 5,
+     "games": 6,
      "capacity": 900
     }
    ]
@@ -155,15 +155,15 @@
   },
   {
    "club": "Sloboda",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2200,
-   "weighted_capacity": 2242,
-   "filling_rate": 0.812,
+   "weighted_capacity": 2236,
+   "filling_rate": 0.7978,
    "arenas": [
     {
      "arena": "Hala Veliki park",
-     "games": 6,
+     "games": 7,
      "capacity": 2200
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-23",
+ "last_attendance_game": "2026-12-25",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -610,6 +610,14 @@
   "88": {
    "arena": "Dejan Milojević Training Center",
    "capacity": 700
+  },
+  "101": {
+   "arena": "Sportska hala Gajdobra",
+   "capacity": 900
+  },
+  "97": {
+   "arena": "Hala Veliki park",
+   "capacity": 2200
   }
  }
 }

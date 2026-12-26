@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 116,
- "with_attendance": 116,
+ "played": 118,
+ "with_attendance": 118,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -26,8 +26,8 @@
    "with_attendance": 12
   },
   "Seoul SK Knights": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Seoul Samsung Thunders": {
    "played": 13,
@@ -42,10 +42,10 @@
    "with_attendance": 11
   },
   "Wonju DB Promy": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   }
  },
  "games": [],
- "updated": "2026-12-25T07:37:43+00:00"
+ "updated": "2026-12-26T07:12:47+00:00"
 }

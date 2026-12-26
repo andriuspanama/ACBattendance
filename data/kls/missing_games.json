@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 91,
- "with_attendance": 91,
+ "played": 93,
+ "with_attendance": 93,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -22,8 +22,8 @@
    "with_attendance": 7
   },
   "Hercegovac Aling-Conel": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Kolubara": {
    "played": 4,
@@ -46,8 +46,8 @@
    "with_attendance": 5
   },
   "Sloboda": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Sloga": {
    "played": 5,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-24T07:21:32+00:00"
+ "updated": "2026-12-26T07:12:47+00:00"
 }

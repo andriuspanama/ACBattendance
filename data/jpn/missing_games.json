@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 319,
- "with_attendance": 319,
+ "played": 320,
+ "with_attendance": 320,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -86,8 +86,8 @@
    "with_attendance": 10
   },
   "Shimane Susanoo Magic": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Shinshu Brave Warriors": {
    "played": 12,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-25T19:16:54+00:00"
+ "updated": "2026-12-26T07:12:47+00:00"
 }

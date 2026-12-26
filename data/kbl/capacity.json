@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-25T07:37:34+00:00",
+ "updated": "2026-12-26T07:12:36+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -80,15 +80,15 @@
   },
   {
    "club": "Seoul SK Knights",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5400,
    "weighted_capacity": 5400,
-   "filling_rate": 0.684,
+   "filling_rate": 0.7055,
    "arenas": [
     {
      "arena": "Jamsil Students' Gymnasium",
-     "games": 12,
+     "games": 13,
      "capacity": 5400
     }
    ]
@@ -140,22 +140,22 @@
   },
   {
    "club": "Wonju DB Promy",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 4600,
    "weighted_capacity": 4600,
-   "filling_rate": 0.7038,
+   "filling_rate": 0.725,
    "arenas": [
     {
      "arena": "Wonju DB Promy Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 4600
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-25",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -620,6 +620,14 @@
   "S49G01N116": {
    "arena": "Changwon Gymnasium",
    "capacity": 6000
+  },
+  "S49G01N117": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N118": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
   }
  }
 }

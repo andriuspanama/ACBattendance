@@ -1,9 +1,9 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 94,
+ "played": 95,
  "with_attendance": 86,
- "missing": 8,
+ "missing": 9,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
@@ -14,7 +14,7 @@
    "with_attendance": 5
   },
   "Bahçeşehir Koleji": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Beşiktaş Fuzul": {
@@ -126,7 +126,14 @@
    "home": "Tofaş",
    "away": "Glint Çayırova Belediyesi",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346365"
+  },
+  {
+   "id": "2026-12-25-bahcesehir-koleji-trabzonspor",
+   "date": "2026-12-25",
+   "home": "Bahçeşehir Koleji",
+   "away": "Trabzonspor",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346370"
   }
  ],
- "updated": "2026-12-21T07:11:37+00:00"
+ "updated": "2026-12-26T07:12:47+00:00"
 }

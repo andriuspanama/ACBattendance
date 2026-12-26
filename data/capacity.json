@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-25T07:37:34+00:00",
+ "updated": "2026-12-26T07:12:36+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -888,6 +888,18 @@
   "105527": {
    "arena": "Fernando Buesa Arena",
    "capacity": 15504
+  },
+  "105528": {
+   "arena": "Espai Fruita Barris Nord",
+   "capacity": 6100
+  },
+  "105529": {
+   "arena": "Coliseum Burgos",
+   "capacity": 9604
+  },
+  "105530": {
+   "arena": "Pabellón Príncipe Felipe",
+   "capacity": 10744
   }
  }
 }

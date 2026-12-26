@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 69,
+ "played": 70,
  "with_attendance": 59,
- "missing": 10,
+ "missing": 11,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -22,7 +22,7 @@
    "with_attendance": 5
   },
   "Hapoel IBI Tel Aviv": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "Hapoel Irony Eilat": {
@@ -132,7 +132,14 @@
    "home": "Maccabi Tapuzina Rishon LeZion",
    "away": "Hapoel IBI Tel Aviv",
    "url": "https://basket.co.il/game-zone.asp?GameId=26710&lang=en"
+  },
+  {
+   "id": "26716",
+   "date": "2026-12-25",
+   "home": "Hapoel IBI Tel Aviv",
+   "away": "Hapoel Alfi Benedek Galil Elion",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26716&lang=en"
   }
  ],
- "updated": "2026-12-24T19:29:47+00:00"
+ "updated": "2026-12-26T07:12:47+00:00"
 }
