@@ -1,15 +1,15 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-25T19:10:34+00:00",
+  "updated": "2026-12-26T06:53:35+00:00",
   "clubs": [
     {
       "league": "KLS",
       "season": "2026-27",
       "club": "Sloboda",
-      "home_games_counted": 6,
-      "average": 1821,
-      "total": 10925,
+      "home_games_counted": 7,
+      "average": 1784,
+      "total": 12490,
       "max": 2455,
       "min": 1455
     },
@@ -37,9 +37,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Hercegovac Aling-Conel",
-      "home_games_counted": 5,
-      "average": 530,
-      "total": 2650,
+      "home_games_counted": 6,
+      "average": 533,
+      "total": 3200,
       "max": 650,
       "min": 500
     },
