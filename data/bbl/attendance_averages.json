@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-26T13:31:30+00:00",
+  "updated": "2026-12-26T22:11:36+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -97,15 +97,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "ratiopharm ulm",
-      "home_games_counted": 5,
-      "average": 4491,
-      "total": 22454,
-      "max": 4961,
+      "home_games_counted": 6,
+      "average": 4588,
+      "total": 27531,
+      "max": 5077,
       "min": 4163,
       "arenas": [
         {
           "arena": "ratiopharm arena Ulm",
-          "games": 5,
+          "games": 6,
           "capacity": 6000
         }
       ]
@@ -130,6 +130,23 @@
     {
       "league": "BBL",
       "season": "2026-27",
+      "club": "ROSTOCK SEAWOLVES",
+      "home_games_counted": 6,
+      "average": 4186,
+      "total": 25118,
+      "max": 4800,
+      "min": 3632,
+      "arenas": [
+        {
+          "arena": "StadtHalle Rostock",
+          "games": 6,
+          "capacity": 5000
+        }
+      ]
+    },
+    {
+      "league": "BBL",
+      "season": "2026-27",
       "club": "NINERS Chemnitz",
       "home_games_counted": 6,
       "average": 4118,
@@ -147,33 +164,16 @@
     {
       "league": "BBL",
       "season": "2026-27",
-      "club": "ROSTOCK SEAWOLVES",
-      "home_games_counted": 5,
-      "average": 4064,
-      "total": 20318,
-      "max": 4563,
-      "min": 3632,
-      "arenas": [
-        {
-          "arena": "StadtHalle Rostock",
-          "games": 5,
-          "capacity": 5000
-        }
-      ]
-    },
-    {
-      "league": "BBL",
-      "season": "2026-27",
       "club": "MHP RIESEN Ludwigsburg",
-      "home_games_counted": 6,
-      "average": 3576,
-      "total": 21453,
-      "max": 3815,
+      "home_games_counted": 7,
+      "average": 3636,
+      "total": 25453,
+      "max": 4000,
       "min": 2972,
       "arenas": [
         {
           "arena": "MHPArena Ludwigsburg",
-          "games": 6,
+          "games": 7,
           "capacity": 4000
         }
       ]
@@ -216,15 +216,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Phoenix Hagen",
-      "home_games_counted": 6,
-      "average": 3059,
-      "total": 18354,
+      "home_games_counted": 7,
+      "average": 3071,
+      "total": 21499,
       "max": 3145,
       "min": 3007,
       "arenas": [
         {
           "arena": "Ischelandhalle",
-          "games": 6,
+          "games": 7,
           "capacity": 3145
         }
       ]
@@ -233,15 +233,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "RASTA Vechta",
-      "home_games_counted": 6,
-      "average": 3039,
-      "total": 18232,
+      "home_games_counted": 7,
+      "average": 3053,
+      "total": 21372,
       "max": 3140,
       "min": 2888,
       "arenas": [
         {
           "arena": "RASTA Dome",
-          "games": 6,
+          "games": 7,
           "capacity": 3140
         }
       ]
@@ -301,15 +301,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "SYNTAINICS MBC",
-      "home_games_counted": 5,
-      "average": 2587,
-      "total": 12934,
+      "home_games_counted": 6,
+      "average": 2656,
+      "total": 15934,
       "max": 3000,
       "min": 2132,
       "arenas": [
         {
           "arena": "Stadthalle Weißenfels",
-          "games": 5,
+          "games": 6,
           "capacity": 3000
         }
       ]
