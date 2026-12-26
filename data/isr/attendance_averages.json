@@ -1,21 +1,21 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-26T13:30:54+00:00",
+  "updated": "2026-12-26T22:06:31+00:00",
   "clubs": [
     {
       "league": "Winner League",
       "season": "2026-27",
       "club": "Maccabi Rapyd Tel Aviv",
-      "home_games_counted": 5,
-      "average": 8456,
-      "total": 42282,
+      "home_games_counted": 6,
+      "average": 8120,
+      "total": 48717,
       "max": 10461,
-      "min": 6554,
+      "min": 6435,
       "arenas": [
         {
           "arena": "Menorah Mivtachim Arena",
-          "games": 5
+          "games": 6
         }
       ]
     },
