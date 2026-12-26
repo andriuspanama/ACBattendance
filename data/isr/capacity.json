@@ -1,7 +1,7 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-24T19:29:30+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
@@ -170,15 +170,15 @@
   },
   {
    "club": "Maccabi Rapyd Tel Aviv",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10871,
    "weighted_capacity": 10871,
-   "filling_rate": 0.7779,
+   "filling_rate": 0.7469,
    "arenas": [
     {
      "arena": "Menora Mivtachim Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 10871
     }
    ]
@@ -215,7 +215,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-21",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "26646": {
    "arena": "Menora Mivtachim Arena",

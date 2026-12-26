@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-26T18:00:27+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Arriva Lotto Twarde Pierniki Toruń",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 6248,
    "weighted_capacity": 6248,
-   "filling_rate": 0.1992,
+   "filling_rate": 0.2332,
    "arenas": [
     {
      "arena": "Kujawsko-Pomorska Arena Toruń",
-     "games": 5,
+     "games": 6,
      "capacity": 6248
     }
    ]
@@ -85,15 +85,15 @@
   },
   {
    "club": "Energa Czarni Słupsk",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2249,
    "weighted_capacity": 2249,
-   "filling_rate": 0.8436,
+   "filling_rate": 0.85,
    "arenas": [
     {
      "arena": "Hala Gryfia",
-     "games": 6,
+     "games": 7,
      "capacity": 2249
     }
    ]
@@ -255,16 +255,21 @@
   },
   {
    "club": "WKS Śląsk Wrocław",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3000,
-   "weighted_capacity": 3000,
-   "filling_rate": 0.9163,
+   "weighted_capacity": 4167,
+   "filling_rate": 0.7445,
    "arenas": [
     {
      "arena": "Hala Orbita",
      "games": 5,
      "capacity": 3000
+    },
+    {
+     "arena": "Hala Stulecia",
+     "games": 1,
+     "capacity": 10000
     }
    ]
   },
@@ -626,6 +631,18 @@
   "223549": {
    "arena": "Centrum Rekreacyjno-Sportowe",
    "capacity": 5080
+  },
+  "223553": {
+   "arena": "Kujawsko-Pomorska Arena Toruń",
+   "capacity": 6248
+  },
+  "223554": {
+   "arena": "Hala Stulecia",
+   "capacity": 10000
+  },
+  "223555": {
+   "arena": "Hala Gryfia",
+   "capacity": 2249
   }
  }
 }

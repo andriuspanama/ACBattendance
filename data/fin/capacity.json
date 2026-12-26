@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -115,15 +115,15 @@
   },
   {
    "club": "Kouvot",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1076,
    "weighted_capacity": 1076,
-   "filling_rate": 0.6993,
+   "filling_rate": 0.73,
    "arenas": [
     {
      "arena": "MLL Areena",
-     "games": 8,
+     "games": 9,
      "capacity": 1076
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -571,6 +571,10 @@
   "d0fa6448-a1e7-11f1-ae1b-2357fc759ade": {
    "arena": "IKH Areena",
    "capacity": 3500
+  },
+  "d21de8ab-a1e7-11f1-94b4-6f1a93d446be": {
+   "arena": "MLL Areena",
+   "capacity": 1076
   }
  }
 }

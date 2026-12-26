@@ -1,8 +1,8 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 70,
- "with_attendance": 59,
+ "played": 71,
+ "with_attendance": 60,
  "missing": 11,
  "clubs": {
   "Bnei Penlink Herzliya": {
@@ -50,8 +50,8 @@
    "with_attendance": 3
   },
   "Maccabi Rapyd Tel Aviv": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Maccabi Rotshtein Ashdod": {
    "played": 5,
@@ -141,5 +141,5 @@
    "url": "https://basket.co.il/game-zone.asp?GameId=26716&lang=en"
   }
  ],
- "updated": "2026-12-26T07:12:47+00:00"
+ "updated": "2026-12-26T22:44:53+00:00"
 }

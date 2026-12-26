@@ -1,8 +1,8 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "played": 113,
- "with_attendance": 113,
+ "played": 114,
+ "with_attendance": 114,
  "missing": 0,
  "clubs": {
   "BC Pärnu": {
@@ -42,8 +42,8 @@
    "with_attendance": 9
   },
   "Rīgas Zeļļi": {
-   "played": 9,
-   "with_attendance": 9
+   "played": 10,
+   "with_attendance": 10
   },
   "TalTech/ALEXELA": {
    "played": 8,
@@ -67,5 +67,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-23T07:10:34+00:00"
+ "updated": "2026-12-26T22:44:53+00:00"
 }

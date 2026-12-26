@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-21T21:38:45+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -100,15 +100,15 @@
   },
   {
    "club": "MHP RIESEN Ludwigsburg",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 4000,
    "weighted_capacity": 4000,
-   "filling_rate": 0.8939,
+   "filling_rate": 0.909,
    "arenas": [
     {
      "arena": "MHPArena Ludwigsburg",
-     "games": 6,
+     "games": 7,
      "capacity": 4000
     }
    ]
@@ -130,45 +130,45 @@
   },
   {
    "club": "Phoenix Hagen",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3145,
    "weighted_capacity": 3145,
-   "filling_rate": 0.9727,
+   "filling_rate": 0.9766,
    "arenas": [
     {
      "arena": "Ischelandhalle",
-     "games": 6,
+     "games": 7,
      "capacity": 3145
     }
    ]
   },
   {
    "club": "RASTA Vechta",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3140,
    "weighted_capacity": 3140,
-   "filling_rate": 0.9677,
+   "filling_rate": 0.9723,
    "arenas": [
     {
      "arena": "RASTA Dome",
-     "games": 6,
+     "games": 7,
      "capacity": 3140
     }
    ]
   },
   {
    "club": "ROSTOCK SEAWOLVES",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8127,
+   "filling_rate": 0.8373,
    "arenas": [
     {
      "arena": "StadtHalle Rostock",
-     "games": 5,
+     "games": 6,
      "capacity": 5000
     }
    ]
@@ -190,15 +190,15 @@
   },
   {
    "club": "SYNTAINICS MBC",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.8623,
+   "filling_rate": 0.8852,
    "arenas": [
     {
      "arena": "Stadthalle Weißenfels",
-     "games": 5,
+     "games": 6,
      "capacity": 3000
     }
    ]
@@ -265,22 +265,22 @@
   },
   {
    "club": "ratiopharm ulm",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.7485,
+   "filling_rate": 0.7648,
    "arenas": [
     {
      "arena": "ratiopharm arena Ulm",
-     "games": 5,
+     "games": 6,
      "capacity": 6000
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -713,6 +713,30 @@
   "2006828": {
    "arena": "SWT-Arena",
    "capacity": 5495
+  },
+  "2006811": {
+   "arena": "MHPArena Ludwigsburg",
+   "capacity": 4000
+  },
+  "2006812": {
+   "arena": "StadtHalle Rostock",
+   "capacity": 5000
+  },
+  "2006813": {
+   "arena": "Stadthalle Weißenfels",
+   "capacity": 3000
+  },
+  "2006814": {
+   "arena": "RASTA Dome",
+   "capacity": 3140
+  },
+  "2006815": {
+   "arena": "ratiopharm arena Ulm",
+   "capacity": 6000
+  },
+  "2006816": {
+   "arena": "Ischelandhalle",
+   "capacity": 3145
   }
  }
 }

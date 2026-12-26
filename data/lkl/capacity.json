@@ -1,7 +1,7 @@
 {
  "league": "LKL",
  "season": "2026-27",
- "updated": "2026-12-20T22:18:28+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "Gargzdai",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Jonava",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2246,
    "weighted_capacity": 2246,
-   "filling_rate": 0.3521,
+   "filling_rate": 0.4218,
    "arenas": [
     {
      "arena": "Jonavos sporto arena",
-     "games": 8,
+     "games": 9,
      "capacity": 2246
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Taurage",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2020,
-   "weighted_capacity": 2046,
-   "filling_rate": 0.926,
+   "weighted_capacity": 2042,
+   "filling_rate": 0.9339,
    "arenas": [
     {
      "arena": "Tauragės Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 2020
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "0SH0jQv0": {
    "arena": "Arena Vilnius",
@@ -180,6 +180,10 @@
   "6kneIuTG": {
    "arena": "Kėdainių arena",
    "capacity": 2200
+  },
+  "8Cw33XZo": {
+   "arena": "Jonavos sporto arena",
+   "capacity": 2246
   },
   "8bteDgoK": {
    "arena": "Utenos daugiafunkcis sporto centras",
@@ -206,6 +210,10 @@
    "capacity": 6200
   },
   "G4g9kjgD": {
+   "arena": "Tauragės Arena",
+   "capacity": 2020
+  },
+  "GxsB1B4b": {
    "arena": "Tauragės Arena",
    "capacity": 2020
   },

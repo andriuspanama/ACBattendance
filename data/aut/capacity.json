@@ -1,7 +1,7 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "updated": "2026-12-13T22:47:19+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Hefte Helfen Bulls Kapfenberg",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.5077,
+   "filling_rate": 0.4879,
    "arenas": [
     {
      "arena": "Sporthalle Walfersam",
-     "games": 6,
+     "games": 7,
      "capacity": 1000
     }
    ]
@@ -95,15 +95,15 @@
   },
   {
    "club": "Raiffeisen Flyers Wels",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1750,
    "weighted_capacity": 1750,
-   "filling_rate": 0.3599,
+   "filling_rate": 0.3889,
    "arenas": [
     {
      "arena": "Raiffeisen Arena Wels",
-     "games": 6,
+     "games": 7,
      "capacity": 1750
     }
    ]
@@ -160,22 +160,22 @@
   },
   {
    "club": "druck.at Traiskirchen Lions",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 950,
    "weighted_capacity": 950,
-   "filling_rate": 0.6795,
+   "filling_rate": 0.7223,
    "arenas": [
     {
      "arena": "druck.at Lions Dome",
-     "games": 6,
+     "games": 7,
      "capacity": 950
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "0203ecd4-78b9-11f1-be34-451111ab17d8": {
    "arena": "Sporthalle Walfersam",
@@ -456,6 +456,22 @@
   "e8a3d10d-78c4-11f1-90b1-c5dd026a443e": {
    "arena": "Raiffeisen Sportpark Graz",
    "capacity": 3000
+  },
+  "54d7c3f2-78c5-11f1-8dce-791141ef0d65": {
+   "arena": "Sporthalle Walfersam",
+   "capacity": 1000
+  },
+  "660d66ae-78c5-11f1-9866-e7a62026e546": {
+   "arena": "Raiffeisen Arena Wels",
+   "capacity": 1750
+  },
+  "79fccfce-78c5-11f1-8604-8790a72a3d46": {
+   "arena": "druck.at Lions Dome",
+   "capacity": 950
+  },
+  "8f9501c6-78c5-11f1-8464-595b8d6ae42c": {
+   "arena": "Sportzentrum NÖ",
+   "capacity": 900
   }
  }
 }

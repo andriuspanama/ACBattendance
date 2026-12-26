@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-25T19:16:36+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -55,15 +55,15 @@
   },
   {
    "club": "Budućnost VOLI",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.1167,
+   "filling_rate": 0.1307,
    "arenas": [
     {
      "arena": "Sportski centar Morača",
-     "games": 4,
+     "games": 5,
      "capacity": 6000
     }
    ]
@@ -300,15 +300,15 @@
   },
   {
    "club": "U-BT Cluj-Napoca",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10000,
-   "weighted_capacity": 8505,
-   "filling_rate": 0.4433,
+   "weighted_capacity": 8754,
+   "filling_rate": 0.5049,
    "arenas": [
     {
      "arena": "BT Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 10000
     },
     {
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-25",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -760,6 +760,14 @@
   "127": {
    "arena": "Coca Cola Arena",
    "capacity": 15000
+  },
+  "122": {
+   "arena": "Sportski centar Morača",
+   "capacity": 6000
+  },
+  "126": {
+   "arena": "BT Arena",
+   "capacity": 10000
   }
  }
 }

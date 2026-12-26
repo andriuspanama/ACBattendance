@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-26T18:00:27+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1786,8 +1786,8 @@
    "capacity": 2249,
    "league": "PLK",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Energa Czarni Słupsk"
   },
   "DEAC (Kosarlabda Akademia)": {
@@ -2086,8 +2086,8 @@
    "capacity": 1750,
    "league": "Superliga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Raiffeisen Flyers Wels"
   },
   "Forca Lleida CE": {
@@ -2884,8 +2884,8 @@
    "capacity": 6000,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Budućnost VOLI"
   },
   "KK Cedevita Olimpija": {
@@ -3607,8 +3607,8 @@
    "capacity": 1000,
    "league": "Superliga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Hefte Helfen Bulls Kapfenberg"
   },
   "Kaposvari KK": {
@@ -3835,8 +3835,8 @@
    "capacity": 1076,
    "league": "Korisliiga",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Kouvot"
   },
   "Košice Wolves": {
@@ -4099,8 +4099,8 @@
    "capacity": 4000,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "MHP RIESEN Ludwigsburg"
   },
   "MKS Dabrowa Gornicza": {
@@ -4783,8 +4783,8 @@
    "capacity": 3145,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Phoenix Hagen"
   },
   "Pistoia Basket 2000": {
@@ -4867,8 +4867,8 @@
    "capacity": 3140,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "RASTA Vechta"
   },
   "Ratiopharm Ulm": {
@@ -4879,8 +4879,8 @@
    "capacity": 6000,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "ratiopharm ulm"
   },
   "Real Madrid Baloncesto": {
@@ -4915,8 +4915,8 @@
    "capacity": 2400,
    "league": "LEBL",
    "source": "games",
-   "games": 4,
-   "of_games": 9,
+   "games": 5,
+   "of_games": 10,
    "league_name": "Rīgas Zeļļi"
   },
   "Rinascita Basket Rimini": {
@@ -4936,8 +4936,8 @@
    "capacity": 5000,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "ROSTOCK SEAWOLVES"
   },
   "Rouen Metropole Basket": {
@@ -5044,8 +5044,8 @@
    "capacity": 900,
    "league": "Superliga",
    "source": "games",
-   "games": 6,
-   "of_games": 7,
+   "games": 7,
+   "of_games": 8,
    "league_name": "SKN St. Pölten Basketball"
   },
   "SKS Starogard Gdanski": {
@@ -5191,8 +5191,8 @@
    "capacity": 5350,
    "league": "LBA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Tezenis Verona"
   },
   "Science City Jena": {
@@ -5327,7 +5327,7 @@
    "league": "PLK",
    "source": "games",
    "games": 5,
-   "of_games": 5,
+   "of_games": 6,
    "league_name": "WKS Śląsk Wrocław"
   },
   "Slavia Praha NBK": {
@@ -5560,8 +5560,8 @@
    "capacity": 3000,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "SYNTAINICS MBC"
   },
   "Szolnoki Olajbanyasz": {
@@ -5782,8 +5782,8 @@
    "capacity": 950,
    "league": "Superliga",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "druck.at Traiskirchen Lions"
   },
   "Trefl Sopot": {
@@ -5839,8 +5839,8 @@
    "capacity": 6248,
    "league": "PLK",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Arriva Lotto Twarde Pierniki Toruń"
   },
   "U-BT Cluj - Napoca": {
@@ -5851,8 +5851,8 @@
    "capacity": 10000,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 5,
+   "games": 5,
+   "of_games": 6,
    "league_name": "U-BT Cluj-Napoca"
   },
   "UCAM Murcia": {
@@ -6110,7 +6110,7 @@
    "league": "LBA",
    "source": "games",
    "games": 5,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "Virtus Costa Bologna"
   },
   "Vitoria SC": {

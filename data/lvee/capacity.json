@@ -1,7 +1,7 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-23T07:10:19+00:00",
+ "updated": "2026-12-26T22:44:40+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
@@ -150,15 +150,15 @@
   },
   {
    "club": "Rīgas Zeļļi",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 2400,
-   "weighted_capacity": 2910,
-   "filling_rate": 0.3616,
+   "weighted_capacity": 2859,
+   "filling_rate": 0.3555,
    "arenas": [
     {
      "arena": "Komandas Sporta Spelu Halle",
-     "games": 4,
+     "games": 5,
      "capacity": 2400
     },
     {
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-22",
+ "last_attendance_game": "2026-12-26",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -728,6 +728,10 @@
   "2027212190": {
    "arena": "Liepajas Olimpiskais centrs",
    "capacity": 2500
+  },
+  "2027212707": {
+   "arena": "Komandas Sporta Spelu Halle",
+   "capacity": 2400
   }
  }
 }

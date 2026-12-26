@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 108,
- "with_attendance": 108,
+ "played": 114,
+ "with_attendance": 114,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -30,32 +30,32 @@
    "with_attendance": 6
   },
   "MHP RIESEN Ludwigsburg": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "NINERS Chemnitz": {
    "played": 6,
    "with_attendance": 6
   },
   "Phoenix Hagen": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "RASTA Vechta": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "ROSTOCK SEAWOLVES": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "SKYLINERS": {
    "played": 4,
    "with_attendance": 4
   },
   "SYNTAINICS MBC": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Science City Jena": {
    "played": 6,
@@ -74,10 +74,10 @@
    "with_attendance": 6
   },
   "ratiopharm ulm": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   }
  },
  "games": [],
- "updated": "2026-12-21T21:39:03+00:00"
+ "updated": "2026-12-26T22:44:53+00:00"
 }

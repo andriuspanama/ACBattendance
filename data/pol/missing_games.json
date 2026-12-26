@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 85,
- "with_attendance": 85,
+ "played": 88,
+ "with_attendance": 88,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -14,8 +14,8 @@
    "with_attendance": 6
   },
   "Arriva Lotto Twarde Pierniki Toruń": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Dziki Warszawa": {
    "played": 3,
@@ -26,8 +26,8 @@
    "with_attendance": 6
   },
   "Energa Czarni Słupsk": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Energa Trefl Sopot": {
    "played": 4,
@@ -66,8 +66,8 @@
    "with_attendance": 5
   },
   "WKS Śląsk Wrocław": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Zastal Zielona Góra": {
    "played": 4,
@@ -75,5 +75,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-26T18:00:45+00:00"
+ "updated": "2026-12-26T22:44:53+00:00"
 }
