@@ -1,7 +1,7 @@
 {
   "league": "Superliga",
   "season": "2026-27",
-  "updated": "2026-12-26T14:02:11+00:00",
+  "updated": "2026-12-26T22:41:21+00:00",
   "clubs": [
     {
       "league": "Superliga",
@@ -39,15 +39,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "druck.at Traiskirchen Lions",
-      "home_games_counted": 6,
-      "average": 646,
-      "total": 3873,
-      "max": 886,
+      "home_games_counted": 7,
+      "average": 686,
+      "total": 4803,
+      "max": 930,
       "min": 450,
       "arenas": [
         {
           "arena": "druck.at Lions Dome Traiskirchen",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -55,15 +55,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "Raiffeisen Flyers Wels",
-      "home_games_counted": 6,
-      "average": 630,
-      "total": 3779,
-      "max": 730,
+      "home_games_counted": 7,
+      "average": 681,
+      "total": 4764,
+      "max": 985,
       "min": 550,
       "arenas": [
         {
           "arena": "Raiffeisen Arena Wels",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -119,15 +119,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "Hefte Helfen Bulls Kapfenberg",
-      "home_games_counted": 6,
-      "average": 508,
-      "total": 3046,
+      "home_games_counted": 7,
+      "average": 488,
+      "total": 3415,
       "max": 600,
-      "min": 420,
+      "min": 369,
       "arenas": [
         {
           "arena": "SPH Walfersam Kapfenberg",
-          "games": 6
+          "games": 7
         }
       ]
     },
