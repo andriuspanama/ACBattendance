@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-26T06:13:06+00:00",
+  "updated": "2026-12-26T13:26:56+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -155,15 +155,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Tasmania JackJumpers",
-      "home_games_counted": 9,
-      "average": 4098,
-      "total": 36880,
+      "home_games_counted": 10,
+      "average": 4122,
+      "total": 41220,
       "max": 4340,
       "min": 3260,
       "arenas": [
         {
           "arena": "MyState Bank Arena",
-          "games": 7
+          "games": 8
         },
         {
           "arena": "Silverdome",
