@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-26T06:59:42+00:00",
+  "updated": "2026-12-26T14:03:17+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -135,15 +135,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Suwon KT Sonicboom",
-      "home_games_counted": 11,
-      "average": 2454,
-      "total": 26990,
-      "max": 3424,
+      "home_games_counted": 12,
+      "average": 2553,
+      "total": 30640,
+      "max": 3650,
       "min": 1011,
       "arenas": [
         {
           "arena": "Suwon KT Sonicboom Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
