@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-26T13:28:44+00:00",
+  "updated": "2026-12-26T22:04:03+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -23,15 +23,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Rīgas Zeļļi",
-      "home_games_counted": 9,
-      "average": 1052,
-      "total": 9471,
+      "home_games_counted": 10,
+      "average": 1016,
+      "total": 10165,
       "max": 3867,
       "min": 351,
       "arenas": [
         {
           "arena": "Komandas Sporta Spelu Halle",
-          "games": 4
+          "games": 5
         },
         {
           "arena": "Daugavas sporta nams",
