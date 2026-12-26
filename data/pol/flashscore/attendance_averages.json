@@ -1,20 +1,20 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-26T06:47:33+00:00",
+  "updated": "2026-12-26T13:50:00+00:00",
   "games": {
-    "checked": 92,
-    "with_attendance": 92
+    "checked": 93,
+    "with_attendance": 93
   },
   "clubs": [
     {
       "league": "PLK",
       "season": "2026-27",
       "club": "Zielona Gora",
-      "home_games_counted": 4,
-      "average": 4591,
-      "total": 18365,
-      "max": 4940,
+      "home_games_counted": 5,
+      "average": 4673,
+      "total": 23364,
+      "max": 4999,
       "min": 4104
     },
     {
