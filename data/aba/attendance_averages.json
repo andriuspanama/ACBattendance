@@ -1,21 +1,21 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-26T13:28:58+00:00",
+  "updated": "2026-12-26T22:04:22+00:00",
   "clubs": [
     {
       "league": "ABA",
       "season": "2026-27",
       "club": "U-BT Cluj-Napoca",
-      "home_games_counted": 5,
-      "average": 3770,
-      "total": 18851,
-      "max": 6228,
+      "home_games_counted": 6,
+      "average": 4420,
+      "total": 26519,
+      "max": 7668,
       "min": 2417,
       "arenas": [
         {
           "arena": "BT Arena",
-          "games": 4
+          "games": 5
         },
         {
           "arena": "Horia Demian Sports Hall",
@@ -270,6 +270,22 @@
     {
       "league": "ABA",
       "season": "2026-27",
+      "club": "Budućnost VOLI",
+      "home_games_counted": 5,
+      "average": 784,
+      "total": 3920,
+      "max": 1250,
+      "min": 450,
+      "arenas": [
+        {
+          "arena": "Sportski centar Morača",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
       "club": "Borac Mozzart",
       "home_games_counted": 5,
       "average": 770,
@@ -296,22 +312,6 @@
         {
           "arena": "ŠD Leona Štuklja Novo Mesto",
           "games": 7
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
-      "club": "Budućnost VOLI",
-      "home_games_counted": 4,
-      "average": 700,
-      "total": 2800,
-      "max": 1250,
-      "min": 450,
-      "arenas": [
-        {
-          "arena": "Sportski centar Morača",
-          "games": 4
         }
       ]
     },
