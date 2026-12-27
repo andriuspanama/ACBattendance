@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-27T13:39:06+00:00",
+  "updated": "2026-12-27T22:29:26+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -90,6 +90,26 @@
     {
       "league": "ABA",
       "season": "2026-27",
+      "club": "Cedevita Olimpija",
+      "home_games_counted": 6,
+      "average": 2313,
+      "total": 13879,
+      "max": 5317,
+      "min": 755,
+      "arenas": [
+        {
+          "arena": "Arena Stožice",
+          "games": 4
+        },
+        {
+          "arena": "Mala dvorana Tivoli",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "ABA",
+      "season": "2026-27",
       "club": "Bosna BH Telecom",
       "home_games_counted": 6,
       "average": 2304,
@@ -111,35 +131,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Spartak Office Shoes",
-      "home_games_counted": 6,
-      "average": 2097,
-      "total": 12580,
+      "home_games_counted": 7,
+      "average": 2011,
+      "total": 14080,
       "max": 3200,
       "min": 1200,
       "arenas": [
         {
           "arena": "Hala Sportova Dudova šuma",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "ABA",
-      "season": "2026-27",
-      "club": "Cedevita Olimpija",
-      "home_games_counted": 5,
-      "average": 2060,
-      "total": 10302,
-      "max": 5317,
-      "min": 755,
-      "arenas": [
-        {
-          "arena": "Arena Stožice",
-          "games": 3
-        },
-        {
-          "arena": "Mala dvorana Tivoli",
-          "games": 2
+          "games": 7
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "Slovan Bratislava",
-      "home_games_counted": 4,
-      "average": 1329,
-      "total": 5317,
-      "max": 1389,
+      "home_games_counted": 5,
+      "average": 1706,
+      "total": 8530,
+      "max": 3213,
       "min": 1274,
       "arenas": [
         {
           "arena": "GOPASS Arena",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -187,15 +187,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "BC Vienna",
-      "home_games_counted": 6,
-      "average": 1142,
-      "total": 6850,
+      "home_games_counted": 7,
+      "average": 1036,
+      "total": 7250,
       "max": 1800,
-      "min": 600,
+      "min": 400,
       "arenas": [
         {
           "arena": "BC Vienna Arena",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -286,32 +286,32 @@
     {
       "league": "ABA",
       "season": "2026-27",
-      "club": "Borac Mozzart",
-      "home_games_counted": 5,
-      "average": 770,
-      "total": 3850,
-      "max": 1000,
-      "min": 500,
+      "club": "Krka",
+      "home_games_counted": 8,
+      "average": 750,
+      "total": 6000,
+      "max": 1800,
+      "min": 400,
       "arenas": [
         {
-          "arena": "Dvorana Borac",
-          "games": 5
+          "arena": "ŠD Leona Štuklja Novo Mesto",
+          "games": 8
         }
       ]
     },
     {
       "league": "ABA",
       "season": "2026-27",
-      "club": "Krka",
-      "home_games_counted": 7,
-      "average": 757,
-      "total": 5300,
-      "max": 1800,
-      "min": 400,
+      "club": "Borac Mozzart",
+      "home_games_counted": 6,
+      "average": 725,
+      "total": 4350,
+      "max": 1000,
+      "min": 500,
       "arenas": [
         {
-          "arena": "ŠD Leona Štuklja Novo Mesto",
-          "games": 7
+          "arena": "Dvorana Borac",
+          "games": 6
         }
       ]
     },
