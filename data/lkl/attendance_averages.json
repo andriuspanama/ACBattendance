@@ -1,7 +1,7 @@
 {
   "league": "LKL",
   "season": "2026-27",
-  "updated": "2026-12-27T14:00:29+00:00",
+  "updated": "2026-12-27T22:40:34+00:00",
   "clubs": [
     {
       "league": "LKL",
@@ -17,9 +17,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Rytas",
-      "home_games_counted": 6,
-      "average": 3857,
-      "total": 23141,
+      "home_games_counted": 7,
+      "average": 4074,
+      "total": 28519,
       "max": 8223,
       "min": 2413
     },
@@ -77,9 +77,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Gargzdai",
-      "home_games_counted": 8,
-      "average": 1368,
-      "total": 10944,
+      "home_games_counted": 9,
+      "average": 1383,
+      "total": 12444,
       "max": 1500,
       "min": 1156
     },
@@ -87,9 +87,9 @@
       "league": "LKL",
       "season": "2026-27",
       "club": "Nevezis",
-      "home_games_counted": 6,
-      "average": 1007,
-      "total": 6042,
+      "home_games_counted": 7,
+      "average": 980,
+      "total": 6862,
       "max": 1600,
       "min": 664
     },
