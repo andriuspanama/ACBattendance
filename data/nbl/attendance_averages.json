@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-27T05:59:51+00:00",
+  "updated": "2026-12-27T13:37:49+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -98,6 +98,30 @@
     {
       "league": "NBL",
       "season": "2026-27",
+      "club": "Brisbane Bullets",
+      "home_games_counted": 10,
+      "average": 4425,
+      "total": 44250,
+      "max": 6171,
+      "min": 2906,
+      "arenas": [
+        {
+          "arena": "Brisbane Entertainment Centre",
+          "games": 8
+        },
+        {
+          "arena": "Pat Rafter Arena",
+          "games": 1
+        },
+        {
+          "arena": "Nissan Arena",
+          "games": 1
+        }
+      ]
+    },
+    {
+      "league": "NBL",
+      "season": "2026-27",
       "club": "NZ Breakers",
       "home_games_counted": 8,
       "average": 4347,
@@ -108,30 +132,6 @@
         {
           "arena": "Spark Arena",
           "games": 8
-        }
-      ]
-    },
-    {
-      "league": "NBL",
-      "season": "2026-27",
-      "club": "Brisbane Bullets",
-      "home_games_counted": 9,
-      "average": 4231,
-      "total": 38079,
-      "max": 5556,
-      "min": 2906,
-      "arenas": [
-        {
-          "arena": "Brisbane Entertainment Centre",
-          "games": 7
-        },
-        {
-          "arena": "Pat Rafter Arena",
-          "games": 1
-        },
-        {
-          "arena": "Nissan Arena",
-          "games": 1
         }
       ]
     },
@@ -175,15 +175,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Illawarra Hawks",
-      "home_games_counted": 9,
-      "average": 3950,
-      "total": 35553,
-      "max": 4714,
+      "home_games_counted": 10,
+      "average": 4102,
+      "total": 41025,
+      "max": 5472,
       "min": 3289,
       "arenas": [
         {
           "arena": "WIN Entertainment Centre",
-          "games": 9
+          "games": 10
         }
       ]
     }
