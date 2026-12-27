@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-27T13:38:05+00:00",
+  "updated": "2026-12-27T22:28:07+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -91,15 +91,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Tapiolan Honka",
-      "home_games_counted": 8,
-      "average": 951,
-      "total": 7609,
+      "home_games_counted": 9,
+      "average": 968,
+      "total": 8714,
       "max": 1298,
       "min": 719,
       "arenas": [
         {
           "arena": "Tapiolan Liikuntahalli",
-          "games": 8
+          "games": 9
         }
       ]
     },
