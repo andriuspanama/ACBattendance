@@ -1,7 +1,7 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-27T13:41:19+00:00",
+  "updated": "2026-12-27T22:32:25+00:00",
   "clubs": [
     {
       "league": "Winner League",
@@ -23,15 +23,15 @@
       "league": "Winner League",
       "season": "2026-27",
       "club": "Hapoel Midtown Jerusalem",
-      "home_games_counted": 5,
-      "average": 4011,
-      "total": 20056,
+      "home_games_counted": 6,
+      "average": 4062,
+      "total": 24373,
       "max": 5748,
       "min": 3218,
       "arenas": [
         {
           "arena": "Pais Arena Jerusalem",
-          "games": 5
+          "games": 6
         }
       ]
     },
