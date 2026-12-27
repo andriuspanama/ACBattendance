@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-27T06:40:47+00:00",
+  "updated": "2026-12-27T14:03:23+00:00",
   "games": {
-    "checked": 96,
-    "with_attendance": 96
+    "checked": 97,
+    "with_attendance": 97
   },
   "clubs": [
     {
@@ -41,9 +41,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Gdynia",
-      "home_games_counted": 7,
-      "average": 2718,
-      "total": 19023,
+      "home_games_counted": 8,
+      "average": 2732,
+      "total": 21857,
       "max": 3811,
       "min": 2123
     },
