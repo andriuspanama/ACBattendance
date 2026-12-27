@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-27T06:46:33+00:00",
+  "updated": "2026-12-27T14:08:45+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -175,15 +175,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Inter Basket",
-      "home_games_counted": 6,
-      "average": 242,
-      "total": 1450,
+      "home_games_counted": 7,
+      "average": 243,
+      "total": 1700,
       "max": 250,
       "min": 200,
       "arenas": [
         {
           "arena": "Športová hala Vietnamská Bratislava",
-          "games": 6
+          "games": 7
         }
       ]
     }
