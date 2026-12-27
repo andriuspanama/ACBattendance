@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Armani Olimpia Milano",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 12700,
    "weighted_capacity": 12700,
-   "filling_rate": 0.5142,
+   "filling_rate": 0.5508,
    "arenas": [
     {
      "arena": "Unipol Forum",
-     "games": 6,
+     "games": 7,
      "capacity": 12700
     }
    ]
@@ -130,30 +130,30 @@
   },
   {
    "club": "Openjobmetis Varese",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5677,
    "weighted_capacity": 5677,
-   "filling_rate": 0.8499,
+   "filling_rate": 0.8673,
    "arenas": [
     {
      "arena": "Itelyum Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 5677
     }
    ]
   },
   {
    "club": "Pallacanestro Trieste",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6736,
    "weighted_capacity": 6736,
-   "filling_rate": 0.7266,
+   "filling_rate": 0.7379,
    "arenas": [
     {
      "arena": "PalaTrieste",
-     "games": 4,
+     "games": 5,
      "capacity": 6736
     }
    ]
@@ -572,6 +572,22 @@
   "25457": {
    "arena": "Palazzetto dello Sport",
    "capacity": 3500
+  },
+  "25459": {
+   "arena": "Unipol Forum",
+   "capacity": 12700
+  },
+  "25460": {
+   "arena": "PalaTrieste",
+   "capacity": 6736
+  },
+  "25461": {
+   "arena": "Beta Ricambi Arena PalaMangano",
+   "capacity": 3500
+  },
+  "25462": {
+   "arena": "Itelyum Arena",
+   "capacity": 5677
   },
   "25463": {
    "arena": "PalaCarnera Credifriuli",

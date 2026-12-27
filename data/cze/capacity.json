@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-23T07:10:19+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -20,30 +20,30 @@
   },
   {
    "club": "BK GAPA Hradec Králové",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 600,
    "weighted_capacity": 600,
-   "filling_rate": 0.4529,
+   "filling_rate": 0.4631,
    "arenas": [
     {
      "arena": "GAPA aréna (Sportovní hala Třebeš)",
-     "games": 8,
+     "games": 9,
      "capacity": 600
     }
    ]
   },
   {
    "club": "BK KVIS Pardubice",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1400,
-   "weighted_capacity": 2389,
-   "filling_rate": 0.4735,
+   "weighted_capacity": 2290,
+   "filling_rate": 0.4819,
    "arenas": [
     {
      "arena": "Sportovní hala Dašická",
-     "games": 8,
+     "games": 9,
      "capacity": 1400
     },
     {
@@ -70,15 +70,15 @@
   },
   {
    "club": "BK Olomoucko",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 2100,
-   "weighted_capacity": 1924,
-   "filling_rate": 0.1908,
+   "weighted_capacity": 1942,
+   "filling_rate": 0.1943,
    "arenas": [
     {
      "arena": "Sportcentrum DDM",
-     "games": 8,
+     "games": 9,
      "capacity": 2100
     },
     {
@@ -105,45 +105,45 @@
   },
   {
    "club": "NH Ostrava",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4671,
+   "filling_rate": 0.4808,
    "arenas": [
     {
      "arena": "Hala Tatran",
-     "games": 10,
+     "games": 11,
      "capacity": 1700
     }
    ]
   },
   {
    "club": "PUMPA Basket Brno",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 2900,
    "weighted_capacity": 2900,
-   "filling_rate": 0.1939,
+   "filling_rate": 0.2051,
    "arenas": [
     {
      "arena": "STAREZ ARÉNA Vodova",
-     "games": 10,
+     "games": 11,
      "capacity": 2900
     }
    ]
   },
   {
    "club": "SK Slavia Praha ERA NBK",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 2500,
-   "weighted_capacity": 2333,
-   "filling_rate": 0.2259,
+   "weighted_capacity": 2350,
+   "filling_rate": 0.2489,
    "arenas": [
     {
      "arena": "Královka Arena",
-     "games": 8,
+     "games": 9,
      "capacity": 2500
     },
     {
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-22",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -633,6 +633,30 @@
   "fs-rZexjJCO": {
    "arena": "Městská sportovní hala Plzeň",
    "capacity": 1350
+  },
+  "fs-A5JkHeBN": {
+   "arena": "STAREZ ARÉNA Vodova",
+   "capacity": 2900
+  },
+  "fs-KYuA4IRH": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "fs-OlLsJHtB": {
+   "arena": "Sportcentrum DDM",
+   "capacity": 2100
+  },
+  "fs-hnvI2ddU": {
+   "arena": "Hala Tatran",
+   "capacity": 1700
+  },
+  "fs-jyNZKwCb": {
+   "arena": "GAPA aréna (Sportovní hala Třebeš)",
+   "capacity": 600
+  },
+  "fs-rBJRMasn": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   }
  }
 }

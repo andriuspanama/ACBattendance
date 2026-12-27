@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -65,11 +65,11 @@
   },
   {
    "club": "Enea Łaciate Astoria Bydgoszcz",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1479,
-   "weighted_capacity": 3279,
-   "filling_rate": 0.8235,
+   "weighted_capacity": 3793,
+   "filling_rate": 0.7747,
    "arenas": [
     {
      "arena": "Grupa Moderator Arena",
@@ -78,7 +78,7 @@
     },
     {
      "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
-     "games": 2,
+     "games": 3,
      "capacity": 6878
     }
    ]
@@ -225,30 +225,30 @@
   },
   {
    "club": "PGE Start Lublin",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 4119,
    "weighted_capacity": 4119,
-   "filling_rate": 0.2435,
+   "filling_rate": 0.2577,
    "arenas": [
     {
      "arena": "MOSiR Globus",
-     "games": 6,
+     "games": 7,
      "capacity": 4119
     }
    ]
   },
   {
    "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3086,
    "weighted_capacity": 3086,
-   "filling_rate": 0.7922,
+   "filling_rate": 0.8089,
    "arenas": [
     {
      "arena": "3mk Arena Ostrów",
-     "games": 5,
+     "games": 6,
      "capacity": 3086
     }
    ]
@@ -647,6 +647,18 @@
   "223550": {
    "arena": "Polsat Plus Arena Gdynia",
    "capacity": 4010
+  },
+  "223551": {
+   "arena": "Hala Sportowo-Widowiskowa Łuczniczka",
+   "capacity": 6878
+  },
+  "223552": {
+   "arena": "3mk Arena Ostrów",
+   "capacity": 3086
+  },
+  "223556": {
+   "arena": "MOSiR Globus",
+   "capacity": 4119
   }
  }
 }

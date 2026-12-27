@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BC Prievidza",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3400,
    "weighted_capacity": 3400,
-   "filling_rate": 0.4754,
+   "filling_rate": 0.4732,
    "arenas": [
     {
      "arena": "Niké Aréna",
-     "games": 6,
+     "games": 7,
      "capacity": 3400
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "BKM Lučenec",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 900,
-   "weighted_capacity": 902,
-   "filling_rate": 0.9261,
+   "weighted_capacity": 909,
+   "filling_rate": 0.9372,
    "arenas": [
     {
      "arena": "Športová hala ARÉNA",
-     "games": 6,
+     "games": 7,
      "capacity": 900
     }
    ]
@@ -155,15 +155,15 @@
   },
   {
    "club": "Spišskí Rytieri",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1160,
    "weighted_capacity": 1160,
-   "filling_rate": 0.5072,
+   "filling_rate": 0.5664,
    "arenas": [
     {
      "arena": "Mestská športová hala Spišská Nová Ves",
-     "games": 5,
+     "games": 6,
      "capacity": 1160
     }
    ]
@@ -441,6 +441,14 @@
    "capacity": 850
   },
   "134570": {
+   "arena": "Mestská športová hala Spišská Nová Ves",
+   "capacity": 1160
+  },
+  "134526": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134527": {
    "arena": "Mestská športová hala Spišská Nová Ves",
    "capacity": 1160
   },

@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 114,
- "with_attendance": 114,
+ "played": 117,
+ "with_attendance": 117,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -10,8 +10,8 @@
    "with_attendance": 7
   },
   "BMA365 Bamberg Baskets": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Basketball Löwen Braunschweig": {
    "played": 8,
@@ -58,8 +58,8 @@
    "with_attendance": 6
   },
   "Science City Jena": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Telekom Baskets Bonn": {
    "played": 7,
@@ -70,8 +70,8 @@
    "with_attendance": 6
   },
   "Veolia Towers Hamburg": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "ratiopharm ulm": {
    "played": 6,
@@ -79,5 +79,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-26T22:44:53+00:00"
+ "updated": "2026-12-27T22:51:15+00:00"
 }

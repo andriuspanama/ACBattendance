@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-19T22:02:43+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Jämtland Basket",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.7619,
+   "filling_rate": 0.7884,
    "arenas": [
     {
      "arena": "Östersunds Sporthall",
-     "games": 8,
+     "games": 9,
      "capacity": 1700
     }
    ]
@@ -80,30 +80,30 @@
   },
   {
    "club": "Norrköping Dolphins",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.5152,
+   "filling_rate": 0.5358,
    "arenas": [
     {
      "arena": "Stadium Arena Norrköping",
-     "games": 9,
+     "games": 10,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "Nässjö Basket",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.6922,
+   "filling_rate": 0.7161,
    "arenas": [
     {
      "arena": "Nässjö Sporthall",
-     "games": 9,
+     "games": 10,
      "capacity": 1200
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -547,6 +547,18 @@
   "b2nuncmrp1": {
    "arena": "Fyrishov",
    "capacity": 2200
+  },
+  "c7mebbir0b": {
+   "arena": "Nässjö Sporthall",
+   "capacity": 1200
+  },
+  "lzs30sug21": {
+   "arena": "Östersunds Sporthall",
+   "capacity": 1700
+  },
+  "p04cuxk1y1": {
+   "arena": "Stadium Arena Norrköping",
+   "capacity": 3500
   }
  }
 }

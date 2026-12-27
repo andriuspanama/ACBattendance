@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-19T17:37:04+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -120,15 +120,15 @@
   },
   {
    "club": "Horsens IC",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 4000,
-   "weighted_capacity": 4000,
-   "filling_rate": 0.1436,
+   "weighted_capacity": 10500,
+   "filling_rate": 0.7553,
    "arenas": [
     {
      "arena": "Forum Horsens",
-     "games": 3,
+     "games": 4,
      "capacity": 4000
     }
    ]
@@ -150,15 +150,15 @@
   },
   {
    "club": "Svendborg Rabbits",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 3600,
    "weighted_capacity": 3600,
-   "filling_rate": 0.3218,
+   "filling_rate": 0.2955,
    "arenas": [
     {
      "arena": "Arena Svendborg",
-     "games": 3,
+     "games": 4,
      "capacity": 3600
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -510,6 +510,14 @@
   "m1yepyzudv": {
    "arena": "Sportsworld Arena Skovlunde",
    "capacity": 200
+  },
+  "kwaor9y152": {
+   "arena": "Forum Horsens",
+   "capacity": 4000
+  },
+  "t5q88zu58y": {
+   "arena": "Arena Svendborg",
+   "capacity": 3600
   }
  }
 }

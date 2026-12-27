@@ -1,19 +1,19 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-21T07:11:24+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.7667,
+   "filling_rate": 0.8,
    "arenas": [
     {
      "arena": "Ivica Glavan Ico Sports Hall",
-     "games": 6,
+     "games": 7,
      "capacity": 500
     }
    ]
@@ -205,7 +205,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "2893765": {
    "arena": "Sportska dvorana Dubrava",
@@ -494,6 +494,10 @@
   "2893837": {
    "arena": "Sportska dvorana Sutinska vrela",
    "capacity": 1300
+  },
+  "2893841": {
+   "arena": "Ivica Glavan Ico Sports Hall",
+   "capacity": 500
   }
  }
 }

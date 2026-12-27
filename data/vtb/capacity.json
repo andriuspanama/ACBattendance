@@ -1,7 +1,7 @@
 {
  "league": "VTB",
  "season": "2026-27",
- "updated": "2026-12-26T18:00:27+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "Avtodor",
@@ -130,15 +130,15 @@
   },
   {
    "club": "UNICS",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 7000,
    "weighted_capacity": 7000,
-   "filling_rate": 0.349,
+   "filling_rate": 0.369,
    "arenas": [
     {
      "arena": "Basket-Hall Kazan",
-     "games": 9,
+     "games": 10,
      "capacity": 7000
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "1081832": {
    "arena": "KSK Arena",
@@ -508,6 +508,10 @@
   "1081914": {
    "arena": "Fetisov Arena",
    "capacity": 5500
+  },
+  "1081915": {
+   "arena": "Basket-Hall Kazan",
+   "capacity": 7000
   }
  }
 }

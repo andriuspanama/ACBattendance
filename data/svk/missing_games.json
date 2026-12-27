@@ -1,8 +1,8 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "played": 69,
- "with_attendance": 66,
+ "played": 72,
+ "with_attendance": 69,
  "missing": 3,
  "clubs": {
   "BC Komárno": {
@@ -10,16 +10,16 @@
    "with_attendance": 6
   },
   "BC Prievidza": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "BC SLOVAN Bratislava": {
    "played": 7,
    "with_attendance": 7
   },
   "BKM Lučenec": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Inter Basket": {
    "played": 7,
@@ -46,8 +46,8 @@
    "with_attendance": 7
   },
   "Spišskí Rytieri": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   }
  },
  "games": [
@@ -73,5 +73,5 @@
    "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134494/overview"
   }
  ],
- "updated": "2026-12-27T14:28:35+00:00"
+ "updated": "2026-12-27T22:51:15+00:00"
 }

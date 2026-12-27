@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -73,8 +73,8 @@
    "capacity": 3500,
    "league": "GBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Karditsas"
   },
   "ASVEL Basket": {
@@ -326,7 +326,7 @@
    "league": "PLK",
    "source": "games",
    "games": 4,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "Enea Łaciate Astoria Bydgoszcz"
   },
   "Atletas Kaunas": {
@@ -622,8 +622,8 @@
    "capacity": 1820,
    "league": "LEBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "BC Pärnu"
   },
   "BC Prievidza": {
@@ -676,8 +676,8 @@
    "capacity": 3200,
    "league": "ABA",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Slovan Bratislava"
   },
   "BC TSU Tbilisi": {
@@ -727,8 +727,8 @@
    "capacity": 7000,
    "league": "VTB",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "UNICS"
   },
   "BC Uralmash Yekaterinburg": {
@@ -751,8 +751,8 @@
    "capacity": 1530,
    "league": "ABA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "BC Vienna"
   },
   "BC Yambol": {
@@ -826,8 +826,8 @@
    "capacity": 600,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "BK GAPA Hradec Králové"
   },
   "BK Inter Bratislava mladež": {
@@ -910,8 +910,8 @@
    "capacity": 2100,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 9,
+   "games": 9,
+   "of_games": 10,
    "league_name": "BK Olomoucko"
   },
   "BK Opava": {
@@ -934,8 +934,8 @@
    "capacity": 1400,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 9,
+   "games": 9,
+   "of_games": 10,
    "league_name": "BK KVIS Pardubice"
   },
   "BK Patrioti Levice": {
@@ -1081,8 +1081,8 @@
    "capacity": 5700,
    "league": "BBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "BMA365 Bamberg Baskets"
   },
   "Bandirma Bordo Basketbol": {
@@ -1144,8 +1144,8 @@
    "capacity": 9300,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Leyma Coruna"
   },
   "Basquet Girona": {
@@ -1396,8 +1396,8 @@
    "capacity": 5100,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "La Laguna Tenerife"
   },
   "CB Gran Canaria": {
@@ -1426,8 +1426,8 @@
    "capacity": 9604,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Recoletas Salud San Pablo Burgos"
   },
   "CD Povoa": {
@@ -1756,8 +1756,8 @@
    "capacity": 12760,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Asisa Joventut"
   },
   "Club Ourense Baloncesto": {
@@ -2026,8 +2026,8 @@
    "capacity": 7786,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Barca"
   },
   "FC Porto": {
@@ -2426,7 +2426,7 @@
    "league": "BBL",
    "source": "games",
    "games": 6,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "Veolia Towers Hamburg"
   },
   "Hapoel Beer Sheeva": {
@@ -2596,8 +2596,8 @@
    "capacity": 4000,
    "league": "Basketligaen",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Horsens IC"
   },
   "Hottur": {
@@ -2665,8 +2665,8 @@
    "capacity": 2580,
    "league": "GBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Iraklis"
   },
   "Ironi Kiryat Ata B.C.": {
@@ -2737,8 +2737,8 @@
    "capacity": 1700,
    "league": "Basketligan",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Jämtland Basket"
   },
   "Jaszberenyi KSE": {
@@ -2809,8 +2809,8 @@
    "capacity": 1200,
    "league": "Basketligan",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Nässjö Basket"
   },
   "KK Alkar": {
@@ -2821,8 +2821,8 @@
    "capacity": 500,
    "league": "Other",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "KK Alkar"
   },
   "KK Borac Banja Luka": {
@@ -2851,8 +2851,8 @@
    "capacity": 4260,
    "league": "ABA",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Borac Mozzart"
   },
   "KK Bosco": {
@@ -2896,8 +2896,8 @@
    "capacity": 12480,
    "league": "ABA",
    "source": "games",
-   "games": 3,
-   "of_games": 5,
+   "games": 4,
+   "of_games": 6,
    "league_name": "Cedevita Olimpija"
   },
   "KK Cibona": {
@@ -3088,8 +3088,8 @@
    "capacity": 2500,
    "league": "ABA",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Krka"
   },
   "KK Kumanovo": {
@@ -3313,8 +3313,8 @@
    "capacity": 3500,
    "league": "ABA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Spartak Office Shoes"
   },
   "KK Split": {
@@ -3688,8 +3688,8 @@
    "capacity": 800,
    "league": "LEBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Keila Basket"
   },
   "Keila KK": {
@@ -4198,8 +4198,8 @@
    "capacity": 1700,
    "league": "GBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Maroussi"
   },
   "Maxima Roma": {
@@ -4282,8 +4282,8 @@
    "capacity": 1700,
    "league": "Czech NBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "NH Ostrava"
   },
   "NKA Universitas Pecs": {
@@ -4468,8 +4468,8 @@
    "capacity": 3500,
    "league": "Europe",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Norrköping Dolphins"
   },
   "OKK Beograd": {
@@ -4528,8 +4528,8 @@
    "capacity": 6000,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Monbus Obradoiro"
   },
   "Olimpia Milano": {
@@ -4540,8 +4540,8 @@
    "capacity": 12700,
    "league": "LBA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Armani Olimpia Milano"
   },
   "Olympiacos B.C.": {
@@ -4603,8 +4603,8 @@
    "capacity": 8142,
    "league": "GBL",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "PAOK"
   },
   "PVSK Pecs": {
@@ -4666,8 +4666,8 @@
    "capacity": 6736,
    "league": "LBA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Pallacanestro Trieste"
   },
   "Pallacanestro Varese": {
@@ -4678,8 +4678,8 @@
    "capacity": 5677,
    "league": "LBA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Openjobmetis Varese"
   },
   "Pallacanestro Vigevano": {
@@ -4825,8 +4825,8 @@
    "capacity": 4200,
    "league": "GBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Promitheas"
   },
   "RSR Sebastiani Rieti": {
@@ -4903,8 +4903,8 @@
    "capacity": 2400,
    "league": "LEBL",
    "source": "games",
-   "games": 6,
-   "of_games": 9,
+   "games": 7,
+   "of_games": 10,
    "league_name": "Rigas Ekselences Juniori"
   },
   "Rigas Zelli": {
@@ -5167,8 +5167,8 @@
    "capacity": 15504,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Kosner Baskonia"
   },
   "Scafati Basket": {
@@ -5179,8 +5179,8 @@
    "capacity": 3500,
    "league": "LBA",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Longobardi Scafati Basket"
   },
   "Scaligera Basket Verona": {
@@ -5203,8 +5203,8 @@
    "capacity": 3125,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Science City Jena"
   },
   "Seahorses Mikawa": {
@@ -5338,8 +5338,8 @@
    "capacity": 2500,
    "league": "Czech NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 9,
+   "games": 9,
+   "of_games": 10,
    "league_name": "SK Slavia Praha ERA NBK"
   },
   "Sloga Uppsala": {
@@ -5413,8 +5413,8 @@
    "capacity": 1160,
    "league": "Other",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Spišskí Rytieri"
   },
   "Spojnia Stargard": {
@@ -5476,8 +5476,8 @@
    "capacity": 3086,
    "league": "PLK",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Tasomix Rosiek Stal Ostrów Wielkopolski"
   },
   "Start Lublin": {
@@ -5488,8 +5488,8 @@
    "capacity": 4119,
    "league": "PLK",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "PGE Start Lublin"
   },
   "Stjarnan": {
@@ -5524,8 +5524,8 @@
    "capacity": 3600,
    "league": "Basketligaen",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Svendborg Rabbits"
   },
   "Swans Gmunden": {
@@ -5614,8 +5614,8 @@
    "capacity": 1570,
    "league": "Korisliiga",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Tapiolan Honka"
   },
   "Tartu Ulikool": {

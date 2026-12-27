@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -25,15 +25,15 @@
   },
   {
    "club": "BMA365 Bamberg Baskets",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5700,
    "weighted_capacity": 5700,
-   "filling_rate": 0.7813,
+   "filling_rate": 0.8177,
    "arenas": [
     {
      "arena": "Brose Arena Bamberg",
-     "games": 5,
+     "games": 6,
      "capacity": 5700
     }
    ]
@@ -205,15 +205,15 @@
   },
   {
    "club": "Science City Jena",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3125,
    "weighted_capacity": 3125,
-   "filling_rate": 0.8623,
+   "filling_rate": 0.8777,
    "arenas": [
     {
      "arena": "Sparkassen-Arena Jena",
-     "games": 6,
+     "games": 7,
      "capacity": 3125
     }
    ]
@@ -250,16 +250,21 @@
   },
   {
    "club": "Veolia Towers Hamburg",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3400,
-   "weighted_capacity": 3400,
-   "filling_rate": 0.8852,
+   "weighted_capacity": 4710,
+   "filling_rate": 0.9133,
    "arenas": [
     {
      "arena": "Inselpark Arena",
      "games": 6,
      "capacity": 3400
+    },
+    {
+     "arena": "Barclays Arena",
+     "games": 1,
+     "capacity": 12570
     }
    ]
   },
@@ -280,7 +285,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -737,6 +742,18 @@
   "2006816": {
    "arena": "Ischelandhalle",
    "capacity": 3145
+  },
+  "2006817": {
+   "arena": "Brose Arena Bamberg",
+   "capacity": 5700
+  },
+  "2006818": {
+   "arena": "Sparkassen-Arena Jena",
+   "capacity": 3125
+  },
+  "2006819": {
+   "arena": "Barclays Arena",
+   "capacity": 12570
   }
  }
 }

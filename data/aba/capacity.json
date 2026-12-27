@@ -1,34 +1,34 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1530,
-   "weighted_capacity": 1587,
-   "filling_rate": 0.7195,
+   "weighted_capacity": 1579,
+   "filling_rate": 0.6561,
    "arenas": [
     {
      "arena": "BC Vienna Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 1530
     }
    ]
   },
   {
    "club": "Borac Mozzart",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4260,
    "weighted_capacity": 4260,
-   "filling_rate": 0.1808,
+   "filling_rate": 0.1702,
    "arenas": [
     {
      "arena": "Dvorana Borac",
-     "games": 5,
+     "games": 6,
      "capacity": 4260
     }
    ]
@@ -70,15 +70,15 @@
   },
   {
    "club": "Cedevita Olimpija",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 12480,
-   "weighted_capacity": 9288,
-   "filling_rate": 0.2218,
+   "weighted_capacity": 9820,
+   "filling_rate": 0.2356,
    "arenas": [
     {
      "arena": "Arena Stožice",
-     "games": 3,
+     "games": 4,
      "capacity": 12480
     },
     {
@@ -180,15 +180,15 @@
   },
   {
    "club": "Krka",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.3029,
+   "filling_rate": 0.3,
    "arenas": [
     {
      "arena": "ŠD Leona Štuklja Novo Mesto",
-     "games": 7,
+     "games": 8,
      "capacity": 2500
     }
    ]
@@ -270,30 +270,30 @@
   },
   {
    "club": "Slovan Bratislava",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3200,
-   "weighted_capacity": 3200,
-   "filling_rate": 0.4154,
+   "weighted_capacity": 3203,
+   "filling_rate": 0.5327,
    "arenas": [
     {
      "arena": "GOPASS Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 3200
     }
    ]
   },
   {
    "club": "Spartak Office Shoes",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.599,
+   "filling_rate": 0.5747,
    "arenas": [
     {
      "arena": "Hala Sportova Dudova šuma",
-     "games": 6,
+     "games": 7,
      "capacity": 3500
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -768,6 +768,30 @@
   "126": {
    "arena": "BT Arena",
    "capacity": 10000
+  },
+  "121": {
+   "arena": "GOPASS Arena",
+   "capacity": 3200
+  },
+  "123": {
+   "arena": "Arena Stožice",
+   "capacity": 12480
+  },
+  "124": {
+   "arena": "ŠD Leona Štuklja Novo Mesto",
+   "capacity": 2500
+  },
+  "125": {
+   "arena": "Dvorana Borac",
+   "capacity": 4260
+  },
+  "128": {
+   "arena": "Hala Sportova Dudova šuma",
+   "capacity": 3500
+  },
+  "129": {
+   "arena": "BC Vienna Arena",
+   "capacity": 1530
   }
  }
 }

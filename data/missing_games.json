@@ -1,24 +1,24 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 117,
- "with_attendance": 117,
- "missing": 0,
+ "played": 126,
+ "with_attendance": 124,
+ "missing": 2,
  "clubs": {
   "Asisa Joventut": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Barca": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Casademont Zaragoza": {
    "played": 6,
    "with_attendance": 6
   },
   "Fiatc Girona": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Ilerna Lleida": {
@@ -30,23 +30,23 @@
    "with_attendance": 8
   },
   "Kosner Baskonia": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "La Laguna Tenerife": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Leyma Coruna": {
+   "played": 8,
+   "with_attendance": 8
+  },
+  "Monbus Obradoiro": {
    "played": 7,
    "with_attendance": 7
   },
-  "Monbus Obradoiro": {
-   "played": 6,
-   "with_attendance": 6
-  },
   "Morabanc Andorra": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Real Madrid": {
@@ -54,8 +54,8 @@
    "with_attendance": 7
   },
   "Recoletas Salud San Pablo Burgos": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Rio Breogan": {
    "played": 6,
@@ -78,6 +78,21 @@
    "with_attendance": 6
   }
  },
- "games": [],
- "updated": "2026-12-21T07:11:37+00:00"
+ "games": [
+  {
+   "id": "105497",
+   "date": "",
+   "home": "Morabanc Andorra",
+   "away": "Ilerna Lleida",
+   "url": "https://live.acb.com/partidos/morabanc-andorra-vs-ilerna-lleida-105497/resumen"
+  },
+  {
+   "id": "105498",
+   "date": "",
+   "home": "Fiatc Girona",
+   "away": "Valencia Basket",
+   "url": "https://live.acb.com/partidos/fiatc-girona-vs-valencia-basket-105498/resumen"
+  }
+ ],
+ "updated": "2026-12-27T22:51:15+00:00"
 }

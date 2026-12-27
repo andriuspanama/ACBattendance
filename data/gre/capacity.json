@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-27T22:50:59+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -20,30 +20,30 @@
   },
   {
    "club": "Iraklis",
-   "home_games_counted": 2,
-   "games_with_capacity": 2,
+   "home_games_counted": 3,
+   "games_with_capacity": 3,
    "capacity": 2580,
-   "weighted_capacity": 2790,
-   "filling_rate": 0.8602,
+   "weighted_capacity": 2720,
+   "filling_rate": 0.7353,
    "arenas": [
     {
      "arena": "ΙΒΑΝΩΦΕΙΟ",
-     "games": 2,
+     "games": 3,
      "capacity": 2580
     }
    ]
   },
   {
    "club": "Karditsas",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.8571,
+   "filling_rate": 0.8286,
    "arenas": [
     {
      "arena": "Ν.Κ.Γ. \"ΓΙΑΝΝΗΣ ΜΠΟΥΡΟΥΣΗΣ\"",
-     "games": 4,
+     "games": 5,
      "capacity": 3500
     }
    ]
@@ -140,7 +140,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "0AA956E9": {
    "arena": "Κ. Γ. ΚΑΛΛΙΘΕΑΣ ΡΟΔΟΥ",
@@ -450,9 +450,29 @@
    "arena": "SUNEL ARENA",
    "capacity": 9025
   },
+  "154D801B": {
+   "arena": "Ν.Κ.Γ. \"ΓΙΑΝΝΗΣ ΜΠΟΥΡΟΥΣΗΣ\"",
+   "capacity": 3500
+  },
+  "470628F8": {
+   "arena": "ΙΒΑΝΩΦΕΙΟ",
+   "capacity": 2580
+  },
+  "5E50B000": {
+   "arena": "PAOK SPORTS ARENA",
+   "capacity": 8142
+  },
   "65A8A3B3": {
    "arena": "Κ.Γ. ΠΕΡΙΣΤΕΡΙΟΥ \"ΑΝΔΡΕΑΣ ΠΑΠΑΝΔΡΕΟΥ\"",
    "capacity": 4000
+  },
+  "C7DF534A": {
+   "arena": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
+   "capacity": 1700
+  },
+  "F50CD328": {
+   "arena": "ΠΕΑΚ ΠΑΤΡΑΣ \"ΔΗΜ. ΤΟΦΑΛΟΣ\"",
+   "capacity": 4200
   },
   "F85A1AE2": {
    "arena": "SUNEL ARENA",
