@@ -1,10 +1,10 @@
 {
   "league": "GBL",
   "season": "2026-27",
-  "updated": "2026-12-27T13:57:47+00:00",
+  "updated": "2026-12-27T22:39:57+00:00",
   "games": {
-    "checked": 79,
-    "with_attendance": 24
+    "checked": 84,
+    "with_attendance": 26
   },
   "clubs": [
     {
@@ -41,9 +41,9 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Karditsas",
-      "home_games_counted": 4,
-      "average": 3000,
-      "total": 12000,
+      "home_games_counted": 5,
+      "average": 2900,
+      "total": 14500,
       "max": 3500,
       "min": 2500
     },
@@ -51,11 +51,11 @@
       "league": "GBL",
       "season": "2026-27",
       "club": "Iraklis",
-      "home_games_counted": 2,
-      "average": 2400,
-      "total": 4800,
+      "home_games_counted": 3,
+      "average": 2000,
+      "total": 6000,
       "max": 3000,
-      "min": 1800
+      "min": 1200
     },
     {
       "league": "GBL",

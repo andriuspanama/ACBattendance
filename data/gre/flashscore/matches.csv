@@ -1,8 +1,9 @@
 league,season,match_id,date,home,away,attendance,source_url,checked_at,attempts,arena
 GBL,2026-27,04DKdHnD,2026-10-11,Olympiacos,Kolossos Rhodes,,https://www.flashscore.com/match/basketball/kolossos-rhodes-GYAcmr6n/olympiacos-piraeus-ptNXXDf6/?mid=04DKdHnD,2026-12-01T19:50:24+00:00,6,
 GBL,2026-27,0AAc2ire,2026-12-19,Aris,Promitheas,4000,https://www.flashscore.com/match/basketball/aris-fND8BWOm/promitheas-S4Sz9Nr5/?mid=0AAc2ire,2026-12-19T21:40:47+00:00,1,Alexandreio Mellathron
-GBL,2026-27,0AUv2rlC,2026-12-27,Olympiacos,Mykonos,,https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/olympiacos-piraeus-ptNXXDf6/?mid=0AUv2rlC,2026-12-27T13:57:47+00:00,1,SUNEL Arena
+GBL,2026-27,0AUv2rlC,2026-12-27,Olympiacos,Mykonos,,https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/olympiacos-piraeus-ptNXXDf6/?mid=0AUv2rlC,2026-12-27T22:39:54+00:00,2,SUNEL Arena
 GBL,2026-27,0E4SM37l,2026-10-31,Vikos,Athens,,https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/vikos-WQFA2uo8/?mid=0E4SM37l,2026-12-01T19:49:23+00:00,11,
+GBL,2026-27,2c9CGs35,2026-12-27,Maroussi,Kolossos Rhodes,,https://www.flashscore.com/match/basketball/kolossos-rhodes-GYAcmr6n/maroussi-K8AGZZPg/?mid=2c9CGs35,2026-12-27T22:39:52+00:00,1,Dimotiko Gimnastirio Amarousiou
 GBL,2026-27,425FXKL6,2026-11-07,Kolossos Rhodes,Peristeri,,https://www.flashscore.com/match/basketball/kolossos-rhodes-GYAcmr6n/peristeri-Q96Izpwc/?mid=425FXKL6,2026-12-01T19:50:38+00:00,10,
 GBL,2026-27,463CBeL8,2026-12-12,Karditsas,Maroussi,2500,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/maroussi-K8AGZZPg/?mid=463CBeL8,2026-12-13T04:54:03+00:00,1,Ioannis Bourousis Karditsa New Indoor Arena
 GBL,2026-27,4ITCzXUH,2026-12-13,Olympiacos,PAOK,,https://www.flashscore.com/match/basketball/olympiacos-piraeus-ptNXXDf6/paok-4UTqgXPe/?mid=4ITCzXUH,2026-12-16T21:23:32+00:00,5,SUNEL Arena
@@ -15,6 +16,7 @@ GBL,2026-27,6TSO5Qlm,2026-12-19,Iraklis,Kolossos Rhodes,,https://www.flashscore.
 GBL,2026-27,6euNg5w2,2026-10-17,Lefkadas,Promitheas,1500,https://www.flashscore.com/match/basketball/lefkadas-0SuFkHq2/promitheas-S4Sz9Nr5/?mid=6euNg5w2,2026-10-30T01:34:39+00:00,1,
 GBL,2026-27,6k4UoBtH,2026-11-15,Vikos,Maroussi,1000,https://www.flashscore.com/match/basketball/maroussi-K8AGZZPg/vikos-WQFA2uo8/?mid=6k4UoBtH,2026-11-15T19:06:17+00:00,1,
 GBL,2026-27,8zE50VC7,2026-12-19,Mykonos,Karditsas,,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/mykonos-Iqi5attH/?mid=8zE50VC7,2026-12-22T23:32:07+00:00,9,Panagiotis Chaniotis Sports Hall
+GBL,2026-27,ANCKELXH,2026-12-27,Promitheas,Athens,,https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/promitheas-S4Sz9Nr5/?mid=ANCKELXH,2026-12-27T22:39:41+00:00,1,Dimitris Tofalos Arena
 GBL,2026-27,CCGQmhT1,2026-12-12,Promitheas,Mykonos,,https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/promitheas-S4Sz9Nr5/?mid=CCGQmhT1,2026-12-15T14:26:12+00:00,4,Dimitris Tofalos Arena
 GBL,2026-27,CW6K9ZkL,2026-12-12,Peristeri,Athens,,https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/peristeri-Q96Izpwc/?mid=CW6K9ZkL,2026-12-15T14:26:03+00:00,4,Andreas Papandreoy
 GBL,2026-27,CrXKYAaU,2026-12-13,Panathinaikos,Iraklis,,https://www.flashscore.com/match/basketball/iraklis-SGslKQ8c/panathinaikos-bqRyXX9C/?mid=CrXKYAaU,2026-12-16T21:23:28+00:00,5,Telekom Center Athens
@@ -29,19 +31,22 @@ GBL,2026-27,MBguMXFO,2026-11-21,Panathinaikos,Maroussi,,https://www.flashscore.c
 GBL,2026-27,MN7hFtLE,2026-10-04,Panathinaikos,Vikos,,https://www.flashscore.com/match/basketball/panathinaikos-bqRyXX9C/vikos-WQFA2uo8/?mid=MN7hFtLE,2026-12-01T19:51:37+00:00,6,
 GBL,2026-27,MaTvcd6F,2026-12-05,Peristeri,Karditsas,,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/peristeri-Q96Izpwc/?mid=MaTvcd6F,2026-12-08T19:02:58+00:00,6,Andreas Papandreoy
 GBL,2026-27,OEKAazAN,2026-10-10,Maroussi,Mykonos,,https://www.flashscore.com/match/basketball/maroussi-K8AGZZPg/mykonos-Iqi5attH/?mid=OEKAazAN,2026-12-01T19:50:53+00:00,6,
+GBL,2026-27,On8dKP3t,2026-12-27,Iraklis,Vikos,1200,https://www.flashscore.com/match/basketball/iraklis-SGslKQ8c/vikos-WQFA2uo8/?mid=On8dKP3t,2026-12-27T22:39:49+00:00,1,Ivanofeio Sports Arena
 GBL,2026-27,OtixFb2s,2026-10-18,Panathinaikos,Peristeri,,https://www.flashscore.com/match/basketball/panathinaikos-bqRyXX9C/peristeri-Q96Izpwc/?mid=OtixFb2s,2026-12-01T19:51:27+00:00,6,
 GBL,2026-27,OvSdvFVh,2026-12-06,Mykonos,Panathinaikos,940,https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/panathinaikos-bqRyXX9C/?mid=OvSdvFVh,2026-12-06T20:55:25+00:00,1,
 GBL,2026-27,SA56KKvK,2026-10-18,Vikos,Olympiacos,1500,https://www.flashscore.com/match/basketball/olympiacos-piraeus-ptNXXDf6/vikos-WQFA2uo8/?mid=SA56KKvK,2026-10-30T01:34:58+00:00,1,
+GBL,2026-27,SSSqkWqB,2026-12-27,PAOK,Panathinaikos,,https://www.flashscore.com/match/basketball/panathinaikos-bqRyXX9C/paok-4UTqgXPe/?mid=SSSqkWqB,2026-12-27T22:39:57+00:00,1,P.A.O.K. Sports Arena
 GBL,2026-27,SdCk4DDr,2026-12-13,Vikos,Doxa Lefkadas,1000,https://www.flashscore.com/match/basketball/doxa-lefkadas-0SuFkHq2/vikos-WQFA2uo8/?mid=SdCk4DDr,2026-12-13T22:14:19+00:00,1,Sideris Karadimas Indoor Sports Hall
 GBL,2026-27,SrFsEZOG,2026-10-17,Athens,Mykonos,,https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/mykonos-Iqi5attH/?mid=SrFsEZOG,2026-12-01T19:49:13+00:00,6,
 GBL,2026-27,UTK6iwT7,2026-10-03,Karditsas,Aris,,https://www.flashscore.com/match/basketball/aris-fND8BWOm/as-karditsas-EHW5nnIO/?mid=UTK6iwT7,2026-12-01T19:49:27+00:00,6,
 GBL,2026-27,UVDdSPqR,2026-10-25,Kolossos Rhodes,Vikos,,https://www.flashscore.com/match/basketball/kolossos-rhodes-GYAcmr6n/vikos-WQFA2uo8/?mid=UVDdSPqR,2026-12-01T19:50:46+00:00,6,
 GBL,2026-27,UmB0DKkR,2026-10-04,Iraklis,Olympiacos,,https://www.flashscore.com/match/basketball/iraklis-SGslKQ8c/olympiacos-piraeus-ptNXXDf6/?mid=UmB0DKkR,2026-12-01T19:50:12+00:00,6,
+GBL,2026-27,UqB4I3Yh,2026-12-27,Karditsas,Doxa Lefkadas,2500,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/doxa-lefkadas-0SuFkHq2/?mid=UqB4I3Yh,2026-12-27T22:39:46+00:00,1,Ioannis Bourousis Karditsa New Indoor Arena
 GBL,2026-27,W4V4xg05,2026-12-06,Doxa Lefkadas,Olympiacos,1600,https://www.flashscore.com/match/basketball/doxa-lefkadas-0SuFkHq2/olympiacos-piraeus-ptNXXDf6/?mid=W4V4xg05,2026-12-06T20:55:18+00:00,1,
 GBL,2026-27,WjUC23y9,2026-10-03,Mykonos,PAOK,,https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/paok-4UTqgXPe/?mid=WjUC23y9,2026-12-01T19:51:15+00:00,6,
 GBL,2026-27,Y1X8H8V8,2026-10-17,Iraklis,Karditsas,,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/iraklis-SGslKQ8c/?mid=Y1X8H8V8,2026-12-01T19:49:44+00:00,6,
 GBL,2026-27,Y7lHRynm,2026-11-08,Maroussi,Olympiacos,,https://www.flashscore.com/match/basketball/maroussi-K8AGZZPg/olympiacos-piraeus-ptNXXDf6/?mid=Y7lHRynm,2026-12-01T19:50:58+00:00,10,
-GBL,2026-27,YNSn0MIO,2026-12-27,Peristeri,Aris,,https://www.flashscore.com/match/basketball/aris-fND8BWOm/peristeri-Q96Izpwc/?mid=YNSn0MIO,2026-12-27T13:57:44+00:00,1,Andreas Papandreoy
+GBL,2026-27,YNSn0MIO,2026-12-27,Peristeri,Aris,,https://www.flashscore.com/match/basketball/aris-fND8BWOm/peristeri-Q96Izpwc/?mid=YNSn0MIO,2026-12-27T22:39:44+00:00,2,Andreas Papandreoy
 GBL,2026-27,YR2zLsx1,2026-10-31,Karditsas,Kolossos Rhodes,,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/kolossos-rhodes-GYAcmr6n/?mid=YR2zLsx1,2026-12-01T19:49:52+00:00,11,
 GBL,2026-27,YssFeR8k,2026-10-17,Kolossos Rhodes,PAOK,,https://www.flashscore.com/match/basketball/kolossos-rhodes-GYAcmr6n/paok-4UTqgXPe/?mid=YssFeR8k,2026-12-01T19:50:34+00:00,6,
 GBL,2026-27,b5ASRkko,2026-11-14,Karditsas,PAOK,2500,https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/paok-4UTqgXPe/?mid=b5ASRkko,2026-11-14T22:44:22+00:00,2,
