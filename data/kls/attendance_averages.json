@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-27T06:47:49+00:00",
+  "updated": "2026-12-27T14:09:37+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -17,9 +17,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Sloga",
-      "home_games_counted": 5,
-      "average": 920,
-      "total": 4600,
+      "home_games_counted": 6,
+      "average": 933,
+      "total": 5600,
       "max": 1000,
       "min": 600
     },
