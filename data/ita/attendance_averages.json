@@ -1,7 +1,7 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-27T06:04:25+00:00",
+  "updated": "2026-12-27T13:40:09+00:00",
   "clubs": [
     {
       "league": "LBA",
@@ -175,15 +175,15 @@
       "league": "LBA",
       "season": "2026-27",
       "club": "BC Roma",
-      "home_games_counted": 5,
-      "average": 2510,
-      "total": 12548,
+      "home_games_counted": 6,
+      "average": 2550,
+      "total": 15298,
       "max": 2950,
       "min": 2200,
       "arenas": [
         {
           "arena": "Palazzetto dello Sport",
-          "games": 5
+          "games": 6
         }
       ]
     },
