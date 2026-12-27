@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-27T14:03:32+00:00",
+  "updated": "2026-12-27T22:42:25+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -74,6 +74,26 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "Enea Łaciate Astoria Bydgoszcz",
+      "home_games_counted": 7,
+      "average": 2938,
+      "total": 20569,
+      "max": 5926,
+      "min": 1479,
+      "arenas": [
+        {
+          "arena": "Grupa Moderator Arena",
+          "games": 4
+        },
+        {
+          "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
+          "games": 3
+        }
+      ]
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "AMW Arka Gdynia",
       "home_games_counted": 7,
       "average": 2717,
@@ -90,36 +110,16 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Enea Łaciate Astoria Bydgoszcz",
-      "home_games_counted": 6,
-      "average": 2700,
-      "total": 16200,
-      "max": 5926,
-      "min": 1479,
-      "arenas": [
-        {
-          "arena": "Grupa Moderator Arena",
-          "games": 4
-        },
-        {
-          "arena": "Hala Sportowo - Widowiskowa Immobile Łuczniczka",
-          "games": 2
-        }
-      ]
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-      "home_games_counted": 5,
-      "average": 2445,
-      "total": 12223,
+      "home_games_counted": 6,
+      "average": 2496,
+      "total": 14977,
       "max": 2950,
       "min": 1980,
       "arenas": [
         {
           "arena": "3mk Arena Ostrów",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -283,15 +283,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "PGE Start Lublin",
-      "home_games_counted": 6,
-      "average": 1003,
-      "total": 6018,
-      "max": 1378,
+      "home_games_counted": 7,
+      "average": 1061,
+      "total": 7429,
+      "max": 1411,
       "min": 713,
       "arenas": [
         {
           "arena": "MOSiR Globus",
-          "games": 6
+          "games": 7
         }
       ]
     }

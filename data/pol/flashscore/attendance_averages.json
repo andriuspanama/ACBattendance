@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-27T14:03:23+00:00",
+  "updated": "2026-12-27T22:42:13+00:00",
   "games": {
-    "checked": 97,
-    "with_attendance": 97
+    "checked": 100,
+    "with_attendance": 100
   },
   "clubs": [
     {
@@ -40,6 +40,16 @@
     {
       "league": "PLK",
       "season": "2026-27",
+      "club": "Bydgoszcz",
+      "home_games_counted": 7,
+      "average": 2938,
+      "total": 20569,
+      "max": 5926,
+      "min": 1479
+    },
+    {
+      "league": "PLK",
+      "season": "2026-27",
       "club": "Gdynia",
       "home_games_counted": 8,
       "average": 2732,
@@ -50,20 +60,10 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Bydgoszcz",
-      "home_games_counted": 6,
-      "average": 2700,
-      "total": 16200,
-      "max": 5926,
-      "min": 1479
-    },
-    {
-      "league": "PLK",
-      "season": "2026-27",
       "club": "Ostrow Wielkopolski",
-      "home_games_counted": 6,
-      "average": 2479,
-      "total": 14873,
+      "home_games_counted": 7,
+      "average": 2518,
+      "total": 17627,
       "max": 2950,
       "min": 1980
     },
@@ -161,10 +161,10 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Lublin",
-      "home_games_counted": 7,
-      "average": 993,
-      "total": 6954,
-      "max": 1378,
+      "home_games_counted": 8,
+      "average": 1046,
+      "total": 8365,
+      "max": 1411,
       "min": 713
     }
   ]
