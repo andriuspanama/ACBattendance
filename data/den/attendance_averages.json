@@ -1,37 +1,37 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-27T14:06:43+00:00",
+  "updated": "2026-12-27T22:44:40+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
       "season": "2026-27",
-      "club": "Svendborg Rabbits",
-      "home_games_counted": 3,
-      "average": 1158,
-      "total": 3475,
-      "max": 1800,
-      "min": 675,
+      "club": "Horsens IC",
+      "home_games_counted": 4,
+      "average": 7931,
+      "total": 31723,
+      "max": 30000,
+      "min": 423,
       "arenas": [
         {
-          "arena": "Rise Sparekasse Arena",
-          "games": 3
+          "arena": "Forum Horsens",
+          "games": 4
         }
       ]
     },
     {
       "league": "Basketligaen",
       "season": "2026-27",
-      "club": "Horsens IC",
-      "home_games_counted": 3,
-      "average": 574,
-      "total": 1723,
-      "max": 700,
-      "min": 423,
+      "club": "Svendborg Rabbits",
+      "home_games_counted": 4,
+      "average": 1064,
+      "total": 4255,
+      "max": 1800,
+      "min": 675,
       "arenas": [
         {
-          "arena": "Forum Horsens",
-          "games": 3
+          "arena": "Rise Sparekasse Arena",
+          "games": 4
         }
       ]
     },
