@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-26T18:00:27+00:00",
+ "updated": "2026-12-27T07:06:05+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Daegu KOGAS Pegasus",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 3867,
    "weighted_capacity": 3867,
-   "filling_rate": 0.6687,
+   "filling_rate": 0.6906,
    "arenas": [
     {
      "arena": "Daegu Gymnasium",
-     "games": 10,
+     "games": 11,
      "capacity": 3867
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Seoul SK Knights",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 5400,
    "weighted_capacity": 5400,
-   "filling_rate": 0.7055,
+   "filling_rate": 0.7171,
    "arenas": [
     {
      "arena": "Jamsil Students' Gymnasium",
-     "games": 13,
+     "games": 14,
      "capacity": 5400
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -632,6 +632,14 @@
   "S49G01N119": {
    "arena": "Suwon KT Sonicboom Arena",
    "capacity": 3660
+  },
+  "S49G01N120": {
+   "arena": "Jamsil Students' Gymnasium",
+   "capacity": 5400
+  },
+  "S49G01N121": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
   }
  }
 }

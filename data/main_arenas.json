@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-27T07:06:05+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1807,8 +1807,8 @@
    "capacity": 3867,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Daegu KOGAS Pegasus"
   },
   "Darussafaka Basketbol": {
@@ -2653,8 +2653,8 @@
    "capacity": 6000,
    "league": "NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Illawarra Hawks"
   },
   "Iraklis B.C.": {
@@ -5227,8 +5227,8 @@
    "capacity": 5400,
    "league": "KBL",
    "source": "games",
-   "games": 13,
-   "of_games": 13,
+   "games": 14,
+   "of_games": 14,
    "league_name": "Seoul SK Knights"
   },
   "Seoul Samsung Thunders": {

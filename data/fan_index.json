@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-26T22:44:54+00:00",
+ "updated": "2026-12-27T07:06:23+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -167,7 +167,7 @@
    "eligible": 10,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 3187,
+   "typical_attendance": 3201,
    "typical_population": 1577838
   },
   "KLS": {
@@ -2306,7 +2306,7 @@
    "club": "Scaligera Basket Verona",
    "population": 560318.0,
    "area": "Verona",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -2348,7 +2348,7 @@
    "club": "Virtus Bologna",
    "population": 869669.0,
    "area": "Bologna",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -2720,7 +2720,7 @@
    "club": "Besiktas J.K.",
    "population": 15754053.0,
    "area": "Istanbul",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 6,
    "average": 3570,
    "eligible": true,
@@ -2810,7 +2810,7 @@
    "club": "Galatasaray S.K.",
    "population": 15754053.0,
    "area": "Istanbul",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 6,
    "average": 2352,
    "eligible": true,
@@ -2828,7 +2828,7 @@
    "club": "Cayirova Belediyespor",
    "population": 162262.0,
    "area": "Cayirova (district)",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 6,
    "average": 2737,
    "eligible": true,
@@ -2936,7 +2936,7 @@
    "club": "Denizli Basket",
    "population": 759507.0,
    "area": "Denizli",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 5,
    "average": 2180,
    "eligible": true,
@@ -3543,7 +3543,7 @@
    "club": "SKN St. Polten Basketball",
    "population": 194883.0,
    "area": "St. Pölten (statutory city) + Bezirk St. Pölten-Land",
-   "home_games": 7,
+   "home_games": 8,
    "reported_games": 5,
    "average": 391,
    "eligible": true,
@@ -4901,8 +4901,8 @@
    "arena_full": false,
    "expected_europe": 3649,
    "index_europe": 0.932,
-   "expected_league": 2908,
-   "index_league": 1.17,
+   "expected_league": 2920,
+   "index_league": 1.165,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4919,8 +4919,8 @@
    "arena_full": false,
    "expected_europe": 5177,
    "index_europe": 0.711,
-   "expected_league": 3491,
-   "index_league": 1.054,
+   "expected_league": 3507,
+   "index_league": 1.05,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4937,8 +4937,8 @@
    "arena_full": false,
    "expected_europe": 4127,
    "index_europe": 0.852,
-   "expected_league": 3079,
-   "index_league": 1.142,
+   "expected_league": 3092,
+   "index_league": 1.137,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4947,16 +4947,16 @@
    "club": "Daegu KOGAS Pegasus",
    "population": 2351972.0,
    "area": "Daegu FUA (OECD 2023)",
-   "home_games": 10,
-   "reported_games": 10,
-   "average": 2586,
+   "home_games": 11,
+   "reported_games": 11,
+   "average": 2670,
    "eligible": true,
-   "filling_rate": 0.6687,
+   "filling_rate": 0.6906,
    "arena_full": false,
    "expected_europe": 4712,
-   "index_europe": 0.549,
-   "expected_league": 3302,
-   "index_league": 0.783,
+   "index_europe": 0.567,
+   "expected_league": 3317,
+   "index_league": 0.805,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4973,8 +4973,8 @@
    "arena_full": false,
    "expected_europe": 4117,
    "index_europe": 1.083,
-   "expected_league": 3075,
-   "index_league": 1.451,
+   "expected_league": 3089,
+   "index_league": 1.444,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4983,16 +4983,16 @@
    "club": "Seoul SK Knights",
    "population": 24313524.0,
    "area": "Seoul FUA (OECD 2023)",
-   "home_games": 13,
-   "reported_games": 13,
-   "average": 3810,
+   "home_games": 14,
+   "reported_games": 14,
+   "average": 3872,
    "eligible": true,
-   "filling_rate": 0.7055,
+   "filling_rate": 0.7171,
    "arena_full": false,
    "expected_europe": 6445,
-   "index_europe": 0.591,
-   "expected_league": 4064,
-   "index_league": 0.937,
+   "index_europe": 0.601,
+   "expected_league": 4082,
+   "index_league": 0.949,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -5009,8 +5009,8 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.495,
-   "expected_league": 4064,
-   "index_league": 0.786,
+   "expected_league": 4082,
+   "index_league": 0.782,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5027,8 +5027,8 @@
    "arena_full": false,
    "expected_europe": 4204,
    "index_europe": 0.607,
-   "expected_league": 3107,
-   "index_league": 0.822,
+   "expected_league": 3121,
+   "index_league": 0.818,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5045,8 +5045,8 @@
    "arena_full": false,
    "expected_europe": 3986,
    "index_europe": 0.564,
-   "expected_league": 3027,
-   "index_league": 0.743,
+   "expected_league": 3041,
+   "index_league": 0.739,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5063,8 +5063,8 @@
    "arena_full": false,
    "expected_europe": 3322,
    "index_europe": 1.004,
-   "expected_league": 2796,
-   "index_league": 1.193,
+   "expected_league": 2808,
+   "index_league": 1.188,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {

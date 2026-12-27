@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 119,
- "with_attendance": 119,
+ "played": 121,
+ "with_attendance": 121,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -18,16 +18,16 @@
    "with_attendance": 12
   },
   "Daegu KOGAS Pegasus": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Goyang Sono Skygunners": {
    "played": 12,
    "with_attendance": 12
   },
   "Seoul SK Knights": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Seoul Samsung Thunders": {
    "played": 13,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-26T18:00:45+00:00"
+ "updated": "2026-12-27T07:06:22+00:00"
 }

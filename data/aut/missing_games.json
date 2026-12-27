@@ -1,9 +1,9 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "played": 73,
+ "played": 74,
  "with_attendance": 69,
- "missing": 4,
+ "missing": 5,
  "clubs": {
   "BC Vienna": {
    "played": 6,
@@ -38,7 +38,7 @@
    "with_attendance": 6
   },
   "SKN St. Pölten Basketball": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 5
   },
   "UNGER STEEL Gunners Oberwart": {
@@ -78,7 +78,14 @@
    "home": "UNGER STEEL Gunners Oberwart",
    "away": "Raiffeisen Swans Gmunden",
    "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwlyz0OgzAMQOGrIM9YikmDHWZ6kPzYEhJbMrXq3UtgfNL3vtBgm8BCtJqdIktmJDLCFOOCrlYryQfN4mCe4By4Ku7vUXavysR-kWstr2fNa3C4ehHPRqaRBv4M3HrqR-tHafD7A4ICH7w"
+  },
+  {
+   "id": "8f9501c6-78c5-11f1-8464-595b8d6ae42c",
+   "date": "2026-12-26",
+   "home": "SKN St. Pölten Basketball",
+   "away": "BK Karbon-X Dukes",
+   "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwly0EKAjEMQNGrDFkbaMemk7jWg7RJAwPu2pXi3TW4_PD-GybcNnASt54GHtwPzNkzNpEdk5lru9LonOCywTOwDbw_ojyKXShlrb9V6b9yqQVJqLPVNsqugV-B52rrnOvUCZ8vhJIf7A"
   }
  ],
- "updated": "2026-12-26T22:44:53+00:00"
+ "updated": "2026-12-27T07:06:22+00:00"
 }

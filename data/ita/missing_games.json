@@ -1,9 +1,9 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 96,
+ "played": 98,
  "with_attendance": 52,
- "missing": 44,
+ "missing": 46,
  "clubs": {
   "APU Old Wild West Udine": {
    "played": 6,
@@ -54,7 +54,7 @@
    "with_attendance": 4
   },
   "Tezenis Verona": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   },
   "UNA Hotels Reggio Emilia": {
@@ -66,7 +66,7 @@
    "with_attendance": 0
   },
   "Virtus Costa Bologna": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 0
   }
  },
@@ -378,7 +378,21 @@
    "home": "UNA Hotels Reggio Emilia",
    "away": "Virtus Costa Bologna",
    "url": "https://www.legabasket.it/game/25453"
+  },
+  {
+   "id": "25456",
+   "date": "2026-12-26",
+   "home": "Virtus Costa Bologna",
+   "away": "Bertram Derthona Tortona",
+   "url": "https://www.legabasket.it/game/25456"
+  },
+  {
+   "id": "25458",
+   "date": "2026-12-26",
+   "home": "Tezenis Verona",
+   "away": "Umana Reyer Venezia",
+   "url": "https://www.legabasket.it/game/25458"
   }
  ],
- "updated": "2026-12-21T07:11:37+00:00"
+ "updated": "2026-12-27T07:06:22+00:00"
 }

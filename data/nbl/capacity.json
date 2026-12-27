@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-26T18:00:27+00:00",
+ "updated": "2026-12-27T07:06:05+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -594,6 +594,10 @@
   "3763a871-58ad-11f1-bb01-15ea51636534": {
    "arena": "MyState Bank Arena",
    "capacity": 4340
+  },
+  "3770b91e-58ad-11f1-9efe-a362560fc147": {
+   "arena": "WIN Entertainment Centre",
+   "capacity": 6000
   }
  }
 }

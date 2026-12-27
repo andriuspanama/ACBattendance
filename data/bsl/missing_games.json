@@ -1,9 +1,9 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 95,
+ "played": 99,
  "with_attendance": 86,
- "missing": 9,
+ "missing": 13,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
@@ -18,7 +18,7 @@
    "with_attendance": 6
   },
   "Beşiktaş Fuzul": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Biotekno Körfez Basket": {
@@ -38,11 +38,11 @@
    "with_attendance": 5
   },
   "Galatasaray Mct Technıc": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Glint Çayırova Belediyesi": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Karşıyaka": {
@@ -66,7 +66,7 @@
    "with_attendance": 6
   },
   "Yukatel Denizli Basket": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 5
   }
  },
@@ -133,7 +133,35 @@
    "home": "Bahçeşehir Koleji",
    "away": "Trabzonspor",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346370"
+  },
+  {
+   "id": "2026-12-26-besiktas-fuzul-biotekno-korfez-basket",
+   "date": "2026-12-26",
+   "home": "Beşiktaş Fuzul",
+   "away": "Biotekno Körfez Basket",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346375"
+  },
+  {
+   "id": "2026-12-26-galatasaray-mct-technic-turk-telekom",
+   "date": "2026-12-26",
+   "home": "Galatasaray Mct Technıc",
+   "away": "Türk Telekom",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346371"
+  },
+  {
+   "id": "2026-12-26-glint-cayirova-belediyesi-anadolu-efes",
+   "date": "2026-12-26",
+   "home": "Glint Çayırova Belediyesi",
+   "away": "Anadolu Efes",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346372"
+  },
+  {
+   "id": "2026-12-26-yukatel-denizli-basket-fenerbahce-tarfin",
+   "date": "2026-12-26",
+   "home": "Yukatel Denizli Basket",
+   "away": "Fenerbahçe Tarfin",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346377"
   }
  ],
- "updated": "2026-12-26T07:12:47+00:00"
+ "updated": "2026-12-27T07:06:22+00:00"
 }
