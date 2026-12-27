@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-27T13:19:09+00:00",
+  "updated": "2026-12-27T22:18:03+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -27,10 +27,10 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Recoletas Salud San Pablo Burgos",
-      "home_games_counted": 6,
-      "average": 8952,
-      "total": 53711,
-      "max": 9079,
+      "home_games_counted": 7,
+      "average": 9012,
+      "total": 63082,
+      "max": 9371,
       "min": 8745
     },
     {
@@ -47,9 +47,9 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Kosner Baskonia",
-      "home_games_counted": 7,
-      "average": 8117,
-      "total": 56816,
+      "home_games_counted": 8,
+      "average": 8253,
+      "total": 66026,
       "max": 9360,
       "min": 7194
     },
@@ -77,11 +77,21 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Asisa Joventut",
-      "home_games_counted": 6,
-      "average": 6625,
-      "total": 39752,
+      "home_games_counted": 7,
+      "average": 6636,
+      "total": 46450,
       "max": 10248,
       "min": 4636
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
+      "club": "Leyma Coruna",
+      "home_games_counted": 8,
+      "average": 6366,
+      "total": 50929,
+      "max": 7958,
+      "min": 5514
     },
     {
       "league": "ACB",
@@ -96,12 +106,12 @@
     {
       "league": "ACB",
       "season": "2026-27",
-      "club": "Leyma Coruna",
+      "club": "Monbus Obradoiro",
       "home_games_counted": 7,
-      "average": 6345,
-      "total": 44417,
-      "max": 7958,
-      "min": 5514
+      "average": 5657,
+      "total": 39599,
+      "max": 6098,
+      "min": 5171
     },
     {
       "league": "ACB",
@@ -112,16 +122,6 @@
       "total": 39563,
       "max": 5804,
       "min": 5361
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Monbus Obradoiro",
-      "home_games_counted": 6,
-      "average": 5584,
-      "total": 33501,
-      "max": 6042,
-      "min": 5171
     },
     {
       "league": "ACB",
@@ -157,19 +157,19 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Barca",
-      "home_games_counted": 6,
-      "average": 4198,
-      "total": 25190,
-      "max": 5342,
+      "home_games_counted": 7,
+      "average": 4679,
+      "total": 32752,
+      "max": 7562,
       "min": 3388
     },
     {
       "league": "ACB",
       "season": "2026-27",
       "club": "La Laguna Tenerife",
-      "home_games_counted": 7,
-      "average": 4154,
-      "total": 29075,
+      "home_games_counted": 8,
+      "average": 4272,
+      "total": 34175,
       "max": 5100,
       "min": 2250
     },
