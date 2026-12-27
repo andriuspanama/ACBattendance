@@ -1,7 +1,7 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-27T14:28:23+00:00",
  "clubs": [
   {
    "club": "Acqua S.Bernardo Cantù",
@@ -35,15 +35,15 @@
   },
   {
    "club": "BC Roma",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.717,
+   "filling_rate": 0.7285,
    "arenas": [
     {
      "arena": "Palazzetto dello Sport",
-     "games": 5,
+     "games": 6,
      "capacity": 3500
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "25602": {
    "arena": "Palaverde",
@@ -568,6 +568,14 @@
   "25458": {
    "arena": "Pala MAGIS",
    "capacity": 5350
+  },
+  "25457": {
+   "arena": "Palazzetto dello Sport",
+   "capacity": 3500
+  },
+  "25463": {
+   "arena": "PalaCarnera Credifriuli",
+   "capacity": 3500
   }
  }
 }

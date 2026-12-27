@@ -1,13 +1,13 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 88,
- "with_attendance": 88,
+ "played": 89,
+ "with_attendance": 89,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Anwil Włocławek": {
    "played": 6,
@@ -75,5 +75,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-26T22:44:53+00:00"
+ "updated": "2026-12-27T14:28:35+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 98,
- "with_attendance": 52,
+ "played": 99,
+ "with_attendance": 53,
  "missing": 46,
  "clubs": {
   "APU Old Wild West Udine": {
@@ -18,8 +18,8 @@
    "with_attendance": 6
   },
   "BC Roma": {
-   "played": 6,
-   "with_attendance": 5
+   "played": 7,
+   "with_attendance": 6
   },
   "Bertram Derthona Tortona": {
    "played": 6,
@@ -394,5 +394,5 @@
    "url": "https://www.legabasket.it/game/25458"
   }
  ],
- "updated": "2026-12-27T07:06:22+00:00"
+ "updated": "2026-12-27T14:28:35+00:00"
 }

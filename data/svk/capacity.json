@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-23T07:10:19+00:00",
+ "updated": "2026-12-27T14:28:23+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -65,15 +65,15 @@
   },
   {
    "club": "Inter Basket",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 250,
    "weighted_capacity": 250,
-   "filling_rate": 0.9667,
+   "filling_rate": 0.9714,
    "arenas": [
     {
      "arena": "Športová hala Vietnamská Bratislava",
-     "games": 6,
+     "games": 7,
      "capacity": 250
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-22",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -443,6 +443,14 @@
   "134570": {
    "arena": "Mestská športová hala Spišská Nová Ves",
    "capacity": 1160
+  },
+  "134528": {
+   "arena": "Športová hala Vietnamská Bratislava",
+   "capacity": 250
+  },
+  "134529": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
   }
  }
 }

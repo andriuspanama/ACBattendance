@@ -1,19 +1,19 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-27T14:28:23+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 4010,
    "weighted_capacity": 4010,
-   "filling_rate": 0.6726,
+   "filling_rate": 0.6774,
    "arenas": [
     {
      "arena": "Polsat Plus Arena Gdynia",
-     "games": 6,
+     "games": 7,
      "capacity": 4010
     }
    ]
@@ -290,7 +290,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -643,6 +643,10 @@
   "223555": {
    "arena": "Hala Gryfia",
    "capacity": 2249
+  },
+  "223550": {
+   "arena": "Polsat Plus Arena Gdynia",
+   "capacity": 4010
   }
  }
 }

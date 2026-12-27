@@ -1,34 +1,34 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-26T18:00:27+00:00",
+ "updated": "2026-12-27T14:28:23+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.6643,
+   "filling_rate": 0.6684,
    "arenas": [
     {
      "arena": "CNA Arena Akita",
-     "games": 12,
+     "games": 13,
      "capacity": 6000
     }
    ]
   },
   {
    "club": "Altiri Chiba",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 7548,
    "weighted_capacity": 7548,
-   "filling_rate": 0.5802,
+   "filling_rate": 0.5853,
    "arenas": [
     {
      "arena": "Chibagin Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 7548
     }
    ]
@@ -130,15 +130,15 @@
   },
   {
    "club": "Kawasaki Brave Thunders",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 6500,
    "weighted_capacity": 6500,
-   "filling_rate": 0.68,
+   "filling_rate": 0.6856,
    "arenas": [
     {
      "arena": "Tokyu Dresser Todoroki Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 6500
     }
    ]
@@ -160,7 +160,7 @@
   },
   {
    "club": "Kyoto Hannaryz",
-   "home_games_counted": 16,
+   "home_games_counted": 17,
    "games_with_capacity": 15,
    "capacity": 4300,
    "weighted_capacity": 4300,
@@ -173,22 +173,22 @@
     },
     {
      "arena": "Shimazu Arena Kyoto",
-     "games": 1,
+     "games": 2,
      "capacity": null
     }
    ]
   },
   {
    "club": "Levanga Hokkaido",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.5773,
+   "filling_rate": 0.58,
    "arenas": [
     {
      "arena": "Hokkai Kitayell",
-     "games": 13,
+     "games": 14,
      "capacity": 10000
     }
    ]
@@ -210,15 +210,15 @@
   },
   {
    "club": "Nagoya Diamond Dolphins",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 15000,
    "weighted_capacity": 15000,
-   "filling_rate": 0.7038,
+   "filling_rate": 0.7115,
    "arenas": [
     {
      "arena": "IG Arena",
-     "games": 8,
+     "games": 9,
      "capacity": 15000
     }
    ]
@@ -290,11 +290,11 @@
   },
   {
    "club": "Seahorses Mikawa",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 2172,
-   "weighted_capacity": 2600,
-   "filling_rate": 0.9699,
+   "weighted_capacity": 2660,
+   "filling_rate": 0.973,
    "arenas": [
     {
      "arena": "Kariyashi Taiikukan",
@@ -303,7 +303,7 @@
     },
     {
      "arena": "Wing Arena Kariya",
-     "games": 5,
+     "games": 6,
      "capacity": 2700
     }
    ]
@@ -325,60 +325,60 @@
   },
   {
    "club": "Shiga Lakes",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8775,
+   "filling_rate": 0.8829,
    "arenas": [
     {
      "arena": "Shiga Daihatsu Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Shimane Susanoo Magic",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 5000,
    "weighted_capacity": 5001,
-   "filling_rate": 0.8914,
+   "filling_rate": 0.8883,
    "arenas": [
     {
      "arena": "Bandai Namco Arena Matsue",
-     "games": 13,
+     "games": 14,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Shinshu Brave Warriors",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.7429,
+   "filling_rate": 0.7544,
    "arenas": [
     {
      "arena": "White Ring",
-     "games": 13,
+     "games": 14,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Tokyo Sunrockers",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.7663,
+   "filling_rate": 0.7708,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 13,
+     "games": 14,
      "capacity": 10000
     }
    ]
@@ -400,15 +400,15 @@
   },
   {
    "club": "Utsunomiya Brex",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 4500,
-   "weighted_capacity": 4989,
-   "filling_rate": 0.9505,
+   "weighted_capacity": 4956,
+   "filling_rate": 0.9526,
    "arenas": [
     {
      "arena": "Tochigin Brex Arena Utsunomiya",
-     "games": 10,
+     "games": 11,
      "capacity": 4500
     },
     {
@@ -420,15 +420,15 @@
   },
   {
    "club": "Yokohama B-Corsairs",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8661,
+   "filling_rate": 0.8692,
    "arenas": [
     {
      "arena": "Yokohama Buntai",
-     "games": 14,
+     "games": 15,
      "capacity": 5000
     }
    ]
@@ -437,13 +437,13 @@
  "unknown_arenas": [
   {
    "arena": "Shimazu Arena Kyoto",
-   "games": 1,
+   "games": 2,
    "clubs": [
     "Kyoto Hannaryz"
    ]
   }
  ],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1762,6 +1762,58 @@
    "capacity": null
   },
   "506709": {
+   "arena": "Bandai Namco Arena Matsue",
+   "capacity": 5000
+  },
+  "506710": {
+   "arena": "Hokkai Kitayell",
+   "capacity": 10000
+  },
+  "506711": {
+   "arena": "CNA Arena Akita",
+   "capacity": 6000
+  },
+  "506712": {
+   "arena": "Tochigin Brex Arena Utsunomiya",
+   "capacity": 4500
+  },
+  "506713": {
+   "arena": "Chibagin Arena",
+   "capacity": 7548
+  },
+  "506714": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
+  "506715": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": 6500
+  },
+  "506716": {
+   "arena": "Yokohama Buntai",
+   "capacity": 5000
+  },
+  "506717": {
+   "arena": "White Ring",
+   "capacity": 5000
+  },
+  "506718": {
+   "arena": "Wing Arena Kariya",
+   "capacity": 2700
+  },
+  "506719": {
+   "arena": "IG Arena",
+   "capacity": 15000
+  },
+  "506720": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": 5000
+  },
+  "506721": {
+   "arena": "Shimazu Arena Kyoto",
+   "capacity": null
+  },
+  "506722": {
    "arena": "Bandai Namco Arena Matsue",
    "capacity": 5000
   }

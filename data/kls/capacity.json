@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-27T14:28:23+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -170,15 +170,15 @@
   },
   {
    "club": "Sloga",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3331,
    "weighted_capacity": 3331,
-   "filling_rate": 0.2762,
+   "filling_rate": 0.2802,
    "arenas": [
     {
      "arena": "Nova hala sportova Kraljevo",
-     "games": 5,
+     "games": 6,
      "capacity": 3331
     }
    ]
@@ -618,6 +618,10 @@
   "97": {
    "arena": "Hala Veliki park",
    "capacity": 2200
+  },
+  "100": {
+   "arena": "Nova hala sportova Kraljevo",
+   "capacity": 3331
   },
   "103": {
    "arena": "Dejan Milojević Training Center",

@@ -1,7 +1,7 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "updated": "2026-12-21T07:11:24+00:00",
+ "updated": "2026-12-27T14:28:23+00:00",
  "clubs": [
   {
    "club": "Aris",
@@ -447,6 +447,14 @@
    "capacity": 19000
   },
   "910DB48C": {
+   "arena": "SUNEL ARENA",
+   "capacity": 9025
+  },
+  "65A8A3B3": {
+   "arena": "Κ.Γ. ΠΕΡΙΣΤΕΡΙΟΥ \"ΑΝΔΡΕΑΣ ΠΑΠΑΝΔΡΕΟΥ\"",
+   "capacity": 4000
+  },
+  "F85A1AE2": {
    "arena": "SUNEL ARENA",
    "capacity": 9025
   }
