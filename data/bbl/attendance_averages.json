@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-27T13:44:59+00:00",
+  "updated": "2026-12-27T22:32:19+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -96,6 +96,23 @@
     {
       "league": "BBL",
       "season": "2026-27",
+      "club": "BMA365 Bamberg Baskets",
+      "home_games_counted": 6,
+      "average": 4661,
+      "total": 27966,
+      "max": 5700,
+      "min": 4023,
+      "arenas": [
+        {
+          "arena": "Brose Arena Bamberg",
+          "games": 6,
+          "capacity": 5700
+        }
+      ]
+    },
+    {
+      "league": "BBL",
+      "season": "2026-27",
       "club": "ratiopharm ulm",
       "home_games_counted": 6,
       "average": 4588,
@@ -113,17 +130,22 @@
     {
       "league": "BBL",
       "season": "2026-27",
-      "club": "BMA365 Bamberg Baskets",
-      "home_games_counted": 5,
-      "average": 4453,
-      "total": 22266,
-      "max": 5027,
-      "min": 4023,
+      "club": "Veolia Towers Hamburg",
+      "home_games_counted": 7,
+      "average": 4302,
+      "total": 30112,
+      "max": 12053,
+      "min": 2392,
       "arenas": [
         {
-          "arena": "Brose Arena Bamberg",
-          "games": 5,
-          "capacity": 5700
+          "arena": "Inselpark Arena",
+          "games": 6,
+          "capacity": 3400
+        },
+        {
+          "arena": "Barclays Arena",
+          "games": 1,
+          "capacity": 12570
         }
       ]
     },
@@ -249,23 +271,6 @@
     {
       "league": "BBL",
       "season": "2026-27",
-      "club": "Veolia Towers Hamburg",
-      "home_games_counted": 6,
-      "average": 3010,
-      "total": 18059,
-      "max": 3312,
-      "min": 2392,
-      "arenas": [
-        {
-          "arena": "Inselpark Arena",
-          "games": 6,
-          "capacity": 3400
-        }
-      ]
-    },
-    {
-      "league": "BBL",
-      "season": "2026-27",
       "club": "Fitness First Würzburg Baskets",
       "home_games_counted": 6,
       "average": 2865,
@@ -284,15 +289,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Science City Jena",
-      "home_games_counted": 6,
-      "average": 2695,
-      "total": 16168,
+      "home_games_counted": 7,
+      "average": 2743,
+      "total": 19199,
       "max": 3125,
       "min": 2181,
       "arenas": [
         {
           "arena": "Sparkassen-Arena Jena",
-          "games": 6,
+          "games": 7,
           "capacity": 3125
         }
       ]
