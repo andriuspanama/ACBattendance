@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-27T06:53:39+00:00",
+  "updated": "2026-12-27T14:15:31+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -55,15 +55,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Changwon LG Sakers",
-      "home_games_counted": 12,
-      "average": 3515,
-      "total": 42184,
+      "home_games_counted": 13,
+      "average": 3594,
+      "total": 46724,
       "max": 4549,
       "min": 2202,
       "arenas": [
         {
           "arena": "Changwon Gymnasium",
-          "games": 12
+          "games": 13
         }
       ]
     },
