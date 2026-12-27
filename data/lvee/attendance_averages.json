@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-27T13:38:48+00:00",
+  "updated": "2026-12-27T22:29:04+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -111,15 +111,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BC Pärnu",
-      "home_games_counted": 7,
-      "average": 654,
-      "total": 4576,
-      "max": 920,
+      "home_games_counted": 8,
+      "average": 707,
+      "total": 5656,
+      "max": 1080,
       "min": 512,
       "arenas": [
         {
           "arena": "Pärnu Spordihall",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -247,15 +247,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Keila Basket",
-      "home_games_counted": 7,
-      "average": 149,
-      "total": 1040,
+      "home_games_counted": 8,
+      "average": 142,
+      "total": 1132,
       "max": 209,
       "min": 35,
       "arenas": [
         {
           "arena": "Keila Tervisekeskus",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -263,15 +263,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "Rigas Ekselences Juniori",
-      "home_games_counted": 9,
-      "average": 128,
-      "total": 1155,
+      "home_games_counted": 10,
+      "average": 125,
+      "total": 1248,
       "max": 185,
       "min": 82,
       "arenas": [
         {
           "arena": "Komandas Sporta Spelu Halle",
-          "games": 6
+          "games": 7
         },
         {
           "arena": "Daugavas sporta nams",
