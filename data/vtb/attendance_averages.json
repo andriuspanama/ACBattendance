@@ -1,7 +1,7 @@
 {
   "league": "VTB",
   "season": "2026-27",
-  "updated": "2026-12-27T14:11:24+00:00",
+  "updated": "2026-12-27T22:49:48+00:00",
   "clubs": [
     {
       "league": "VTB",
@@ -91,15 +91,15 @@
       "league": "VTB",
       "season": "2026-27",
       "club": "UNICS",
-      "home_games_counted": 9,
-      "average": 2443,
-      "total": 21987,
-      "max": 3721,
+      "home_games_counted": 10,
+      "average": 2583,
+      "total": 25828,
+      "max": 3841,
       "min": 1045,
       "arenas": [
         {
           "arena": "Basket-Hall",
-          "games": 9
+          "games": 10
         }
       ]
     },
