@@ -1,20 +1,56 @@
 {
   "league": "LBA",
   "season": "2026-27",
-  "updated": "2026-12-27T13:40:09+00:00",
+  "updated": "2026-12-27T22:31:05+00:00",
   "clubs": [
     {
       "league": "LBA",
       "season": "2026-27",
       "club": "Armani Olimpia Milano",
-      "home_games_counted": 6,
-      "average": 6530,
-      "total": 39179,
-      "max": 8068,
+      "home_games_counted": 7,
+      "average": 6995,
+      "total": 48963,
+      "max": 9784,
       "min": 5600,
       "arenas": [
         {
           "arena": "Unipol Forum",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "LBA",
+      "season": "2026-27",
+      "club": "Pallacanestro Trieste",
+      "home_games_counted": 5,
+      "average": 4971,
+      "total": 24853,
+      "max": 5275,
+      "min": 4609,
+      "arenas": [
+        {
+          "arena": "Generali Arena",
+          "games": 3
+        },
+        {
+          "arena": "PalaTrieste",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "LBA",
+      "season": "2026-27",
+      "club": "Openjobmetis Varese",
+      "home_games_counted": 6,
+      "average": 4924,
+      "total": 29543,
+      "max": 5418,
+      "min": 4474,
+      "arenas": [
+        {
+          "arena": "Itelyum Arena",
           "games": 6
         }
       ]
@@ -36,42 +72,6 @@
         {
           "arena": "Palazzetto dello Sport",
           "games": 2
-        }
-      ]
-    },
-    {
-      "league": "LBA",
-      "season": "2026-27",
-      "club": "Pallacanestro Trieste",
-      "home_games_counted": 4,
-      "average": 4894,
-      "total": 19578,
-      "max": 5042,
-      "min": 4609,
-      "arenas": [
-        {
-          "arena": "PalaTrieste",
-          "games": 2
-        },
-        {
-          "arena": "Generali Arena",
-          "games": 2
-        }
-      ]
-    },
-    {
-      "league": "LBA",
-      "season": "2026-27",
-      "club": "Openjobmetis Varese",
-      "home_games_counted": 5,
-      "average": 4825,
-      "total": 24125,
-      "max": 5067,
-      "min": 4474,
-      "arenas": [
-        {
-          "arena": "Itelyum Arena",
-          "games": 5
         }
       ]
     },
