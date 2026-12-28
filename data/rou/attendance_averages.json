@@ -1,7 +1,7 @@
 {
   "league": "LNBM",
   "season": "2026-27",
-  "updated": "2026-12-28T07:34:13+00:00",
+  "updated": "2026-12-28T23:07:58+00:00",
   "clubs": [
     {
       "league": "LNBM",
@@ -39,15 +39,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CSU Sibiu",
-      "home_games_counted": 5,
-      "average": 1296,
-      "total": 6480,
+      "home_games_counted": 6,
+      "average": 1297,
+      "total": 7780,
       "max": 1620,
       "min": 810,
       "arenas": [
         {
           "arena": "Transilvania Sibiu",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -55,15 +55,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CS Valcea 1924 Ramnicu Valcea",
-      "home_games_counted": 6,
-      "average": 1202,
-      "total": 7209,
+      "home_games_counted": 7,
+      "average": 1262,
+      "total": 8837,
       "max": 1812,
       "min": 603,
       "arenas": [
         {
           "arena": "Traian Ramnicu Valcea",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -223,15 +223,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "Steaua Bucuresti",
-      "home_games_counted": 6,
-      "average": 186,
-      "total": 1113,
+      "home_games_counted": 7,
+      "average": 182,
+      "total": 1273,
       "max": 250,
       "min": 112,
       "arenas": [
         {
           "arena": "Mihai Viteazul Bucuresti",
-          "games": 6
+          "games": 7
         }
       ]
     }
