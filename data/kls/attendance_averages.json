@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-28T07:36:47+00:00",
+  "updated": "2026-12-28T23:09:51+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -67,9 +67,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Kolubara",
-      "home_games_counted": 4,
-      "average": 475,
-      "total": 1900,
+      "home_games_counted": 5,
+      "average": 490,
+      "total": 2450,
       "max": 550,
       "min": 350
     },
@@ -107,9 +107,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Borac Zemun",
-      "home_games_counted": 5,
-      "average": 230,
-      "total": 1150,
+      "home_games_counted": 6,
+      "average": 208,
+      "total": 1250,
       "max": 400,
       "min": 100
     },
