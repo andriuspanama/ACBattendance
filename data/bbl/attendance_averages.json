@@ -1,8 +1,25 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-27T22:32:19+00:00",
+  "updated": "2026-12-28T22:49:18+00:00",
   "clubs": [
+    {
+      "league": "BBL",
+      "season": "2026-27",
+      "club": "FC Bayern Basketball",
+      "home_games_counted": 1,
+      "average": 11500,
+      "total": 11500,
+      "max": 11500,
+      "min": 11500,
+      "arenas": [
+        {
+          "arena": "SAP Garden",
+          "games": 1,
+          "capacity": 11500
+        }
+      ]
+    },
     {
       "league": "BBL",
       "season": "2026-27",
