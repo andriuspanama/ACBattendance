@@ -1,8 +1,40 @@
 {
   "league": "Bonus deild",
   "season": "2026-27",
-  "updated": "2026-12-28T07:41:09+00:00",
+  "updated": "2026-12-28T23:14:47+00:00",
   "clubs": [
+    {
+      "league": "Bonus deild",
+      "season": "2026-27",
+      "club": "KR",
+      "home_games_counted": 6,
+      "average": 604,
+      "total": 3627,
+      "max": 1324,
+      "min": 337,
+      "arenas": [
+        {
+          "arena": "Meistaravellir",
+          "games": 6
+        }
+      ]
+    },
+    {
+      "league": "Bonus deild",
+      "season": "2026-27",
+      "club": "Álftanes",
+      "home_games_counted": 6,
+      "average": 582,
+      "total": 3492,
+      "max": 1113,
+      "min": 338,
+      "arenas": [
+        {
+          "arena": "Kaldalónshöllin",
+          "games": 6
+        }
+      ]
+    },
     {
       "league": "Bonus deild",
       "season": "2026-27",
@@ -48,38 +80,6 @@
         {
           "arena": "Sauðárkrókur",
           "games": 4
-        }
-      ]
-    },
-    {
-      "league": "Bonus deild",
-      "season": "2026-27",
-      "club": "Álftanes",
-      "home_games_counted": 5,
-      "average": 476,
-      "total": 2379,
-      "max": 637,
-      "min": 338,
-      "arenas": [
-        {
-          "arena": "Kaldalónshöllin",
-          "games": 5
-        }
-      ]
-    },
-    {
-      "league": "Bonus deild",
-      "season": "2026-27",
-      "club": "KR",
-      "home_games_counted": 5,
-      "average": 461,
-      "total": 2303,
-      "max": 557,
-      "min": 337,
-      "arenas": [
-        {
-          "arena": "Meistaravellir",
-          "games": 5
         }
       ]
     },
