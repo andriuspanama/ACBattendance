@@ -1,7 +1,7 @@
 {
   "league": "ABA",
   "season": "2026-27",
-  "updated": "2026-12-28T06:58:24+00:00",
+  "updated": "2026-12-28T22:45:05+00:00",
   "clubs": [
     {
       "league": "ABA",
@@ -335,15 +335,15 @@
       "league": "ABA",
       "season": "2026-27",
       "club": "SC Derby",
-      "home_games_counted": 3,
-      "average": 370,
-      "total": 1111,
+      "home_games_counted": 4,
+      "average": 310,
+      "total": 1239,
       "max": 550,
-      "min": 183,
+      "min": 128,
       "arenas": [
         {
           "arena": "Sportski centar Morača",
-          "games": 3
+          "games": 4
         }
       ]
     }
