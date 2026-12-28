@@ -1,7 +1,7 @@
 {
   "league": "KLS",
   "season": "2026-27",
-  "updated": "2026-12-27T22:48:11+00:00",
+  "updated": "2026-12-28T07:36:47+00:00",
   "clubs": [
     {
       "league": "KLS",
@@ -36,6 +36,16 @@
     {
       "league": "KLS",
       "season": "2026-27",
+      "club": "Zlatibor Mozzart",
+      "home_games_counted": 6,
+      "average": 556,
+      "total": 3338,
+      "max": 857,
+      "min": 170
+    },
+    {
+      "league": "KLS",
+      "season": "2026-27",
       "club": "Hercegovac Aling-Conel",
       "home_games_counted": 6,
       "average": 533,
@@ -52,16 +62,6 @@
       "total": 3650,
       "max": 800,
       "min": 300
-    },
-    {
-      "league": "KLS",
-      "season": "2026-27",
-      "club": "Zlatibor Mozzart",
-      "home_games_counted": 5,
-      "average": 496,
-      "total": 2481,
-      "max": 656,
-      "min": 170
     },
     {
       "league": "KLS",
@@ -127,9 +127,9 @@
       "league": "KLS",
       "season": "2026-27",
       "club": "Tamis",
-      "home_games_counted": 6,
-      "average": 192,
-      "total": 1150,
+      "home_games_counted": 7,
+      "average": 193,
+      "total": 1350,
       "max": 200,
       "min": 150
     },
