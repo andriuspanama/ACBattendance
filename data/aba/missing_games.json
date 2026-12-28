@@ -1,8 +1,8 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "played": 114,
- "with_attendance": 112,
+ "played": 115,
+ "with_attendance": 113,
  "missing": 2,
  "clubs": {
   "BC Vienna": {
@@ -66,8 +66,8 @@
    "with_attendance": 5
   },
   "SC Derby": {
-   "played": 3,
-   "with_attendance": 3
+   "played": 4,
+   "with_attendance": 4
   },
   "Slovan Bratislava": {
    "played": 5,
@@ -102,5 +102,5 @@
    "url": "https://www.aba-liga.com/match/16/26/1/Overview/q1/1/home/partizan-mozzart-bet-mega-superbet/"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-28T23:20:03+00:00"
 }

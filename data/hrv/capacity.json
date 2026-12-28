@@ -1,7 +1,7 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "KK Alkar",
@@ -75,45 +75,45 @@
   },
   {
    "club": "KK Dubrava",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2000,
    "weighted_capacity": 2000,
-   "filling_rate": 0.1375,
+   "filling_rate": 0.1357,
    "arenas": [
     {
      "arena": "Sportska dvorana Dubrava",
-     "games": 6,
+     "games": 7,
      "capacity": 2000
     }
    ]
   },
   {
    "club": "KK Dubrovnik",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.1667,
+   "filling_rate": 0.1939,
    "arenas": [
     {
      "arena": "Športska dvorana Gospino polje",
-     "games": 6,
+     "games": 7,
      "capacity": 1400
     }
    ]
   },
   {
    "club": "KK Kvarner",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2350,
-   "weighted_capacity": 1900,
-   "filling_rate": 0.0965,
+   "weighted_capacity": 1964,
+   "filling_rate": 0.1164,
    "arenas": [
     {
      "arena": "Centar Zamet",
-     "games": 4,
+     "games": 5,
      "capacity": 2350
     },
     {
@@ -175,15 +175,15 @@
   },
   {
    "club": "KK Zabok",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.1389,
+   "filling_rate": 0.15,
    "arenas": [
     {
      "arena": "Gradska sportska dvorana Zabok",
-     "games": 6,
+     "games": 7,
      "capacity": 3000
     }
    ]
@@ -205,7 +205,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "2893765": {
    "arena": "Sportska dvorana Dubrava",
@@ -498,6 +498,22 @@
   "2893841": {
    "arena": "Ivica Glavan Ico Sports Hall",
    "capacity": 500
+  },
+  "2893839": {
+   "arena": "Gradska sportska dvorana Zabok",
+   "capacity": 3000
+  },
+  "2893845": {
+   "arena": "Sportska dvorana Dubrava",
+   "capacity": 2000
+  },
+  "2893847": {
+   "arena": "Centar Zamet",
+   "capacity": 2350
+  },
+  "2893849": {
+   "arena": "Športska dvorana Gospino polje",
+   "capacity": 1400
   }
  }
 }

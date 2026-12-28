@@ -1,8 +1,8 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "played": 97,
- "with_attendance": 96,
+ "played": 101,
+ "with_attendance": 100,
  "missing": 1,
  "clubs": {
   "Bisons Loimaa": {
@@ -10,24 +10,24 @@
    "with_attendance": 8
   },
   "Helsinki Seagulls": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "KTP-Basket": {
    "played": 8,
    "with_attendance": 7
   },
   "Kataja Basket": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "Kauhajoki": {
    "played": 8,
    "with_attendance": 8
   },
   "Kipinä Basket": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "Korihait": {
    "played": 8,
@@ -42,8 +42,8 @@
    "with_attendance": 8
   },
   "Salon Vilpas": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Tampereen Pyrintö": {
    "played": 8,
@@ -63,5 +63,5 @@
    "url": "https://basket.fi/live/?~w=f~eJwtyzEKwzAMQNGrBM0VRHZsS92z9g5SYkGgdLGnhty9OHT88P4JDZ4TUNAlliAoZhmJnFC8OkrRzJKS8ezwmOA9cP3g-hrlo2zhIIkZlWr5r1sOmKjsFl2U4r1-B25d-9H6sTW4fjSdH0g"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-28T23:20:03+00:00"
 }

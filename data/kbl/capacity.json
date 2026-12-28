@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -140,22 +140,22 @@
   },
   {
    "club": "Wonju DB Promy",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 4600,
    "weighted_capacity": 4600,
-   "filling_rate": 0.725,
+   "filling_rate": 0.7344,
    "arenas": [
     {
      "arena": "Wonju DB Promy Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 4600
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -644,6 +644,10 @@
   "S49G01N122": {
    "arena": "Changwon Gymnasium",
    "capacity": 6000
+  },
+  "S49G01N123": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
   }
  }
 }

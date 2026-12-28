@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Fiatc Girona",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5750,
    "weighted_capacity": 5750,
-   "filling_rate": 0.8146,
+   "filling_rate": 0.8367,
    "arenas": [
     {
      "arena": "Palau Girona-Fontajau",
-     "games": 6,
+     "games": 7,
      "capacity": 5750
     }
    ]
@@ -155,15 +155,15 @@
   },
   {
    "club": "Morabanc Andorra",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5001,
    "weighted_capacity": 5001,
-   "filling_rate": 0.6195,
+   "filling_rate": 0.6224,
    "arenas": [
     {
      "arena": "Pavelló Toni Martí",
-     "games": 6,
+     "games": 7,
      "capacity": 5001
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",

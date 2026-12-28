@@ -1,8 +1,8 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 97,
- "with_attendance": 97,
+ "played": 99,
+ "with_attendance": 99,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
@@ -10,8 +10,8 @@
    "with_attendance": 6
   },
   "Borac Zemun": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Cacak 94": {
    "played": 5,
@@ -26,8 +26,8 @@
    "with_attendance": 6
   },
   "Kolubara": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Metalac": {
    "played": 7,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-28T07:59:42+00:00"
+ "updated": "2026-12-28T23:20:03+00:00"
 }

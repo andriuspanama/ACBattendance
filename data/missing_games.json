@@ -2,8 +2,8 @@
  "league": "ACB",
  "season": "2026-27",
  "played": 126,
- "with_attendance": 124,
- "missing": 2,
+ "with_attendance": 126,
+ "missing": 0,
  "clubs": {
   "Asisa Joventut": {
    "played": 7,
@@ -19,7 +19,7 @@
   },
   "Fiatc Girona": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Ilerna Lleida": {
    "played": 7,
@@ -47,7 +47,7 @@
   },
   "Morabanc Andorra": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Real Madrid": {
    "played": 7,
@@ -78,21 +78,6 @@
    "with_attendance": 6
   }
  },
- "games": [
-  {
-   "id": "105497",
-   "date": "",
-   "home": "Morabanc Andorra",
-   "away": "Ilerna Lleida",
-   "url": "https://live.acb.com/partidos/morabanc-andorra-vs-ilerna-lleida-105497/resumen"
-  },
-  {
-   "id": "105498",
-   "date": "",
-   "home": "Fiatc Girona",
-   "away": "Valencia Basket",
-   "url": "https://live.acb.com/partidos/fiatc-girona-vs-valencia-basket-105498/resumen"
-  }
- ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "games": [],
+ "updated": "2026-12-28T23:20:03+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-28T07:59:28+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -148,8 +148,8 @@
    "capacity": 1341,
    "league": "Bonus deild",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "Álftanes"
   },
   "Alliance Sport Alsace ASA": {
@@ -376,8 +376,8 @@
    "capacity": 5001,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Morabanc Andorra"
   },
   "BC Astana": {
@@ -1156,8 +1156,8 @@
    "capacity": 5750,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Fiatc Girona"
   },
   "Basquet Manresa": {
@@ -1173,16 +1173,16 @@
    "league_name": "Kidsandus Manresa"
   },
   "Bayern Munich": {
-   "arena": "BMW Park München",
+   "arena": "SAP Garden",
    "city": "München",
-   "lat": 48.12603,
-   "lon": 11.52537,
-   "capacity": 6731,
+   "lat": 48.16987,
+   "lon": 11.54099,
+   "capacity": 11500,
    "league": "BBL",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
-   "league_name": "FC Bayern München Basketball"
+   "games": 1,
+   "of_games": 1,
+   "league_name": "FC Bayern Basketball"
   },
   "Bears Academy": {
    "arena": "Vejlby-Risskov Hallen",
@@ -1459,8 +1459,8 @@
    "capacity": 2538,
    "league": "LNBM",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "CS Dinamo Bucuresti"
   },
   "CS Rapid Bucuresti": {
@@ -1483,8 +1483,8 @@
    "capacity": 2239,
    "league": "LNBM",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "CS Valcea 1924 Ramnicu Valcea"
   },
   "CSA Steaua Bucuresti": {
@@ -1495,8 +1495,8 @@
    "capacity": 500,
    "league": "LNBM",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Steaua Bucuresti"
   },
   "CSKA Moscow": {
@@ -1600,8 +1600,8 @@
    "capacity": 1850,
    "league": "LNBM",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "CSU Sibiu"
   },
   "Caen Basket Calvados": {
@@ -2530,8 +2530,8 @@
    "capacity": 1600,
    "league": "Korisliiga",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Helsinki Seagulls"
   },
   "Hermine Nantes Basket": {
@@ -2944,8 +2944,8 @@
    "capacity": 2000,
    "league": "Other",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "KK Dubrava"
   },
   "KK Dubrovnik": {
@@ -2956,8 +2956,8 @@
    "capacity": 1400,
    "league": "Other",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "KK Dubrovnik"
   },
   "KK Dynamic BG": {
@@ -3109,8 +3109,8 @@
    "capacity": 2350,
    "league": "Premijer liga",
    "source": "games",
-   "games": 4,
-   "of_games": 6,
+   "games": 5,
+   "of_games": 7,
    "league_name": "KK Kvarner"
   },
   "KK Lovcen 1947": {
@@ -3346,8 +3346,8 @@
    "capacity": 6000,
    "league": "ABA",
    "source": "games",
-   "games": 3,
-   "of_games": 3,
+   "games": 4,
+   "of_games": 4,
    "league_name": "SC Derby"
   },
   "KK Sutjeska": {
@@ -3448,8 +3448,8 @@
    "capacity": 3000,
    "league": "Other",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "KK Zabok"
   },
   "KK Zadar": {
@@ -3547,8 +3547,8 @@
    "capacity": 1500,
    "league": "Bonus deild",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "KR"
   },
   "KTE Kecskemeti": {
@@ -3652,8 +3652,8 @@
    "capacity": 2500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "Kataja Basket"
   },
   "Kawasaki Brave Thunders": {
@@ -3733,8 +3733,8 @@
    "capacity": 1300,
    "league": "Korisliiga",
    "source": "games",
-   "games": 7,
-   "of_games": 8,
+   "games": 8,
+   "of_games": 9,
    "league_name": "Kipinä Basket"
   },
   "Kobe Storks": {
@@ -5143,8 +5143,8 @@
    "capacity": 2500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Salon Vilpas"
   },
   "San-en NeoPhoenix": {
@@ -5650,8 +5650,8 @@
    "capacity": 2576,
    "league": "Basketligaen",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Team FOG Næstved"
   },
   "Telekom Baskets Bonn": {
@@ -6130,8 +6130,8 @@
    "capacity": 4600,
    "league": "KBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Wonju DB Promy"
   },
   "Wurzburg Baskets": {

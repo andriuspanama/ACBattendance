@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 122,
- "with_attendance": 122,
+ "played": 123,
+ "with_attendance": 123,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -42,10 +42,10 @@
    "with_attendance": 11
   },
   "Wonju DB Promy": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   }
  },
  "games": [],
- "updated": "2026-12-27T14:28:35+00:00"
+ "updated": "2026-12-28T23:20:03+00:00"
 }

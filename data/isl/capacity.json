@@ -1,7 +1,7 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-18T22:42:54+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "Grindavík",
@@ -35,15 +35,15 @@
   },
   {
    "club": "KR",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.3071,
+   "filling_rate": 0.403,
    "arenas": [
     {
      "arena": "Meistaravellir",
-     "games": 5,
+     "games": 6,
      "capacity": 1500
     }
    ]
@@ -145,15 +145,15 @@
   },
   {
    "club": "Álftanes",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1341,
    "weighted_capacity": 1341,
-   "filling_rate": 0.3548,
+   "filling_rate": 0.434,
    "arenas": [
     {
      "arena": "Kaldalónshöllin",
-     "games": 5,
+     "games": 6,
      "capacity": 1341
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-18",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -431,6 +431,14 @@
   "6153513": {
    "arena": "HS Orku-höllin",
    "capacity": 1507
+  },
+  "6153522": {
+   "arena": "Meistaravellir",
+   "capacity": 1500
+  },
+  "6153523": {
+   "arena": "Kaldalónshöllin",
+   "capacity": 1341
   }
  }
 }

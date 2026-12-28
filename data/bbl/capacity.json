@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -65,6 +65,21 @@
      "arena": "Große EWE Arena Oldenburg",
      "games": 7,
      "capacity": 6500
+    }
+   ]
+  },
+  {
+   "club": "FC Bayern Basketball",
+   "home_games_counted": 1,
+   "games_with_capacity": 1,
+   "capacity": 11500,
+   "weighted_capacity": 11500,
+   "filling_rate": 1.0,
+   "arenas": [
+    {
+     "arena": "SAP Garden",
+     "games": 1,
+     "capacity": 11500
     }
    ]
   },
@@ -285,7 +300,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -754,6 +769,10 @@
   "2006819": {
    "arena": "Barclays Arena",
    "capacity": 12570
+  },
+  "2006955": {
+   "arena": "SAP Garden",
+   "capacity": 11500
   }
  }
 }

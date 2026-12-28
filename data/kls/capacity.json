@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-28T07:59:28+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Borac Zemun",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2300,
    "weighted_capacity": 2300,
-   "filling_rate": 0.1,
+   "filling_rate": 0.0906,
    "arenas": [
     {
      "arena": "SC Pinki Zemun",
-     "games": 5,
+     "games": 6,
      "capacity": 2300
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Kolubara",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.2794,
+   "filling_rate": 0.2882,
    "arenas": [
     {
      "arena": "SRC Kolubara",
-     "games": 4,
+     "games": 5,
      "capacity": 1700
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -634,6 +634,14 @@
   "98": {
    "arena": "Hala sportova Strelište",
    "capacity": 961
+  },
+  "104": {
+   "arena": "SRC Kolubara",
+   "capacity": 1700
+  },
+  "99": {
+   "arena": "SC Pinki Zemun",
+   "capacity": 2300
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Helsinki Seagulls",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1600,
    "weighted_capacity": 1600,
-   "filling_rate": 0.552,
+   "filling_rate": 0.548,
    "arenas": [
     {
      "arena": "Töölön Kisahalli",
-     "games": 8,
+     "games": 9,
      "capacity": 1600
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "Kataja Basket",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.3417,
+   "filling_rate": 0.3518,
    "arenas": [
     {
      "arena": "Motonet Areena",
-     "games": 8,
+     "games": 9,
      "capacity": 2500
     }
    ]
@@ -80,15 +80,15 @@
   },
   {
    "club": "Kipinä Basket",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1300,
-   "weighted_capacity": 1304,
-   "filling_rate": 0.8389,
+   "weighted_capacity": 1309,
+   "filling_rate": 0.8574,
    "arenas": [
     {
      "arena": "Äänekoski Areena Pankkari",
-     "games": 7,
+     "games": 8,
      "capacity": 1300
     },
     {
@@ -145,15 +145,15 @@
   },
   {
    "club": "Salon Vilpas",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.5349,
+   "filling_rate": 0.5486,
    "arenas": [
     {
      "arena": "Salohalli",
-     "games": 7,
+     "games": 8,
      "capacity": 2500
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -579,6 +579,22 @@
   "d48e07a1-a1e7-11f1-bbae-1bc58519a887": {
    "arena": "Tapiolan Liikuntahalli",
    "capacity": 1570
+  },
+  "d6db80bf-a1e7-11f1-8195-398ab584df47": {
+   "arena": "Motonet Areena",
+   "capacity": 2500
+  },
+  "d8227e0a-a1e7-11f1-ad37-cb3f07785a3a": {
+   "arena": "Salohalli",
+   "capacity": 2500
+  },
+  "d91bb133-a1e7-11f1-84e3-cb3f07785a3a": {
+   "arena": "Töölön Kisahalli",
+   "capacity": 1600
+  },
+  "d9fd1783-a1e7-11f1-8865-473a34bd9fda": {
+   "arena": "Äänekoski Areena Pankkari",
+   "capacity": 1300
   }
  }
 }

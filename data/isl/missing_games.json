@@ -1,8 +1,8 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "played": 60,
- "with_attendance": 60,
+ "played": 62,
+ "with_attendance": 62,
  "missing": 0,
  "clubs": {
   "Grindavík": {
@@ -14,8 +14,8 @@
    "with_attendance": 4
   },
   "KR": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Keflavík": {
    "played": 4,
@@ -42,8 +42,8 @@
    "with_attendance": 6
   },
   "Álftanes": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Ármann": {
    "played": 5,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-18T22:43:06+00:00"
+ "updated": "2026-12-28T23:20:03+00:00"
 }

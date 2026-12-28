@@ -1,8 +1,8 @@
 {
  "league": "Premijer liga",
  "season": "2026-27",
- "played": 73,
- "with_attendance": 73,
+ "played": 77,
+ "with_attendance": 77,
  "missing": 0,
  "clubs": {
   "KK Alkar": {
@@ -22,16 +22,16 @@
    "with_attendance": 6
   },
   "KK Dubrava": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "KK Dubrovnik": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "KK Kvarner": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "KK Samobor": {
    "played": 7,
@@ -46,8 +46,8 @@
    "with_attendance": 7
   },
   "KK Zabok": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "KK Zadar": {
    "played": 4,
@@ -55,5 +55,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-28T23:20:03+00:00"
 }

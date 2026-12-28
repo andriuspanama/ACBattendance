@@ -1,7 +1,7 @@
 {
  "league": "ABA",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -255,15 +255,15 @@
   },
   {
    "club": "SC Derby",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.0617,
+   "filling_rate": 0.0516,
    "arenas": [
     {
      "arena": "Sportski centar Morača",
-     "games": 3,
+     "games": 4,
      "capacity": 6000
     }
    ]
@@ -335,7 +335,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "13": {
    "arena": "ŠD Leona Štuklja Novo Mesto",
@@ -792,6 +792,10 @@
   "129": {
    "arena": "BC Vienna Arena",
    "capacity": 1530
+  },
+  "130": {
+   "arena": "Sportski centar Morača",
+   "capacity": 6000
   }
  }
 }

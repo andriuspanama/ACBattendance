@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-21T21:49:19+00:00",
+ "updated": "2026-12-28T23:19:45+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -50,15 +50,15 @@
   },
   {
    "club": "CS Valcea 1924 Ramnicu Valcea",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2239,
    "weighted_capacity": 2239,
-   "filling_rate": 0.5366,
+   "filling_rate": 0.5638,
    "arenas": [
     {
      "arena": "Sala Sporturilor Traian",
-     "games": 6,
+     "games": 7,
      "capacity": 2239
     }
    ]
@@ -165,15 +165,15 @@
   },
   {
    "club": "CSU Sibiu",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1850,
    "weighted_capacity": 1850,
-   "filling_rate": 0.7005,
+   "filling_rate": 0.7009,
    "arenas": [
     {
      "arena": "Sala Transilvania",
-     "games": 5,
+     "games": 6,
      "capacity": 1850
     }
    ]
@@ -210,22 +210,22 @@
   },
   {
    "club": "Steaua Bucuresti",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.371,
+   "filling_rate": 0.3637,
    "arenas": [
     {
      "arena": "Sala Mihai Viteazu",
-     "games": 6,
+     "games": 7,
      "capacity": 500
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-20",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "2910760": {
    "arena": "Sala Sporturilor Trivale",
@@ -526,6 +526,22 @@
   "2910926": {
    "arena": "Sala Mihai Viteazu",
    "capacity": 500
+  },
+  "2910845": {
+   "arena": "Sala Sporturilor Traian",
+   "capacity": 2239
+  },
+  "2910848": {
+   "arena": "Sala Polivalentă Dinamo",
+   "capacity": 2538
+  },
+  "2910849": {
+   "arena": "Sala Mihai Viteazu",
+   "capacity": 500
+  },
+  "2910851": {
+   "arena": "Sala Transilvania",
+   "capacity": 1850
   }
  }
 }
