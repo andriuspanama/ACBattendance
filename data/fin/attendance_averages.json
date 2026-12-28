@@ -1,7 +1,7 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-28T06:57:23+00:00",
+  "updated": "2026-12-28T22:42:44+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
@@ -23,15 +23,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Salon Vilpas",
-      "home_games_counted": 7,
-      "average": 1337,
-      "total": 9361,
-      "max": 1424,
+      "home_games_counted": 8,
+      "average": 1372,
+      "total": 10973,
+      "max": 1612,
       "min": 1166,
       "arenas": [
         {
           "arena": "Salohalli",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -39,15 +39,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kipinä Basket",
-      "home_games_counted": 8,
-      "average": 1094,
-      "total": 8751,
-      "max": 1332,
+      "home_games_counted": 9,
+      "average": 1123,
+      "total": 10104,
+      "max": 1353,
       "min": 845,
       "arenas": [
         {
           "arena": "Äänekoski Areena Pankkari",
-          "games": 7
+          "games": 8
         },
         {
           "arena": "Jyväskylän Monitoimitalo",
@@ -106,32 +106,32 @@
     {
       "league": "Korisliiga",
       "season": "2026-27",
-      "club": "Helsinki Seagulls",
-      "home_games_counted": 8,
-      "average": 883,
-      "total": 7066,
-      "max": 1235,
-      "min": 725,
+      "club": "Kataja Basket",
+      "home_games_counted": 9,
+      "average": 879,
+      "total": 7915,
+      "max": 1080,
+      "min": 770,
       "arenas": [
         {
-          "arena": "Töölön Kisahalli",
-          "games": 8
+          "arena": "Motonet Areena",
+          "games": 9
         }
       ]
     },
     {
       "league": "Korisliiga",
       "season": "2026-27",
-      "club": "Kataja Basket",
-      "home_games_counted": 8,
-      "average": 854,
-      "total": 6835,
-      "max": 945,
-      "min": 770,
+      "club": "Helsinki Seagulls",
+      "home_games_counted": 9,
+      "average": 877,
+      "total": 7891,
+      "max": 1235,
+      "min": 725,
       "arenas": [
         {
-          "arena": "Motonet Areena",
-          "games": 8
+          "arena": "Töölön Kisahalli",
+          "games": 9
         }
       ]
     },
