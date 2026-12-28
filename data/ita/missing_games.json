@@ -1,12 +1,12 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 102,
+ "played": 104,
  "with_attendance": 56,
- "missing": 46,
+ "missing": 48,
  "clubs": {
   "APU Old Wild West Udine": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 0
   },
   "Acqua S.Bernardo Cantù": {
@@ -30,7 +30,7 @@
    "with_attendance": 6
   },
   "Longobardi Scafati Basket": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 0
   },
   "Maxima Roma": {
@@ -392,7 +392,21 @@
    "home": "Tezenis Verona",
    "away": "Umana Reyer Venezia",
    "url": "https://www.legabasket.it/game/25458"
+  },
+  {
+   "id": "25461",
+   "date": "2026-12-27",
+   "home": "Longobardi Scafati Basket",
+   "away": "UNA Hotels Reggio Emilia",
+   "url": "https://www.legabasket.it/game/25461"
+  },
+  {
+   "id": "25463",
+   "date": "2026-12-27",
+   "home": "APU Old Wild West Udine",
+   "away": "Napoli Basketball",
+   "url": "https://www.legabasket.it/game/25463"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-28T07:59:42+00:00"
 }

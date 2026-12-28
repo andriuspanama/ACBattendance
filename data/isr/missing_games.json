@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 72,
+ "played": 73,
  "with_attendance": 61,
- "missing": 11,
+ "missing": 12,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 5,
@@ -26,7 +26,7 @@
    "with_attendance": 4
   },
   "Hapoel Irony Eilat": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 3
   },
   "Hapoel Maoz Daniel Holon": {
@@ -139,7 +139,14 @@
    "home": "Hapoel IBI Tel Aviv",
    "away": "Hapoel Alfi Benedek Galil Elion",
    "url": "https://basket.co.il/game-zone.asp?GameId=26716&lang=en"
+  },
+  {
+   "id": "26722",
+   "date": "2026-12-27",
+   "home": "Hapoel Irony Eilat",
+   "away": "Hapoel Gilat Telecom Haemek",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26722&lang=en"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-28T07:59:42+00:00"
 }

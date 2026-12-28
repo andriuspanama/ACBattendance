@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-27T22:51:15+00:00",
+ "updated": "2026-12-28T07:59:42+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -175,7 +175,7 @@
    "eligible": 16,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 449,
+   "typical_attendance": 453,
    "typical_population": 118961
   },
   "BLNO": {
@@ -2110,7 +2110,7 @@
    "club": "APU Udine",
    "population": 238513.0,
    "area": "Udine",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -2208,7 +2208,7 @@
    "club": "Scafati Basket",
    "population": 239139.0,
    "area": "Scafati labour system",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -2846,7 +2846,7 @@
    "club": "Karsiyaka Basket",
    "population": 3605019.0,
    "area": "Izmir",
-   "home_games": 4,
+   "home_games": 5,
    "reported_games": 4,
    "average": 3750,
    "eligible": true,
@@ -2864,7 +2864,7 @@
    "club": "Bandirma Bordo Basketbol",
    "population": 169476.0,
    "area": "Bandirma (district)",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 6,
    "average": 2862,
    "eligible": true,
@@ -3040,7 +3040,7 @@
    "club": "Maroussi B.C.",
    "population": 71830.0,
    "area": "Marousi (municipality)",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -3068,7 +3068,7 @@
    "club": "Olympiacos B.C.",
    "population": 3612459.0,
    "area": "Athina",
-   "home_games": 3,
+   "home_games": 4,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -3080,7 +3080,7 @@
    "club": "PAOK BC",
    "population": 1012810.0,
    "area": "Thessaloniki",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 1,
    "average": 9000,
    "eligible": false,
@@ -3108,7 +3108,7 @@
    "club": "Peristeri B.C.",
    "population": 133630.0,
    "area": "Peristeri (municipality)",
-   "home_games": 5,
+   "home_games": 6,
    "reported_games": 0,
    "average": null,
    "eligible": false,
@@ -3120,7 +3120,7 @@
    "club": "Promitheas Patras B.C.",
    "population": 229116.0,
    "area": "Patra",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 1,
    "average": 2000,
    "eligible": false,
@@ -3240,7 +3240,7 @@
    "club": "Hapoel Ironi Eilat",
    "population": 56004.0,
    "area": "Eilat (city)",
-   "home_games": 4,
+   "home_games": 5,
    "reported_games": 3,
    "average": 849,
    "eligible": true,
@@ -3489,7 +3489,7 @@
    "club": "Kufstein Towers",
    "population": 114363.0,
    "area": "Bezirk Kufstein (district)",
-   "home_games": 6,
+   "home_games": 7,
    "reported_games": 6,
    "average": 560,
    "eligible": true,
@@ -5081,8 +5081,8 @@
    "arena_full": false,
    "expected_europe": 4464,
    "index_europe": 0.028,
-   "expected_league": 568,
-   "index_league": 0.22,
+   "expected_league": 573,
+   "index_league": 0.218,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5099,8 +5099,8 @@
    "arena_full": false,
    "expected_europe": 4464,
    "index_europe": 0.052,
-   "expected_league": 568,
-   "index_league": 0.405,
+   "expected_league": 573,
+   "index_league": 0.401,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5117,8 +5117,8 @@
    "arena_full": false,
    "expected_europe": 2414,
    "index_europe": 0.083,
-   "expected_league": 444,
-   "index_league": 0.45,
+   "expected_league": 449,
+   "index_league": 0.446,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5135,8 +5135,8 @@
    "arena_full": false,
    "expected_europe": 4464,
    "index_europe": 0.095,
-   "expected_league": 568,
-   "index_league": 0.743,
+   "expected_league": 573,
+   "index_league": 0.736,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5153,8 +5153,8 @@
    "arena_full": false,
    "expected_europe": 1827,
    "index_europe": 0.292,
-   "expected_league": 414,
-   "index_league": 1.288,
+   "expected_league": 418,
+   "index_league": 1.275,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5171,8 +5171,8 @@
    "arena_full": false,
    "expected_europe": 1926,
    "index_europe": 0.247,
-   "expected_league": 419,
-   "index_league": 1.134,
+   "expected_league": 423,
+   "index_league": 1.123,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5189,8 +5189,8 @@
    "arena_full": false,
    "expected_europe": 2222,
    "index_europe": 0.135,
-   "expected_league": 434,
-   "index_league": 0.691,
+   "expected_league": 438,
+   "index_league": 0.684,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5207,8 +5207,8 @@
    "arena_full": false,
    "expected_europe": 4464,
    "index_europe": 0.039,
-   "expected_league": 568,
-   "index_league": 0.303,
+   "expected_league": 573,
+   "index_league": 0.3,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5225,8 +5225,8 @@
    "arena_full": false,
    "expected_europe": 3046,
    "index_europe": 0.171,
-   "expected_league": 479,
-   "index_league": 1.088,
+   "expected_league": 484,
+   "index_league": 1.077,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -5243,8 +5243,8 @@
    "arena_full": false,
    "expected_europe": 4464,
    "index_europe": 0.039,
-   "expected_league": 568,
-   "index_league": 0.308,
+   "expected_league": 573,
+   "index_league": 0.305,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5261,8 +5261,8 @@
    "arena_full": false,
    "expected_europe": 2103,
    "index_europe": 0.848,
-   "expected_league": 428,
-   "index_league": 4.169,
+   "expected_league": 432,
+   "index_league": 4.128,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5279,8 +5279,8 @@
    "arena_full": false,
    "expected_europe": 2440,
    "index_europe": 0.382,
-   "expected_league": 446,
-   "index_league": 2.094,
+   "expected_league": 450,
+   "index_league": 2.074,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5297,8 +5297,8 @@
    "arena_full": false,
    "expected_europe": 2767,
    "index_europe": 0.241,
-   "expected_league": 463,
-   "index_league": 1.44,
+   "expected_league": 468,
+   "index_league": 1.425,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5307,16 +5307,16 @@
    "club": "KK Tamiš",
    "population": 115454.0,
    "area": "City of Pančevo",
-   "home_games": 6,
-   "reported_games": 6,
-   "average": 192,
+   "home_games": 7,
+   "reported_games": 7,
+   "average": 193,
    "eligible": true,
-   "filling_rate": 0.1994,
+   "filling_rate": 0.2007,
    "arena_full": false,
    "expected_europe": 2474,
    "index_europe": 0.078,
-   "expected_league": 447,
-   "index_league": 0.429,
+   "expected_league": 452,
+   "index_league": 0.427,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5333,8 +5333,8 @@
    "arena_full": false,
    "expected_europe": 3337,
    "index_europe": 0.116,
-   "expected_league": 496,
-   "index_league": 0.778,
+   "expected_league": 501,
+   "index_league": 0.77,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5343,16 +5343,16 @@
    "club": "KK Zlatibor",
    "population": 14585.0,
    "area": "Čajetina municipality (2022 census)",
-   "home_games": 5,
-   "reported_games": 5,
-   "average": 496,
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 556,
    "eligible": true,
-   "filling_rate": 0.6969,
+   "filling_rate": 0.7557,
    "arena_full": false,
    "expected_europe": 939,
-   "index_europe": 0.528,
-   "expected_league": 372,
-   "index_league": 1.333,
+   "index_europe": 0.592,
+   "expected_league": 376,
+   "index_league": 1.479,
    "profile": "Strong in own league, below other European leagues"
   },
   {

@@ -1,7 +1,7 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-28T07:59:28+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
@@ -200,15 +200,15 @@
   },
   {
    "club": "Tamis",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 961,
    "weighted_capacity": 961,
-   "filling_rate": 0.1994,
+   "filling_rate": 0.2007,
    "arenas": [
     {
      "arena": "Hala sportova Strelište",
-     "games": 6,
+     "games": 7,
      "capacity": 961
     }
    ]
@@ -230,22 +230,22 @@
   },
   {
    "club": "Zlatibor Mozzart",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 712,
-   "weighted_capacity": 712,
-   "filling_rate": 0.6969,
+   "weighted_capacity": 736,
+   "filling_rate": 0.7557,
    "arenas": [
     {
      "arena": "Sportska hala Čajetina",
-     "games": 5,
+     "games": 6,
      "capacity": 712
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-27",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -626,6 +626,14 @@
   "103": {
    "arena": "Dejan Milojević Training Center",
    "capacity": 700
+  },
+  "102": {
+   "arena": "Sportska hala Čajetina",
+   "capacity": 712
+  },
+  "98": {
+   "arena": "Hala sportova Strelište",
+   "capacity": 961
   }
  }
 }

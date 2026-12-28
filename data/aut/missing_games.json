@@ -1,9 +1,9 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "played": 74,
+ "played": 75,
  "with_attendance": 69,
- "missing": 5,
+ "missing": 6,
  "clubs": {
   "BC Vienna": {
    "played": 6,
@@ -26,7 +26,7 @@
    "with_attendance": 7
   },
   "Pirlo Kufstein Towers": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Raiffeisen Flyers Wels": {
@@ -85,7 +85,14 @@
    "home": "SKN St. Pölten Basketball",
    "away": "BK Karbon-X Dukes",
    "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwly0EKAjEMQNGrDFkbaMemk7jWg7RJAwPu2pXi3TW4_PD-GybcNnASt54GHtwPzNkzNpEdk5lru9LonOCywTOwDbw_ojyKXShlrb9V6b9yqQVJqLPVNsqugV-B52rrnOvUCZ8vhJIf7A"
+  },
+  {
+   "id": "a4d2c900-78c5-11f1-8849-613edb72d526",
+   "date": "2026-12-27",
+   "home": "Pirlo Kufstein Towers",
+   "away": "UNGER STEEL Gunners Oberwart",
+   "url": "https://www.basketballaustria.at/bsl/saison/spielplan?~w=f~eJwly0EKhDAMQNGrSNYG0mpt41oP0jYNCO7a1Qxz9zG4_PD-FzrsE2hglUINYyoRnVOHmdkjiWjNS2glEcwT3Ial4XFaqVVexVcmetYa3jWllXFzS5MSvQS_Gf4Y7iOPq4-rdvj9AYiqH90"
   }
  ],
- "updated": "2026-12-27T07:06:22+00:00"
+ "updated": "2026-12-28T07:59:42+00:00"
 }

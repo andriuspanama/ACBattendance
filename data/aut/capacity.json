@@ -1,7 +1,7 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "updated": "2026-12-26T22:44:40+00:00",
+ "updated": "2026-12-28T07:59:28+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
@@ -472,6 +472,10 @@
   "8f9501c6-78c5-11f1-8464-595b8d6ae42c": {
    "arena": "Sportzentrum NÖ",
    "capacity": 900
+  },
+  "a4d2c900-78c5-11f1-8849-613edb72d526": {
+   "arena": "Landessportcenter Tirol",
+   "capacity": 400
   }
  }
 }

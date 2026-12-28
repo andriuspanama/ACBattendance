@@ -1,9 +1,9 @@
 {
  "league": "GBL",
  "season": "2026-27",
- "played": 79,
+ "played": 84,
  "with_attendance": 26,
- "missing": 53,
+ "missing": 58,
  "clubs": {
   "Aek": {
    "played": 6,
@@ -30,7 +30,7 @@
    "with_attendance": 3
   },
   "Maroussi": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   },
   "Mykonos": {
@@ -38,11 +38,11 @@
    "with_attendance": 3
   },
   "Olympiacos": {
-   "played": 3,
+   "played": 4,
    "with_attendance": 0
   },
   "PAOK": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 1
   },
   "Panathinaikos": {
@@ -50,11 +50,11 @@
    "with_attendance": 1
   },
   "Peristeri": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 0
   },
   "Promitheas": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 1
   },
   "Vikos": {
@@ -433,7 +433,42 @@
    "home": "Aek",
    "away": "Olympiacos",
    "url": "https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/olympiacos-piraeus-ptNXXDf6/?mid=nkRThEpn"
+  },
+  {
+   "id": "5E50B000",
+   "date": "2026-12-27",
+   "home": "PAOK",
+   "away": "Panathinaikos",
+   "url": "https://www.flashscore.com/match/basketball/panathinaikos-bqRyXX9C/paok-4UTqgXPe/?mid=SSSqkWqB"
+  },
+  {
+   "id": "65A8A3B3",
+   "date": "2026-12-27",
+   "home": "Peristeri",
+   "away": "Aris",
+   "url": "https://www.flashscore.com/match/basketball/aris-fND8BWOm/peristeri-Q96Izpwc/?mid=YNSn0MIO"
+  },
+  {
+   "id": "C7DF534A",
+   "date": "2026-12-27",
+   "home": "Maroussi",
+   "away": "Kolossos Rhodes",
+   "url": "https://www.flashscore.com/match/basketball/kolossos-rhodes-GYAcmr6n/maroussi-K8AGZZPg/?mid=2c9CGs35"
+  },
+  {
+   "id": "F50CD328",
+   "date": "2026-12-27",
+   "home": "Promitheas",
+   "away": "Aek",
+   "url": "https://www.flashscore.com/match/basketball/aek-athens-rNP3sgeq/promitheas-S4Sz9Nr5/?mid=ANCKELXH"
+  },
+  {
+   "id": "F85A1AE2",
+   "date": "2026-12-27",
+   "home": "Olympiacos",
+   "away": "Mykonos",
+   "url": "https://www.flashscore.com/match/basketball/mykonos-Iqi5attH/olympiacos-piraeus-ptNXXDf6/?mid=0AUv2rlC"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-28T07:59:42+00:00"
 }

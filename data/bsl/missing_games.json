@@ -1,9 +1,9 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 99,
+ "played": 101,
  "with_attendance": 86,
- "missing": 13,
+ "missing": 15,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
@@ -46,11 +46,11 @@
    "with_attendance": 6
   },
   "Karşıyaka": {
-   "played": 4,
+   "played": 5,
    "with_attendance": 4
   },
   "Pizzabulls Bordo Bandırma": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Tofaş": {
@@ -161,7 +161,21 @@
    "home": "Yukatel Denizli Basket",
    "away": "Fenerbahçe Tarfin",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346377"
+  },
+  {
+   "id": "2026-12-27-karsiyaka-tofas",
+   "date": "2026-12-27",
+   "home": "Karşıyaka",
+   "away": "Tofaş",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346373"
+  },
+  {
+   "id": "2026-12-27-pizzabulls-bordo-bandirma-esenler-erokspor",
+   "date": "2026-12-27",
+   "home": "Pizzabulls Bordo Bandırma",
+   "away": "Esenler Erokspor",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346376"
   }
  ],
- "updated": "2026-12-27T07:06:22+00:00"
+ "updated": "2026-12-28T07:59:42+00:00"
 }
