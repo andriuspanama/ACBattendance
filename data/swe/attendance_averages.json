@@ -1,8 +1,24 @@
 {
   "league": "Basketligan",
   "season": "2026-27",
-  "updated": "2026-12-29T07:47:51+00:00",
+  "updated": "2026-12-29T20:33:18+00:00",
   "clubs": [
+    {
+      "league": "Basketligan",
+      "season": "2026-27",
+      "club": "BC Luleå",
+      "home_games_counted": 9,
+      "average": 1890,
+      "total": 17012,
+      "max": 2678,
+      "min": 1278,
+      "arenas": [
+        {
+          "arena": "Luleå Energi Arena",
+          "games": 9
+        }
+      ]
+    },
     {
       "league": "Basketligan",
       "season": "2026-27",
@@ -16,22 +32,6 @@
         {
           "arena": "Stadium Arena",
           "games": 10
-        }
-      ]
-    },
-    {
-      "league": "Basketligan",
-      "season": "2026-27",
-      "club": "BC Luleå",
-      "home_games_counted": 8,
-      "average": 1792,
-      "total": 14334,
-      "max": 2301,
-      "min": 1278,
-      "arenas": [
-        {
-          "arena": "Luleå Energi Arena",
-          "games": 8
         }
       ]
     },
