@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-29T08:14:59+00:00",
+ "updated": "2026-12-29T20:45:03+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -47,7 +47,7 @@
    "eligible": 10,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 6032,
+   "typical_attendance": 6065,
    "typical_population": 1256203
   },
   "Korisliiga": {
@@ -89,7 +89,7 @@
    "eligible": 17,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 2158,
+   "typical_attendance": 2157,
    "typical_population": 381660
   },
   "BSL": {
@@ -199,7 +199,7 @@
    "eligible": 14,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 551,
+   "typical_attendance": 553,
    "typical_population": 268462
   },
   "Liga OTP banka": {
@@ -225,7 +225,7 @@
    "eligible": 11,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 959,
+   "typical_attendance": 964,
    "typical_population": 113894
   },
   "VTB": {
@@ -1098,8 +1098,8 @@
    "arena_full": true,
    "expected_europe": 4373,
    "index_europe": 2.293,
-   "expected_league": 6125,
-   "index_league": 1.637,
+   "expected_league": 6158,
+   "index_league": 1.628,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -1116,8 +1116,8 @@
    "arena_full": false,
    "expected_europe": 4850,
    "index_europe": 0.912,
-   "expected_league": 6484,
-   "index_league": 0.682,
+   "expected_league": 6520,
+   "index_league": 0.679,
    "profile": "Below own league, in line with other European leagues"
   },
   {
@@ -1134,8 +1134,8 @@
    "arena_full": false,
    "expected_europe": 2736,
    "index_europe": 1.525,
-   "expected_league": 5034,
-   "index_league": 0.829,
+   "expected_league": 5061,
+   "index_league": 0.825,
    "profile": "Below own league, above other European leagues"
   },
   {
@@ -1152,8 +1152,8 @@
    "arena_full": false,
    "expected_europe": 3237,
    "index_europe": 1.267,
-   "expected_league": 5345,
-   "index_league": 0.767,
+   "expected_league": 5374,
+   "index_league": 0.763,
    "profile": "Below own league, above other European leagues"
   },
   {
@@ -1170,8 +1170,8 @@
    "arena_full": false,
    "expected_europe": 5333,
    "index_europe": 1.532,
-   "expected_league": 6871,
-   "index_league": 1.189,
+   "expected_league": 6908,
+   "index_league": 1.183,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -1188,8 +1188,8 @@
    "arena_full": false,
    "expected_europe": 4520,
    "index_europe": 0.962,
-   "expected_league": 6233,
-   "index_league": 0.697,
+   "expected_league": 6267,
+   "index_league": 0.694,
    "profile": "Below own league, in line with other European leagues"
   },
   {
@@ -1206,8 +1206,8 @@
    "arena_full": false,
    "expected_europe": 4743,
    "index_europe": 2.374,
-   "expected_league": 6402,
-   "index_league": 1.759,
+   "expected_league": 6437,
+   "index_league": 1.749,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -1224,8 +1224,8 @@
    "arena_full": false,
    "expected_europe": 5333,
    "index_europe": 1.273,
-   "expected_league": 6871,
-   "index_league": 0.988,
+   "expected_league": 6908,
+   "index_league": 0.983,
    "profile": "In line with own league, above other European leagues"
   },
   {
@@ -1234,16 +1234,16 @@
    "club": "Sydney Kings",
    "population": 5638830.0,
    "area": "Greater Sydney",
-   "home_games": 11,
-   "reported_games": 11,
-   "average": 9262,
+   "home_games": 12,
+   "reported_games": 12,
+   "average": 9725,
    "eligible": true,
-   "filling_rate": 0.5979,
+   "filling_rate": 0.6194,
    "arena_full": false,
    "expected_europe": 5361,
-   "index_europe": 1.728,
-   "expected_league": 6894,
-   "index_league": 1.344,
+   "index_europe": 1.814,
+   "expected_league": 6931,
+   "index_league": 1.403,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -1260,8 +1260,8 @@
    "arena_full": true,
    "expected_europe": 3063,
    "index_europe": 1.346,
-   "expected_league": 5235,
-   "index_league": 0.787,
+   "expected_league": 5264,
+   "index_league": 0.783,
    "profile": "Below own league, above other European leagues"
   },
   {
@@ -2374,7 +2374,7 @@
    "arena_full": false,
    "expected_europe": 3420,
    "index_europe": 0.794,
-   "expected_league": 2173,
+   "expected_league": 2172,
    "index_league": 1.251,
    "profile": "Strong in own league, below other European leagues"
   },
@@ -2393,7 +2393,7 @@
    "expected_europe": 2836,
    "index_europe": 1.172,
    "expected_league": 2026,
-   "index_league": 1.641,
+   "index_league": 1.642,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -2428,7 +2428,7 @@
    "arena_full": true,
    "expected_europe": 5012,
    "index_europe": 0.247,
-   "expected_league": 2629,
+   "expected_league": 2628,
    "index_league": 0.47,
    "profile": "Below own league and other European leagues"
   },
@@ -2465,7 +2465,7 @@
    "expected_europe": 2821,
    "index_europe": 0.678,
    "expected_league": 2022,
-   "index_league": 0.945,
+   "index_league": 0.946,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -2500,7 +2500,7 @@
    "arena_full": false,
    "expected_europe": 3484,
    "index_europe": 0.446,
-   "expected_league": 2190,
+   "expected_league": 2189,
    "index_league": 0.71,
    "profile": "Below own league and other European leagues"
   },
@@ -2518,7 +2518,7 @@
    "arena_full": false,
    "expected_europe": 2674,
    "index_europe": 0.81,
-   "expected_league": 1987,
+   "expected_league": 1986,
    "index_league": 1.09,
    "profile": "In line with own league, below other European leagues"
   },
@@ -2536,7 +2536,7 @@
    "arena_full": false,
    "expected_europe": 3585,
    "index_europe": 0.459,
-   "expected_league": 2216,
+   "expected_league": 2215,
    "index_league": 0.743,
    "profile": "Below own league and other European leagues"
   },
@@ -2546,16 +2546,16 @@
    "club": "Legia Warszawa",
    "population": 3524612.0,
    "area": "Warszawa",
-   "home_games": 6,
-   "reported_games": 6,
-   "average": 2092,
+   "home_games": 7,
+   "reported_games": 7,
+   "average": 2077,
    "eligible": true,
-   "filling_rate": 0.7719,
+   "filling_rate": 0.7968,
    "arena_full": false,
    "expected_europe": 5012,
-   "index_europe": 0.417,
-   "expected_league": 2629,
-   "index_league": 0.796,
+   "index_europe": 0.414,
+   "expected_league": 2628,
+   "index_league": 0.79,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -2572,7 +2572,7 @@
    "arena_full": false,
    "expected_europe": 2589,
    "index_europe": 0.823,
-   "expected_league": 1967,
+   "expected_league": 1966,
    "index_league": 1.084,
    "profile": "In line with own league, below other European leagues"
   },
@@ -2608,7 +2608,7 @@
    "arena_full": false,
    "expected_europe": 3788,
    "index_europe": 0.28,
-   "expected_league": 2271,
+   "expected_league": 2270,
    "index_league": 0.467,
    "profile": "Below own league and other European leagues"
   },
@@ -2627,7 +2627,7 @@
    "expected_europe": 2594,
    "index_europe": 0.962,
    "expected_league": 1968,
-   "index_league": 1.268,
+   "index_league": 1.269,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -2645,7 +2645,7 @@
    "expected_europe": 4105,
    "index_europe": 0.756,
    "expected_league": 2358,
-   "index_league": 1.315,
+   "index_league": 1.316,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -2663,7 +2663,7 @@
    "expected_europe": 2825,
    "index_europe": 1.625,
    "expected_league": 2023,
-   "index_league": 2.269,
+   "index_league": 2.27,
    "profile": "Strong in own league and among other European leagues"
   },
   {
@@ -5767,8 +5767,8 @@
    "arena_full": false,
    "expected_europe": 4751,
    "index_europe": 0.092,
-   "expected_league": 672,
-   "index_league": 0.653,
+   "expected_league": 674,
+   "index_league": 0.651,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5785,8 +5785,8 @@
    "arena_full": false,
    "expected_europe": 4751,
    "index_europe": 0.079,
-   "expected_league": 672,
-   "index_league": 0.561,
+   "expected_league": 674,
+   "index_league": 0.559,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5803,8 +5803,8 @@
    "arena_full": false,
    "expected_europe": 3327,
    "index_europe": 0.133,
-   "expected_league": 567,
-   "index_league": 0.78,
+   "expected_league": 568,
+   "index_league": 0.778,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5821,8 +5821,8 @@
    "arena_full": false,
    "expected_europe": 2598,
    "index_europe": 0.486,
-   "expected_league": 519,
-   "index_league": 2.431,
+   "expected_league": 521,
+   "index_league": 2.423,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5831,16 +5831,16 @@
    "club": "CSM Oradea",
    "population": 239926.0,
    "area": "Oradea FUA",
-   "home_games": 5,
-   "reported_games": 5,
-   "average": 1175,
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 1218,
    "eligible": true,
-   "filling_rate": 0.2851,
+   "filling_rate": 0.2833,
    "arena_full": false,
    "expected_europe": 3017,
-   "index_europe": 0.389,
-   "expected_league": 546,
-   "index_league": 2.152,
+   "index_europe": 0.404,
+   "expected_league": 548,
+   "index_league": 2.224,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5857,8 +5857,8 @@
    "arena_full": false,
    "expected_europe": 3400,
    "index_europe": 0.067,
-   "expected_league": 572,
-   "index_league": 0.397,
+   "expected_league": 573,
+   "index_league": 0.396,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5875,8 +5875,8 @@
    "arena_full": false,
    "expected_europe": 3238,
    "index_europe": 0.062,
-   "expected_league": 561,
-   "index_league": 0.357,
+   "expected_league": 562,
+   "index_league": 0.356,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5893,8 +5893,8 @@
    "arena_full": false,
    "expected_europe": 3157,
    "index_europe": 0.106,
-   "expected_league": 555,
-   "index_league": 0.605,
+   "expected_league": 557,
+   "index_league": 0.603,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5911,8 +5911,8 @@
    "arena_full": false,
    "expected_europe": 2804,
    "index_europe": 0.481,
-   "expected_league": 532,
-   "index_league": 2.533,
+   "expected_league": 534,
+   "index_league": 2.525,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5929,8 +5929,8 @@
    "arena_full": false,
    "expected_europe": 1813,
    "index_europe": 0.142,
-   "expected_league": 473,
-   "index_league": 0.546,
+   "expected_league": 474,
+   "index_league": 0.544,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5947,8 +5947,8 @@
    "arena_full": false,
    "expected_europe": 2937,
    "index_europe": 0.442,
-   "expected_league": 541,
-   "index_league": 2.399,
+   "expected_league": 542,
+   "index_league": 2.391,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5957,16 +5957,16 @@
    "club": "FC Arges Pitesti",
    "population": 214287.0,
    "area": "Pitești FUA",
-   "home_games": 5,
-   "reported_games": 5,
-   "average": 1772,
+   "home_games": 6,
+   "reported_games": 6,
+   "average": 1775,
    "eligible": true,
-   "filling_rate": 0.8642,
+   "filling_rate": 0.8691,
    "arena_full": false,
    "expected_europe": 2933,
-   "index_europe": 0.604,
-   "expected_league": 541,
-   "index_league": 3.278,
+   "index_europe": 0.605,
+   "expected_league": 542,
+   "index_league": 3.274,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -5983,8 +5983,8 @@
    "arena_full": false,
    "expected_europe": 3234,
    "index_europe": 0.098,
-   "expected_league": 560,
-   "index_league": 0.568,
+   "expected_league": 562,
+   "index_league": 0.566,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6001,8 +6001,8 @@
    "arena_full": false,
    "expected_europe": 4751,
    "index_europe": 0.038,
-   "expected_league": 672,
-   "index_league": 0.271,
+   "expected_league": 674,
+   "index_league": 0.27,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6380,16 +6380,16 @@
    "club": "BC Lulea",
    "population": 80304.0,
    "area": "Luleå municipality (kommun)",
-   "home_games": 8,
-   "reported_games": 8,
-   "average": 1792,
+   "home_games": 9,
+   "reported_games": 9,
+   "average": 1890,
    "eligible": true,
-   "filling_rate": 0.6636,
+   "filling_rate": 0.7001,
    "arena_full": false,
    "expected_europe": 2205,
-   "index_europe": 0.813,
-   "expected_league": 930,
-   "index_league": 1.927,
+   "index_europe": 0.857,
+   "expected_league": 935,
+   "index_league": 2.021,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6406,8 +6406,8 @@
    "arena_full": false,
    "expected_europe": 2445,
    "index_europe": 0.485,
-   "expected_league": 957,
-   "index_league": 1.239,
+   "expected_league": 962,
+   "index_league": 1.232,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6424,8 +6424,8 @@
    "arena_full": false,
    "expected_europe": 4093,
    "index_europe": 0.133,
-   "expected_league": 1166,
-   "index_league": 0.467,
+   "expected_league": 1172,
+   "index_league": 0.464,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6442,8 +6442,8 @@
    "arena_full": false,
    "expected_europe": 2048,
    "index_europe": 0.654,
-   "expected_league": 913,
-   "index_league": 1.468,
+   "expected_league": 918,
+   "index_league": 1.46,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6460,8 +6460,8 @@
    "arena_full": false,
    "expected_europe": 1357,
    "index_europe": 0.571,
-   "expected_league": 840,
-   "index_league": 0.922,
+   "expected_league": 845,
+   "index_league": 0.918,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -6478,8 +6478,8 @@
    "arena_full": false,
    "expected_europe": 2732,
    "index_europe": 0.686,
-   "expected_league": 991,
-   "index_league": 1.893,
+   "expected_league": 996,
+   "index_league": 1.883,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -6496,8 +6496,8 @@
    "arena_full": false,
    "expected_europe": 1510,
    "index_europe": 0.569,
-   "expected_league": 856,
-   "index_league": 1.004,
+   "expected_league": 860,
+   "index_league": 0.999,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -6514,8 +6514,8 @@
    "arena_full": false,
    "expected_europe": 3170,
    "index_europe": 0.182,
-   "expected_league": 1044,
-   "index_league": 0.553,
+   "expected_league": 1050,
+   "index_league": 0.55,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6532,8 +6532,8 @@
    "arena_full": false,
    "expected_europe": 2388,
    "index_europe": 0.334,
-   "expected_league": 951,
-   "index_league": 0.839,
+   "expected_league": 956,
+   "index_league": 0.835,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6550,8 +6550,8 @@
    "arena_full": false,
    "expected_europe": 2696,
    "index_europe": 0.263,
-   "expected_league": 986,
-   "index_league": 0.718,
+   "expected_league": 992,
+   "index_league": 0.714,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -6568,8 +6568,8 @@
    "arena_full": false,
    "expected_europe": 3170,
    "index_europe": 0.2,
-   "expected_league": 1044,
-   "index_league": 0.606,
+   "expected_league": 1050,
+   "index_league": 0.603,
    "profile": "Below own league and other European leagues"
   },
   {

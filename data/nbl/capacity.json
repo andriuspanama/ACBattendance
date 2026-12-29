@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-29T20:44:44+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -145,15 +145,15 @@
   },
   {
    "club": "Sydney Kings",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 18000,
-   "weighted_capacity": 15491,
-   "filling_rate": 0.5979,
+   "weighted_capacity": 15700,
+   "filling_rate": 0.6194,
    "arenas": [
     {
      "arena": "Afterpay Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 18000
     },
     {
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-29",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -602,6 +602,10 @@
   "379201a1-58ad-11f1-a7bf-ede76c1d904d": {
    "arena": "Brisbane Entertainment Centre",
    "capacity": 10500
+  },
+  "37699500-58ad-11f1-888a-e79a703f0b90": {
+   "arena": "Afterpay Arena",
+   "capacity": 18000
   }
  }
 }

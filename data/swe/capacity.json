@@ -1,19 +1,19 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-29T20:44:44+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 2700,
    "weighted_capacity": 2700,
-   "filling_rate": 0.6636,
+   "filling_rate": 0.7001,
    "arenas": [
     {
      "arena": "Luleå Energi Arena",
-     "games": 8,
+     "games": 9,
      "capacity": 2700
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-29",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -559,6 +559,10 @@
   "p04cuxk1y1": {
    "arena": "Stadium Arena Norrköping",
    "capacity": 3500
+  },
+  "n5hafcr32n": {
+   "arena": "Luleå Energi Arena",
+   "capacity": 2700
   }
  }
 }

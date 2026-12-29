@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-28T23:19:45+00:00",
+ "updated": "2026-12-29T20:44:44+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -65,15 +65,15 @@
   },
   {
    "club": "CSM CSU Raiffeisen Oradea",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 5200,
-   "weighted_capacity": 4120,
-   "filling_rate": 0.2851,
+   "weighted_capacity": 4300,
+   "filling_rate": 0.2833,
    "arenas": [
     {
      "arena": "Oradea Arena",
-     "games": 3,
+     "games": 4,
      "capacity": 5200
     },
     {
@@ -180,15 +180,15 @@
   },
   {
    "club": "FC Arges Pitesti",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2000,
-   "weighted_capacity": 2051,
-   "filling_rate": 0.8642,
+   "weighted_capacity": 2042,
+   "filling_rate": 0.8691,
    "arenas": [
     {
      "arena": "Sala Sporturilor Trivale",
-     "games": 5,
+     "games": 6,
      "capacity": 2000
     }
    ]
@@ -225,7 +225,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-28",
+ "last_attendance_game": "2026-12-29",
  "games": {
   "2910760": {
    "arena": "Sala Sporturilor Trivale",
@@ -542,6 +542,18 @@
   "2910851": {
    "arena": "Sala Transilvania",
    "capacity": 1850
+  },
+  "2910834": {
+   "arena": "Sala Sporturilor Olimpia",
+   "capacity": 3500
+  },
+  "2910836": {
+   "arena": "Oradea Arena",
+   "capacity": 5200
+  },
+  "2910843": {
+   "arena": "Sala Sporturilor Trivale",
+   "capacity": 2000
   }
  }
 }

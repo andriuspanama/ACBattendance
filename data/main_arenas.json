@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-29T08:14:47+00:00",
+ "updated": "2026-12-29T20:44:44+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -562,8 +562,8 @@
    "capacity": 2700,
    "league": "Basketligan",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "BC Luleå"
   },
   "BC Nokia": {
@@ -1552,8 +1552,8 @@
    "capacity": 5200,
    "league": "LNBM",
    "source": "games",
-   "games": 3,
-   "of_games": 5,
+   "games": 4,
+   "of_games": 6,
    "league_name": "CSM CSU Raiffeisen Oradea"
   },
   "CSM Targu Mures": {
@@ -1588,8 +1588,8 @@
    "capacity": 3500,
    "league": "LNBM",
    "source": "games",
-   "games": 4,
-   "of_games": 5,
+   "games": 5,
+   "of_games": 6,
    "league_name": "CSM Petrolul BBA Ploiesti"
   },
   "CSU Sibiu": {
@@ -2014,8 +2014,8 @@
    "capacity": 2000,
    "league": "LNBM",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "FC Arges Pitesti"
   },
   "FC Barcelona Basquet": {
@@ -2311,8 +2311,8 @@
    "capacity": 5495,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "VET-CONCEPT Gladiators Trier"
   },
   "Gladsaxe BK": {
@@ -3952,8 +3952,8 @@
    "capacity": 1991,
    "league": "PLK",
    "source": "games",
-   "games": 5,
-   "of_games": 6,
+   "games": 6,
+   "of_games": 7,
    "league_name": "Legia Warszawa"
   },
   "Levanga Hokkaido": {
@@ -5548,8 +5548,8 @@
    "capacity": 18000,
    "league": "NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 11,
+   "games": 10,
+   "of_games": 12,
    "league_name": "Sydney Kings"
   },
   "Syntainics MBC": {

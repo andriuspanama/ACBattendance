@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-29T20:44:44+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -175,15 +175,15 @@
   },
   {
    "club": "Legia Warszawa",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1991,
-   "weighted_capacity": 2710,
-   "filling_rate": 0.7719,
+   "weighted_capacity": 2607,
+   "filling_rate": 0.7968,
    "arenas": [
     {
      "arena": "OSiR Warszawa Bemowo",
-     "games": 5,
+     "games": 6,
      "capacity": 1991
     },
     {
@@ -290,7 +290,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-29",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -659,6 +659,10 @@
   "223556": {
    "arena": "MOSiR Globus",
    "capacity": 4119
+  },
+  "223559": {
+   "arena": "OSiR Warszawa Bemowo",
+   "capacity": 1991
   }
  }
 }

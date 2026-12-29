@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-28T23:19:45+00:00",
+ "updated": "2026-12-29T20:44:44+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -773,6 +773,10 @@
   "2006955": {
    "arena": "SAP Garden",
    "capacity": 11500
+  },
+  "2006956": {
+   "arena": "SWT-Arena",
+   "capacity": 5495
   }
  }
 }

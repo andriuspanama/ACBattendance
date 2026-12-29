@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 92,
- "with_attendance": 92,
+ "played": 93,
+ "with_attendance": 93,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -46,8 +46,8 @@
    "with_attendance": 5
   },
   "Legia Warszawa": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "MKS Dąbrowa Górnicza": {
    "played": 6,
@@ -75,5 +75,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-29T20:45:03+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "played": 79,
- "with_attendance": 74,
+ "played": 81,
+ "with_attendance": 76,
  "missing": 5,
  "clubs": {
   "CS Dinamo Bucuresti": {
@@ -22,8 +22,8 @@
    "with_attendance": 7
   },
   "CSM CSU Raiffeisen Oradea": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "CSM Corona Brasov": {
    "played": 6,
@@ -50,8 +50,8 @@
    "with_attendance": 6
   },
   "FC Arges Pitesti": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "SCM Universitatea Craiova": {
    "played": 2,
@@ -99,5 +99,5 @@
    "url": "https://www.romania.basketball/meciuri/2910848"
   }
  ],
- "updated": "2026-12-29T08:14:58+00:00"
+ "updated": "2026-12-29T20:45:03+00:00"
 }
