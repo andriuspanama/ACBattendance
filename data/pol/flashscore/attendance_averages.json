@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-29T07:45:14+00:00",
+  "updated": "2026-12-29T20:30:56+00:00",
   "games": {
-    "checked": 100,
-    "with_attendance": 100
+    "checked": 101,
+    "with_attendance": 101
   },
   "clubs": [
     {
@@ -91,9 +91,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Legia",
-      "home_games_counted": 7,
-      "average": 2077,
-      "total": 14541,
+      "home_games_counted": 8,
+      "average": 2066,
+      "total": 16532,
       "max": 4112,
       "min": 1328
     },

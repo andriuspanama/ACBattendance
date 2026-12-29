@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-29T07:45:21+00:00",
+  "updated": "2026-12-29T20:31:03+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -159,15 +159,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Legia Warszawa",
-      "home_games_counted": 6,
-      "average": 2092,
-      "total": 12550,
+      "home_games_counted": 7,
+      "average": 2077,
+      "total": 14541,
       "max": 4112,
       "min": 1328,
       "arenas": [
         {
           "arena": "OSiR Warszawa Bemowo",
-          "games": 5
+          "games": 6
         },
         {
           "arena": "Torwar",
