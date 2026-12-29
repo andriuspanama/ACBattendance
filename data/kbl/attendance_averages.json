@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-29T07:59:21+00:00",
+  "updated": "2026-12-29T20:57:29+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -71,15 +71,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Anyang Jung Kwan Jang Red Boosters",
-      "home_games_counted": 12,
-      "average": 3403,
-      "total": 40841,
+      "home_games_counted": 13,
+      "average": 3392,
+      "total": 44102,
       "max": 4714,
       "min": 1987,
       "arenas": [
         {
           "arena": "Anyang Jung Kwan Jang Arena",
-          "games": 12
+          "games": 13
         }
       ]
     },
