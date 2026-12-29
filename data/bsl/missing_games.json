@@ -1,9 +1,9 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 101,
+ "played": 102,
  "with_attendance": 86,
- "missing": 15,
+ "missing": 16,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
@@ -26,7 +26,7 @@
    "with_attendance": 5
   },
   "Bursaspor Basketbol": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Esenler Erokspor": {
@@ -175,7 +175,14 @@
    "home": "Pizzabulls Bordo Bandırma",
    "away": "Esenler Erokspor",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346376"
+  },
+  {
+   "id": "2026-12-28-bursaspor-basketbol-aliaga-petkim-spor",
+   "date": "2026-12-28",
+   "home": "Bursaspor Basketbol",
+   "away": "Aliağa Petkim Spor",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346374"
   }
  ],
- "updated": "2026-12-28T07:59:42+00:00"
+ "updated": "2026-12-29T08:14:58+00:00"
 }

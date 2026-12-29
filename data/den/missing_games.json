@@ -1,9 +1,9 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "played": 83,
+ "played": 84,
  "with_attendance": 60,
- "missing": 23,
+ "missing": 24,
  "clubs": {
   "BC Copenhagen": {
    "played": 6,
@@ -46,7 +46,7 @@
    "with_attendance": 4
   },
   "Team FOG Næstved": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 0
   },
   "Værløse Blue Hawks": {
@@ -215,7 +215,14 @@
    "home": "Horsens IC",
    "away": "Svendborg Rabbits",
    "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868263/data.json"
+  },
+  {
+   "id": "bkvdn3yif3",
+   "date": "2026-12-28",
+   "home": "Team FOG Næstved",
+   "away": "Værløse Blue Hawks",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868270/data.json"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-29T08:14:58+00:00"
 }
