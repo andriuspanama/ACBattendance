@@ -1,7 +1,7 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2026-12-30T07:31:03+00:00",
+  "updated": "2026-12-30T23:34:43+00:00",
   "clubs": [
     {
       "league": "SBL",
@@ -23,15 +23,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Patrioti Levice",
-      "home_games_counted": 7,
-      "average": 1023,
-      "total": 7159,
-      "max": 1163,
+      "home_games_counted": 8,
+      "average": 1126,
+      "total": 9011,
+      "max": 1852,
       "min": 882,
       "arenas": [
         {
           "arena": "Haleon Aréna Levice",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -59,15 +59,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "BKM Lučenec",
-      "home_games_counted": 7,
-      "average": 852,
-      "total": 5965,
+      "home_games_counted": 8,
+      "average": 858,
+      "total": 6865,
       "max": 954,
       "min": 800,
       "arenas": [
         {
           "arena": "Športová hala ARENA Lučenec",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -90,6 +90,22 @@
     {
       "league": "SBL",
       "season": "2026-27",
+      "club": "MBK Baník Handlová",
+      "home_games_counted": 7,
+      "average": 517,
+      "total": 3617,
+      "max": 830,
+      "min": 321,
+      "arenas": [
+        {
+          "arena": "Športová hala Handlová",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "SBL",
+      "season": "2026-27",
       "club": "Iskra Svit",
       "home_games_counted": 7,
       "average": 510,
@@ -106,32 +122,16 @@
     {
       "league": "SBL",
       "season": "2026-27",
-      "club": "MBK Baník Handlová",
-      "home_games_counted": 6,
-      "average": 494,
-      "total": 2967,
-      "max": 830,
-      "min": 321,
-      "arenas": [
-        {
-          "arena": "Športová hala Handlová",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "SBL",
-      "season": "2026-27",
       "club": "Košice Wolves",
-      "home_games_counted": 3,
-      "average": 383,
-      "total": 1150,
+      "home_games_counted": 4,
+      "average": 388,
+      "total": 1550,
       "max": 500,
       "min": 300,
       "arenas": [
         {
           "arena": "Stará jazdiareň Košice",
-          "games": 3
+          "games": 4
         }
       ]
     },
@@ -159,15 +159,15 @@
       "league": "SBL",
       "season": "2026-27",
       "club": "Nitra Blue Wings",
-      "home_games_counted": 6,
-      "average": 316,
-      "total": 1894,
-      "max": 500,
+      "home_games_counted": 7,
+      "average": 346,
+      "total": 2424,
+      "max": 530,
       "min": 200,
       "arenas": [
         {
           "arena": "Mestská športová hala Nitra",
-          "games": 6
+          "games": 7
         }
       ]
     },
