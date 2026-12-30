@@ -1,7 +1,7 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2026-12-30T07:28:15+00:00",
+  "updated": "2026-12-30T23:32:11+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
@@ -107,15 +107,15 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "Gladsaxe Basketball Klub",
-      "home_games_counted": 5,
-      "average": 281,
-      "total": 1404,
+      "home_games_counted": 6,
+      "average": 271,
+      "total": 1627,
       "max": 395,
       "min": 150,
       "arenas": [
         {
           "arena": "Gladsaxe Sportscenter",
-          "games": 5
+          "games": 6
         }
       ]
     },
