@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-29T20:14:44+00:00",
+  "updated": "2026-12-30T06:56:24+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -63,15 +63,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "VET-CONCEPT Gladiators Trier",
-      "home_games_counted": 6,
-      "average": 5485,
-      "total": 32910,
+      "home_games_counted": 7,
+      "average": 5497,
+      "total": 38480,
       "max": 5570,
       "min": 5400,
       "arenas": [
         {
           "arena": "SWT-Arena",
-          "games": 6,
+          "games": 7,
           "capacity": 5400
         }
       ]
@@ -289,15 +289,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Fitness First Würzburg Baskets",
-      "home_games_counted": 6,
-      "average": 2865,
-      "total": 17188,
+      "home_games_counted": 7,
+      "average": 2904,
+      "total": 20328,
       "max": 3140,
       "min": 2501,
       "arenas": [
         {
           "arena": "tectake ARENA Würzburg",
-          "games": 6,
+          "games": 7,
           "capacity": 3140
         }
       ]
