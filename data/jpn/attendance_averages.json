@@ -1,21 +1,21 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2026-12-30T07:32:45+00:00",
+  "updated": "2026-12-30T23:36:40+00:00",
   "clubs": [
     {
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Nagoya Diamond Dolphins",
-      "home_games_counted": 9,
-      "average": 10673,
-      "total": 96055,
+      "home_games_counted": 10,
+      "average": 10770,
+      "total": 107696,
       "max": 13519,
       "min": 8029,
       "arenas": [
         {
           "arena": "Ig Arena",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -59,15 +59,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Ryukyu Golden Kings",
-      "home_games_counted": 12,
-      "average": 7990,
-      "total": 95881,
+      "home_games_counted": 13,
+      "average": 8034,
+      "total": 104436,
       "max": 8601,
       "min": 7302,
       "arenas": [
         {
           "arena": "Okinawa Suntory Arena",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Nagasaki Velca",
-      "home_games_counted": 13,
-      "average": 5690,
-      "total": 73965,
+      "home_games_counted": 14,
+      "average": 5700,
+      "total": 79794,
       "max": 5857,
       "min": 5377,
       "arenas": [
         {
           "arena": "Happiness Arena",
-          "games": 13
+          "games": 14
         }
       ]
     },
@@ -207,14 +207,30 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Toyama Grouses",
-      "home_games_counted": 13,
-      "average": 4482,
-      "total": 58267,
+      "home_games_counted": 14,
+      "average": 4500,
+      "total": 63005,
       "max": 5012,
       "min": 4148,
       "arenas": [
         {
           "arena": "Ykk Ap Arena",
+          "games": 14
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "Shiga Lakes",
+      "home_games_counted": 13,
+      "average": 4475,
+      "total": 58174,
+      "max": 5200,
+      "min": 4074,
+      "arenas": [
+        {
+          "arena": "Shiga Daihatsu Arena",
           "games": 13
         }
       ]
@@ -264,22 +280,6 @@
         {
           "arena": "Chibagin Arena",
           "games": 14
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
-      "club": "Shiga Lakes",
-      "home_games_counted": 12,
-      "average": 4414,
-      "total": 52974,
-      "max": 4775,
-      "min": 4074,
-      "arenas": [
-        {
-          "arena": "Shiga Daihatsu Arena",
-          "games": 12
         }
       ]
     },
@@ -362,6 +362,26 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
+      "club": "Osaka Evessa",
+      "home_games_counted": 13,
+      "average": 4225,
+      "total": 54920,
+      "max": 7015,
+      "min": 2395,
+      "arenas": [
+        {
+          "arena": "Ookini Arena Maishima",
+          "games": 11
+        },
+        {
+          "arena": "Asue Arena Osaka",
+          "games": 2
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
       "club": "Akita Northern Happinets",
       "home_games_counted": 13,
       "average": 4010,
@@ -398,36 +418,16 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
-      "club": "Osaka Evessa",
-      "home_games_counted": 12,
-      "average": 3992,
-      "total": 47905,
-      "max": 5949,
-      "min": 2395,
-      "arenas": [
-        {
-          "arena": "Ookini Arena Maishima",
-          "games": 11
-        },
-        {
-          "arena": "Asue Arena Osaka",
-          "games": 1
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
       "club": "Shinshu Brave Warriors",
-      "home_games_counted": 14,
-      "average": 3772,
-      "total": 52811,
+      "home_games_counted": 15,
+      "average": 3830,
+      "total": 57444,
       "max": 4935,
       "min": 2031,
       "arenas": [
         {
           "arena": "White Ring",
-          "games": 14
+          "games": 15
         }
       ]
     },
