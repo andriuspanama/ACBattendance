@@ -1,21 +1,21 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-30T07:25:34+00:00",
+  "updated": "2026-12-30T23:29:30+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK Opava",
-      "home_games_counted": 9,
-      "average": 1248,
-      "total": 11229,
+      "home_games_counted": 10,
+      "average": 1245,
+      "total": 12447,
       "max": 1395,
       "min": 1054,
       "arenas": [
         {
           "arena": "Víceúčelová hala Opava",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -43,15 +43,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK ARMEX ENERGY Děčín",
-      "home_games_counted": 9,
-      "average": 1009,
-      "total": 9077,
+      "home_games_counted": 10,
+      "average": 1028,
+      "total": 10277,
       "max": 1200,
       "min": 817,
       "arenas": [
         {
           "arena": "ARMEX ENERGY Sportcentrum",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -59,15 +59,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "SLUNETA Ústí nad Labem",
-      "home_games_counted": 9,
-      "average": 930,
-      "total": 8372,
+      "home_games_counted": 10,
+      "average": 942,
+      "total": 9421,
       "max": 1159,
       "min": 507,
       "arenas": [
         {
           "arena": "Sportcentrum SLUNETA",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -91,15 +91,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "Sršni Photomate Písek",
-      "home_games_counted": 9,
-      "average": 774,
-      "total": 6966,
+      "home_games_counted": 10,
+      "average": 777,
+      "total": 7766,
       "max": 800,
       "min": 698,
       "arenas": [
         {
           "arena": "Sportovní hala Sokol",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -159,15 +159,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "BK Loko BaliMania Plzeň",
-      "home_games_counted": 8,
-      "average": 425,
-      "total": 3400,
+      "home_games_counted": 9,
+      "average": 434,
+      "total": 3908,
       "max": 556,
       "min": 271,
       "arenas": [
         {
           "arena": "Městská sportovní hala",
-          "games": 8
+          "games": 9
         }
       ]
     },
