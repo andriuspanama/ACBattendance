@@ -1,7 +1,7 @@
 {
   "league": "ACB",
   "season": "2026-27",
-  "updated": "2026-12-30T06:29:51+00:00",
+  "updated": "2026-12-30T23:29:14+00:00",
   "clubs": [
     {
       "league": "ACB",
@@ -17,11 +17,11 @@
       "league": "ACB",
       "season": "2026-27",
       "club": "Unicaja",
-      "home_games_counted": 6,
-      "average": 9872,
-      "total": 59229,
+      "home_games_counted": 7,
+      "average": 9722,
+      "total": 68057,
       "max": 10681,
-      "min": 9227
+      "min": 8828
     },
     {
       "league": "ACB",
@@ -86,22 +86,22 @@
     {
       "league": "ACB",
       "season": "2026-27",
+      "club": "Ucam Murcia",
+      "home_games_counted": 8,
+      "average": 6466,
+      "total": 51724,
+      "max": 7216,
+      "min": 5819
+    },
+    {
+      "league": "ACB",
+      "season": "2026-27",
       "club": "Leyma Coruna",
       "home_games_counted": 8,
       "average": 6366,
       "total": 50929,
       "max": 7958,
       "min": 5514
-    },
-    {
-      "league": "ACB",
-      "season": "2026-27",
-      "club": "Ucam Murcia",
-      "home_games_counted": 7,
-      "average": 6358,
-      "total": 44508,
-      "max": 7211,
-      "min": 5819
     },
     {
       "league": "ACB",
