@@ -1,7 +1,7 @@
 {
   "league": "Bonus deild",
   "season": "2026-27",
-  "updated": "2026-12-29T20:55:43+00:00",
+  "updated": "2026-12-30T07:36:07+00:00",
   "clubs": [
     {
       "league": "Bonus deild",
@@ -38,6 +38,22 @@
     {
       "league": "Bonus deild",
       "season": "2026-27",
+      "club": "Tindastóll",
+      "home_games_counted": 5,
+      "average": 548,
+      "total": 2739,
+      "max": 683,
+      "min": 378,
+      "arenas": [
+        {
+          "arena": "Sauðárkrókur",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Bonus deild",
+      "season": "2026-27",
       "club": "Höttur",
       "home_games_counted": 4,
       "average": 530,
@@ -64,22 +80,6 @@
         {
           "arena": "ÞG Verk höllin",
           "games": 5
-        }
-      ]
-    },
-    {
-      "league": "Bonus deild",
-      "season": "2026-27",
-      "club": "Tindastóll",
-      "home_games_counted": 4,
-      "average": 514,
-      "total": 2056,
-      "max": 668,
-      "min": 378,
-      "arenas": [
-        {
-          "arena": "Sauðárkrókur",
-          "games": 4
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "ÍR",
-      "home_games_counted": 4,
-      "average": 181,
-      "total": 724,
+      "home_games_counted": 5,
+      "average": 188,
+      "total": 942,
       "max": 317,
       "min": 79,
       "arenas": [
         {
           "arena": "Skógarsel",
-          "games": 4
+          "games": 5
         }
       ]
     },
