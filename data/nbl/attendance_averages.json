@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2026-12-30T06:49:19+00:00",
+  "updated": "2026-12-30T23:28:56+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -99,15 +99,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Brisbane Bullets",
-      "home_games_counted": 10,
-      "average": 4425,
-      "total": 44250,
+      "home_games_counted": 11,
+      "average": 4462,
+      "total": 49083,
       "max": 6171,
       "min": 2906,
       "arenas": [
         {
           "arena": "Brisbane Entertainment Centre",
-          "games": 8
+          "games": 9
         },
         {
           "arena": "Pat Rafter Arena",
