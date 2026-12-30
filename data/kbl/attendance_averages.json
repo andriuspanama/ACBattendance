@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-30T07:37:39+00:00",
+  "updated": "2026-12-30T23:43:07+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -151,15 +151,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Ulsan Hyundai Mobis Phoebus",
-      "home_games_counted": 11,
-      "average": 2248,
-      "total": 24732,
+      "home_games_counted": 12,
+      "average": 2308,
+      "total": 27693,
       "max": 4151,
       "min": 1018,
       "arenas": [
         {
           "arena": "Dongchun Gymnasium",
-          "games": 11
+          "games": 12
         }
       ]
     }
