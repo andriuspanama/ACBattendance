@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-30T06:56:24+00:00",
+  "updated": "2026-12-30T23:28:53+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -221,15 +221,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "Basketball Löwen Braunschweig",
-      "home_games_counted": 8,
-      "average": 3266,
-      "total": 26125,
-      "max": 3590,
+      "home_games_counted": 9,
+      "average": 3430,
+      "total": 30873,
+      "max": 4748,
       "min": 3004,
       "arenas": [
         {
           "arena": "Volkswagen Halle Braunschweig",
-          "games": 8,
+          "games": 9,
           "capacity": 6358
         }
       ]
@@ -272,15 +272,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "RASTA Vechta",
-      "home_games_counted": 7,
-      "average": 3053,
-      "total": 21372,
+      "home_games_counted": 8,
+      "average": 3064,
+      "total": 24512,
       "max": 3140,
       "min": 2888,
       "arenas": [
         {
           "arena": "RASTA Dome",
-          "games": 7,
+          "games": 8,
           "capacity": 3140
         }
       ]
