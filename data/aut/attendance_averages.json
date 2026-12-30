@@ -1,21 +1,21 @@
 {
   "league": "Superliga",
   "season": "2026-27",
-  "updated": "2026-12-30T07:36:48+00:00",
+  "updated": "2026-12-30T23:42:11+00:00",
   "clubs": [
     {
       "league": "Superliga",
       "season": "2026-27",
       "club": "Raiffeisen Swans Gmunden",
-      "home_games_counted": 6,
-      "average": 1355,
-      "total": 8130,
+      "home_games_counted": 7,
+      "average": 1339,
+      "total": 9371,
       "max": 1439,
-      "min": 1259,
+      "min": 1241,
       "arenas": [
         {
           "arena": "Raiffeisen Sportpark Gmunden",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -23,15 +23,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "UNGER STEEL Gunners Oberwart",
-      "home_games_counted": 6,
-      "average": 842,
-      "total": 5050,
+      "home_games_counted": 7,
+      "average": 836,
+      "total": 5850,
       "max": 1200,
       "min": 500,
       "arenas": [
         {
           "arena": "SPH Oberwart",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -103,15 +103,15 @@
       "league": "Superliga",
       "season": "2026-27",
       "club": "BK Karbon-X Dukes",
-      "home_games_counted": 7,
-      "average": 526,
-      "total": 3680,
+      "home_games_counted": 8,
+      "average": 524,
+      "total": 4190,
       "max": 650,
       "min": 350,
       "arenas": [
         {
           "arena": "FZZ - Happyland Klosterneuburg",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -127,6 +127,22 @@
       "arenas": [
         {
           "arena": "SPH Walfersam Kapfenberg",
+          "games": 7
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
+      "club": "COLDAMARIS Eisenstadt Dragonz",
+      "home_games_counted": 7,
+      "average": 393,
+      "total": 2750,
+      "max": 550,
+      "min": 200,
+      "arenas": [
+        {
+          "arena": "Sportzentrum Eisenstadt",
           "games": 7
         }
       ]
@@ -154,32 +170,16 @@
     {
       "league": "Superliga",
       "season": "2026-27",
-      "club": "COLDAMARIS Eisenstadt Dragonz",
-      "home_games_counted": 6,
-      "average": 367,
-      "total": 2200,
-      "max": 550,
-      "min": 200,
-      "arenas": [
-        {
-          "arena": "Sportzentrum Eisenstadt",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "Superliga",
-      "season": "2026-27",
       "club": "BC Vienna",
-      "home_games_counted": 5,
-      "average": 114,
-      "total": 570,
+      "home_games_counted": 6,
+      "average": 105,
+      "total": 630,
       "max": 150,
       "min": 50,
       "arenas": [
         {
           "arena": "SPH Steigenteschgasse",
-          "games": 5
+          "games": 6
         }
       ]
     }
