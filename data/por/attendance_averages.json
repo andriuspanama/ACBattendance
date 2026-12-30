@@ -1,7 +1,7 @@
 {
   "league": "LPB",
   "season": "2026-27",
-  "updated": "2026-12-30T07:26:31+00:00",
+  "updated": "2026-12-30T23:30:31+00:00",
   "clubs": [
     {
       "league": "LPB",
@@ -107,15 +107,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "UD Oliveirense",
-      "home_games_counted": 5,
-      "average": 525,
-      "total": 2626,
+      "home_games_counted": 6,
+      "average": 517,
+      "total": 3100,
       "max": 783,
       "min": 290,
       "arenas": [
         {
           "arena": "Simoldes Arena",
-          "games": 5
+          "games": 6
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "LPB",
       "season": "2026-27",
       "club": "Sporting CP",
-      "home_games_counted": 7,
-      "average": 381,
-      "total": 2669,
-      "max": 550,
+      "home_games_counted": 8,
+      "average": 453,
+      "total": 3622,
+      "max": 953,
       "min": 266,
       "arenas": [
         {
           "arena": "Pavilhão João Rocha",
-          "games": 7
+          "games": 8
         }
       ]
     },
