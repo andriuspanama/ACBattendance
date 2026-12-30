@@ -1,7 +1,7 @@
 {
   "league": "Bonus deild",
   "season": "2026-27",
-  "updated": "2026-12-30T07:36:07+00:00",
+  "updated": "2026-12-30T23:41:24+00:00",
   "clubs": [
     {
       "league": "Bonus deild",
@@ -38,6 +38,22 @@
     {
       "league": "Bonus deild",
       "season": "2026-27",
+      "club": "Höttur",
+      "home_games_counted": 5,
+      "average": 577,
+      "total": 2887,
+      "max": 767,
+      "min": 445,
+      "arenas": [
+        {
+          "arena": "Varðarhöllin",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Bonus deild",
+      "season": "2026-27",
       "club": "Tindastóll",
       "home_games_counted": 5,
       "average": 548,
@@ -48,22 +64,6 @@
         {
           "arena": "Sauðárkrókur",
           "games": 5
-        }
-      ]
-    },
-    {
-      "league": "Bonus deild",
-      "season": "2026-27",
-      "club": "Höttur",
-      "home_games_counted": 4,
-      "average": 530,
-      "total": 2120,
-      "max": 565,
-      "min": 445,
-      "arenas": [
-        {
-          "arena": "Varðarhöllin",
-          "games": 4
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "Bonus deild",
       "season": "2026-27",
       "club": "Keflavík",
-      "home_games_counted": 4,
-      "average": 343,
-      "total": 1371,
-      "max": 500,
+      "home_games_counted": 5,
+      "average": 414,
+      "total": 2071,
+      "max": 700,
       "min": 250,
       "arenas": [
         {
           "arena": "Blue-höllin",
-          "games": 4
+          "games": 5
         }
       ]
     },
