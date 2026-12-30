@@ -1,21 +1,21 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2026-12-30T06:49:35+00:00",
+  "updated": "2026-12-30T23:30:38+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kauhajoki",
-      "home_games_counted": 8,
-      "average": 1548,
-      "total": 12383,
-      "max": 1711,
+      "home_games_counted": 9,
+      "average": 1573,
+      "total": 14153,
+      "max": 1770,
       "min": 1307,
       "arenas": [
         {
           "arena": "IKH Areena",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -32,6 +32,22 @@
         {
           "arena": "Salohalli",
           "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Korisliiga",
+      "season": "2026-27",
+      "club": "Lahti Basketball",
+      "home_games_counted": 9,
+      "average": 1188,
+      "total": 10693,
+      "max": 2100,
+      "min": 865,
+      "arenas": [
+        {
+          "arena": "Luhta Areena",
+          "games": 9
         }
       ]
     },
@@ -68,22 +84,6 @@
         {
           "arena": "Steveco Areena",
           "games": 7
-        }
-      ]
-    },
-    {
-      "league": "Korisliiga",
-      "season": "2026-27",
-      "club": "Lahti Basketball",
-      "home_games_counted": 8,
-      "average": 1074,
-      "total": 8593,
-      "max": 1850,
-      "min": 865,
-      "arenas": [
-        {
-          "arena": "Luhta Areena",
-          "games": 8
         }
       ]
     },
@@ -155,15 +155,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Korihait",
-      "home_games_counted": 8,
-      "average": 736,
-      "total": 5885,
-      "max": 785,
+      "home_games_counted": 9,
+      "average": 773,
+      "total": 6960,
+      "max": 1075,
       "min": 642,
       "arenas": [
         {
           "arena": "Wintteri",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -171,15 +171,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Tampereen Pyrintö",
-      "home_games_counted": 8,
-      "average": 709,
-      "total": 5674,
+      "home_games_counted": 9,
+      "average": 721,
+      "total": 6489,
       "max": 1030,
       "min": 502,
       "arenas": [
         {
           "arena": "Pyynikin palloiluhalli",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -187,15 +187,19 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Bisons Loimaa",
-      "home_games_counted": 8,
-      "average": 611,
-      "total": 4885,
-      "max": 723,
+      "home_games_counted": 9,
+      "average": 691,
+      "total": 6223,
+      "max": 1338,
       "min": 503,
       "arenas": [
         {
           "arena": "Loimaan Liikuntahalli",
           "games": 8
+        },
+        {
+          "arena": "Feeniks",
+          "games": 1
         }
       ]
     }
