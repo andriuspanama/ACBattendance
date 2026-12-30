@@ -1,7 +1,7 @@
 {
   "league": "LEBL",
   "season": "2026-27",
-  "updated": "2026-12-30T06:50:30+00:00",
+  "updated": "2026-12-30T23:31:02+00:00",
   "clubs": [
     {
       "league": "LEBL",
@@ -95,15 +95,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "TalTech/ALEXELA",
-      "home_games_counted": 8,
-      "average": 728,
-      "total": 5828,
+      "home_games_counted": 9,
+      "average": 719,
+      "total": 6472,
       "max": 1024,
       "min": 471,
       "arenas": [
         {
           "arena": "Tallinn TalTech Spordihoone",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -111,15 +111,15 @@
       "league": "LEBL",
       "season": "2026-27",
       "club": "BC Pärnu",
-      "home_games_counted": 8,
-      "average": 707,
-      "total": 5656,
+      "home_games_counted": 9,
+      "average": 694,
+      "total": 6249,
       "max": 1080,
       "min": 512,
       "arenas": [
         {
           "arena": "Pärnu Spordihall",
-          "games": 8
+          "games": 9
         }
       ]
     },
@@ -136,6 +136,26 @@
         {
           "arena": "Sporta arena Ogre",
           "games": 9
+        }
+      ]
+    },
+    {
+      "league": "LEBL",
+      "season": "2026-27",
+      "club": "Bigbank/Kalev",
+      "home_games_counted": 9,
+      "average": 588,
+      "total": 5291,
+      "max": 1377,
+      "min": 372,
+      "arenas": [
+        {
+          "arena": "Nord Spordihoone",
+          "games": 8
+        },
+        {
+          "arena": "Tallinn Unibet Arena",
+          "games": 1
         }
       ]
     },
@@ -171,22 +191,6 @@
       "arenas": [
         {
           "arena": "Liepajas Olimpiskais centrs",
-          "games": 8
-        }
-      ]
-    },
-    {
-      "league": "LEBL",
-      "season": "2026-27",
-      "club": "Bigbank/Kalev",
-      "home_games_counted": 8,
-      "average": 489,
-      "total": 3914,
-      "max": 659,
-      "min": 372,
-      "arenas": [
-        {
-          "arena": "Nord Spordihoone",
           "games": 8
         }
       ]
