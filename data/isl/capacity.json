@@ -1,7 +1,7 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-28T23:19:45+00:00",
+ "updated": "2026-12-30T07:51:04+00:00",
  "clubs": [
   {
    "club": "Grindavík",
@@ -115,15 +115,15 @@
   },
   {
    "club": "Tindastóll",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1650,
    "weighted_capacity": 1650,
-   "filling_rate": 0.3115,
+   "filling_rate": 0.332,
    "arenas": [
     {
      "arena": "Síkið",
-     "games": 4,
+     "games": 5,
      "capacity": 1650
     }
    ]
@@ -175,22 +175,22 @@
   },
   {
    "club": "ÍR",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 900,
    "weighted_capacity": 900,
-   "filling_rate": 0.2011,
+   "filling_rate": 0.2093,
    "arenas": [
     {
      "arena": "Hertz-Hellirinn",
-     "games": 4,
+     "games": 5,
      "capacity": 900
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-28",
+ "last_attendance_game": "2026-12-29",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -439,6 +439,14 @@
   "6153523": {
    "arena": "Kaldalónshöllin",
    "capacity": 1341
+  },
+  "6153519": {
+   "arena": "Hertz-Hellirinn",
+   "capacity": 900
+  },
+  "6153521": {
+   "arena": "Síkið",
+   "capacity": 1650
   }
  }
 }

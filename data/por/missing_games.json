@@ -1,8 +1,8 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "played": 66,
- "with_attendance": 62,
+ "played": 69,
+ "with_attendance": 65,
  "missing": 4,
  "clubs": {
   "CAB Madeira": {
@@ -10,16 +10,16 @@
    "with_attendance": 4
   },
   "CD Póvoa ESC Online": {
-   "played": 4,
-   "with_attendance": 4
+   "played": 5,
+   "with_attendance": 5
   },
   "Esgueira Aveiro OLI": {
    "played": 5,
    "with_attendance": 5
   },
   "FC Porto": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Ovarense GAVEX": {
    "played": 6,
@@ -34,8 +34,8 @@
    "with_attendance": 5
   },
   "SC Braga": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "SL Benfica": {
    "played": 7,
@@ -84,5 +84,5 @@
    "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414150"
   }
  ],
- "updated": "2026-12-20T06:12:22+00:00"
+ "updated": "2026-12-30T07:51:20+00:00"
 }

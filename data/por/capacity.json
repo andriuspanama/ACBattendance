@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-29T08:14:47+00:00",
+ "updated": "2026-12-30T07:51:04+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -20,15 +20,15 @@
   },
   {
    "club": "CD Póvoa ESC Online",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 600,
    "weighted_capacity": 600,
-   "filling_rate": 0.8992,
+   "filling_rate": 0.8877,
    "arenas": [
     {
      "arena": "Pavilhão Fernando Linhares de Castro",
-     "games": 4,
+     "games": 5,
      "capacity": 600
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "FC Porto",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2179,
    "weighted_capacity": 2179,
-   "filling_rate": 0.4371,
+   "filling_rate": 0.4228,
    "arenas": [
     {
      "arena": "Dragão Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 2179
     }
    ]
@@ -115,15 +115,15 @@
   },
   {
    "club": "SC Braga",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.2521,
+   "filling_rate": 0.2885,
    "arenas": [
     {
      "arena": "AMCO Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 1200
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-19",
+ "last_attendance_game": "2026-12-29",
  "games": {
   "414089": {
    "arena": "Pavilhão Henrique Miranda",
@@ -467,6 +467,14 @@
   "414155": {
    "arena": "Dragão Arena",
    "capacity": 2179
+  },
+  "414154": {
+   "arena": "Pavilhão João Rocha",
+   "capacity": 3001
+  },
+  "414156": {
+   "arena": "Pavilhão Dr. Salvador Machado",
+   "capacity": 4000
   }
  }
 }

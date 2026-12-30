@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-29T20:44:44+00:00",
+ "updated": "2026-12-30T07:51:04+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -256,8 +256,8 @@
    "capacity": 6690,
    "league": "KBL",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Anyang Jung Kwan Jang Red Boosters"
   },
   "Aomori Wats": {
@@ -2629,8 +2629,8 @@
    "capacity": 900,
    "league": "Other",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "ÍR"
   },
   "Ibaraki Robots": {
@@ -5443,8 +5443,8 @@
    "capacity": 3001,
    "league": "LPB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Sporting CP"
   },
   "Sršni Pisek": {
@@ -5683,8 +5683,8 @@
    "capacity": 1650,
    "league": "Other",
    "source": "games",
-   "games": 4,
-   "of_games": 4,
+   "games": 5,
+   "of_games": 5,
    "league_name": "Tindastóll"
   },
   "Tofas Bursa": {
@@ -5875,8 +5875,8 @@
    "capacity": 4000,
    "league": "LPB",
    "source": "games",
-   "games": 5,
-   "of_games": 5,
+   "games": 6,
+   "of_games": 6,
    "league_name": "UD Oliveirense"
   },
   "UEB Cividale": {
@@ -6142,8 +6142,8 @@
    "capacity": 3140,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Fitness First Würzburg Baskets"
   },
   "Xinjiang Flying Tigers": {

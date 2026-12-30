@@ -1,8 +1,8 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 118,
- "with_attendance": 118,
+ "played": 120,
+ "with_attendance": 120,
  "missing": 0,
  "clubs": {
   "ALBA BERLIN": {
@@ -30,8 +30,8 @@
    "with_attendance": 7
   },
   "Fitness First Würzburg Baskets": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "MHP RIESEN Ludwigsburg": {
    "played": 7,
@@ -70,8 +70,8 @@
    "with_attendance": 7
   },
   "VET-CONCEPT Gladiators Trier": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Veolia Towers Hamburg": {
    "played": 7,
@@ -83,5 +83,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-28T23:20:03+00:00"
+ "updated": "2026-12-30T07:51:20+00:00"
 }
