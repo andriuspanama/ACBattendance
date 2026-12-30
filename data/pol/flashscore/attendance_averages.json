@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2026-12-30T07:25:17+00:00",
+  "updated": "2026-12-30T23:29:13+00:00",
   "games": {
-    "checked": 101,
-    "with_attendance": 101
+    "checked": 104,
+    "with_attendance": 104
   },
   "clubs": [
     {
@@ -70,22 +70,22 @@
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Gornik Walbrzych",
-      "home_games_counted": 6,
-      "average": 2169,
-      "total": 13015,
-      "max": 2211,
-      "min": 2112
+      "club": "Dabrowa Gornicza",
+      "home_games_counted": 7,
+      "average": 2219,
+      "total": 15535,
+      "max": 2746,
+      "min": 1697
     },
     {
       "league": "PLK",
       "season": "2026-27",
-      "club": "Dabrowa Gornicza",
-      "home_games_counted": 6,
-      "average": 2132,
-      "total": 12789,
-      "max": 2653,
-      "min": 1697
+      "club": "Gornik Walbrzych",
+      "home_games_counted": 7,
+      "average": 2173,
+      "total": 15213,
+      "max": 2211,
+      "min": 2112
     },
     {
       "league": "PLK",
@@ -151,10 +151,10 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Dziki Warszawa",
-      "home_games_counted": 4,
-      "average": 1236,
-      "total": 4946,
-      "max": 1240,
+      "home_games_counted": 5,
+      "average": 1239,
+      "total": 6194,
+      "max": 1248,
       "min": 1230
     },
     {
