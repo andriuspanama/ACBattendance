@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-31T07:40:33+00:00",
+  "updated": "2026-12-31T20:31:12+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -71,15 +71,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Anyang Jung Kwan Jang Red Boosters",
-      "home_games_counted": 13,
-      "average": 3392,
-      "total": 44102,
-      "max": 4714,
+      "home_games_counted": 14,
+      "average": 3545,
+      "total": 49629,
+      "max": 5527,
       "min": 1987,
       "arenas": [
         {
           "arena": "Anyang Jung Kwan Jang Arena",
-          "games": 13
+          "games": 14
         }
       ]
     },
@@ -135,15 +135,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Suwon KT Sonicboom",
-      "home_games_counted": 12,
-      "average": 2553,
-      "total": 30640,
+      "home_games_counted": 13,
+      "average": 2588,
+      "total": 33642,
       "max": 3650,
       "min": 1011,
       "arenas": [
         {
           "arena": "Suwon KT Sonicboom Arena",
-          "games": 12
+          "games": 13
         }
       ]
     },
