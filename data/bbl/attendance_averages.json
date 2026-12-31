@@ -1,7 +1,7 @@
 {
   "league": "BBL",
   "season": "2026-27",
-  "updated": "2026-12-31T06:58:52+00:00",
+  "updated": "2026-12-31T20:02:14+00:00",
   "clubs": [
     {
       "league": "BBL",
@@ -24,15 +24,15 @@
       "league": "BBL",
       "season": "2026-27",
       "club": "ALBA BERLIN",
-      "home_games_counted": 7,
-      "average": 9104,
-      "total": 63730,
+      "home_games_counted": 8,
+      "average": 7968,
+      "total": 63742,
       "max": 13488,
-      "min": 6711,
+      "min": 12,
       "arenas": [
         {
           "arena": "Uber Arena",
-          "games": 6,
+          "games": 7,
           "capacity": 13488
         },
         {
