@@ -1,7 +1,7 @@
 {
   "league": "LNBM",
   "season": "2026-27",
-  "updated": "2026-12-31T07:32:37+00:00",
+  "updated": "2026-12-31T20:23:07+00:00",
   "clubs": [
     {
       "league": "LNBM",
@@ -139,15 +139,15 @@
       "league": "LNBM",
       "season": "2026-27",
       "club": "CSM Petrolul BBA Ploiesti",
-      "home_games_counted": 5,
-      "average": 336,
-      "total": 1678,
+      "home_games_counted": 6,
+      "average": 319,
+      "total": 1914,
       "max": 654,
       "min": 128,
       "arenas": [
         {
           "arena": "Olimpia Ploiesti",
-          "games": 4
+          "games": 5
         },
         {
           "arena": "Arena de Baschet Bucuresti",
