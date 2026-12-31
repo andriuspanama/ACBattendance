@@ -1,7 +1,7 @@
 {
   "league": "Czech NBL",
   "season": "2026-27",
-  "updated": "2026-12-30T23:29:30+00:00",
+  "updated": "2026-12-31T07:29:24+00:00",
   "clubs": [
     {
       "league": "Czech NBL",
@@ -107,15 +107,15 @@
       "league": "Czech NBL",
       "season": "2026-27",
       "club": "USK Praha",
-      "home_games_counted": 9,
-      "average": 774,
-      "total": 6970,
+      "home_games_counted": 10,
+      "average": 751,
+      "total": 7507,
       "max": 1251,
       "min": 521,
       "arenas": [
         {
           "arena": "SH Folimanka",
-          "games": 9
+          "games": 10
         }
       ]
     },
