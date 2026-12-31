@@ -1,7 +1,7 @@
 {
   "league": "Winner League",
   "season": "2026-27",
-  "updated": "2026-12-31T06:54:04+00:00",
+  "updated": "2026-12-31T20:03:08+00:00",
   "clubs": [
     {
       "league": "Winner League",
@@ -103,15 +103,15 @@
       "league": "Winner League",
       "season": "2026-27",
       "club": "Bnei Penlink Herzliya",
-      "home_games_counted": 4,
-      "average": 1150,
-      "total": 4602,
+      "home_games_counted": 5,
+      "average": 1110,
+      "total": 5550,
       "max": 1210,
-      "min": 1050,
+      "min": 948,
       "arenas": [
         {
           "arena": "Hayovel Herzliya",
-          "games": 4
+          "games": 5
         }
       ]
     },
@@ -182,6 +182,22 @@
     {
       "league": "Winner League",
       "season": "2026-27",
+      "club": "Maccabi Rotshtein Ashdod",
+      "home_games_counted": 5,
+      "average": 716,
+      "total": 3580,
+      "max": 904,
+      "min": 570,
+      "arenas": [
+        {
+          "arena": "HaKiriya Arena",
+          "games": 5
+        }
+      ]
+    },
+    {
+      "league": "Winner League",
+      "season": "2026-27",
       "club": "Ironi Lati Kiryat Ata",
       "home_games_counted": 5,
       "average": 705,
@@ -198,32 +214,16 @@
     {
       "league": "Winner League",
       "season": "2026-27",
-      "club": "Maccabi Rotshtein Ashdod",
-      "home_games_counted": 4,
-      "average": 669,
-      "total": 2676,
-      "max": 793,
-      "min": 570,
-      "arenas": [
-        {
-          "arena": "HaKiriya Arena",
-          "games": 4
-        }
-      ]
-    },
-    {
-      "league": "Winner League",
-      "season": "2026-27",
       "club": "Maccabi Cnaan Group Ramat Gan",
-      "home_games_counted": 3,
-      "average": 633,
-      "total": 1899,
+      "home_games_counted": 4,
+      "average": 606,
+      "total": 2424,
       "max": 814,
       "min": 520,
       "arenas": [
         {
           "arena": "Zisman Ramat Gan",
-          "games": 3
+          "games": 4
         }
       ]
     }
