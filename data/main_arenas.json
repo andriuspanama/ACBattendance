@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2026-12-31T20:30:01+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -136,8 +136,8 @@
    "capacity": 13488,
    "league": "BBL",
    "source": "games",
-   "games": 6,
-   "of_games": 7,
+   "games": 7,
+   "of_games": 8,
    "league_name": "ALBA BERLIN"
   },
   "Alftanes": {
@@ -1156,8 +1156,8 @@
    "capacity": 5750,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Fiatc Girona"
   },
   "Basquet Manresa": {
@@ -1252,8 +1252,8 @@
    "capacity": 10014,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Surne Bilbao"
   },
   "Bisons Loimaa": {
@@ -1630,8 +1630,8 @@
    "capacity": 5300,
    "league": "NBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Cairns Taipans"
   },
   "Caledonia Gladiators": {
@@ -1726,8 +1726,8 @@
    "capacity": 5310,
    "league": "ACB",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Rio Breogan"
   },
   "Club Baloncesto Estudiantes": {
@@ -2653,8 +2653,8 @@
    "capacity": 6000,
    "league": "NBL",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Illawarra Hawks"
   },
   "Iraklis B.C.": {

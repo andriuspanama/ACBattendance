@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2026-12-31T20:30:01+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Fiatc Girona",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 5750,
    "weighted_capacity": 5750,
-   "filling_rate": 0.8367,
+   "filling_rate": 0.8409,
    "arenas": [
     {
      "arena": "Palau Girona-Fontajau",
-     "games": 7,
+     "games": 8,
      "capacity": 5750
     }
    ]
@@ -200,30 +200,30 @@
   },
   {
    "club": "Rio Breogan",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5310,
    "weighted_capacity": 5310,
-   "filling_rate": 0.9965,
+   "filling_rate": 0.997,
    "arenas": [
     {
      "arena": "Pazo Provincial dos Deportes de Lugo",
-     "games": 6,
+     "games": 7,
      "capacity": 5310
     }
    ]
   },
   {
    "club": "Surne Bilbao",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 10014,
    "weighted_capacity": 10014,
-   "filling_rate": 0.8574,
+   "filling_rate": 0.8694,
    "arenas": [
     {
      "arena": "Bilbao Arena",
-     "games": 7,
+     "games": 8,
      "capacity": 10014
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2026-12-31",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",

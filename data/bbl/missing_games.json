@@ -1,13 +1,13 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 123,
- "with_attendance": 122,
+ "played": 124,
+ "with_attendance": 123,
  "missing": 1,
  "clubs": {
   "ALBA BERLIN": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "BMA365 Bamberg Baskets": {
    "played": 6,
@@ -91,5 +91,5 @@
    "url": "https://www.easycredit-bbl.de/spiele/2006958"
   }
  ],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2026-12-31T20:30:13+00:00"
 }

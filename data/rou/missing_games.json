@@ -2,8 +2,8 @@
  "league": "LNBM",
  "season": "2026-27",
  "played": 82,
- "with_attendance": 76,
- "missing": 6,
+ "with_attendance": 77,
+ "missing": 5,
  "clubs": {
   "CS Dinamo Bucuresti": {
    "played": 6,
@@ -35,7 +35,7 @@
   },
   "CSM Petrolul BBA Ploiesti": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "CSM Targu Mures": {
    "played": 6,
@@ -97,14 +97,7 @@
    "home": "CS Dinamo Bucuresti",
    "away": "CSM Galati",
    "url": "https://www.romania.basketball/meciuri/2910848"
-  },
-  {
-   "id": "2910834",
-   "date": "2026-12-29",
-   "home": "CSM Petrolul BBA Ploiesti",
-   "away": "SCM Universitatea Craiova",
-   "url": "https://www.romania.basketball/meciuri/2910834"
   }
  ],
- "updated": "2026-12-30T07:51:20+00:00"
+ "updated": "2026-12-31T20:30:13+00:00"
 }

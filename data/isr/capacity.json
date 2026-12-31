@@ -1,19 +1,19 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-31T20:30:01+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1240,
    "weighted_capacity": 1240,
-   "filling_rate": 0.9278,
+   "filling_rate": 0.8952,
    "arenas": [
     {
      "arena": "HaYovel Herzliya",
-     "games": 4,
+     "games": 5,
      "capacity": 1240
     }
    ]
@@ -155,15 +155,15 @@
   },
   {
    "club": "Maccabi Cnaan Group Ramat Gan",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.4521,
+   "filling_rate": 0.4329,
    "arenas": [
     {
      "arena": "Zisman Hall",
-     "games": 3,
+     "games": 4,
      "capacity": 1400
     }
    ]
@@ -185,15 +185,15 @@
   },
   {
    "club": "Maccabi Rotshtein Ashdod",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 2009,
    "weighted_capacity": 2009,
-   "filling_rate": 0.333,
+   "filling_rate": 0.3564,
    "arenas": [
     {
      "arena": "HaKiriya Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 2009
     }
    ]
@@ -215,7 +215,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-28",
  "games": {
   "26646": {
    "arena": "Menora Mivtachim Arena",
@@ -581,33 +581,33 @@
    "arena": "HaKiriya Arena",
    "capacity": 2009
   },
-  "26657": {
-   "arena": "Haim Ohayon Hall (Gan Ner Sports Hall)",
-   "capacity": 2069
+  "26740": {
+   "arena": "Remez Hall",
+   "capacity": 1200
   },
   "26737": {
    "arena": "Holon Toto Hall",
    "capacity": 5337
   },
-  "26738": {
-   "arena": "Zisman Hall",
-   "capacity": 1400
-  },
   "26739": {
    "arena": "Shlomo Group Arena",
    "capacity": 3536
   },
-  "26740": {
-   "arena": "Remez Hall",
-   "capacity": 1200
+  "26743": {
+   "arena": "HaKiriya Arena",
+   "capacity": 2009
+  },
+  "26657": {
+   "arena": "Haim Ohayon Hall (Gan Ner Sports Hall)",
+   "capacity": 2069
+  },
+  "26738": {
+   "arena": "Zisman Hall",
+   "capacity": 1400
   },
   "26742": {
    "arena": "Kfar Blum Hall",
    "capacity": 1382
-  },
-  "26743": {
-   "arena": "HaKiriya Arena",
-   "capacity": 2009
   },
   "26744": {
    "arena": "Lev Hamoshava",

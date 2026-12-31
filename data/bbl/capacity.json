@@ -1,19 +1,19 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2026-12-31T20:30:01+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 13488,
-   "weighted_capacity": 12816,
-   "filling_rate": 0.7104,
+   "weighted_capacity": 12900,
+   "filling_rate": 0.6176,
    "arenas": [
     {
      "arena": "Uber Arena",
-     "games": 6,
+     "games": 7,
      "capacity": 13488
     },
     {
@@ -300,7 +300,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2026-12-31",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -793,6 +793,10 @@
   "2006960": {
    "arena": "Volkswagen Halle Braunschweig",
    "capacity": 6358
+  },
+  "2006961": {
+   "arena": "Uber Arena",
+   "capacity": 13488
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 106,
- "with_attendance": 106,
+ "played": 108,
+ "with_attendance": 108,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
@@ -14,12 +14,12 @@
    "with_attendance": 11
   },
   "Cairns Taipans": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Illawarra Hawks": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Melbourne United": {
    "played": 11,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2026-12-31T20:30:13+00:00"
 }

@@ -2,8 +2,8 @@
  "league": "Korisliiga",
  "season": "2026-27",
  "played": 107,
- "with_attendance": 105,
- "missing": 2,
+ "with_attendance": 106,
+ "missing": 1,
  "clubs": {
   "Bisons Loimaa": {
    "played": 9,
@@ -15,7 +15,7 @@
   },
   "KTP-Basket": {
    "played": 9,
-   "with_attendance": 7
+   "with_attendance": 8
   },
   "Kataja Basket": {
    "played": 9,
@@ -61,14 +61,7 @@
    "home": "KTP-Basket",
    "away": "Bisons Loimaa",
    "url": "https://basket.fi/live/?~w=f~eJwtyzEKwzAMQNGrBM0VRHZsS92z9g5SYkGgdLGnhty9OHT88P4JDZ4TUNAlliAoZhmJnFC8OkrRzJKS8ezwmOA9cP3g-hrlo2zhIIkZlWr5r1sOmKjsFl2U4r1-B25d-9H6sTW4fjSdH0g"
-  },
-  {
-   "id": "e0d10b62-a1e7-11f1-ab73-0fb94cd17b81",
-   "date": "2026-12-30",
-   "home": "KTP-Basket",
-   "away": "Kataja Basket",
-   "url": "https://basket.fi/live/?~w=f~eJwlyzEKwzAMQNGrBM0VWHZiWd279g5SYkEgZLGnlN49uB0_vP-BBs8JKOqcOAqKWUYiJxSvjsKaiyyLleDwmOAYuJ74eo_yX4WNguWISpX_qxonDG4yrxuxFRr4Grh17Xvr-9rgewNK-h-2"
   }
  ],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2026-12-31T20:30:13+00:00"
 }
