@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -50,15 +50,15 @@
   },
   {
    "club": "BKM Lučenec",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 900,
-   "weighted_capacity": 909,
-   "filling_rate": 0.9372,
+   "weighted_capacity": 908,
+   "filling_rate": 0.9449,
    "arenas": [
     {
      "arena": "Športová hala ARÉNA",
-     "games": 7,
+     "games": 8,
      "capacity": 900
     }
    ]
@@ -95,60 +95,60 @@
   },
   {
    "club": "Košice Wolves",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 850,
    "weighted_capacity": 850,
-   "filling_rate": 0.451,
+   "filling_rate": 0.4559,
    "arenas": [
     {
      "arena": "Stará jazdiareň Košice",
-     "games": 3,
+     "games": 4,
      "capacity": 850
     }
    ]
   },
   {
    "club": "MBK Baník Handlová",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.4121,
+   "filling_rate": 0.4306,
    "arenas": [
     {
      "arena": "Športová hala Handlová",
-     "games": 6,
+     "games": 7,
      "capacity": 1200
     }
    ]
   },
   {
    "club": "Nitra Blue Wings",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2000,
    "weighted_capacity": 2000,
-   "filling_rate": 0.1578,
+   "filling_rate": 0.1731,
    "arenas": [
     {
      "arena": "Mestská športová hala Nitra",
-     "games": 6,
+     "games": 7,
      "capacity": 2000
     }
    ]
   },
   {
    "club": "Patrioti Levice",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2250,
    "weighted_capacity": 2250,
-   "filling_rate": 0.4545,
+   "filling_rate": 0.5006,
    "arenas": [
     {
      "arena": "Športová hala Levice",
-     "games": 7,
+     "games": 8,
      "capacity": 2250
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -459,6 +459,26 @@
   "134529": {
    "arena": "Niké Aréna",
    "capacity": 3400
+  },
+  "134532": {
+   "arena": "Športová hala Levice",
+   "capacity": 2250
+  },
+  "134533": {
+   "arena": "Mestská športová hala Nitra",
+   "capacity": 2000
+  },
+  "134534": {
+   "arena": "Športová hala Handlová",
+   "capacity": 1200
+  },
+  "134535": {
+   "arena": "Športová hala ARÉNA",
+   "capacity": 900
+  },
+  "134536": {
+   "arena": "Stará jazdiareň Košice",
+   "capacity": 850
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-27T14:28:23+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -195,41 +195,41 @@
   },
   {
    "club": "Nagasaki Velca",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.9483,
+   "filling_rate": 0.9499,
    "arenas": [
     {
      "arena": "Happiness Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 6000
     }
    ]
   },
   {
    "club": "Nagoya Diamond Dolphins",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 15000,
    "weighted_capacity": 15000,
-   "filling_rate": 0.7115,
+   "filling_rate": 0.718,
    "arenas": [
     {
      "arena": "IG Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 15000
     }
    ]
   },
   {
    "club": "Osaka Evessa",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 7056,
-   "weighted_capacity": 7079,
-   "filling_rate": 0.564,
+   "weighted_capacity": 7098,
+   "filling_rate": 0.5952,
    "arenas": [
     {
      "arena": "Ookini Arena Maishima",
@@ -238,22 +238,22 @@
     },
     {
      "arena": "Asue Arena Osaka",
-     "games": 1,
+     "games": 2,
      "capacity": 7328
     }
    ]
   },
   {
    "club": "Ryukyu Golden Kings",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.799,
+   "filling_rate": 0.8034,
    "arenas": [
     {
      "arena": "Okinawa Suntory Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 10000
     }
    ]
@@ -325,15 +325,15 @@
   },
   {
    "club": "Shiga Lakes",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5000,
-   "weighted_capacity": 5000,
-   "filling_rate": 0.8829,
+   "weighted_capacity": 5015,
+   "filling_rate": 0.8922,
    "arenas": [
     {
      "arena": "Shiga Daihatsu Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 5000
     }
    ]
@@ -355,15 +355,15 @@
   },
   {
    "club": "Shinshu Brave Warriors",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.7544,
+   "filling_rate": 0.7659,
    "arenas": [
     {
      "arena": "White Ring",
-     "games": 14,
+     "games": 15,
      "capacity": 5000
     }
    ]
@@ -385,15 +385,15 @@
   },
   {
    "club": "Toyama Grouses",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 5035,
    "weighted_capacity": 5035,
-   "filling_rate": 0.8902,
+   "filling_rate": 0.8938,
    "arenas": [
     {
      "arena": "YKK AP Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 5035
     }
    ]
@@ -443,7 +443,7 @@
    ]
   }
  ],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1816,6 +1816,34 @@
   "506722": {
    "arena": "Bandai Namco Arena Matsue",
    "capacity": 5000
+  },
+  "506723": {
+   "arena": "YKK AP Arena",
+   "capacity": 5035
+  },
+  "506724": {
+   "arena": "White Ring",
+   "capacity": 5000
+  },
+  "506725": {
+   "arena": "IG Arena",
+   "capacity": 15000
+  },
+  "506726": {
+   "arena": "Shiga Daihatsu Arena",
+   "capacity": 5000
+  },
+  "506727": {
+   "arena": "Asue Arena Osaka",
+   "capacity": 7328
+  },
+  "506728": {
+   "arena": "Happiness Arena",
+   "capacity": 6000
+  },
+  "506729": {
+   "arena": "Okinawa Suntory Arena",
+   "capacity": 10000
   }
  }
 }

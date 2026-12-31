@@ -1,19 +1,19 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.8405,
+   "filling_rate": 0.8564,
    "arenas": [
     {
      "arena": "ARMEX ENERGY Sportcentrum",
-     "games": 9,
+     "games": 10,
      "capacity": 1200
     }
    ]
@@ -55,15 +55,15 @@
   },
   {
    "club": "BK Loko BaliMania Plzeň",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1350,
    "weighted_capacity": 1350,
-   "filling_rate": 0.3148,
+   "filling_rate": 0.3216,
    "arenas": [
     {
      "arena": "Městská sportovní hala Plzeň",
-     "games": 8,
+     "games": 9,
      "capacity": 1350
     }
    ]
@@ -90,15 +90,15 @@
   },
   {
    "club": "BK Opava",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 3006,
    "weighted_capacity": 3006,
-   "filling_rate": 0.4151,
+   "filling_rate": 0.4141,
    "arenas": [
     {
      "arena": "Víceúčelová hala Opava",
-     "games": 9,
+     "games": 10,
      "capacity": 3006
     }
    ]
@@ -155,52 +155,52 @@
   },
   {
    "club": "SLUNETA Ústí nad Labem",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1500,
    "weighted_capacity": 1500,
-   "filling_rate": 0.6201,
+   "filling_rate": 0.6281,
    "arenas": [
     {
      "arena": "Sportcentrum Sluneta",
-     "games": 9,
+     "games": 10,
      "capacity": 1500
     }
    ]
   },
   {
    "club": "Sršni Photomate Písek",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 800,
    "weighted_capacity": 800,
-   "filling_rate": 0.9675,
+   "filling_rate": 0.9708,
    "arenas": [
     {
      "arena": "Sportovní hala Sokol Písek",
-     "games": 9,
+     "games": 10,
      "capacity": 800
     }
    ]
   },
   {
    "club": "USK Praha",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1300,
    "weighted_capacity": 1300,
-   "filling_rate": 0.5957,
+   "filling_rate": 0.5775,
    "arenas": [
     {
      "arena": "Sportovní hala Folimanka",
-     "games": 9,
+     "games": 10,
      "capacity": 1300
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -657,6 +657,30 @@
   "fs-rBJRMasn": {
    "arena": "Sportovní hala Dašická",
    "capacity": 1400
+  },
+  "fs-42ufDnAk": {
+   "arena": "Sportcentrum Sluneta",
+   "capacity": 1500
+  },
+  "fs-CSr2BQv2": {
+   "arena": "ARMEX ENERGY Sportcentrum",
+   "capacity": 1200
+  },
+  "fs-YFIMVfQG": {
+   "arena": "Městská sportovní hala Plzeň",
+   "capacity": 1350
+  },
+  "fs-Ysc7ZxRi": {
+   "arena": "Víceúčelová hala Opava",
+   "capacity": 3006
+  },
+  "fs-t80FXGe4": {
+   "arena": "Sportovní hala Folimanka",
+   "capacity": 1300
+  },
+  "fs-tlALBZYp": {
+   "arena": "Sportovní hala Sokol Písek",
+   "capacity": 800
   }
  }
 }

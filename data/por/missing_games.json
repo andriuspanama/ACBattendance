@@ -1,8 +1,8 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "played": 69,
- "with_attendance": 65,
+ "played": 71,
+ "with_attendance": 67,
  "missing": 4,
  "clubs": {
   "CAB Madeira": {
@@ -42,12 +42,12 @@
    "with_attendance": 7
   },
   "Sporting CP": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "UD Oliveirense": {
-   "played": 5,
-   "with_attendance": 5
+   "played": 6,
+   "with_attendance": 6
   },
   "Vitória SC": {
    "played": 6,
@@ -84,5 +84,5 @@
    "url": "https://www.fpb.pt/ficha-de-jogo?internalID=414150"
   }
  ],
- "updated": "2026-12-30T07:51:20+00:00"
+ "updated": "2026-12-31T07:54:39+00:00"
 }

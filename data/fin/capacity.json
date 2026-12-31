@@ -1,20 +1,25 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2026-12-28T23:19:45+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1500,
-   "weighted_capacity": 1500,
-   "filling_rate": 0.4071,
+   "weighted_capacity": 1482,
+   "filling_rate": 0.4666,
    "arenas": [
     {
      "arena": "Loimaan Liikuntahalli",
      "games": 8,
      "capacity": 1500
+    },
+    {
+     "arena": "Feeniks",
+     "games": 1,
+     "capacity": 1022
     }
    ]
   },
@@ -65,15 +70,15 @@
   },
   {
    "club": "Kauhajoki",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.4422,
+   "filling_rate": 0.4493,
    "arenas": [
     {
      "arena": "IKH Areena",
-     "games": 8,
+     "games": 9,
      "capacity": 3500
     }
    ]
@@ -100,15 +105,15 @@
   },
   {
    "club": "Korihait",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1700,
    "weighted_capacity": 1700,
-   "filling_rate": 0.4327,
+   "filling_rate": 0.4549,
    "arenas": [
     {
      "arena": "Wintteri",
-     "games": 8,
+     "games": 9,
      "capacity": 1700
     }
    ]
@@ -130,15 +135,15 @@
   },
   {
    "club": "Lahti Basketball",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1950,
-   "weighted_capacity": 1950,
-   "filling_rate": 0.5508,
+   "weighted_capacity": 1967,
+   "filling_rate": 0.6041,
    "arenas": [
     {
      "arena": "Luhta Areena",
-     "games": 8,
+     "games": 9,
      "capacity": 1950
     }
    ]
@@ -160,15 +165,15 @@
   },
   {
    "club": "Tampereen Pyrintö",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.5066,
+   "filling_rate": 0.515,
    "arenas": [
     {
      "arena": "Pyynikin palloiluhalli",
-     "games": 8,
+     "games": 9,
      "capacity": 1400
     }
    ]
@@ -190,7 +195,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-28",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -595,6 +600,30 @@
   "d9fd1783-a1e7-11f1-8865-473a34bd9fda": {
    "arena": "Äänekoski Areena Pankkari",
    "capacity": 1300
+  },
+  "dadb1cd3-a1e7-11f1-9ff3-cb3f07785a3a": {
+   "arena": "Feeniks",
+   "capacity": 1022
+  },
+  "dbdb325a-a1e7-11f1-9083-a9a45d5bce60": {
+   "arena": "IKH Areena",
+   "capacity": 3500
+  },
+  "dd31f770-a1e7-11f1-b36c-f1f8b8d8bfff": {
+   "arena": "Luhta Areena",
+   "capacity": 1950
+  },
+  "dfac1591-a1e7-11f1-8a7a-2f06657026ea": {
+   "arena": "Pyynikin palloiluhalli",
+   "capacity": 1400
+  },
+  "e0d10b62-a1e7-11f1-ab73-0fb94cd17b81": {
+   "arena": "Steveco Areena",
+   "capacity": 1600
+  },
+  "e1e9afc1-a1e7-11f1-8189-f1f8b8d8bfff": {
+   "arena": "Wintteri",
+   "capacity": 1700
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-30T07:51:04+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -125,15 +125,15 @@
   },
   {
    "club": "Ulsan Hyundai Mobis Phoebus",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 5831,
    "weighted_capacity": 5831,
-   "filling_rate": 0.3856,
+   "filling_rate": 0.3958,
    "arenas": [
     {
      "arena": "Dongchun Gymnasium",
-     "games": 11,
+     "games": 12,
      "capacity": 5831
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -652,6 +652,10 @@
   "S49G01N124": {
    "arena": "Anyang Jung Kwan Jang Arena",
    "capacity": 6690
+  },
+  "S49G01N125": {
+   "arena": "Dongchun Gymnasium",
+   "capacity": 5831
   }
  }
 }

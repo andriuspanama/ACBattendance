@@ -1,9 +1,9 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "played": 120,
- "with_attendance": 120,
- "missing": 0,
+ "played": 123,
+ "with_attendance": 122,
+ "missing": 1,
  "clubs": {
   "ALBA BERLIN": {
    "played": 7,
@@ -14,8 +14,8 @@
    "with_attendance": 6
   },
   "Basketball Löwen Braunschweig": {
-   "played": 8,
-   "with_attendance": 8
+   "played": 9,
+   "with_attendance": 9
   },
   "EWE Baskets Oldenburg": {
    "played": 7,
@@ -46,8 +46,8 @@
    "with_attendance": 7
   },
   "RASTA Vechta": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "ROSTOCK SEAWOLVES": {
    "played": 6,
@@ -66,7 +66,7 @@
    "with_attendance": 7
   },
   "Telekom Baskets Bonn": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 7
   },
   "VET-CONCEPT Gladiators Trier": {
@@ -82,6 +82,14 @@
    "with_attendance": 6
   }
  },
- "games": [],
- "updated": "2026-12-30T07:51:20+00:00"
+ "games": [
+  {
+   "id": "2006958",
+   "date": "2026-12-30",
+   "home": "Telekom Baskets Bonn",
+   "away": "Phoenix Hagen",
+   "url": "https://www.easycredit-bbl.de/spiele/2006958"
+  }
+ ],
+ "updated": "2026-12-31T07:54:39+00:00"
 }

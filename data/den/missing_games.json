@@ -1,9 +1,9 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "played": 84,
- "with_attendance": 60,
- "missing": 24,
+ "played": 86,
+ "with_attendance": 61,
+ "missing": 25,
  "clubs": {
   "BC Copenhagen": {
    "played": 6,
@@ -26,8 +26,8 @@
    "with_attendance": 6
   },
   "Gladsaxe Basketball Klub": {
-   "played": 8,
-   "with_attendance": 5
+   "played": 9,
+   "with_attendance": 6
   },
   "Holbæk-Stenhus": {
    "played": 7,
@@ -38,7 +38,7 @@
    "with_attendance": 4
   },
   "Randers Cimbria": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 1
   },
   "Svendborg Rabbits": {
@@ -222,7 +222,14 @@
    "home": "Team FOG Næstved",
    "away": "Værløse Blue Hawks",
    "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868270/data.json"
+  },
+  {
+   "id": "t727it7i04",
+   "date": "2026-12-30",
+   "home": "Randers Cimbria",
+   "away": "Holbæk-Stenhus",
+   "url": "https://fibalivestats.dcd.shared.geniussports.com/data/2868272/data.json"
   }
  ],
- "updated": "2026-12-29T08:14:58+00:00"
+ "updated": "2026-12-31T07:54:39+00:00"
 }

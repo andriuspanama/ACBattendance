@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-30T07:51:04+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -40,15 +40,15 @@
   },
   {
    "club": "Basketball Löwen Braunschweig",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 6358,
    "weighted_capacity": 6358,
-   "filling_rate": 0.5136,
+   "filling_rate": 0.5395,
    "arenas": [
     {
      "arena": "Volkswagen Halle Braunschweig",
-     "games": 8,
+     "games": 9,
      "capacity": 6358
     }
    ]
@@ -160,15 +160,15 @@
   },
   {
    "club": "RASTA Vechta",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 3140,
    "weighted_capacity": 3140,
-   "filling_rate": 0.9723,
+   "filling_rate": 0.9758,
    "arenas": [
     {
      "arena": "RASTA Dome",
-     "games": 7,
+     "games": 8,
      "capacity": 3140
     }
    ]
@@ -300,7 +300,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "2006920": {
    "arena": "Uber Arena",
@@ -781,6 +781,18 @@
   "2006957": {
    "arena": "tectake ARENA Würzburg",
    "capacity": 3140
+  },
+  "2006958": {
+   "arena": "Telekom Dome Bonn",
+   "capacity": 6000
+  },
+  "2006959": {
+   "arena": "RASTA Dome",
+   "capacity": 3140
+  },
+  "2006960": {
+   "arena": "Volkswagen Halle Braunschweig",
+   "capacity": 6358
   }
  }
 }

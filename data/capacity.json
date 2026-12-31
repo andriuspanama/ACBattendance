@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-28T23:19:45+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -230,30 +230,30 @@
   },
   {
    "club": "Ucam Murcia",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 7454,
    "weighted_capacity": 7454,
-   "filling_rate": 0.853,
+   "filling_rate": 0.8674,
    "arenas": [
     {
      "arena": "Palacio de Deportes de Murcia",
-     "games": 7,
+     "games": 8,
      "capacity": 7454
     }
    ]
   },
   {
    "club": "Unicaja",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 10699,
    "weighted_capacity": 10699,
-   "filling_rate": 0.9227,
+   "filling_rate": 0.9087,
    "arenas": [
     {
      "arena": "Palacio de Deportes José María Martín Carpena",
-     "games": 6,
+     "games": 7,
      "capacity": 10699
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-28",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",
@@ -900,6 +900,14 @@
   "105530": {
    "arena": "Pabellón Príncipe Felipe",
    "capacity": 10744
+  },
+  "105531": {
+   "arena": "Bilbao Arena",
+   "capacity": 10014
+  },
+  "105532": {
+   "arena": "Palau Girona-Fontajau",
+   "capacity": 5750
   }
  }
 }

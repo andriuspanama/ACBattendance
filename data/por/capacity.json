@@ -1,7 +1,7 @@
 {
  "league": "LPB",
  "season": "2026-27",
- "updated": "2026-12-30T07:51:04+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "CAB Madeira",
@@ -145,30 +145,30 @@
   },
   {
    "club": "Sporting CP",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 3001,
    "weighted_capacity": 3001,
-   "filling_rate": 0.1271,
+   "filling_rate": 0.1509,
    "arenas": [
     {
      "arena": "Pavilhão João Rocha",
-     "games": 7,
+     "games": 8,
      "capacity": 3001
     }
    ]
   },
   {
    "club": "UD Oliveirense",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 4000,
    "weighted_capacity": 4000,
-   "filling_rate": 0.1313,
+   "filling_rate": 0.1292,
    "arenas": [
     {
      "arena": "Pavilhão Dr. Salvador Machado",
-     "games": 5,
+     "games": 6,
      "capacity": 4000
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "414089": {
    "arena": "Pavilhão Henrique Miranda",

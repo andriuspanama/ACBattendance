@@ -1,7 +1,7 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2026-12-29T20:44:44+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Brisbane Bullets",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 10500,
-   "weighted_capacity": 9450,
-   "filling_rate": 0.4683,
+   "weighted_capacity": 9545,
+   "filling_rate": 0.4675,
    "arenas": [
     {
      "arena": "Brisbane Entertainment Centre",
-     "games": 8,
+     "games": 9,
      "capacity": 10500
     },
     {
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -606,6 +606,10 @@
   "37699500-58ad-11f1-888a-e79a703f0b90": {
    "arena": "Afterpay Arena",
    "capacity": 18000
+  },
+  "376b0d82-58ad-11f1-ba1c-11cc539397b9": {
+   "arena": "Brisbane Entertainment Centre",
+   "capacity": 10500
   }
  }
 }

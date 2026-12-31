@@ -1,9 +1,9 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 126,
- "with_attendance": 126,
- "missing": 0,
+ "played": 131,
+ "with_attendance": 128,
+ "missing": 3,
  "clubs": {
   "Asisa Joventut": {
    "played": 7,
@@ -18,7 +18,7 @@
    "with_attendance": 6
   },
   "Fiatc Girona": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 7
   },
   "Ilerna Lleida": {
@@ -58,26 +58,48 @@
    "with_attendance": 7
   },
   "Rio Breogan": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Surne Bilbao": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 7
   },
   "Ucam Murcia": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Unicaja": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Valencia Basket": {
    "played": 6,
    "with_attendance": 6
   }
  },
- "games": [],
- "updated": "2026-12-28T23:20:03+00:00"
+ "games": [
+  {
+   "id": "105501",
+   "date": "",
+   "home": "Surne Bilbao",
+   "away": "Ilerna Lleida",
+   "url": "https://live.acb.com/partidos/surne-bilbao-vs-ilerna-lleida-105501/resumen"
+  },
+  {
+   "id": "105502",
+   "date": "",
+   "home": "Rio Breogan",
+   "away": "Leyma Coruna",
+   "url": "https://live.acb.com/partidos/rio-breogan-vs-leyma-coruna-105502/resumen"
+  },
+  {
+   "id": "105503",
+   "date": "",
+   "home": "Fiatc Girona",
+   "away": "Morabanc Andorra",
+   "url": "https://live.acb.com/partidos/fiatc-girona-vs-morabanc-andorra-105503/resumen"
+  }
+ ],
+ "updated": "2026-12-31T07:54:39+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "Bonus deild",
  "season": "2026-27",
- "updated": "2026-12-30T07:51:04+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "Grindavík",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Höttur",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 578,
-   "weighted_capacity": 578,
-   "filling_rate": 0.917,
+   "weighted_capacity": 616,
+   "filling_rate": 0.9376,
    "arenas": [
     {
      "arena": "Varðarhöllin",
-     "games": 4,
+     "games": 5,
      "capacity": 578
     }
    ]
@@ -50,15 +50,15 @@
   },
   {
    "club": "Keflavík",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.2856,
+   "filling_rate": 0.3452,
    "arenas": [
     {
      "arena": "Blue-höllin",
-     "games": 4,
+     "games": 5,
      "capacity": 1200
     }
    ]
@@ -190,7 +190,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "6153460": {
    "arena": "Laugardalshöll",
@@ -447,6 +447,14 @@
   "6153521": {
    "arena": "Síkið",
    "capacity": 1650
+  },
+  "6153518": {
+   "arena": "Varðarhöllin",
+   "capacity": 578
+  },
+  "6153520": {
+   "arena": "Blue-höllin",
+   "capacity": 1200
   }
  }
 }

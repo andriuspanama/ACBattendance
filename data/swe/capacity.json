@@ -1,7 +1,7 @@
 {
  "league": "Basketligan",
  "season": "2026-27",
- "updated": "2026-12-29T20:44:44+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "BC Luleå",
@@ -20,15 +20,15 @@
   },
   {
    "club": "Borås Basket",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.3953,
+   "filling_rate": 0.4134,
    "arenas": [
     {
      "arena": "Boråshallen",
-     "games": 9,
+     "games": 10,
      "capacity": 3000
     }
    ]
@@ -65,15 +65,15 @@
   },
   {
    "club": "Köping Stars",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.5536,
+   "filling_rate": 0.5703,
    "arenas": [
     {
      "arena": "Köpings Bad & Sport",
-     "games": 8,
+     "games": 9,
      "capacity": 1400
     }
    ]
@@ -125,15 +125,15 @@
   },
   {
    "club": "Södertälje BBK",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 2100,
    "weighted_capacity": 2100,
-   "filling_rate": 0.3798,
+   "filling_rate": 0.3763,
    "arenas": [
     {
      "arena": "Täljehallen",
-     "games": 9,
+     "games": 10,
      "capacity": 2100
     }
    ]
@@ -155,22 +155,22 @@
   },
   {
    "club": "Uppsala Basket",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 2200,
    "weighted_capacity": 2200,
-   "filling_rate": 0.2875,
+   "filling_rate": 0.304,
    "arenas": [
     {
      "arena": "Fyrishov",
-     "games": 7,
+     "games": 8,
      "capacity": 2200
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "fv94i5i60o": {
    "arena": "Fyrishov",
@@ -563,6 +563,22 @@
   "n5hafcr32n": {
    "arena": "Luleå Energi Arena",
    "capacity": 2700
+  },
+  "cl7ile1i5h": {
+   "arena": "Fyrishov",
+   "capacity": 2200
+  },
+  "ibblumzqwb": {
+   "arena": "Täljehallen",
+   "capacity": 2100
+  },
+  "nv3f9w823s": {
+   "arena": "Köpings Bad & Sport",
+   "capacity": 1400
+  },
+  "zt0dw1mjf9": {
+   "arena": "Boråshallen",
+   "capacity": 3000
   }
  }
 }

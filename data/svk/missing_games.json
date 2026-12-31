@@ -1,8 +1,8 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "played": 72,
- "with_attendance": 69,
+ "played": 77,
+ "with_attendance": 74,
  "missing": 3,
  "clubs": {
   "BC Komárno": {
@@ -18,8 +18,8 @@
    "with_attendance": 7
   },
   "BKM Lučenec": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Inter Basket": {
    "played": 7,
@@ -30,20 +30,20 @@
    "with_attendance": 7
   },
   "Košice Wolves": {
-   "played": 6,
-   "with_attendance": 3
+   "played": 7,
+   "with_attendance": 4
   },
   "MBK Baník Handlová": {
-   "played": 6,
-   "with_attendance": 6
-  },
-  "Nitra Blue Wings": {
-   "played": 6,
-   "with_attendance": 6
-  },
-  "Patrioti Levice": {
    "played": 7,
    "with_attendance": 7
+  },
+  "Nitra Blue Wings": {
+   "played": 7,
+   "with_attendance": 7
+  },
+  "Patrioti Levice": {
+   "played": 8,
+   "with_attendance": 8
   },
   "Spišskí Rytieri": {
    "played": 6,
@@ -73,5 +73,5 @@
    "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134494/overview"
   }
  ],
- "updated": "2026-12-27T22:51:15+00:00"
+ "updated": "2026-12-31T07:54:39+00:00"
 }

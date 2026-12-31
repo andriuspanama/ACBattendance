@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 343,
- "with_attendance": 343,
+ "played": 350,
+ "with_attendance": 350,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -50,20 +50,20 @@
    "with_attendance": 14
   },
   "Nagasaki Velca": {
+   "played": 14,
+   "with_attendance": 14
+  },
+  "Nagoya Diamond Dolphins": {
+   "played": 10,
+   "with_attendance": 10
+  },
+  "Osaka Evessa": {
    "played": 13,
    "with_attendance": 13
   },
-  "Nagoya Diamond Dolphins": {
-   "played": 9,
-   "with_attendance": 9
-  },
-  "Osaka Evessa": {
-   "played": 12,
-   "with_attendance": 12
-  },
   "Ryukyu Golden Kings": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Saga Ballooners": {
    "played": 13,
@@ -82,24 +82,24 @@
    "with_attendance": 12
   },
   "Shiga Lakes": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Shimane Susanoo Magic": {
    "played": 14,
    "with_attendance": 14
   },
   "Shinshu Brave Warriors": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Tokyo Sunrockers": {
    "played": 14,
    "with_attendance": 14
   },
   "Toyama Grouses": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Utsunomiya Brex": {
    "played": 15,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-27T14:28:35+00:00"
+ "updated": "2026-12-31T07:54:39+00:00"
 }

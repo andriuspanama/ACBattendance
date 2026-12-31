@@ -1,19 +1,19 @@
 {
  "league": "LEBL",
  "season": "2026-27",
- "updated": "2026-12-27T22:50:59+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "BC Pärnu",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1820,
    "weighted_capacity": 1820,
-   "filling_rate": 0.3885,
+   "filling_rate": 0.3815,
    "arenas": [
     {
      "arena": "Pärnu Spordihall",
-     "games": 8,
+     "games": 9,
      "capacity": 1820
     }
    ]
@@ -65,16 +65,21 @@
   },
   {
    "club": "Bigbank/Kalev",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 980,
-   "weighted_capacity": 980,
-   "filling_rate": 0.4992,
+   "weighted_capacity": 1671,
+   "filling_rate": 0.3518,
    "arenas": [
     {
      "arena": "Nord Spordihoone",
      "games": 8,
      "capacity": 980
+    },
+    {
+     "arena": "Unibet Arena",
+     "games": 1,
+     "capacity": 7200
     }
    ]
   },
@@ -190,15 +195,15 @@
   },
   {
    "club": "TalTech/ALEXELA",
-   "home_games_counted": 8,
-   "games_with_capacity": 8,
+   "home_games_counted": 9,
+   "games_with_capacity": 9,
    "capacity": 1000,
    "weighted_capacity": 1003,
-   "filling_rate": 0.7263,
+   "filling_rate": 0.7172,
    "arenas": [
     {
      "arena": "Tallinn, TalTech Spordihoone",
-     "games": 8,
+     "games": 9,
      "capacity": 1000
     }
    ]
@@ -275,7 +280,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "2027212141": {
    "arena": "Komandas Sporta Spelu Halle",
@@ -744,6 +749,18 @@
   "2027212148": {
    "arena": "Komandas Sporta Spelu Halle",
    "capacity": 2400
+  },
+  "2027212009": {
+   "arena": "Tallinn, TalTech Spordihoone",
+   "capacity": 1000
+  },
+  "2027212052": {
+   "arena": "Pärnu Spordihall",
+   "capacity": 1820
+  },
+  "2027212120": {
+   "arena": "Unibet Arena",
+   "capacity": 7200
   }
  }
 }

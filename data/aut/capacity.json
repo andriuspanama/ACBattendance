@@ -1,49 +1,49 @@
 {
  "league": "Superliga",
  "season": "2026-27",
- "updated": "2026-12-28T07:59:28+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "BC Vienna",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 500,
    "weighted_capacity": 500,
-   "filling_rate": 0.228,
+   "filling_rate": 0.21,
    "arenas": [
     {
      "arena": "Sporthalle Kagran",
-     "games": 5,
+     "games": 6,
      "capacity": 500
     }
    ]
   },
   {
    "club": "BK Karbon-X Dukes",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 1000,
    "weighted_capacity": 1000,
-   "filling_rate": 0.5257,
+   "filling_rate": 0.5238,
    "arenas": [
     {
      "arena": "Freizeitzentrum Happyland Klosterneuburg",
-     "games": 7,
+     "games": 8,
      "capacity": 1000
     }
    ]
   },
   {
    "club": "COLDAMARIS Eisenstadt Dragonz",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 550,
    "weighted_capacity": 550,
-   "filling_rate": 0.6667,
+   "filling_rate": 0.7143,
    "arenas": [
     {
      "arena": "Sportzentrum Eisenstadt",
-     "games": 6,
+     "games": 7,
      "capacity": 550
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Raiffeisen Swans Gmunden",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.542,
+   "filling_rate": 0.5355,
    "arenas": [
     {
      "arena": "Raiffeisen Sportpark Gmunden",
-     "games": 6,
+     "games": 7,
      "capacity": 2500
     }
    ]
@@ -145,15 +145,15 @@
   },
   {
    "club": "UNGER STEEL Gunners Oberwart",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2200,
    "weighted_capacity": 2200,
-   "filling_rate": 0.3826,
+   "filling_rate": 0.3799,
    "arenas": [
     {
      "arena": "Sporthalle Oberwart",
-     "games": 6,
+     "games": 7,
      "capacity": 2200
     }
    ]
@@ -175,7 +175,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-26",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "0203ecd4-78b9-11f1-be34-451111ab17d8": {
    "arena": "Sporthalle Walfersam",
@@ -476,6 +476,26 @@
   "a4d2c900-78c5-11f1-8849-613edb72d526": {
    "arena": "Landessportcenter Tirol",
    "capacity": 400
+  },
+  "0517454f-78c6-11f1-b268-fd479e7dc565": {
+   "arena": "Raiffeisen Sportpark Gmunden",
+   "capacity": 2500
+  },
+  "18d1aa27-78c6-11f1-8186-fb619808ad82": {
+   "arena": "Freizeitzentrum Happyland Klosterneuburg",
+   "capacity": 1000
+  },
+  "bdc60ec9-78c5-11f1-be92-4542331955ee": {
+   "arena": "Sporthalle Kagran",
+   "capacity": 500
+  },
+  "d44618ef-78c5-11f1-b4ba-17ca43a17dc4": {
+   "arena": "Sportzentrum Eisenstadt",
+   "capacity": 550
+  },
+  "ebc89203-78c5-11f1-9086-617c17a54d80": {
+   "arena": "Sporthalle Oberwart",
+   "capacity": 2200
   }
  }
 }

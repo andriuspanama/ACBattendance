@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-29T20:44:44+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -50,15 +50,15 @@
   },
   {
    "club": "Dziki Warszawa",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1298,
    "weighted_capacity": 1298,
-   "filling_rate": 0.952,
+   "filling_rate": 0.9544,
    "arenas": [
     {
      "arena": "Hala Koło",
-     "games": 3,
+     "games": 4,
      "capacity": 1298
     }
    ]
@@ -140,15 +140,15 @@
   },
   {
    "club": "Górnik Zamek Książ Wałbrzych",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3000,
    "weighted_capacity": 3000,
-   "filling_rate": 0.7217,
+   "filling_rate": 0.7235,
    "arenas": [
     {
      "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
-     "games": 5,
+     "games": 6,
      "capacity": 3000
     }
    ]
@@ -195,15 +195,15 @@
   },
   {
    "club": "MKS Dąbrowa Górnicza",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 2944,
    "weighted_capacity": 2944,
-   "filling_rate": 0.724,
+   "filling_rate": 0.7538,
    "arenas": [
     {
      "arena": "HWS Centrum im.Z.Cybulskiego",
-     "games": 6,
+     "games": 7,
      "capacity": 2944
     }
    ]
@@ -290,7 +290,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-29",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -663,6 +663,18 @@
   "223559": {
    "arena": "OSiR Warszawa Bemowo",
    "capacity": 1991
+  },
+  "223557": {
+   "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
+   "capacity": 3000
+  },
+  "223562": {
+   "arena": "Hala Koło",
+   "capacity": 1298
+  },
+  "223564": {
+   "arena": "HWS Centrum im.Z.Cybulskiego",
+   "capacity": 2944
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "league": "Basketligaen",
  "season": "2026-27",
- "updated": "2026-12-28T23:19:45+00:00",
+ "updated": "2026-12-31T07:54:24+00:00",
  "clubs": [
   {
    "club": "BC Copenhagen",
@@ -90,15 +90,15 @@
   },
   {
    "club": "Gladsaxe Basketball Klub",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.234,
+   "filling_rate": 0.226,
    "arenas": [
     {
      "arena": "Gladsaxe Sportscenter",
-     "games": 5,
+     "games": 6,
      "capacity": 1200
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-27",
+ "last_attendance_game": "2026-12-30",
  "games": {
   "c4hh5nig6t": {
    "arena": "Holbæk Sportsby",
@@ -522,6 +522,14 @@
   "bkvdn3yif3": {
    "arena": "Arena Næstved",
    "capacity": 2576
+  },
+  "cpqxglfj3m": {
+   "arena": "Gladsaxe Sportscenter",
+   "capacity": 1200
+  },
+  "t727it7i04": {
+   "arena": "Arena Randers",
+   "capacity": 3000
   }
  }
 }
