@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-31T20:30:01+00:00",
+ "updated": "2027-01-01T08:08:00+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -256,8 +256,8 @@
    "capacity": 6690,
    "league": "KBL",
    "source": "games",
-   "games": 13,
-   "of_games": 13,
+   "games": 14,
+   "of_games": 14,
    "league_name": "Anyang Jung Kwan Jang Red Boosters"
   },
   "Aomori Wats": {
@@ -5512,8 +5512,8 @@
    "capacity": 3660,
    "league": "KBL",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Suwon KT Sonicboom"
   },
   "Svendborg Rabbits": {
@@ -6130,8 +6130,8 @@
    "capacity": 4600,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Wonju DB Promy"
   },
   "Wurzburg Baskets": {

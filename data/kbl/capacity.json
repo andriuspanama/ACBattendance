@@ -1,19 +1,19 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2027-01-01T08:08:00+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 6690,
    "weighted_capacity": 6690,
-   "filling_rate": 0.5071,
+   "filling_rate": 0.5299,
    "arenas": [
     {
      "arena": "Anyang Jung Kwan Jang Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 6690
     }
    ]
@@ -110,15 +110,15 @@
   },
   {
    "club": "Suwon KT Sonicboom",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 3660,
    "weighted_capacity": 3660,
-   "filling_rate": 0.6976,
+   "filling_rate": 0.7071,
    "arenas": [
     {
      "arena": "Suwon KT Sonicboom Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 3660
     }
    ]
@@ -140,22 +140,22 @@
   },
   {
    "club": "Wonju DB Promy",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 4600,
    "weighted_capacity": 4600,
-   "filling_rate": 0.7344,
+   "filling_rate": 0.7431,
    "arenas": [
     {
      "arena": "Wonju DB Promy Arena",
-     "games": 11,
+     "games": 12,
      "capacity": 4600
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-01",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -656,6 +656,18 @@
   "S49G01N125": {
    "arena": "Dongchun Gymnasium",
    "capacity": 5831
+  },
+  "S49G01N126": {
+   "arena": "Suwon KT Sonicboom Arena",
+   "capacity": 3660
+  },
+  "S49G01N127": {
+   "arena": "Anyang Jung Kwan Jang Arena",
+   "capacity": 6690
+  },
+  "S49G01N128": {
+   "arena": "Wonju DB Promy Arena",
+   "capacity": 4600
   }
  }
 }

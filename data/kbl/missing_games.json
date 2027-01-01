@@ -1,13 +1,13 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 125,
- "with_attendance": 125,
+ "played": 128,
+ "with_attendance": 128,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Busan KCC Egis": {
    "played": 14,
@@ -34,18 +34,18 @@
    "with_attendance": 13
   },
   "Suwon KT Sonicboom": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Ulsan Hyundai Mobis Phoebus": {
    "played": 12,
    "with_attendance": 12
   },
   "Wonju DB Promy": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   }
  },
  "games": [],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2027-01-01T08:08:15+00:00"
 }

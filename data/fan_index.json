@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-31T20:30:13+00:00",
+ "updated": "2027-01-01T08:08:15+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -167,7 +167,7 @@
    "eligible": 10,
    "coverage": 1.0,
    "method": "this season",
-   "typical_attendance": 3222,
+   "typical_attendance": 3247,
    "typical_population": 1577838
   },
   "KLS": {
@@ -4899,16 +4899,16 @@
    "club": "Anyang Jung Kwan Jang Red Boosters",
    "population": 562168.0,
    "area": "Anyang city (MOIS resident registration, Oct 2026)",
-   "home_games": 13,
-   "reported_games": 13,
-   "average": 3392,
+   "home_games": 14,
+   "reported_games": 14,
+   "average": 3545,
    "eligible": true,
-   "filling_rate": 0.5071,
+   "filling_rate": 0.5299,
    "arena_full": false,
    "expected_europe": 3649,
-   "index_europe": 0.929,
-   "expected_league": 2939,
-   "index_league": 1.154,
+   "index_europe": 0.971,
+   "expected_league": 2962,
+   "index_league": 1.197,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4925,8 +4925,8 @@
    "arena_full": false,
    "expected_europe": 5177,
    "index_europe": 0.711,
-   "expected_league": 3529,
-   "index_league": 1.043,
+   "expected_league": 3557,
+   "index_league": 1.035,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -4943,8 +4943,8 @@
    "arena_full": false,
    "expected_europe": 4127,
    "index_europe": 0.871,
-   "expected_league": 3112,
-   "index_league": 1.155,
+   "expected_league": 3136,
+   "index_league": 1.146,
    "profile": "Strong in own league, below other European leagues"
   },
   {
@@ -4961,8 +4961,8 @@
    "arena_full": false,
    "expected_europe": 4712,
    "index_europe": 0.567,
-   "expected_league": 3338,
-   "index_league": 0.8,
+   "expected_league": 3364,
+   "index_league": 0.794,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -4979,8 +4979,8 @@
    "arena_full": false,
    "expected_europe": 4117,
    "index_europe": 1.083,
-   "expected_league": 3109,
-   "index_league": 1.435,
+   "expected_league": 3133,
+   "index_league": 1.424,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
@@ -4997,8 +4997,8 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.601,
-   "expected_league": 4109,
-   "index_league": 0.942,
+   "expected_league": 4140,
+   "index_league": 0.935,
    "profile": "In line with own league, below other European leagues"
   },
   {
@@ -5015,8 +5015,8 @@
    "arena_full": false,
    "expected_europe": 6445,
    "index_europe": 0.495,
-   "expected_league": 4109,
-   "index_league": 0.777,
+   "expected_league": 4140,
+   "index_league": 0.771,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5025,16 +5025,16 @@
    "club": "Suwon KT Sonicboom",
    "population": 1186417.0,
    "area": "Suwon city (MOIS resident registration, Oct 2026)",
-   "home_games": 12,
-   "reported_games": 12,
-   "average": 2553,
+   "home_games": 13,
+   "reported_games": 13,
+   "average": 2588,
    "eligible": true,
-   "filling_rate": 0.6976,
+   "filling_rate": 0.7071,
    "arena_full": false,
    "expected_europe": 4204,
-   "index_europe": 0.607,
-   "expected_league": 3141,
-   "index_league": 0.813,
+   "index_europe": 0.616,
+   "expected_league": 3166,
+   "index_league": 0.818,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5051,8 +5051,8 @@
    "arena_full": false,
    "expected_europe": 3986,
    "index_europe": 0.579,
-   "expected_league": 3060,
-   "index_league": 0.754,
+   "expected_league": 3084,
+   "index_league": 0.748,
    "profile": "Below own league and other European leagues"
   },
   {
@@ -5061,16 +5061,16 @@
    "club": "Wonju DB Promy",
    "population": 361503.0,
    "area": "Wonju FUA (OECD 2023)",
-   "home_games": 11,
-   "reported_games": 11,
-   "average": 3378,
+   "home_games": 12,
+   "reported_games": 12,
+   "average": 3418,
    "eligible": true,
-   "filling_rate": 0.7344,
+   "filling_rate": 0.7431,
    "arena_full": false,
    "expected_europe": 3322,
-   "index_europe": 1.017,
-   "expected_league": 2826,
-   "index_league": 1.195,
+   "index_europe": 1.029,
+   "expected_league": 2848,
+   "index_league": 1.2,
    "profile": "Strong in own league, in line with other European leagues"
   },
   {
