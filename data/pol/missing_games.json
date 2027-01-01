@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 96,
- "with_attendance": 96,
+ "played": 97,
+ "with_attendance": 97,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -58,8 +58,8 @@
    "with_attendance": 1
   },
   "PGE Start Lublin": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Tasomix Rosiek Stal Ostrów Wielkopolski": {
    "played": 6,
@@ -75,5 +75,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2027-01-01T20:49:37+00:00"
 }

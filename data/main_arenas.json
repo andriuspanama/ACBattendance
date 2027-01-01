@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-01T08:08:00+00:00",
+ "updated": "2027-01-01T20:49:18+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -190,8 +190,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 17,
-   "of_games": 17,
+   "games": 18,
+   "of_games": 18,
    "league_name": "Alvark Tokyo"
   },
   "Alytus Patriotai": {
@@ -3664,8 +3664,8 @@
    "capacity": 6500,
    "league": "B.Premier",
    "source": "games",
-   "games": 13,
-   "of_games": 13,
+   "games": 14,
+   "of_games": 14,
    "league_name": "Kawasaki Brave Thunders"
   },
   "Keflavik IF": {
@@ -3745,8 +3745,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Kobe Storks"
   },
   "Kobrat": {
@@ -5488,8 +5488,8 @@
    "capacity": 4119,
    "league": "PLK",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "PGE Start Lublin"
   },
   "Stjarnan": {
@@ -5638,8 +5638,8 @@
    "capacity": 4340,
    "league": "NBL",
    "source": "games",
-   "games": 8,
-   "of_games": 10,
+   "games": 9,
+   "of_games": 11,
    "league_name": "Tasmania JackJumpers"
   },
   "Team FOG Naestved": {
@@ -5908,8 +5908,8 @@
    "capacity": 5831,
    "league": "KBL",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Ulsan Hyundai Mobis Phoebus"
   },
   "Umana Reyer Venezia": {

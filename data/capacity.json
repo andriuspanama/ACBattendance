@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2026-12-31T20:30:01+00:00",
+ "updated": "2027-01-01T20:49:18+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -908,6 +908,14 @@
   "105532": {
    "arena": "Palau Girona-Fontajau",
    "capacity": 5750
+  },
+  "105533": {
+   "arena": "Coliseum",
+   "capacity": 9300
+  },
+  "105534": {
+   "arena": "Pavelló Nou Congost",
+   "capacity": 5000
   }
  }
 }

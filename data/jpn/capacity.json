@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2027-01-01T20:49:18+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -35,15 +35,15 @@
   },
   {
    "club": "Alvark Tokyo",
-   "home_games_counted": 17,
-   "games_with_capacity": 17,
+   "home_games_counted": 18,
+   "games_with_capacity": 18,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8631,
+   "filling_rate": 0.8684,
    "arenas": [
     {
      "arena": "Toyota Arena Tokyo",
-     "games": 17,
+     "games": 18,
      "capacity": 10000
     }
    ]
@@ -130,30 +130,30 @@
   },
   {
    "club": "Kawasaki Brave Thunders",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 6500,
    "weighted_capacity": 6500,
-   "filling_rate": 0.6856,
+   "filling_rate": 0.6853,
    "arenas": [
     {
      "arena": "Tokyu Dresser Todoroki Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 6500
     }
    ]
   },
   {
    "club": "Kobe Storks",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.6543,
+   "filling_rate": 0.6519,
    "arenas": [
     {
      "arena": "Glion Arena Kobe",
-     "games": 12,
+     "games": 13,
      "capacity": 10000
     }
    ]
@@ -443,7 +443,7 @@
    ]
   }
  ],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-01",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1843,6 +1843,18 @@
   },
   "506729": {
    "arena": "Okinawa Suntory Arena",
+   "capacity": 10000
+  },
+  "506730": {
+   "arena": "Toyota Arena Tokyo",
+   "capacity": 10000
+  },
+  "506731": {
+   "arena": "Tokyu Dresser Todoroki Arena",
+   "capacity": 6500
+  },
+  "506732": {
+   "arena": "Glion Arena Kobe",
    "capacity": 10000
   }
  }

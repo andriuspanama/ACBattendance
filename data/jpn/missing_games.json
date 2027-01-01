@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 350,
- "with_attendance": 350,
+ "played": 353,
+ "with_attendance": 353,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -14,8 +14,8 @@
    "with_attendance": 14
   },
   "Alvark Tokyo": {
-   "played": 17,
-   "with_attendance": 17
+   "played": 18,
+   "with_attendance": 18
   },
   "Chibajets": {
    "played": 16,
@@ -34,12 +34,12 @@
    "with_attendance": 14
   },
   "Kawasaki Brave Thunders": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Kobe Storks": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Kyoto Hannaryz": {
    "played": 17,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2027-01-01T20:49:37+00:00"
 }

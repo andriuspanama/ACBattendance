@@ -1,19 +1,19 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "updated": "2026-12-31T20:30:01+00:00",
+ "updated": "2027-01-01T20:49:18+00:00",
  "clubs": [
   {
    "club": "Bnei Penlink Herzliya",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1240,
    "weighted_capacity": 1240,
-   "filling_rate": 0.8952,
+   "filling_rate": 0.891,
    "arenas": [
     {
      "arena": "HaYovel Herzliya",
-     "games": 5,
+     "games": 6,
      "capacity": 1240
     }
    ]
@@ -65,45 +65,45 @@
   },
   {
    "club": "Hapoel IBI Tel Aviv",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 3536,
    "weighted_capacity": 3536,
-   "filling_rate": 0.5029,
+   "filling_rate": 0.4942,
    "arenas": [
     {
      "arena": "Shlomo Group Arena",
-     "games": 4,
+     "games": 5,
      "capacity": 3536
     }
    ]
   },
   {
    "club": "Hapoel Irony Eilat",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 4,
+   "games_with_capacity": 4,
    "capacity": 1374,
    "weighted_capacity": 1374,
-   "filling_rate": 0.6177,
+   "filling_rate": 0.6559,
    "arenas": [
     {
      "arena": "Begin Arena",
-     "games": 3,
+     "games": 4,
      "capacity": 1374
     }
    ]
   },
   {
    "club": "Hapoel Maoz Daniel Holon",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 5337,
    "weighted_capacity": 5337,
-   "filling_rate": 0.2965,
+   "filling_rate": 0.2949,
    "arenas": [
     {
      "arena": "Holon Toto Hall",
-     "games": 4,
+     "games": 5,
      "capacity": 5337
     }
    ]
@@ -125,45 +125,45 @@
   },
   {
    "club": "Ironi Hai Motors Ness Ziona",
-   "home_games_counted": 3,
-   "games_with_capacity": 3,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 1300,
    "weighted_capacity": 1300,
-   "filling_rate": 0.6626,
+   "filling_rate": 0.6951,
    "arenas": [
     {
      "arena": "Lev Hamoshava",
-     "games": 3,
+     "games": 5,
      "capacity": 1300
     }
    ]
   },
   {
    "club": "Ironi Lati Kiryat Ata",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1200,
    "weighted_capacity": 1200,
-   "filling_rate": 0.5878,
+   "filling_rate": 0.6025,
    "arenas": [
     {
      "arena": "Remez Hall",
-     "games": 5,
+     "games": 6,
      "capacity": 1200
     }
    ]
   },
   {
    "club": "Maccabi Cnaan Group Ramat Gan",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1400,
    "weighted_capacity": 1400,
-   "filling_rate": 0.4329,
+   "filling_rate": 0.5038,
    "arenas": [
     {
      "arena": "Zisman Hall",
-     "games": 4,
+     "games": 6,
      "capacity": 1400
     }
    ]
@@ -185,30 +185,30 @@
   },
   {
    "club": "Maccabi Rotshtein Ashdod",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2009,
    "weighted_capacity": 2009,
-   "filling_rate": 0.3564,
+   "filling_rate": 0.4355,
    "arenas": [
     {
      "arena": "HaKiriya Arena",
-     "games": 5,
+     "games": 6,
      "capacity": 2009
     }
    ]
   },
   {
    "club": "Maccabi Tapuzina Rishon LeZion",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 1620,
    "weighted_capacity": 1620,
-   "filling_rate": 0.7433,
+   "filling_rate": 0.7741,
    "arenas": [
     {
      "arena": "Beit Maccabi Rishon LeZion",
-     "games": 5,
+     "games": 6,
      "capacity": 1620
     }
    ]

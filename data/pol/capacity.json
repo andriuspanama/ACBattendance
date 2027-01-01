@@ -1,7 +1,7 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2027-01-01T20:49:18+00:00",
  "clubs": [
   {
    "club": "AMW Arka Gdynia",
@@ -225,15 +225,15 @@
   },
   {
    "club": "PGE Start Lublin",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 4119,
    "weighted_capacity": 4119,
-   "filling_rate": 0.2577,
+   "filling_rate": 0.2604,
    "arenas": [
     {
      "arena": "MOSiR Globus",
-     "games": 7,
+     "games": 8,
      "capacity": 4119
     }
    ]
@@ -290,7 +290,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-01",
  "games": {
   "223465": {
    "arena": "Hala Sportowa 100-lecia Sopotu",
@@ -675,6 +675,10 @@
   "223564": {
    "arena": "HWS Centrum im.Z.Cybulskiego",
    "capacity": 2944
+  },
+  "223571": {
+   "arena": "MOSiR Globus",
+   "capacity": 4119
   }
  }
 }

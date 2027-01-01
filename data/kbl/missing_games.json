@@ -1,8 +1,8 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "played": 128,
- "with_attendance": 128,
+ "played": 129,
+ "with_attendance": 129,
  "missing": 0,
  "clubs": {
   "Anyang Jung Kwan Jang Red Boosters": {
@@ -38,8 +38,8 @@
    "with_attendance": 13
   },
   "Ulsan Hyundai Mobis Phoebus": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Wonju DB Promy": {
    "played": 12,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2027-01-01T08:08:15+00:00"
+ "updated": "2027-01-01T20:49:37+00:00"
 }
