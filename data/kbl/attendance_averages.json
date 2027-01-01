@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2026-12-31T20:31:12+00:00",
+  "updated": "2027-01-01T07:54:26+00:00",
   "clubs": [
     {
       "league": "KBL",
@@ -87,15 +87,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Wonju DB Promy",
-      "home_games_counted": 11,
-      "average": 3378,
-      "total": 37163,
+      "home_games_counted": 12,
+      "average": 3418,
+      "total": 41021,
       "max": 4352,
       "min": 2364,
       "arenas": [
         {
           "arena": "Wonju DB Promy Arena",
-          "games": 11
+          "games": 12
         }
       ]
     },
