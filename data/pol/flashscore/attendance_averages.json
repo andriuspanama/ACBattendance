@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2027-01-01T10:02:52+00:00",
+  "updated": "2027-01-01T20:34:56+00:00",
   "games": {
-    "checked": 104,
-    "with_attendance": 104
+    "checked": 105,
+    "with_attendance": 105
   },
   "clubs": [
     {
@@ -161,9 +161,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Lublin",
-      "home_games_counted": 8,
-      "average": 1046,
-      "total": 8365,
+      "home_games_counted": 9,
+      "average": 1057,
+      "total": 9516,
       "max": 1411,
       "min": 713
     }

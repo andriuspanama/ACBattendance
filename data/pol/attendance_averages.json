@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2027-01-01T10:02:59+00:00",
+  "updated": "2027-01-01T20:35:04+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -283,15 +283,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "PGE Start Lublin",
-      "home_games_counted": 7,
-      "average": 1061,
-      "total": 7429,
+      "home_games_counted": 8,
+      "average": 1072,
+      "total": 8580,
       "max": 1411,
       "min": 713,
       "arenas": [
         {
           "arena": "MOSiR Globus",
-          "games": 7
+          "games": 8
         }
       ]
     }
