@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2026-12-31T20:30:01+00:00",
+ "updated": "2027-01-02T10:32:44+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -9,7 +9,7 @@
    "games_with_capacity": 8,
    "capacity": 13488,
    "weighted_capacity": 12900,
-   "filling_rate": 0.6176,
+   "filling_rate": 0.7341,
    "arenas": [
     {
      "arena": "Uber Arena",

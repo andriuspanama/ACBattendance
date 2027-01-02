@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2027-01-02T07:41:13+00:00",
+ "updated": "2027-01-02T10:32:44+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -161,10 +161,10 @@
   {
    "club": "Kyoto Hannaryz",
    "home_games_counted": 17,
-   "games_with_capacity": 15,
+   "games_with_capacity": 17,
    "capacity": 4300,
-   "weighted_capacity": 4300,
-   "filling_rate": 0.9396,
+   "weighted_capacity": 4575,
+   "filling_rate": 0.937,
    "arenas": [
     {
      "arena": "Nissin Electric Arena Kyoto",
@@ -174,7 +174,7 @@
     {
      "arena": "Shimazu Arena Kyoto",
      "games": 2,
-     "capacity": null
+     "capacity": 6636
     }
    ]
   },
@@ -434,15 +434,7 @@
    ]
   }
  ],
- "unknown_arenas": [
-  {
-   "arena": "Shimazu Arena Kyoto",
-   "games": 2,
-   "clubs": [
-    "Kyoto Hannaryz"
-   ]
-  }
- ],
+ "unknown_arenas": [],
  "last_attendance_game": "2027-01-02",
  "games": {
   "506381": {
@@ -1759,7 +1751,7 @@
   },
   "506708": {
    "arena": "Shimazu Arena Kyoto",
-   "capacity": null
+   "capacity": 6636
   },
   "506709": {
    "arena": "Bandai Namco Arena Matsue",
@@ -1811,7 +1803,7 @@
   },
   "506721": {
    "arena": "Shimazu Arena Kyoto",
-   "capacity": null
+   "capacity": 6636
   },
   "506722": {
    "arena": "Bandai Namco Arena Matsue",
