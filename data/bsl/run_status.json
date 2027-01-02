@@ -3,11 +3,8 @@
  "source": "Google Sheets + FIBA LiveStats",
  "ok": true,
  "error": "",
- "notes": [
-  "4 rungtynės be lankomumo FIBA LiveStats – įrašykite ranka lape",
-  "Patikrinta 4 sužaistų rungtynių, bet nė vienose nerasta lankomumo"
- ],
+ "notes": [],
  "last_ok": "2027-01-02T11:02:58+00:00",
  "last_new_attendance": "2027-01-02T11:07:40+00:00",
- "run_at": "2027-01-02T11:07:40+00:00"
+ "run_at": "2027-01-02T11:11:23+00:00"
 }
