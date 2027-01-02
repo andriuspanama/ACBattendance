@@ -1,10 +1,10 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2027-01-02T07:16:19+00:00",
+  "updated": "2027-01-02T18:46:40+00:00",
   "games": {
-    "checked": 105,
-    "with_attendance": 105
+    "checked": 108,
+    "with_attendance": 108
   },
   "clubs": [
     {
@@ -61,10 +61,10 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Ostrow Wielkopolski",
-      "home_games_counted": 7,
-      "average": 2518,
-      "total": 17627,
-      "max": 2950,
+      "home_games_counted": 8,
+      "average": 2577,
+      "total": 20619,
+      "max": 2992,
       "min": 1980
     },
     {
@@ -81,9 +81,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Gornik Walbrzych",
-      "home_games_counted": 7,
-      "average": 2173,
-      "total": 15213,
+      "home_games_counted": 8,
+      "average": 2172,
+      "total": 17380,
       "max": 2211,
       "min": 2112
     },
@@ -141,9 +141,9 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Torun",
-      "home_games_counted": 6,
-      "average": 1457,
-      "total": 8741,
+      "home_games_counted": 7,
+      "average": 1462,
+      "total": 10231,
       "max": 2519,
       "min": 783
     },

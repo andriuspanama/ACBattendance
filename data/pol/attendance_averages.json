@@ -1,7 +1,7 @@
 {
   "league": "PLK",
   "season": "2026-27",
-  "updated": "2027-01-02T07:16:27+00:00",
+  "updated": "2027-01-02T18:46:50+00:00",
   "clubs": [
     {
       "league": "PLK",
@@ -111,15 +111,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-      "home_games_counted": 6,
-      "average": 2496,
-      "total": 14977,
-      "max": 2950,
+      "home_games_counted": 7,
+      "average": 2567,
+      "total": 17969,
+      "max": 2992,
       "min": 1980,
       "arenas": [
         {
           "arena": "3mk Arena Ostrów",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -143,15 +143,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Górnik Zamek Książ Wałbrzych",
-      "home_games_counted": 6,
+      "home_games_counted": 7,
       "average": 2170,
-      "total": 13023,
+      "total": 15190,
       "max": 2211,
       "min": 2112,
       "arenas": [
         {
           "arena": "Hala Widowiskowo-Sportowa Aqua Zdrój",
-          "games": 6
+          "games": 7
         }
       ]
     },
@@ -251,15 +251,15 @@
       "league": "PLK",
       "season": "2026-27",
       "club": "Arriva Lotto Twarde Pierniki Toruń",
-      "home_games_counted": 6,
-      "average": 1457,
-      "total": 8741,
+      "home_games_counted": 7,
+      "average": 1462,
+      "total": 10231,
       "max": 2519,
       "min": 783,
       "arenas": [
         {
           "arena": "Kujawsko-Pomorska Arena Toruń",
-          "games": 6
+          "games": 7
         }
       ]
     },
