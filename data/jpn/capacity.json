@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2027-01-02T10:32:44+00:00",
+ "updated": "2027-01-02T11:33:41+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -293,8 +293,8 @@
    "home_games_counted": 12,
    "games_with_capacity": 12,
    "capacity": 2172,
-   "weighted_capacity": 2660,
-   "filling_rate": 0.973,
+   "weighted_capacity": 2738,
+   "filling_rate": 0.9453,
    "arenas": [
     {
      "arena": "Kariyashi Taiikukan",
@@ -304,7 +304,7 @@
     {
      "arena": "Wing Arena Kariya",
      "games": 6,
-     "capacity": 2700
+     "capacity": 3300
     }
    ]
   },
@@ -1375,7 +1375,7 @@
   },
   "506614": {
    "arena": "Wing Arena Kariya",
-   "capacity": 2700
+   "capacity": 3300
   },
   "506615": {
    "arena": "IG Arena",
@@ -1575,7 +1575,7 @@
   },
   "506664": {
    "arena": "Wing Arena Kariya",
-   "capacity": 2700
+   "capacity": 3300
   },
   "506665": {
    "arena": "Shiga Daihatsu Arena",
@@ -1615,7 +1615,7 @@
   },
   "506675": {
    "arena": "Wing Arena Kariya",
-   "capacity": 2700
+   "capacity": 3300
   },
   "506676": {
    "arena": "Ookini Arena Maishima",
@@ -1687,7 +1687,7 @@
   },
   "506692": {
    "arena": "Wing Arena Kariya",
-   "capacity": 2700
+   "capacity": 3300
   },
   "506693": {
    "arena": "Ookini Arena Maishima",
@@ -1739,7 +1739,7 @@
   },
   "506705": {
    "arena": "Wing Arena Kariya",
-   "capacity": 2700
+   "capacity": 3300
   },
   "506706": {
    "arena": "IG Arena",
@@ -1791,7 +1791,7 @@
   },
   "506718": {
    "arena": "Wing Arena Kariya",
-   "capacity": 2700
+   "capacity": 3300
   },
   "506719": {
    "arena": "IG Arena",

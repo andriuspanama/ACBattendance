@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-02T11:08:03+00:00",
+ "updated": "2027-01-02T11:33:41+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2007,12 +2007,12 @@
    "league_name": "Esgueira Aveiro OLI"
   },
   "FC Arges Pitesti": {
-   "arena": "Sala Sporturilor Trivale",
+   "arena": "Pitești Arena",
    "city": "Pitești",
-   "lat": 44.84579,
-   "lon": 24.86879,
-   "capacity": 2000,
-   "league": "LNBM",
+   "lat": 44.839525,
+   "lon": 24.893884,
+   "capacity": 4900,
+   "league": "Europe",
    "source": "games",
    "games": 6,
    "of_games": 6,
@@ -2308,7 +2308,7 @@
    "city": "Trier",
    "lat": 49.77164,
    "lon": 6.66381,
-   "capacity": 5495,
+   "capacity": 5650,
    "league": "BBL",
    "source": "games",
    "games": 7,
@@ -5212,7 +5212,7 @@
    "city": "Kariya",
    "lat": 35.019371,
    "lon": 137.0103361,
-   "capacity": 2700,
+   "capacity": 3300,
    "league": "B.Premier",
    "source": "games",
    "games": 6,

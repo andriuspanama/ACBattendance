@@ -1,7 +1,7 @@
 {
  "league": "LNBM",
  "season": "2026-27",
- "updated": "2026-12-31T20:30:01+00:00",
+ "updated": "2027-01-02T11:33:41+00:00",
  "clubs": [
   {
    "club": "CS Dinamo Bucuresti",
@@ -182,14 +182,14 @@
    "club": "FC Arges Pitesti",
    "home_games_counted": 6,
    "games_with_capacity": 6,
-   "capacity": 2000,
-   "weighted_capacity": 2042,
-   "filling_rate": 0.8691,
+   "capacity": 4900,
+   "weighted_capacity": 4900,
+   "filling_rate": 0.3622,
    "arenas": [
     {
-     "arena": "Sala Sporturilor Trivale",
+     "arena": "Pitești Arena",
      "games": 6,
-     "capacity": 2000
+     "capacity": 4900
     }
    ]
   },
@@ -228,8 +228,8 @@
  "last_attendance_game": "2026-12-29",
  "games": {
   "2910760": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
+   "arena": "Pitești Arena",
+   "capacity": 4900
   },
   "2910761": {
    "arena": "Sala Gabriela Szabo",
@@ -296,8 +296,8 @@
    "capacity": 2239
   },
   "2910785": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
+   "arena": "Pitești Arena",
+   "capacity": 4900
   },
   "2910787": {
    "arena": "Sala Gabriela Szabo",
@@ -352,8 +352,8 @@
    "capacity": 2239
   },
   "2910795": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
+   "arena": "Pitești Arena",
+   "capacity": 4900
   },
   "2910790": {
    "arena": "Sala Transilvania",
@@ -420,8 +420,8 @@
    "capacity": 1700
   },
   "2910806": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
+   "arena": "Pitești Arena",
+   "capacity": 4900
   },
   "2910810": {
    "arena": "Sala Sporturilor Traian",
@@ -484,8 +484,8 @@
    "capacity": 1176
   },
   "2910814": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
+   "arena": "Pitești Arena",
+   "capacity": 4900
   },
   "2910822": {
    "arena": "Sala Mihai Viteazu",
@@ -552,8 +552,8 @@
    "capacity": 5200
   },
   "2910843": {
-   "arena": "Sala Sporturilor Trivale",
-   "capacity": 2000
+   "arena": "Pitești Arena",
+   "capacity": 4900
   }
  }
 }

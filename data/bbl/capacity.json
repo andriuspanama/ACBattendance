@@ -1,7 +1,7 @@
 {
  "league": "BBL",
  "season": "2026-27",
- "updated": "2027-01-02T10:32:44+00:00",
+ "updated": "2027-01-02T11:33:41+00:00",
  "clubs": [
   {
    "club": "ALBA BERLIN",
@@ -252,14 +252,14 @@
    "club": "VET-CONCEPT Gladiators Trier",
    "home_games_counted": 7,
    "games_with_capacity": 7,
-   "capacity": 5495,
-   "weighted_capacity": 5538,
-   "filling_rate": 0.9926,
+   "capacity": 5650,
+   "weighted_capacity": 5650,
+   "filling_rate": 0.9729,
    "arenas": [
     {
      "arena": "SWT-Arena",
      "games": 7,
-     "capacity": 5495
+     "capacity": 5650
     }
    ]
   },
@@ -360,7 +360,7 @@
   },
   "2007034": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006901": {
    "arena": "Brose Arena Bamberg",
@@ -376,7 +376,7 @@
   },
   "2006903": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006904": {
    "arena": "Telekom Dome Bonn",
@@ -448,7 +448,7 @@
   },
   "2006876": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006877": {
    "arena": "Große EWE Arena Oldenburg",
@@ -564,7 +564,7 @@
   },
   "2006860": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006861": {
    "arena": "Stadthalle Weißenfels",
@@ -628,7 +628,7 @@
   },
   "2006840": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006841": {
    "arena": "Große EWE Arena Oldenburg",
@@ -732,7 +732,7 @@
   },
   "2006828": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006811": {
    "arena": "MHPArena Ludwigsburg",
@@ -776,7 +776,7 @@
   },
   "2006956": {
    "arena": "SWT-Arena",
-   "capacity": 5495
+   "capacity": 5650
   },
   "2006957": {
    "arena": "tectake ARENA Würzburg",
