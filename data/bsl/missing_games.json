@@ -1,8 +1,8 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 103,
- "with_attendance": 103,
+ "played": 104,
+ "with_attendance": 104,
  "missing": 0,
  "clubs": {
   "Aliağa Petkim Spor": {
@@ -30,8 +30,8 @@
    "with_attendance": 7
   },
   "Esenler Erokspor": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Fenerbahçe Tarfin": {
    "played": 6,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2027-01-02T11:08:16+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }

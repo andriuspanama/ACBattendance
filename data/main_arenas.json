@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-02T11:33:41+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -10,8 +10,8 @@
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Sendai 89ers"
   },
   "ADA Blois Basket 41": {
@@ -94,8 +94,8 @@
    "capacity": 10050,
    "league": "NBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Adelaide 36ers"
   },
   "Aix Maurienne Savoie Basket AMSB": {
@@ -226,6 +226,15 @@
    "games": 14,
    "of_games": 15,
    "league_name": "Anadolu Efes"
+  },
+  "Anorthosis Famagusta B.C.": {
+   "arena": "Second Technical School Hall",
+   "city": "Limassol",
+   "lat": 34.676824,
+   "lon": 33.033094,
+   "capacity": null,
+   "league": "Other",
+   "source": "sheet"
   },
   "Antwerp Giants": {
    "arena": "Lotto Arena",
@@ -455,7 +464,7 @@
    "league": "Basketligaen",
    "source": "games",
    "games": 5,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "BC Copenhagen"
   },
   "BC Dynamo Vladivostok": {
@@ -934,8 +943,8 @@
    "capacity": 1400,
    "league": "Czech NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 10,
+   "games": 10,
+   "of_games": 11,
    "league_name": "BK KVIS Pardubice"
   },
   "BK Patrioti Levice": {
@@ -982,8 +991,8 @@
    "capacity": 1250,
    "league": "Basketligaen",
    "source": "games",
-   "games": 8,
-   "of_games": 8,
+   "games": 9,
+   "of_games": 9,
    "league_name": "BK Vejen"
   },
   "BK Ventspils": {
@@ -1180,8 +1189,8 @@
    "capacity": 11500,
    "league": "BBL",
    "source": "games",
-   "games": 1,
-   "of_games": 1,
+   "games": 2,
+   "of_games": 2,
    "league_name": "FC Bayern Basketball"
   },
   "Bears Academy": {
@@ -1406,6 +1415,15 @@
    "lat": 28.10301,
    "lon": -15.45694,
    "capacity": 10000,
+   "league": "Other",
+   "source": "sheet"
+  },
+  "CB Liege": {
+   "arena": "Province Ballons Arena",
+   "city": "Waremme",
+   "lat": 50.6854559,
+   "lon": 5.2534943,
+   "capacity": 900,
    "league": "Other",
    "source": "sheet"
   },
@@ -1951,7 +1969,7 @@
    "city": "Matsuyama",
    "lat": 33.836356,
    "lon": 132.755153,
-   "capacity": null,
+   "capacity": 2516,
    "league": "Other",
    "source": "sheet"
   },
@@ -2228,6 +2246,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "GKK Štip": {
+   "arena": "Jackson Arena",
+   "city": "Štip",
+   "lat": 41.7374042,
+   "lon": 22.198676,
+   "capacity": 1300,
+   "league": "Other",
+   "source": "sheet"
+  },
   "GTK Gliwice": {
    "arena": "Prezero Arena Gliwice",
    "city": "Gliwice",
@@ -2335,8 +2362,8 @@
    "capacity": 3000,
    "league": "PLK",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Górnik Zamek Książ Wałbrzych"
   },
   "Goyang Sono Skygunners": {
@@ -2653,8 +2680,8 @@
    "capacity": 6000,
    "league": "NBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Illawarra Hawks"
   },
   "Iraklis B.C.": {
@@ -3131,15 +3158,6 @@
    "league": "Other",
    "source": "sheet"
   },
-  "KK Madžari 2023": {
-   "arena": "Naum Naumovski Borče Sports Hall (Madžari)",
-   "city": "Skopje",
-   "lat": 41.9987947,
-   "lon": 21.4994953,
-   "capacity": null,
-   "league": "Other",
-   "source": "sheet"
-  },
   "KK Mega Basket": {
    "arena": "Hala sportova Ranko Žeravica",
    "city": "Beograd",
@@ -3278,6 +3296,15 @@
    "of_games": 7,
    "league_name": "KK Samobor"
   },
+  "KK Skopje 2023": {
+   "arena": "Jane Sandanski Arena",
+   "city": "Skopje",
+   "lat": 41.99325,
+   "lon": 21.46487,
+   "capacity": 5850,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Sloboda Užice": {
    "arena": "Hala Veliki park",
    "city": "Užice",
@@ -3294,15 +3321,6 @@
    "lon": 20.6938419,
    "capacity": 3331,
    "league": "KLS",
-   "source": "sheet"
-  },
-  "KK Sokoli 1933": {
-   "arena": "Sports Hall Vančo Prke (Jackson Arena)",
-   "city": "Štip",
-   "lat": 41.73571,
-   "lon": 22.193031,
-   "capacity": null,
-   "league": "Other",
    "source": "sheet"
   },
   "KK Spartak Subotica": {
@@ -3440,6 +3458,15 @@
    "league": "Other",
    "source": "sheet"
   },
+  "KK Vršac": {
+   "arena": "Millennium Centar",
+   "city": "Vršac",
+   "lat": 45.117956,
+   "lon": 21.3108872,
+   "capacity": 4400,
+   "league": "Other",
+   "source": "sheet"
+  },
   "KK Zabok": {
    "arena": "Gradska sportska dvorana Zabok",
    "city": "Zabok",
@@ -3461,7 +3488,7 @@
    "league": "ABA",
    "source": "games",
    "games": 6,
-   "of_games": 6,
+   "of_games": 7,
    "league_name": "Zadar"
   },
   "KK Zlatibor": {
@@ -3628,8 +3655,8 @@
    "capacity": 3500,
    "league": "Korisliiga",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Kauhajoki"
   },
   "Karsiyaka Basket": {
@@ -3733,8 +3760,8 @@
    "capacity": 1300,
    "league": "Korisliiga",
    "source": "games",
-   "games": 8,
-   "of_games": 9,
+   "games": 9,
+   "of_games": 10,
    "league_name": "Kipinä Basket"
   },
   "Kobe Storks": {
@@ -3835,8 +3862,8 @@
    "capacity": 1076,
    "league": "Korisliiga",
    "source": "games",
-   "games": 9,
-   "of_games": 9,
+   "games": 10,
+   "of_games": 10,
    "league_name": "Kouvot"
   },
   "Košice Wolves": {
@@ -3956,6 +3983,15 @@
    "of_games": 7,
    "league_name": "Legia Warszawa"
   },
+  "Leonessa Brescia": {
+   "arena": "PalaLeonessa A2A",
+   "city": "Brescia",
+   "lat": 45.5272873,
+   "lon": 10.1749369,
+   "capacity": 5200,
+   "league": "Other",
+   "source": "sheet"
+  },
   "Levanga Hokkaido": {
    "arena": "Hokkai Kitayell",
    "city": "Sapporo",
@@ -3964,8 +4000,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 14,
-   "of_games": 14,
+   "games": 15,
+   "of_games": 15,
    "league_name": "Levanga Hokkaido"
   },
   "Liaoning Flying Leopards": {
@@ -4303,8 +4339,8 @@
    "capacity": 6000,
    "league": "B.Premier",
    "source": "games",
-   "games": 14,
-   "of_games": 14,
+   "games": 15,
+   "of_games": 15,
    "league_name": "Nagasaki Velca"
   },
   "Nagoya Diamond Dolphins": {
@@ -4315,8 +4351,8 @@
    "capacity": 15000,
    "league": "B.Premier",
    "source": "games",
-   "games": 10,
-   "of_games": 10,
+   "games": 11,
+   "of_games": 11,
    "league_name": "Nagoya Diamond Dolphins"
   },
   "Nanterre 92": {
@@ -4528,8 +4564,8 @@
    "capacity": 6000,
    "league": "ACB",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Monbus Obradoiro"
   },
   "Olimpia Milano": {
@@ -4540,8 +4576,8 @@
    "capacity": 12700,
    "league": "LBA",
    "source": "games",
-   "games": 7,
-   "of_games": 7,
+   "games": 8,
+   "of_games": 8,
    "league_name": "Armani Olimpia Milano"
   },
   "Olympiacos B.C.": {
@@ -4969,8 +5005,8 @@
    "capacity": 10000,
    "league": "B.Premier",
    "source": "games",
-   "games": 13,
-   "of_games": 13,
+   "games": 14,
+   "of_games": 14,
    "league_name": "Ryukyu Golden Kings"
   },
   "SAM Basket Massagno": {
@@ -5026,6 +5062,15 @@
    "games": 2,
    "of_games": 2,
    "league_name": "SCM Universitatea Craiova"
+  },
+  "SG Lutzel - Post Koblenz": {
+   "arena": "EPG Arena",
+   "city": "Koblenz",
+   "lat": 50.331316,
+   "lon": 7.584782,
+   "capacity": 4022,
+   "league": "Other",
+   "source": "sheet"
   },
   "SIG Strasbourg": {
    "arena": "Rhénus Sport",
@@ -5113,8 +5158,8 @@
    "capacity": 8400,
    "league": "B.Premier",
    "source": "games",
-   "games": 13,
-   "of_games": 13,
+   "games": 14,
+   "of_games": 14,
    "league_name": "Saga Ballooners"
   },
   "Saint - Quentin BB": {
@@ -5155,8 +5200,8 @@
    "capacity": 4830,
    "league": "B.Premier",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "San-En Neophoenix"
   },
   "Saski Baskonia": {
@@ -5290,8 +5335,8 @@
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
-   "games": 14,
-   "of_games": 14,
+   "games": 15,
+   "of_games": 15,
    "league_name": "Shimane Susanoo Magic"
   },
   "Shinshu Brave Warriors": {
@@ -5338,8 +5383,8 @@
    "capacity": 2500,
    "league": "Czech NBL",
    "source": "games",
-   "games": 9,
-   "of_games": 10,
+   "games": 10,
+   "of_games": 11,
    "league_name": "SK Slavia Praha ERA NBK"
   },
   "Sloga Uppsala": {
@@ -5476,8 +5521,8 @@
    "capacity": 3086,
    "league": "PLK",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Tasomix Rosiek Stal Ostrów Wielkopolski"
   },
   "Start Lublin": {
@@ -5839,8 +5884,8 @@
    "capacity": 6248,
    "league": "PLK",
    "source": "games",
-   "games": 6,
-   "of_games": 6,
+   "games": 7,
+   "of_games": 7,
    "league_name": "Arriva Lotto Twarde Pierniki Toruń"
   },
   "U-BT Cluj - Napoca": {
@@ -6181,8 +6226,8 @@
    "capacity": 5000,
    "league": "B.Premier",
    "source": "games",
-   "games": 15,
-   "of_games": 15,
+   "games": 16,
+   "of_games": 16,
    "league_name": "Yokohama B-Corsairs"
   },
   "Yokohama Excellence": {

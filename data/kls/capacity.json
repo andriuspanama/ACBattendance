@@ -1,19 +1,19 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "updated": "2026-12-31T20:30:01+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "Bkk Radnicki",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 8000,
    "weighted_capacity": 8000,
-   "filling_rate": 0.0156,
+   "filling_rate": 0.0161,
    "arenas": [
     {
      "arena": "Košarkaška dvorana Aleksandar Nikolić",
-     "games": 6,
+     "games": 7,
      "capacity": 8000
     }
    ]
@@ -245,7 +245,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "4": {
    "arena": "Arena KK FMP",
@@ -646,6 +646,10 @@
   "107": {
    "arena": "SPC Vojvodina",
    "capacity": 500
+  },
+  "108": {
+   "arena": "Košarkaška dvorana Aleksandar Nikolić",
+   "capacity": 8000
   }
  }
 }

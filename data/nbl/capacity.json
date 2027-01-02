@@ -1,19 +1,19 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "updated": "2027-01-01T20:49:18+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "Adelaide 36ers",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 10050,
    "weighted_capacity": 10050,
-   "filling_rate": 0.9978,
+   "filling_rate": 0.9979,
    "arenas": [
     {
      "arena": "Adelaide Entertainment Centre",
-     "games": 11,
+     "games": 12,
      "capacity": 10050
     }
    ]
@@ -60,15 +60,15 @@
   },
   {
    "club": "Illawarra Hawks",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.7048,
+   "filling_rate": 0.72,
    "arenas": [
     {
      "arena": "WIN Entertainment Centre",
-     "games": 11,
+     "games": 12,
      "capacity": 6000
     }
    ]
@@ -185,7 +185,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2027-01-01",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "36dbeb55-58ad-11f1-a69b-43a6b5595d3e": {
    "arena": "John Cain Arena",
@@ -622,6 +622,14 @@
   "378eac70-58ad-11f1-89d4-c958368c756f": {
    "arena": "MyState Bank Arena",
    "capacity": 4340
+  },
+  "376dd566-58ad-11f1-a40d-e78395b5c13c": {
+   "arena": "Adelaide Entertainment Centre",
+   "capacity": 10050
+  },
+  "3791ec9a-58ad-11f1-8e37-819ec06531e4": {
+   "arena": "WIN Entertainment Centre",
+   "capacity": 6000
   }
  }
 }

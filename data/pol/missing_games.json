@@ -1,8 +1,8 @@
 {
  "league": "PLK",
  "season": "2026-27",
- "played": 97,
- "with_attendance": 97,
+ "played": 100,
+ "with_attendance": 100,
  "missing": 0,
  "clubs": {
   "AMW Arka Gdynia": {
@@ -14,8 +14,8 @@
    "with_attendance": 6
   },
   "Arriva Lotto Twarde Pierniki Toruń": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Dziki Warszawa": {
    "played": 4,
@@ -38,8 +38,8 @@
    "with_attendance": 6
   },
   "Górnik Zamek Książ Wałbrzych": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "King Szczecin": {
    "played": 5,
@@ -62,8 +62,8 @@
    "with_attendance": 8
   },
   "Tasomix Rosiek Stal Ostrów Wielkopolski": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "WKS Śląsk Wrocław": {
    "played": 6,
@@ -75,5 +75,5 @@
   }
  },
  "games": [],
- "updated": "2027-01-01T20:49:37+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }

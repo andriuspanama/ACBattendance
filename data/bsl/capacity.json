@@ -1,7 +1,7 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "updated": "2027-01-02T11:08:03+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "Aliağa Petkim Spor",
@@ -105,15 +105,15 @@
   },
   {
    "club": "Esenler Erokspor",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3200,
    "weighted_capacity": 3200,
-   "filling_rate": 0.1049,
+   "filling_rate": 0.1001,
    "arenas": [
     {
      "arena": "Beşiktaş Akatlar Spor Kompleksi",
-     "games": 6,
+     "games": 7,
      "capacity": 3200
     }
    ]
@@ -255,7 +255,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2027-01-01",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "2026-09-25-tofas-pizzabulls-bordo-bandirma": {
    "arena": "Tofaş Spor Salonu",

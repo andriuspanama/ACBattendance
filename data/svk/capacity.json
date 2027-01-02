@@ -1,7 +1,7 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "BC Komárno",
@@ -20,15 +20,15 @@
   },
   {
    "club": "BC Prievidza",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 3400,
    "weighted_capacity": 3400,
-   "filling_rate": 0.4732,
+   "filling_rate": 0.5057,
    "arenas": [
     {
      "arena": "Niké Aréna",
-     "games": 7,
+     "games": 8,
      "capacity": 3400
     }
    ]
@@ -170,7 +170,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "134450": {
    "arena": "Stará jazdiareň Košice",
@@ -479,6 +479,10 @@
   "134536": {
    "arena": "Stará jazdiareň Košice",
    "capacity": 850
+  },
+  "134539": {
+   "arena": "Niké Aréna",
+   "capacity": 3400
   }
  }
 }

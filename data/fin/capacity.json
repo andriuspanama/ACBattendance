@@ -1,7 +1,7 @@
 {
  "league": "Korisliiga",
  "season": "2026-27",
- "updated": "2027-01-01T20:49:18+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "Bisons Loimaa",
@@ -70,30 +70,30 @@
   },
   {
    "club": "Kauhajoki",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.4493,
+   "filling_rate": 0.4516,
    "arenas": [
     {
      "arena": "IKH Areena",
-     "games": 9,
+     "games": 10,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "Kipinä Basket",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1300,
-   "weighted_capacity": 1309,
-   "filling_rate": 0.8574,
+   "weighted_capacity": 1312,
+   "filling_rate": 0.8718,
    "arenas": [
     {
      "arena": "Äänekoski Areena Pankkari",
-     "games": 8,
+     "games": 9,
      "capacity": 1300
     },
     {
@@ -120,15 +120,15 @@
   },
   {
    "club": "Kouvot",
-   "home_games_counted": 9,
-   "games_with_capacity": 9,
+   "home_games_counted": 10,
+   "games_with_capacity": 10,
    "capacity": 1076,
    "weighted_capacity": 1076,
-   "filling_rate": 0.73,
+   "filling_rate": 0.7303,
    "arenas": [
     {
      "arena": "MLL Areena",
-     "games": 9,
+     "games": 10,
      "capacity": 1076
     }
    ]
@@ -195,7 +195,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "44cfe520-a1e7-11f1-8d0e-4fe1f25b2942": {
    "arena": "Motonet Areena",
@@ -624,6 +624,18 @@
   "e1e9afc1-a1e7-11f1-8189-f1f8b8d8bfff": {
    "arena": "Wintteri",
    "capacity": 1700
+  },
+  "e2c9faa9-a1e7-11f1-8b3b-9ff2446874fd": {
+   "arena": "Äänekoski Areena Pankkari",
+   "capacity": 1300
+  },
+  "e3b8badb-a1e7-11f1-9b81-77214530ea05": {
+   "arena": "MLL Areena",
+   "capacity": 1076
+  },
+  "e808ede7-a1e7-11f1-a444-b5b6ac4382a6": {
+   "arena": "IKH Areena",
+   "capacity": 3500
   }
  }
 }

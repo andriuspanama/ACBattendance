@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2027-01-02T07:41:13+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -140,15 +140,15 @@
   },
   {
    "club": "Monbus Obradoiro",
-   "home_games_counted": 7,
-   "games_with_capacity": 7,
+   "home_games_counted": 8,
+   "games_with_capacity": 8,
    "capacity": 6000,
-   "weighted_capacity": 6020,
-   "filling_rate": 0.9397,
+   "weighted_capacity": 6025,
+   "filling_rate": 0.9473,
    "arenas": [
     {
      "arena": "Multiusos Fontes do Sar",
-     "games": 7,
+     "games": 8,
      "capacity": 6000
     }
    ]
@@ -275,7 +275,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-31",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "105375": {
    "arena": "Bilbao Arena",

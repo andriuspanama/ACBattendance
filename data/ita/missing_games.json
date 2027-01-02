@@ -1,8 +1,8 @@
 {
  "league": "LBA",
  "season": "2026-27",
- "played": 104,
- "with_attendance": 56,
+ "played": 105,
+ "with_attendance": 57,
  "missing": 48,
  "clubs": {
   "APU Old Wild West Udine": {
@@ -14,8 +14,8 @@
    "with_attendance": 2
   },
   "Armani Olimpia Milano": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "BC Roma": {
    "played": 7,
@@ -408,5 +408,5 @@
    "url": "https://www.legabasket.it/game/25463"
   }
  ],
- "updated": "2026-12-28T07:59:42+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }

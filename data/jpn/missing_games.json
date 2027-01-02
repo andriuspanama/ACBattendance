@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 354,
- "with_attendance": 354,
+ "played": 363,
+ "with_attendance": 363,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -46,48 +46,48 @@
    "with_attendance": 17
   },
   "Levanga Hokkaido": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Nagasaki Velca": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Nagoya Diamond Dolphins": {
-   "played": 10,
-   "with_attendance": 10
+   "played": 11,
+   "with_attendance": 11
   },
   "Osaka Evessa": {
    "played": 13,
    "with_attendance": 13
   },
   "Ryukyu Golden Kings": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "Saga Ballooners": {
-   "played": 13,
-   "with_attendance": 13
+   "played": 14,
+   "with_attendance": 14
   },
   "San-En Neophoenix": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Seahorses Mikawa": {
    "played": 12,
    "with_attendance": 12
   },
   "Sendai 89ers": {
-   "played": 12,
-   "with_attendance": 12
+   "played": 13,
+   "with_attendance": 13
   },
   "Shiga Lakes": {
    "played": 13,
    "with_attendance": 13
   },
   "Shimane Susanoo Magic": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Shinshu Brave Warriors": {
    "played": 15,
@@ -106,10 +106,10 @@
    "with_attendance": 15
   },
   "Yokohama B-Corsairs": {
-   "played": 15,
-   "with_attendance": 15
+   "played": 16,
+   "with_attendance": 16
   }
  },
  "games": [],
- "updated": "2027-01-02T07:41:31+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2027-01-02T11:33:41+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -180,45 +180,45 @@
   },
   {
    "club": "Levanga Hokkaido",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.58,
+   "filling_rate": 0.5819,
    "arenas": [
     {
      "arena": "Hokkai Kitayell",
-     "games": 14,
+     "games": 15,
      "capacity": 10000
     }
    ]
   },
   {
    "club": "Nagasaki Velca",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 6000,
    "weighted_capacity": 6000,
-   "filling_rate": 0.9499,
+   "filling_rate": 0.9515,
    "arenas": [
     {
      "arena": "Happiness Arena",
-     "games": 14,
+     "games": 15,
      "capacity": 6000
     }
    ]
   },
   {
    "club": "Nagoya Diamond Dolphins",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 15000,
    "weighted_capacity": 15000,
-   "filling_rate": 0.718,
+   "filling_rate": 0.7192,
    "arenas": [
     {
      "arena": "IG Arena",
-     "games": 10,
+     "games": 11,
      "capacity": 15000
     }
    ]
@@ -245,45 +245,45 @@
   },
   {
    "club": "Ryukyu Golden Kings",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 10000,
    "weighted_capacity": 10000,
-   "filling_rate": 0.8034,
+   "filling_rate": 0.8079,
    "arenas": [
     {
      "arena": "Okinawa Suntory Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 10000
     }
    ]
   },
   {
    "club": "Saga Ballooners",
-   "home_games_counted": 13,
-   "games_with_capacity": 13,
+   "home_games_counted": 14,
+   "games_with_capacity": 14,
    "capacity": 8400,
    "weighted_capacity": 8400,
-   "filling_rate": 0.616,
+   "filling_rate": 0.6087,
    "arenas": [
     {
      "arena": "Saga Arena",
-     "games": 13,
+     "games": 14,
      "capacity": 8400
     }
    ]
   },
   {
    "club": "San-En Neophoenix",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 4830,
    "weighted_capacity": 4830,
-   "filling_rate": 0.9104,
+   "filling_rate": 0.9178,
    "arenas": [
     {
      "arena": "Toyohashi City Gymnasium",
-     "games": 6,
+     "games": 7,
      "capacity": 4830
     }
    ]
@@ -310,15 +310,15 @@
   },
   {
    "club": "Sendai 89ers",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.9067,
+   "filling_rate": 0.9083,
    "arenas": [
     {
      "arena": "Xebio Arena Sendai",
-     "games": 12,
+     "games": 13,
      "capacity": 5000
     }
    ]
@@ -340,15 +340,15 @@
   },
   {
    "club": "Shimane Susanoo Magic",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 5000,
    "weighted_capacity": 5001,
-   "filling_rate": 0.8883,
+   "filling_rate": 0.8909,
    "arenas": [
     {
      "arena": "Bandai Namco Arena Matsue",
-     "games": 14,
+     "games": 15,
      "capacity": 5000
     }
    ]
@@ -420,15 +420,15 @@
   },
   {
    "club": "Yokohama B-Corsairs",
-   "home_games_counted": 15,
-   "games_with_capacity": 15,
+   "home_games_counted": 16,
+   "games_with_capacity": 16,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.8692,
+   "filling_rate": 0.8737,
    "arenas": [
     {
      "arena": "Yokohama Buntai",
-     "games": 15,
+     "games": 16,
      "capacity": 5000
     }
    ]
@@ -1849,9 +1849,45 @@
    "arena": "Glion Arena Kobe",
    "capacity": 10000
   },
+  "506733": {
+   "arena": "Happiness Arena",
+   "capacity": 6000
+  },
+  "506734": {
+   "arena": "Hokkai Kitayell",
+   "capacity": 10000
+  },
+  "506735": {
+   "arena": "Xebio Arena Sendai",
+   "capacity": 5000
+  },
+  "506736": {
+   "arena": "Yokohama Buntai",
+   "capacity": 5000
+  },
   "506737": {
    "arena": "YKK AP Arena",
    "capacity": 5035
+  },
+  "506738": {
+   "arena": "Toyohashi City Gymnasium",
+   "capacity": 4830
+  },
+  "506739": {
+   "arena": "IG Arena",
+   "capacity": 15000
+  },
+  "506740": {
+   "arena": "Bandai Namco Arena Matsue",
+   "capacity": 5000
+  },
+  "506741": {
+   "arena": "Saga Arena",
+   "capacity": 8400
+  },
+  "506742": {
+   "arena": "Okinawa Suntory Arena",
+   "capacity": 10000
   }
  }
 }

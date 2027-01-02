@@ -1,9 +1,9 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "played": 131,
- "with_attendance": 131,
- "missing": 0,
+ "played": 136,
+ "with_attendance": 132,
+ "missing": 4,
  "clubs": {
   "Asisa Joventut": {
    "played": 7,
@@ -14,7 +14,7 @@
    "with_attendance": 7
   },
   "Casademont Zaragoza": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   },
   "Fiatc Girona": {
@@ -26,7 +26,7 @@
    "with_attendance": 7
   },
   "Kidsandus Manresa": {
-   "played": 8,
+   "played": 9,
    "with_attendance": 8
   },
   "Kosner Baskonia": {
@@ -42,8 +42,8 @@
    "with_attendance": 8
   },
   "Monbus Obradoiro": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "Morabanc Andorra": {
    "played": 7,
@@ -54,7 +54,7 @@
    "with_attendance": 7
   },
   "Recoletas Salud San Pablo Burgos": {
-   "played": 7,
+   "played": 8,
    "with_attendance": 7
   },
   "Rio Breogan": {
@@ -74,10 +74,39 @@
    "with_attendance": 7
   },
   "Valencia Basket": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 6
   }
  },
- "games": [],
- "updated": "2026-12-31T20:30:13+00:00"
+ "games": [
+  {
+   "id": "105506",
+   "date": "",
+   "home": "Valencia Basket",
+   "away": "Real Madrid",
+   "url": "https://live.acb.com/partidos/valencia-basket-vs-real-madrid-105506/resumen"
+  },
+  {
+   "id": "105507",
+   "date": "",
+   "home": "Casademont Zaragoza",
+   "away": "Kosner Baskonia",
+   "url": "https://live.acb.com/partidos/casademont-zaragoza-vs-kosner-baskonia-105507/resumen"
+  },
+  {
+   "id": "105508",
+   "date": "",
+   "home": "Recoletas Salud San Pablo Burgos",
+   "away": "La Laguna Tenerife",
+   "url": "https://live.acb.com/partidos/recoletas-salud-san-pablo-burgos-vs-la-laguna-tenerife-105508/resumen"
+  },
+  {
+   "id": "105509",
+   "date": "",
+   "home": "Kidsandus Manresa",
+   "away": "Barca",
+   "url": "https://live.acb.com/partidos/kidsandus-manresa-vs-barca-105509/resumen"
+  }
+ ],
+ "updated": "2027-01-02T18:55:35+00:00"
 }

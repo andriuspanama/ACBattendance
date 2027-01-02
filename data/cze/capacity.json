@@ -1,7 +1,7 @@
 {
  "league": "Czech NBL",
  "season": "2026-27",
- "updated": "2026-12-31T07:54:24+00:00",
+ "updated": "2027-01-02T18:55:20+00:00",
  "clubs": [
   {
    "club": "BK ARMEX ENERGY Děčín",
@@ -35,15 +35,15 @@
   },
   {
    "club": "BK KVIS Pardubice",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 1400,
-   "weighted_capacity": 2290,
-   "filling_rate": 0.4819,
+   "weighted_capacity": 2209,
+   "filling_rate": 0.4974,
    "arenas": [
     {
      "arena": "Sportovní hala Dašická",
-     "games": 9,
+     "games": 10,
      "capacity": 1400
     },
     {
@@ -135,15 +135,15 @@
   },
   {
    "club": "SK Slavia Praha ERA NBK",
-   "home_games_counted": 10,
-   "games_with_capacity": 10,
+   "home_games_counted": 11,
+   "games_with_capacity": 11,
    "capacity": 2500,
-   "weighted_capacity": 2350,
-   "filling_rate": 0.2489,
+   "weighted_capacity": 2364,
+   "filling_rate": 0.2513,
    "arenas": [
     {
      "arena": "Královka Arena",
-     "games": 9,
+     "games": 10,
      "capacity": 2500
     },
     {
@@ -200,7 +200,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-30",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "544547": {
    "arena": "Městská sportovní hala Plzeň",
@@ -681,6 +681,14 @@
   "fs-tlALBZYp": {
    "arena": "Sportovní hala Sokol Písek",
    "capacity": 800
+  },
+  "fs-CnZeX71L": {
+   "arena": "Královka Arena",
+   "capacity": 2500
+  },
+  "fs-MLKRRoPr": {
+   "arena": "Sportovní hala Dašická",
+   "capacity": 1400
   }
  }
 }

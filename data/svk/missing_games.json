@@ -1,8 +1,8 @@
 {
  "league": "SBL",
  "season": "2026-27",
- "played": 77,
- "with_attendance": 74,
+ "played": 78,
+ "with_attendance": 75,
  "missing": 3,
  "clubs": {
   "BC Komárno": {
@@ -10,8 +10,8 @@
    "with_attendance": 6
   },
   "BC Prievidza": {
-   "played": 7,
-   "with_attendance": 7
+   "played": 8,
+   "with_attendance": 8
   },
   "BC SLOVAN Bratislava": {
    "played": 7,
@@ -73,5 +73,5 @@
    "url": "https://sbl.slovakbasket.sk/sk/stats/matches/11641/tipos-slovenska-basketbalova-liga/match/134494/overview"
   }
  ],
- "updated": "2026-12-31T07:54:39+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }

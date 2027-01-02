@@ -1,13 +1,13 @@
 {
  "league": "NBL",
  "season": "2026-27",
- "played": 109,
- "with_attendance": 109,
+ "played": 111,
+ "with_attendance": 111,
  "missing": 0,
  "clubs": {
   "Adelaide 36ers": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Brisbane Bullets": {
    "played": 11,
@@ -18,8 +18,8 @@
    "with_attendance": 12
   },
   "Illawarra Hawks": {
-   "played": 11,
-   "with_attendance": 11
+   "played": 12,
+   "with_attendance": 12
   },
   "Melbourne United": {
    "played": 11,
@@ -47,5 +47,5 @@
   }
  },
  "games": [],
- "updated": "2027-01-01T20:49:37+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }

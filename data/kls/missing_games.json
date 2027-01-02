@@ -1,13 +1,13 @@
 {
  "league": "KLS",
  "season": "2026-27",
- "played": 100,
- "with_attendance": 100,
+ "played": 101,
+ "with_attendance": 101,
  "missing": 0,
  "clubs": {
   "Bkk Radnicki": {
-   "played": 6,
-   "with_attendance": 6
+   "played": 7,
+   "with_attendance": 7
   },
   "Borac Zemun": {
    "played": 6,
@@ -71,5 +71,5 @@
   }
  },
  "games": [],
- "updated": "2026-12-31T20:30:13+00:00"
+ "updated": "2027-01-02T18:55:35+00:00"
 }
