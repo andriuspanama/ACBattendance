@@ -1,7 +1,7 @@
 {
  "league": "KBL",
  "season": "2026-27",
- "updated": "2027-01-01T20:49:18+00:00",
+ "updated": "2027-01-02T07:41:13+00:00",
  "clubs": [
   {
    "club": "Anyang Jung Kwan Jang Red Boosters",
@@ -50,30 +50,30 @@
   },
   {
    "club": "Daegu KOGAS Pegasus",
-   "home_games_counted": 11,
-   "games_with_capacity": 11,
+   "home_games_counted": 12,
+   "games_with_capacity": 12,
    "capacity": 3867,
    "weighted_capacity": 3867,
-   "filling_rate": 0.6906,
+   "filling_rate": 0.7085,
    "arenas": [
     {
      "arena": "Daegu Gymnasium",
-     "games": 11,
+     "games": 12,
      "capacity": 3867
     }
    ]
   },
   {
    "club": "Goyang Sono Skygunners",
-   "home_games_counted": 12,
-   "games_with_capacity": 12,
+   "home_games_counted": 13,
+   "games_with_capacity": 13,
    "capacity": 6216,
-   "weighted_capacity": 6226,
-   "filling_rate": 0.7166,
+   "weighted_capacity": 6229,
+   "filling_rate": 0.7385,
    "arenas": [
     {
      "arena": "Goyang Sono Arena",
-     "games": 12,
+     "games": 13,
      "capacity": 6216
     }
    ]
@@ -155,7 +155,7 @@
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2027-01-01",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "S49G01N1": {
    "arena": "Sajik Arena",
@@ -672,6 +672,14 @@
   "S49G01N129": {
    "arena": "Dongchun Gymnasium",
    "capacity": 5831
+  },
+  "S49G01N130": {
+   "arena": "Goyang Sono Arena",
+   "capacity": 6216
+  },
+  "S49G01N131": {
+   "arena": "Daegu Gymnasium",
+   "capacity": 3867
   }
  }
 }

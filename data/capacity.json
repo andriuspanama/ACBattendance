@@ -1,7 +1,7 @@
 {
  "league": "ACB",
  "season": "2026-27",
- "updated": "2027-01-01T20:49:18+00:00",
+ "updated": "2027-01-02T07:41:13+00:00",
  "clubs": [
   {
    "club": "Asisa Joventut",
@@ -914,6 +914,34 @@
    "capacity": 9300
   },
   "105534": {
+   "arena": "Pavelló Nou Congost",
+   "capacity": 5000
+  },
+  "105535": {
+   "arena": "Roig Arena",
+   "capacity": 15600
+  },
+  "105536": {
+   "arena": "Palau Blaugrana",
+   "capacity": 7786
+  },
+  "105537": {
+   "arena": "Espai Fruita Barris Nord",
+   "capacity": 6100
+  },
+  "105538": {
+   "arena": "Palacio de Deportes José María Martín Carpena",
+   "capacity": 10699
+  },
+  "105539": {
+   "arena": "Pab. Dep. Tenerife Santiago Martín",
+   "capacity": 5100
+  },
+  "105540": {
+   "arena": "Movistar Arena",
+   "capacity": 13109
+  },
+  "105541": {
    "arena": "Pavelló Nou Congost",
    "capacity": 5000
   }

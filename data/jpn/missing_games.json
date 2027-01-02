@@ -1,8 +1,8 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "played": 353,
- "with_attendance": 353,
+ "played": 354,
+ "with_attendance": 354,
  "missing": 0,
  "clubs": {
   "Akita Northern Happinets": {
@@ -98,8 +98,8 @@
    "with_attendance": 14
   },
   "Toyama Grouses": {
-   "played": 14,
-   "with_attendance": 14
+   "played": 15,
+   "with_attendance": 15
   },
   "Utsunomiya Brex": {
    "played": 15,
@@ -111,5 +111,5 @@
   }
  },
  "games": [],
- "updated": "2027-01-01T20:49:37+00:00"
+ "updated": "2027-01-02T07:41:31+00:00"
 }

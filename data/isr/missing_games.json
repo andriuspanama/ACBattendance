@@ -1,9 +1,9 @@
 {
  "league": "Winner League",
  "season": "2026-27",
- "played": 76,
+ "played": 77,
  "with_attendance": 75,
- "missing": 1,
+ "missing": 2,
  "clubs": {
   "Bnei Penlink Herzliya": {
    "played": 6,
@@ -38,7 +38,7 @@
    "with_attendance": 6
   },
   "Ironi Hai Motors Ness Ziona": {
-   "played": 5,
+   "played": 6,
    "with_attendance": 5
   },
   "Ironi Lati Kiryat Ata": {
@@ -69,7 +69,14 @@
    "home": "Hapoel Irony Eilat",
    "away": "Hapoel Gilat Telecom Haemek",
    "url": "https://basket.co.il/game-zone.asp?GameId=26722&lang=en"
+  },
+  {
+   "id": "26724",
+   "date": "2027-01-01",
+   "home": "Ironi Hai Motors Ness Ziona",
+   "away": "Hapoel Maoz Daniel Holon",
+   "url": "https://basket.co.il/game-zone.asp?GameId=26724&lang=en"
   }
  ],
- "updated": "2027-01-01T20:49:37+00:00"
+ "updated": "2027-01-02T07:41:31+00:00"
 }

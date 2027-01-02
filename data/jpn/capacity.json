@@ -1,7 +1,7 @@
 {
  "league": "B.Premier",
  "season": "2026-27",
- "updated": "2027-01-01T20:49:18+00:00",
+ "updated": "2027-01-02T07:41:13+00:00",
  "clubs": [
   {
    "club": "Akita Northern Happinets",
@@ -385,15 +385,15 @@
   },
   {
    "club": "Toyama Grouses",
-   "home_games_counted": 14,
-   "games_with_capacity": 14,
+   "home_games_counted": 15,
+   "games_with_capacity": 15,
    "capacity": 5035,
    "weighted_capacity": 5035,
-   "filling_rate": 0.8938,
+   "filling_rate": 0.8925,
    "arenas": [
     {
      "arena": "YKK AP Arena",
-     "games": 14,
+     "games": 15,
      "capacity": 5035
     }
    ]
@@ -443,7 +443,7 @@
    ]
   }
  ],
- "last_attendance_game": "2027-01-01",
+ "last_attendance_game": "2027-01-02",
  "games": {
   "506381": {
    "arena": "Toyota Arena Tokyo",
@@ -1856,6 +1856,10 @@
   "506732": {
    "arena": "Glion Arena Kobe",
    "capacity": 10000
+  },
+  "506737": {
+   "arena": "YKK AP Arena",
+   "capacity": 5035
   }
  }
 }

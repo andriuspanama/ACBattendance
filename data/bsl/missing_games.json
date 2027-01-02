@@ -1,9 +1,9 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "played": 102,
+ "played": 103,
  "with_attendance": 86,
- "missing": 16,
+ "missing": 17,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
@@ -22,7 +22,7 @@
    "with_attendance": 6
   },
   "Biotekno Körfez Basket": {
-   "played": 6,
+   "played": 7,
    "with_attendance": 5
   },
   "Bursaspor Basketbol": {
@@ -182,7 +182,14 @@
    "home": "Bursaspor Basketbol",
    "away": "Aliağa Petkim Spor",
    "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346374"
+  },
+  {
+   "id": "2027-01-01-biotekno-korfez-basket-pizzabulls-bordo-bandirma",
+   "date": "2027-01-01",
+   "home": "Biotekno Körfez Basket",
+   "away": "Pizzabulls Bordo Bandırma",
+   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346384"
   }
  ],
- "updated": "2026-12-29T08:14:58+00:00"
+ "updated": "2027-01-02T07:41:31+00:00"
 }

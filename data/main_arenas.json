@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-01T20:49:18+00:00",
+ "updated": "2027-01-02T07:41:13+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -1807,8 +1807,8 @@
    "capacity": 3867,
    "league": "KBL",
    "source": "games",
-   "games": 11,
-   "of_games": 11,
+   "games": 12,
+   "of_games": 12,
    "league_name": "Daegu KOGAS Pegasus"
   },
   "Darussafaka Basketbol": {
@@ -2347,8 +2347,8 @@
    "capacity": 6216,
    "league": "KBL",
    "source": "games",
-   "games": 12,
-   "of_games": 12,
+   "games": 13,
+   "of_games": 13,
    "league_name": "Goyang Sono Skygunners"
   },
   "Graz Eagles": {
@@ -5758,8 +5758,8 @@
    "capacity": 5035,
    "league": "B.Premier",
    "source": "games",
-   "games": 14,
-   "of_games": 14,
+   "games": 15,
+   "of_games": 15,
    "league_name": "Toyama Grouses"
   },
   "Trabzonspor B.K.": {
