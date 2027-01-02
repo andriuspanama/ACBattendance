@@ -1,10 +1,11 @@
 {
  "league": "Premijer liga",
  "source": "hks-cbf.hr + FIBA LiveStats",
- "ok": true,
- "error": "",
+ "ok": false,
+ "error": "klaida skaitant svetainę: Expecting value: line 1 column 1 (char 0)",
  "notes": [],
  "last_ok": "2027-01-02T11:44:57+00:00",
  "last_new_attendance": "2026-12-28T23:08:41+00:00",
- "run_at": "2027-01-02T11:44:57+00:00"
+ "run_at": "2027-01-02T18:51:26+00:00",
+ "failing_since": "2027-01-02T18:51:26+00:00"
 }
