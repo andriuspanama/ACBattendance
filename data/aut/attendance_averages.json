@@ -1,21 +1,21 @@
 {
   "league": "Superliga",
   "season": "2026-27",
-  "updated": "2027-01-02T07:27:50+00:00",
+  "updated": "2027-01-02T18:57:46+00:00",
   "clubs": [
     {
       "league": "Superliga",
       "season": "2026-27",
       "club": "Raiffeisen Swans Gmunden",
-      "home_games_counted": 7,
-      "average": 1339,
-      "total": 9371,
+      "home_games_counted": 8,
+      "average": 1332,
+      "total": 10660,
       "max": 1439,
       "min": 1241,
       "arenas": [
         {
           "arena": "Raiffeisen Sportpark Gmunden",
-          "games": 7
+          "games": 8
         }
       ]
     },
@@ -38,6 +38,22 @@
     {
       "league": "Superliga",
       "season": "2026-27",
+      "club": "Raiffeisen Flyers Wels",
+      "home_games_counted": 8,
+      "average": 688,
+      "total": 5504,
+      "max": 985,
+      "min": 550,
+      "arenas": [
+        {
+          "arena": "Raiffeisen Arena Wels",
+          "games": 8
+        }
+      ]
+    },
+    {
+      "league": "Superliga",
+      "season": "2026-27",
       "club": "druck.at Traiskirchen Lions",
       "home_games_counted": 7,
       "average": 686,
@@ -47,22 +63,6 @@
       "arenas": [
         {
           "arena": "druck.at Lions Dome Traiskirchen",
-          "games": 7
-        }
-      ]
-    },
-    {
-      "league": "Superliga",
-      "season": "2026-27",
-      "club": "Raiffeisen Flyers Wels",
-      "home_games_counted": 7,
-      "average": 681,
-      "total": 4764,
-      "max": 985,
-      "min": 550,
-      "arenas": [
-        {
-          "arena": "Raiffeisen Arena Wels",
           "games": 7
         }
       ]
