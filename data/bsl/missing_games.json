@@ -2,64 +2,64 @@
  "league": "BSL",
  "season": "2026-27",
  "played": 103,
- "with_attendance": 86,
- "missing": 17,
+ "with_attendance": 103,
+ "missing": 0,
  "clubs": {
   "Aliağa Petkim Spor": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Anadolu Efes": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Bahçeşehir Koleji": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Beşiktaş Fuzul": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Biotekno Körfez Basket": {
    "played": 7,
-   "with_attendance": 5
+   "with_attendance": 7
   },
   "Bursaspor Basketbol": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Esenler Erokspor": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Fenerbahçe Tarfin": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Galatasaray Mct Technıc": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Glint Çayırova Belediyesi": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Karşıyaka": {
    "played": 5,
-   "with_attendance": 4
+   "with_attendance": 5
   },
   "Pizzabulls Bordo Bandırma": {
    "played": 7,
-   "with_attendance": 6
+   "with_attendance": 7
   },
   "Tofaş": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Trabzonspor": {
    "played": 6,
-   "with_attendance": 5
+   "with_attendance": 6
   },
   "Türk Telekom": {
    "played": 6,
@@ -67,129 +67,9 @@
   },
   "Yukatel Denizli Basket": {
    "played": 7,
-   "with_attendance": 5
+   "with_attendance": 7
   }
  },
- "games": [
-  {
-   "id": "2026-12-18-trabzonspor-galatasaray-mct-technic",
-   "date": "2026-12-18",
-   "home": "Trabzonspor",
-   "away": "Galatasaray Mct Technıc",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346363"
-  },
-  {
-   "id": "2026-12-19-aliaga-petkim-spor-karsiyaka",
-   "date": "2026-12-19",
-   "home": "Aliağa Petkim Spor",
-   "away": "Karşıyaka",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346366"
-  },
-  {
-   "id": "2026-12-19-biotekno-korfez-basket-bursaspor-basketbol",
-   "date": "2026-12-19",
-   "home": "Biotekno Körfez Basket",
-   "away": "Bursaspor Basketbol",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346367"
-  },
-  {
-   "id": "2026-12-19-yukatel-denizli-basket-pizzabulls-bordo-bandirma",
-   "date": "2026-12-19",
-   "home": "Yukatel Denizli Basket",
-   "away": "Pizzabulls Bordo Bandırma",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346369"
-  },
-  {
-   "id": "2026-12-20-anadolu-efes-bahcesehir-koleji",
-   "date": "2026-12-20",
-   "home": "Anadolu Efes",
-   "away": "Bahçeşehir Koleji",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346362"
-  },
-  {
-   "id": "2026-12-20-esenler-erokspor-besiktas-fuzul",
-   "date": "2026-12-20",
-   "home": "Esenler Erokspor",
-   "away": "Beşiktaş Fuzul",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346368"
-  },
-  {
-   "id": "2026-12-20-fenerbahce-tarfin-turk-telekom",
-   "date": "2026-12-20",
-   "home": "Fenerbahçe Tarfin",
-   "away": "Türk Telekom",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346364"
-  },
-  {
-   "id": "2026-12-20-tofas-glint-cayirova-belediyesi",
-   "date": "2026-12-20",
-   "home": "Tofaş",
-   "away": "Glint Çayırova Belediyesi",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346365"
-  },
-  {
-   "id": "2026-12-25-bahcesehir-koleji-trabzonspor",
-   "date": "2026-12-25",
-   "home": "Bahçeşehir Koleji",
-   "away": "Trabzonspor",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346370"
-  },
-  {
-   "id": "2026-12-26-besiktas-fuzul-biotekno-korfez-basket",
-   "date": "2026-12-26",
-   "home": "Beşiktaş Fuzul",
-   "away": "Biotekno Körfez Basket",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346375"
-  },
-  {
-   "id": "2026-12-26-galatasaray-mct-technic-turk-telekom",
-   "date": "2026-12-26",
-   "home": "Galatasaray Mct Technıc",
-   "away": "Türk Telekom",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346371"
-  },
-  {
-   "id": "2026-12-26-glint-cayirova-belediyesi-anadolu-efes",
-   "date": "2026-12-26",
-   "home": "Glint Çayırova Belediyesi",
-   "away": "Anadolu Efes",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346372"
-  },
-  {
-   "id": "2026-12-26-yukatel-denizli-basket-fenerbahce-tarfin",
-   "date": "2026-12-26",
-   "home": "Yukatel Denizli Basket",
-   "away": "Fenerbahçe Tarfin",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346377"
-  },
-  {
-   "id": "2026-12-27-karsiyaka-tofas",
-   "date": "2026-12-27",
-   "home": "Karşıyaka",
-   "away": "Tofaş",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346373"
-  },
-  {
-   "id": "2026-12-27-pizzabulls-bordo-bandirma-esenler-erokspor",
-   "date": "2026-12-27",
-   "home": "Pizzabulls Bordo Bandırma",
-   "away": "Esenler Erokspor",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346376"
-  },
-  {
-   "id": "2026-12-28-bursaspor-basketbol-aliaga-petkim-spor",
-   "date": "2026-12-28",
-   "home": "Bursaspor Basketbol",
-   "away": "Aliağa Petkim Spor",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346374"
-  },
-  {
-   "id": "2027-01-01-biotekno-korfez-basket-pizzabulls-bordo-bandirma",
-   "date": "2027-01-01",
-   "home": "Biotekno Körfez Basket",
-   "away": "Pizzabulls Bordo Bandırma",
-   "url": "https://www.tbf.org.tr/ligler/bsl-2026-2027/mac-detay/346384"
-  }
- ],
- "updated": "2027-01-02T07:41:31+00:00"
+ "games": [],
+ "updated": "2027-01-02T11:08:16+00:00"
 }

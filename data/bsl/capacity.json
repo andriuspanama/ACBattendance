@@ -1,34 +1,34 @@
 {
  "league": "BSL",
  "season": "2026-27",
- "updated": "2026-12-14T15:33:34+00:00",
+ "updated": "2027-01-02T11:08:03+00:00",
  "clubs": [
   {
    "club": "Aliağa Petkim Spor",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 2500,
    "weighted_capacity": 2500,
-   "filling_rate": 0.8486,
+   "filling_rate": 0.8739,
    "arenas": [
     {
      "arena": "Enka Spor Salonu",
-     "games": 5,
+     "games": 6,
      "capacity": 2500
     }
    ]
   },
   {
    "club": "Anadolu Efes",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 10000,
-   "weighted_capacity": 11300,
-   "filling_rate": 0.125,
+   "weighted_capacity": 11083,
+   "filling_rate": 0.1225,
    "arenas": [
     {
      "arena": "Turkcell Basketbol Gelişim Merkezi",
-     "games": 4,
+     "games": 5,
      "capacity": 10000
     },
     {
@@ -40,30 +40,30 @@
   },
   {
    "club": "Bahçeşehir Koleji",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 16500,
    "weighted_capacity": 16500,
-   "filling_rate": 0.1393,
+   "filling_rate": 0.1265,
    "arenas": [
     {
      "arena": "Sinan Erdem Spor Salonu",
-     "games": 6,
+     "games": 7,
      "capacity": 16500
     }
    ]
   },
   {
    "club": "Beşiktaş Fuzul",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 10000,
-   "weighted_capacity": 8867,
-   "filling_rate": 0.4026,
+   "weighted_capacity": 9029,
+   "filling_rate": 0.3603,
    "arenas": [
     {
      "arena": "Turkcell Basketbol Gelişim Merkezi",
-     "games": 5,
+     "games": 6,
      "capacity": 10000
     },
     {
@@ -75,150 +75,150 @@
   },
   {
    "club": "Biotekno Körfez Basket",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.2972,
+   "filling_rate": 0.2555,
    "arenas": [
     {
      "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
-     "games": 5,
+     "games": 7,
      "capacity": 5000
     }
    ]
   },
   {
    "club": "Bursaspor Basketbol",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 7500,
    "weighted_capacity": 7500,
-   "filling_rate": 0.4072,
+   "filling_rate": 0.389,
    "arenas": [
     {
      "arena": "Tofaş Spor Salonu",
-     "games": 6,
+     "games": 7,
      "capacity": 7500
     }
    ]
   },
   {
    "club": "Esenler Erokspor",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 3200,
    "weighted_capacity": 3200,
-   "filling_rate": 0.0991,
+   "filling_rate": 0.1049,
    "arenas": [
     {
      "arena": "Beşiktaş Akatlar Spor Kompleksi",
-     "games": 5,
+     "games": 6,
      "capacity": 3200
     }
    ]
   },
   {
    "club": "Fenerbahçe Tarfin",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 13500,
    "weighted_capacity": 13500,
-   "filling_rate": 0.2838,
+   "filling_rate": 0.2738,
    "arenas": [
     {
      "arena": "Ülker Spor ve Etkinlik Salonu",
-     "games": 5,
+     "games": 6,
      "capacity": 13500
     }
    ]
   },
   {
    "club": "Galatasaray Mct Technıc",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 16500,
    "weighted_capacity": 16500,
-   "filling_rate": 0.1426,
+   "filling_rate": 0.1307,
    "arenas": [
     {
      "arena": "Sinan Erdem Spor Salonu",
-     "games": 6,
+     "games": 7,
      "capacity": 16500
     }
    ]
   },
   {
    "club": "Glint Çayırova Belediyesi",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3500,
    "weighted_capacity": 3500,
-   "filling_rate": 0.782,
+   "filling_rate": 0.8058,
    "arenas": [
     {
      "arena": "Çayırova Belediyesi Spor Kompleksi",
-     "games": 6,
+     "games": 7,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "Karşıyaka",
-   "home_games_counted": 4,
-   "games_with_capacity": 4,
+   "home_games_counted": 5,
+   "games_with_capacity": 5,
    "capacity": 6500,
    "weighted_capacity": 6500,
-   "filling_rate": 0.5769,
+   "filling_rate": 0.5538,
    "arenas": [
     {
      "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
-     "games": 4,
+     "games": 5,
      "capacity": 6500
     }
    ]
   },
   {
    "club": "Pizzabulls Bordo Bandırma",
-   "home_games_counted": 6,
-   "games_with_capacity": 6,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 3500,
-   "weighted_capacity": 3525,
-   "filling_rate": 0.812,
+   "weighted_capacity": 3521,
+   "filling_rate": 0.7587,
    "arenas": [
     {
      "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
-     "games": 6,
+     "games": 7,
      "capacity": 3500
     }
    ]
   },
   {
    "club": "Tofaş",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 7500,
    "weighted_capacity": 7500,
-   "filling_rate": 0.2502,
+   "filling_rate": 0.2296,
    "arenas": [
     {
      "arena": "Tofaş Spor Salonu",
-     "games": 5,
+     "games": 6,
      "capacity": 7500
     }
    ]
   },
   {
    "club": "Trabzonspor",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 6,
+   "games_with_capacity": 6,
    "capacity": 7500,
    "weighted_capacity": 7500,
-   "filling_rate": 0.3226,
+   "filling_rate": 0.3523,
    "arenas": [
     {
      "arena": "Hayri Gür Spor Salonu",
-     "games": 5,
+     "games": 6,
      "capacity": 7500
     }
    ]
@@ -240,22 +240,22 @@
   },
   {
    "club": "Yukatel Denizli Basket",
-   "home_games_counted": 5,
-   "games_with_capacity": 5,
+   "home_games_counted": 7,
+   "games_with_capacity": 7,
    "capacity": 5000,
    "weighted_capacity": 5000,
-   "filling_rate": 0.436,
+   "filling_rate": 0.4686,
    "arenas": [
     {
      "arena": "Pamukkale Üniversitesi Spor Salonu",
-     "games": 5,
+     "games": 7,
      "capacity": 5000
     }
    ]
   }
  ],
  "unknown_arenas": [],
- "last_attendance_game": "2026-12-13",
+ "last_attendance_game": "2027-01-01",
  "games": {
   "2026-09-25-tofas-pizzabulls-bordo-bandirma": {
    "arena": "Tofaş Spor Salonu",
@@ -705,10 +705,6 @@
    "arena": "Hayri Gür Spor Salonu",
    "capacity": 7500
   },
-  "2027-01-09-bahcesehir-koleji-galatasaray-mct-technic": {
-   "arena": "Sinan Erdem Spor Salonu",
-   "capacity": 16500
-  },
   "2027-01-09-besiktas-fuzul-tofas": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
    "capacity": 10000
@@ -725,6 +721,10 @@
    "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
    "capacity": 6500
   },
+  "2027-01-10-bahcesehir-koleji-galatasaray-mct-technic": {
+   "arena": "Sinan Erdem Spor Salonu",
+   "capacity": 16500
+  },
   "2027-01-10-glint-cayirova-belediyesi-turk-telekom": {
    "arena": "Çayırova Belediyesi Spor Kompleksi",
    "capacity": 3500
@@ -737,55 +737,47 @@
    "arena": "Pamukkale Üniversitesi Spor Salonu",
    "capacity": 5000
   },
-  "2027-01-16-besiktas-fuzul-anadolu-efes": {
-   "arena": "Turkcell Basketbol Gelişim Merkezi",
-   "capacity": 10000
-  },
-  "2027-01-16-bursaspor-basketbol-trabzonspor": {
-   "arena": "Tofaş Spor Salonu",
-   "capacity": 7500
-  },
   "2027-01-16-esenler-erokspor-biotekno-korfez-basket": {
    "arena": "Beşiktaş Akatlar Spor Kompleksi",
    "capacity": 3200
-  },
-  "2027-01-16-fenerbahce-tarfin-bahcesehir-koleji": {
-   "arena": "Ülker Spor ve Etkinlik Salonu",
-   "capacity": 13500
   },
   "2027-01-16-glint-cayirova-belediyesi-galatasaray-mct-technic": {
    "arena": "Çayırova Belediyesi Spor Kompleksi",
    "capacity": 3500
   },
-  "2027-01-16-karsiyaka-turk-telekom": {
-   "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
-   "capacity": 6500
-  },
   "2027-01-16-pizzabulls-bordo-bandirma-tofas": {
    "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
    "capacity": 3500
   },
-  "2027-01-16-yukatel-denizli-basket-aliaga-petkim-spor": {
+  "2027-01-17-bursaspor-basketbol-trabzonspor": {
+   "arena": "Tofaş Spor Salonu",
+   "capacity": 7500
+  },
+  "2027-01-17-karsiyaka-turk-telekom": {
+   "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
+   "capacity": 6500
+  },
+  "2027-01-17-yukatel-denizli-basket-aliaga-petkim-spor": {
    "arena": "Pamukkale Üniversitesi Spor Salonu",
    "capacity": 5000
+  },
+  "2027-01-18-besiktas-fuzul-anadolu-efes": {
+   "arena": "Turkcell Basketbol Gelişim Merkezi",
+   "capacity": 10000
+  },
+  "2027-01-18-fenerbahce-tarfin-bahcesehir-koleji": {
+   "arena": "Ülker Spor ve Etkinlik Salonu",
+   "capacity": 13500
+  },
+  "2027-01-22-galatasaray-mct-technic-karsiyaka": {
+   "arena": "Sinan Erdem Spor Salonu",
+   "capacity": 16500
   },
   "2027-01-23-aliaga-petkim-spor-esenler-erokspor": {
    "arena": "Enka Spor Salonu",
    "capacity": 2500
   },
-  "2027-01-23-anadolu-efes-pizzabulls-bordo-bandirma": {
-   "arena": "Turkcell Basketbol Gelişim Merkezi",
-   "capacity": 10000
-  },
   "2027-01-23-bahcesehir-koleji-glint-cayirova-belediyesi": {
-   "arena": "Sinan Erdem Spor Salonu",
-   "capacity": 16500
-  },
-  "2027-01-23-biotekno-korfez-basket-fenerbahce-tarfin": {
-   "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
-   "capacity": 5000
-  },
-  "2027-01-23-galatasaray-mct-technic-karsiyaka": {
    "arena": "Sinan Erdem Spor Salonu",
    "capacity": 16500
   },
@@ -793,21 +785,29 @@
    "arena": "Tofaş Spor Salonu",
    "capacity": 7500
   },
-  "2027-01-23-trabzonspor-besiktas-fuzul": {
+  "2027-01-24-biotekno-korfez-basket-fenerbahce-tarfin": {
+   "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
+   "capacity": 5000
+  },
+  "2027-01-24-trabzonspor-besiktas-fuzul": {
    "arena": "Hayri Gür Spor Salonu",
    "capacity": 7500
   },
-  "2027-01-23-turk-telekom-bursaspor-basketbol": {
+  "2027-01-24-turk-telekom-bursaspor-basketbol": {
    "arena": "Ankara Spor Salonu",
    "capacity": 10400
+  },
+  "2027-01-25-anadolu-efes-pizzabulls-bordo-bandirma": {
+   "arena": "Turkcell Basketbol Gelişim Merkezi",
+   "capacity": 10000
+  },
+  "2027-01-29-karsiyaka-bahcesehir-koleji": {
+   "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
+   "capacity": 6500
   },
   "2027-01-30-besiktas-fuzul-turk-telekom": {
    "arena": "Turkcell Basketbol Gelişim Merkezi",
    "capacity": 10000
-  },
-  "2027-01-30-biotekno-korfez-basket-aliaga-petkim-spor": {
-   "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
-   "capacity": 5000
   },
   "2027-01-30-bursaspor-basketbol-galatasaray-mct-technic": {
    "arena": "Tofaş Spor Salonu",
@@ -817,19 +817,19 @@
    "arena": "Beşiktaş Akatlar Spor Kompleksi",
    "capacity": 3200
   },
-  "2027-01-30-fenerbahce-tarfin-glint-cayirova-belediyesi": {
-   "arena": "Ülker Spor ve Etkinlik Salonu",
-   "capacity": 13500
-  },
-  "2027-01-30-karsiyaka-bahcesehir-koleji": {
-   "arena": "Mustafa Kemal Atatürk Karşıyaka Spor Salonu",
-   "capacity": 6500
-  },
   "2027-01-30-pizzabulls-bordo-bandirma-trabzonspor": {
    "arena": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
    "capacity": 3500
   },
-  "2027-01-30-yukatel-denizli-basket-anadolu-efes": {
+  "2027-01-31-biotekno-korfez-basket-aliaga-petkim-spor": {
+   "arena": "Şehit Polis Recep Topaloğlu Spor Salonu",
+   "capacity": 5000
+  },
+  "2027-01-31-fenerbahce-tarfin-glint-cayirova-belediyesi": {
+   "arena": "Ülker Spor ve Etkinlik Salonu",
+   "capacity": 13500
+  },
+  "2027-01-31-yukatel-denizli-basket-anadolu-efes": {
    "arena": "Pamukkale Üniversitesi Spor Salonu",
    "capacity": 5000
   },

@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-02T10:32:44+00:00",
+ "updated": "2027-01-02T11:08:03+00:00",
  "clubs": {
   "89ers Sendai": {
    "arena": "Xebio Arena Sendai",
@@ -2773,7 +2773,7 @@
    "city": "Mitrovica",
    "lat": 42.890908,
    "lon": 20.867235,
-   "capacity": 2300,
+   "capacity": 3000,
    "league": "Europe",
    "source": "sheet"
   },
