@@ -1,21 +1,21 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2027-01-02T07:23:59+00:00",
+  "updated": "2027-01-02T18:53:52+00:00",
   "clubs": [
     {
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Nagoya Diamond Dolphins",
-      "home_games_counted": 10,
-      "average": 10770,
-      "total": 107696,
+      "home_games_counted": 11,
+      "average": 10788,
+      "total": 118664,
       "max": 13519,
       "min": 8029,
       "arenas": [
         {
           "arena": "Ig Arena",
-          "games": 10
+          "games": 11
         }
       ]
     },
@@ -59,15 +59,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Ryukyu Golden Kings",
-      "home_games_counted": 13,
-      "average": 8034,
-      "total": 104436,
-      "max": 8601,
+      "home_games_counted": 14,
+      "average": 8079,
+      "total": 113104,
+      "max": 8668,
       "min": 7302,
       "arenas": [
         {
           "arena": "Okinawa Suntory Arena",
-          "games": 13
+          "games": 14
         }
       ]
     },
@@ -107,15 +107,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Levanga Hokkaido",
-      "home_games_counted": 14,
-      "average": 5800,
-      "total": 81196,
+      "home_games_counted": 15,
+      "average": 5819,
+      "total": 87281,
       "max": 6347,
       "min": 5045,
       "arenas": [
         {
           "arena": "Hokkai Kita-Yale",
-          "games": 14
+          "games": 15
         }
       ]
     },
@@ -123,15 +123,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Nagasaki Velca",
-      "home_games_counted": 14,
-      "average": 5700,
-      "total": 79794,
+      "home_games_counted": 15,
+      "average": 5709,
+      "total": 85639,
       "max": 5857,
       "min": 5377,
       "arenas": [
         {
           "arena": "Happiness Arena",
-          "games": 14
+          "games": 15
         }
       ]
     },
@@ -139,15 +139,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Saga Ballooners",
-      "home_games_counted": 13,
-      "average": 5174,
-      "total": 67266,
+      "home_games_counted": 14,
+      "average": 5113,
+      "total": 71582,
       "max": 7903,
       "min": 3586,
       "arenas": [
         {
           "arena": "Saga Arena",
-          "games": 13
+          "games": 14
         }
       ]
     },
@@ -191,15 +191,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Sendai 89ers",
-      "home_games_counted": 12,
-      "average": 4534,
-      "total": 54403,
+      "home_games_counted": 13,
+      "average": 4542,
+      "total": 59041,
       "max": 4839,
       "min": 4023,
       "arenas": [
         {
           "arena": "Xebio Arena Sendai",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -255,15 +255,31 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Shimane Susanoo Magic",
-      "home_games_counted": 14,
-      "average": 4442,
-      "total": 62189,
+      "home_games_counted": 15,
+      "average": 4455,
+      "total": 66824,
       "max": 5008,
       "min": 3788,
       "arenas": [
         {
           "arena": "Bandai Namco Arena Matsue",
-          "games": 14
+          "games": 15
+        }
+      ]
+    },
+    {
+      "league": "B.Premier",
+      "season": "2026-27",
+      "club": "San-En Neophoenix",
+      "home_games_counted": 7,
+      "average": 4433,
+      "total": 31030,
+      "max": 4830,
+      "min": 4025,
+      "arenas": [
+        {
+          "arena": "Toyohashi City Gymnasium",
+          "games": 7
         }
       ]
     },
@@ -286,32 +302,16 @@
     {
       "league": "B.Premier",
       "season": "2026-27",
-      "club": "San-En Neophoenix",
-      "home_games_counted": 6,
-      "average": 4397,
-      "total": 26382,
-      "max": 4830,
-      "min": 4025,
-      "arenas": [
-        {
-          "arena": "Toyohashi City Gymnasium",
-          "games": 6
-        }
-      ]
-    },
-    {
-      "league": "B.Premier",
-      "season": "2026-27",
       "club": "Yokohama B-Corsairs",
-      "home_games_counted": 15,
-      "average": 4346,
-      "total": 65189,
+      "home_games_counted": 16,
+      "average": 4368,
+      "total": 69896,
       "max": 4945,
       "min": 3871,
       "arenas": [
         {
           "arena": "Yokohama Buntai",
-          "games": 15
+          "games": 16
         }
       ]
     },
