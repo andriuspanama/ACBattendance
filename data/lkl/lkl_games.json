@@ -613,5 +613,12 @@
 },
 "_meta": {
 "paused_until": "2027-01-08T20:49:16+00:00"
+},
+"rankinis-2027-01-30": {
+"arena": "Active Vilnius Arena",
+"away": "Tauragė",
+"date": "2027-01-30",
+"home": "Rytas",
+"tries": 3
 }
 }
