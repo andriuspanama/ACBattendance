@@ -125,6 +125,8 @@ def run() -> int:
 
     ctx = Ctx(args.league, args.data_dir, args.season)
     old = ctx.matches
+    # tos pačios rungtynės pagal TBF nuorodą – jei klubas pervadintas ar data perkelta, surinktas skaičius nedingsta
+    by_link = {m["source_url"]: m for m in old.values() if "/mac-detay/" in (m.get("source_url") or "")}
     ctx.matches = {}   # lapas – vienintelis šaltinis: kas ištrinta lape, išnyksta ir čia
     cell = lambda r, k: (r[ci[k]].strip() if ci[k] is not None and ci[k] < len(r) else "")  # noqa: E731
     fiba = requests.Session()
@@ -138,7 +140,7 @@ def run() -> int:
             continue
         d = parse_date(cell(r, "date"))
         mid = f"{d or 'nd'}-{norm(home).replace(' ', '-')}-{norm(away).replace(' ', '-')}"
-        prev = old.get(mid, {})
+        prev = old.get(mid) or by_link.get(cell(r, "link")) or {}
         raw_att = cell(r, "att").strip()
         # „0“, „seyircisiz“, „closed“, „be žiūrovų“ – rungtynės be žiūrovų: į vidurkį ir talpą neįskaičiuojamos
         if re.fullmatch(r"0+|-|seyircisiz|closed( doors)?|be žiūrovų|be ziurovu|uždarytos|uzdarytos", raw_att, re.I):
