@@ -1,21 +1,21 @@
 {
   "league": "Korisliiga",
   "season": "2026-27",
-  "updated": "2027-01-02T06:46:00+00:00",
+  "updated": "2027-01-02T18:34:27+00:00",
   "clubs": [
     {
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kauhajoki",
-      "home_games_counted": 9,
-      "average": 1573,
-      "total": 14153,
+      "home_games_counted": 10,
+      "average": 1581,
+      "total": 15806,
       "max": 1770,
       "min": 1307,
       "arenas": [
         {
           "arena": "IKH Areena",
-          "games": 9
+          "games": 10
         }
       ]
     },
@@ -55,15 +55,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kipinä Basket",
-      "home_games_counted": 9,
-      "average": 1123,
-      "total": 10104,
+      "home_games_counted": 10,
+      "average": 1143,
+      "total": 11434,
       "max": 1353,
       "min": 845,
       "arenas": [
         {
           "arena": "Äänekoski Areena Pankkari",
-          "games": 8
+          "games": 9
         },
         {
           "arena": "Jyväskylän Monitoimitalo",
@@ -139,15 +139,15 @@
       "league": "Korisliiga",
       "season": "2026-27",
       "club": "Kouvot",
-      "home_games_counted": 9,
-      "average": 785,
-      "total": 7069,
+      "home_games_counted": 10,
+      "average": 786,
+      "total": 7858,
       "max": 1049,
       "min": 612,
       "arenas": [
         {
           "arena": "MLL Areena",
-          "games": 9
+          "games": 10
         }
       ]
     },
