@@ -1,7 +1,7 @@
 {
   "league": "B.Premier",
   "season": "2026-27",
-  "updated": "2027-01-01T20:40:47+00:00",
+  "updated": "2027-01-02T07:23:59+00:00",
   "clubs": [
     {
       "league": "B.Premier",
@@ -207,15 +207,15 @@
       "league": "B.Premier",
       "season": "2026-27",
       "club": "Toyama Grouses",
-      "home_games_counted": 14,
-      "average": 4500,
-      "total": 63005,
+      "home_games_counted": 15,
+      "average": 4494,
+      "total": 67407,
       "max": 5012,
       "min": 4148,
       "arenas": [
         {
           "arena": "Ykk Ap Arena",
-          "games": 14
+          "games": 15
         }
       ]
     },
