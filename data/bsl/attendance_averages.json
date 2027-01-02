@@ -1,7 +1,7 @@
 {
   "league": "BSL",
   "season": "2026-27",
-  "updated": "2027-01-02T11:11:23+00:00",
+  "updated": "2027-01-02T13:36:59+00:00",
   "clubs": [
     {
       "league": "BSL",
@@ -255,15 +255,15 @@
       "league": "BSL",
       "season": "2026-27",
       "club": "Esenler Erokspor",
-      "home_games_counted": 6,
-      "average": 336,
-      "total": 2015,
+      "home_games_counted": 7,
+      "average": 320,
+      "total": 2242,
       "max": 535,
       "min": 150,
       "arenas": [
         {
           "arena": "Beşiktaş Akatlar Spor Kompleksi",
-          "games": 6
+          "games": 7
         }
       ]
     }
