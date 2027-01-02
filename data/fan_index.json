@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-02T10:32:55+00:00",
+ "updated": "2027-01-02T10:39:15+00:00",
  "model": {
   "source": "Fan_attraction_index_combined.xlsx, Europe 25-26 (frozen for 2026-27)",
   "europe": {
@@ -3933,13 +3933,13 @@
    "area": "Horsens municipality",
    "home_games": 7,
    "reported_games": 4,
-   "average": 7931,
+   "average": 1181,
    "eligible": true,
-   "filling_rate": 0.7553,
+   "filling_rate": 0.2952,
    "arena_full": false,
    "expected_europe": 2359,
-   "index_europe": 3.362,
-   "europe_reading": "Above other European leagues"
+   "index_europe": 0.501,
+   "europe_reading": "Below other European leagues"
   },
   {
    "league": "Basketligaen",
