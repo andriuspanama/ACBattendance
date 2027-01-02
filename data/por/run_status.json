@@ -1,10 +1,11 @@
 {
  "league": "LPB",
  "source": "fpb.pt",
- "ok": true,
- "error": "",
+ "ok": false,
+ "error": "klaida skaitant svetainę: svetainė nepasiekiama arba neatsako",
  "notes": [],
  "last_ok": "2027-01-01T20:35:37+00:00",
  "last_new_attendance": "2026-12-30T23:30:18+00:00",
- "run_at": "2027-01-01T20:35:37+00:00"
+ "run_at": "2027-01-02T07:17:33+00:00",
+ "failing_since": "2027-01-02T07:17:33+00:00"
 }
