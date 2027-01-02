@@ -1,21 +1,21 @@
 {
   "league": "KBL",
   "season": "2026-27",
-  "updated": "2027-01-01T20:45:15+00:00",
+  "updated": "2027-01-02T07:28:29+00:00",
   "clubs": [
     {
       "league": "KBL",
       "season": "2026-27",
       "club": "Goyang Sono Skygunners",
-      "home_games_counted": 12,
-      "average": 4461,
-      "total": 53537,
+      "home_games_counted": 13,
+      "average": 4600,
+      "total": 59800,
       "max": 6300,
       "min": 2674,
       "arenas": [
         {
           "arena": "Goyang Sono Arena",
-          "games": 12
+          "games": 13
         }
       ]
     },
@@ -119,15 +119,15 @@
       "league": "KBL",
       "season": "2026-27",
       "club": "Daegu KOGAS Pegasus",
-      "home_games_counted": 11,
-      "average": 2670,
-      "total": 29374,
+      "home_games_counted": 12,
+      "average": 2740,
+      "total": 32875,
       "max": 3515,
       "min": 1532,
       "arenas": [
         {
           "arena": "Daegu Gymnasium",
-          "games": 11
+          "games": 12
         }
       ]
     },
