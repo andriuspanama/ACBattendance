@@ -1,10 +1,11 @@
 {
  "league": "BLNO",
  "source": "basket.no (NIF)",
- "ok": true,
- "error": "",
+ "ok": false,
+ "error": "lygos svetainėje nerasta nė vienų sužaistų rungtynių, nors anksčiau buvo 78 – svetainė pasikeitė arba blokuoja skaitymą",
  "notes": [],
  "last_ok": "2027-01-01T20:42:34+00:00",
  "last_new_attendance": "2026-12-20T22:07:54+00:00",
- "run_at": "2027-01-01T20:42:34+00:00"
+ "run_at": "2027-01-02T18:55:49+00:00",
+ "failing_since": "2027-01-02T18:55:49+00:00"
 }
