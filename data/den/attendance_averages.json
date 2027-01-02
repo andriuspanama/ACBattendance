@@ -1,7 +1,7 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2027-01-02T10:38:44+00:00",
+  "updated": "2027-01-02T18:48:54+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
@@ -91,15 +91,15 @@
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "BK Vejen",
-      "home_games_counted": 8,
-      "average": 389,
-      "total": 3110,
+      "home_games_counted": 9,
+      "average": 383,
+      "total": 3451,
       "max": 530,
       "min": 211,
       "arenas": [
         {
           "arena": "Vejen Idrætscenter",
-          "games": 8
+          "games": 9
         }
       ]
     },
