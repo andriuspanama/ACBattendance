@@ -1,16 +1,16 @@
 {
   "league": "Basketligaen",
   "season": "2026-27",
-  "updated": "2027-01-02T07:18:48+00:00",
+  "updated": "2027-01-02T10:38:44+00:00",
   "clubs": [
     {
       "league": "Basketligaen",
       "season": "2026-27",
       "club": "Horsens IC",
       "home_games_counted": 4,
-      "average": 7931,
-      "total": 31723,
-      "max": 30000,
+      "average": 1181,
+      "total": 4723,
+      "max": 3000,
       "min": 423,
       "arenas": [
         {
