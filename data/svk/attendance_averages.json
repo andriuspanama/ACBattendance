@@ -1,21 +1,21 @@
 {
   "league": "SBL",
   "season": "2026-27",
-  "updated": "2027-01-02T07:21:21+00:00",
+  "updated": "2027-01-02T18:52:22+00:00",
   "clubs": [
     {
       "league": "SBL",
       "season": "2026-27",
       "club": "BC Prievidza",
-      "home_games_counted": 7,
-      "average": 1609,
-      "total": 11262,
-      "max": 2146,
+      "home_games_counted": 8,
+      "average": 1719,
+      "total": 13754,
+      "max": 2492,
       "min": 1162,
       "arenas": [
         {
           "arena": "Športová hala Prievidza",
-          "games": 7
+          "games": 8
         }
       ]
     },
