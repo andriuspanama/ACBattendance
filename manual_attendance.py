@@ -174,6 +174,8 @@ def run() -> int:
         ctx.put(mid, d, home, away, att,
                 cell(r, "link") or f"https://docs.google.com/spreadsheets/d/{args.sheet_id}", cell(r, "arena"),
                 count_attempt=attempt)
+        if attempt and not att and d >= today():
+            ctx.tried -= 1      # šiandienos rungtynės dar gali būti nesužaistos – įspėjimams neskaičiuojamos
         if not gid and not att and not prev:
             ctx.matches[mid]["attempts"] = "0"
     ctx.source = SOURCE
