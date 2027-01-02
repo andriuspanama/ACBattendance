@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updated": "2027-01-02T06:45:45+00:00",
+  "updated": "2027-01-02T18:34:15+00:00",
   "clubs": [
     {
       "league": "NBL",
@@ -23,15 +23,15 @@
       "league": "NBL",
       "season": "2026-27",
       "club": "Adelaide 36ers",
-      "home_games_counted": 11,
-      "average": 10028,
-      "total": 110313,
+      "home_games_counted": 12,
+      "average": 10029,
+      "total": 120349,
       "max": 10054,
       "min": 9931,
       "arenas": [
         {
           "arena": "Adelaide Entertainment Centre",
-          "games": 11
+          "games": 12
         }
       ]
     },
@@ -138,6 +138,22 @@
     {
       "league": "NBL",
       "season": "2026-27",
+      "club": "Illawarra Hawks",
+      "home_games_counted": 12,
+      "average": 4320,
+      "total": 51842,
+      "max": 5492,
+      "min": 3289,
+      "arenas": [
+        {
+          "arena": "WIN Entertainment Centre",
+          "games": 12
+        }
+      ]
+    },
+    {
+      "league": "NBL",
+      "season": "2026-27",
       "club": "Cairns Taipans",
       "home_games_counted": 12,
       "average": 4231,
@@ -148,22 +164,6 @@
         {
           "arena": "Cairns Convention Centre",
           "games": 12
-        }
-      ]
-    },
-    {
-      "league": "NBL",
-      "season": "2026-27",
-      "club": "Illawarra Hawks",
-      "home_games_counted": 11,
-      "average": 4229,
-      "total": 46517,
-      "max": 5492,
-      "min": 3289,
-      "arenas": [
-        {
-          "arena": "WIN Entertainment Centre",
-          "games": 11
         }
       ]
     },
